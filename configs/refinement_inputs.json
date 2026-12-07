@@ -1,0 +1,5670 @@
+{
+  "schema": "graftgs_refinement_inputs_v1",
+  "source_registration_SHA256": "823599712b56b0b4b5fc5103499ae5b0f9218cba63059703cb1cb824a9af68fc",
+  "mainline_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+  "protocol": {
+    "parent": "Ours-Visual-v1-20261130",
+    "inheritance": "load complete current terminal and exact seven-field assert before each arm; independent arms branch from current, never earlier S13/DGH",
+    "arms": {
+      "ColorFit": {
+        "steps": 1000,
+        "train": "selected current completion DC",
+        "lr_color": 0.002
+      },
+      "MaterialFit": {
+        "steps": 1000,
+        "train": "same DC + tangent logscale +/- log1.15 + opacity logits +/- .35",
+        "lr_color": 0.002,
+        "lr_tangent": 0.001,
+        "lr_opacity": 0.002
+      },
+      "SurfaceCapacity": {
+        "steps": 1000,
+        "train": "same DC + added low-opacity4-child thin tangent layer DC/tangent/opacity; current old geometry/opacity fixed",
+        "max_source_points": 12000,
+        "children_per_source": 4,
+        "initial_alpha": 0.02,
+        "max_alpha": 0.25,
+        "lr_color": 0.002,
+        "lr_extra_color": 0.004,
+        "lr_extra_opacity": 0.015,
+        "lr_extra_tangent": 0.001
+      }
+    },
+    "seed": 0,
+    "optimizer": {
+      "name": "Adam",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0
+    },
+    "loss": "ref_RGB + .5 ref_highpass_sigma2 + 3 trusted_background + 20 outside_contribution_preserve + 2 cross_view_increment_consistency + .005 color_increment_amp + .01 shape_alpha_amp",
+    "camera_schedule": "same original training round-robin8, one reference plus one training camera per step",
+    "reference": "one existing lawful J; no projected absolute test/hole targets; no testGT RGB",
+    "geometry": "all current centers/rotations/frozen normal-axis scales/highSH/filter fixed; extra centers fixed in source covariance tangent plane; source must be thin and visible in >=2 original training views; these are estimated supports, not GT",
+    "selection": "registered completion identities only; ref hole+4, median depth tolerance2%, opacity>-8, protected fruits patch excluded; max200000 ranked by parent reference absolute error times alpha, no test RGB",
+    "correspondence": "fixed current median depth, source selected point visibility within2% inref andtraining, target masks permitcompletion, current selected contribution>0.25; <=2048 pertrainview; compare changes, not raw view-dependent color",
+    "visual_priority": true,
+    "benchmark_metrics": false,
+    "preflight": "both i360_bag and usid_cone, each three arms x50 discarded; resets complete current before formal",
+    "store": "per arm compact delta+one terminal, scalars/logs/identity receipts; no optimizer/intermediate model/video; mainline untouched until actual visual review",
+    "display": "full resolution fixed first/middle/last native views, same per scene for every arm; local deliver firstview all18 eacharm plus compact multiview boards",
+    "resource": "GPU6 only,CPU0/1,math1,5GiB,80pause70resume85for10s,currentbootXid,exclusive60s",
+    "no_automatic_followup": true,
+    "extra_support": "thin source sigma_min/sigma_mid<.25; visible in>=2 original training views; >=4 nearby thin compatible completion neighbours (normal dot>.9, normal offset<.005 reference depth, distance<max(3*sigma_max,.02 reference depth)); model-derived local tangent support, not measured background or GT",
+    "extra_geometry": "4 children/source offsets +/-0.25 tangent sigma, tangent scale0.45source, normal sigma=min(source,1e-5 depth), parent rotation; fixed centers/rotations/normal sigma; highSH/filter0; no parent suppression; max12000sources",
+    "bounds": {
+      "RGB_delta": 0.25,
+      "extra_RGB_delta": 0.35,
+      "tangent_log_delta": "ColorFit fixed; Material +/-log1.15; extra +/-log1.25",
+      "extra_alpha": [
+        0.0001,
+        0.25
+      ]
+    },
+    "internal_change_checks": "fixed three test poses and eight original training poses; no GT; preservation loss and hard parameter permissions, not formal accuracy or all-view proof"
+  },
+  "jobs": {
+    "i360_bag": {
+      "scene": "bag",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "d66539476a8b14fab1130aa75542af5b1f01c19f88e89deb71aa3acac256467a"
+      },
+      "reference_mask": {
+        "asset_SHA256": "469dc288de8f9abea83887cfd0bce770ed429634f0ca22b9a7ad68eb08be7a32"
+      },
+      "validity": {
+        "asset_SHA256": "27b4216ce773d62ce077ae56999f0ef409fe36fafe157f34c1195d62907ca02c"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "a576c348e83a75bebf941836b0ad55c353e764235d1ddab40752a8d06ec5f9ce"
+      },
+      "reference_manifest_SHA256": "a576c348e83a75bebf941836b0ad55c353e764235d1ddab40752a8d06ec5f9ce",
+      "training_inputs": {
+        "IMG_0087": {
+          "RGB": {
+            "asset_SHA256": "012f4fdcdc282cfd145bc40cd807125a5998981cd6bc9b825a1fc637fa0901a6"
+          },
+          "mask": {
+            "asset_SHA256": "bb27fb51e2a74db759830daffc3e7474f8c9d89cc080eea0b8a57651e15e0187"
+          }
+        },
+        "IMG_0101": {
+          "RGB": {
+            "asset_SHA256": "fc4454090361c1ee96ac69b1763ab5ba036319847b034faced77661f6f291cab"
+          },
+          "mask": {
+            "asset_SHA256": "b755f5e6e5553bc494eb2abcad2d1f2c31a803daa8f074a93afa81132ddaca86"
+          }
+        },
+        "IMG_0115": {
+          "RGB": {
+            "asset_SHA256": "8f4f0fcd17cb06efe7a519601b10ffea08b4ef8025391672cef26cf30b0c6dba"
+          },
+          "mask": {
+            "asset_SHA256": "bd80ecc624c6b9102ff3cc9c9a1f7d6ecc400285658d14802bb6d8e82263ad44"
+          }
+        },
+        "IMG_0129": {
+          "RGB": {
+            "asset_SHA256": "835af07467c404b9b742461bad83786b3c4f21378cd1f7bd4057da7198f2f1d2"
+          },
+          "mask": {
+            "asset_SHA256": "af9e2fa645e904351aec3598bb8dd80d59af0fc116bebc36d723b4e644ee5cbf"
+          }
+        },
+        "IMG_0142": {
+          "RGB": {
+            "asset_SHA256": "e3f6843eeae9c74f2a5821058bfe79b2ac2da6112dec710f7ca210a9c1bcd838"
+          },
+          "mask": {
+            "asset_SHA256": "493c3414a7a3c812f390067b7459b48c8256af3502bec452e713f9a5611a177e"
+          }
+        },
+        "IMG_0156": {
+          "RGB": {
+            "asset_SHA256": "08f6343f4f56a89a2dba7237a31b5a3e57d68aa119b0e2c814a9a9364d3edd1c"
+          },
+          "mask": {
+            "asset_SHA256": "2860c8d92da2e1fb2bfd07f0d14a10886d7a32a1a43eb8a472d677f395e98f3b"
+          }
+        },
+        "IMG_0170": {
+          "RGB": {
+            "asset_SHA256": "8926778b8b511272e0470225df6564c27f056ad0758116f549c605c1d4b5b6ca"
+          },
+          "mask": {
+            "asset_SHA256": "bdfa70abf426ded3746617d19d911f92a0304954399d4ae8ffc1f8be46c54ad4"
+          }
+        },
+        "IMG_0184": {
+          "RGB": {
+            "asset_SHA256": "3d2424fe1b01c7dae8a5bf8c1a6ffb330a193c0a84a9fcbfc3bc742c4a9be1e0"
+          },
+          "mask": {
+            "asset_SHA256": "a974e2b20121fec0d8bd03ccc290d9992691dda99ac24faa65632453bd26bf29"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_0087",
+        "IMG_0101",
+        "IMG_0115",
+        "IMG_0129",
+        "IMG_0142",
+        "IMG_0156",
+        "IMG_0170",
+        "IMG_0184"
+      ],
+      "display_cameras": [
+        "test_IMG_0186",
+        "test_IMG_0214",
+        "test_IMG_0242"
+      ],
+      "parent_fields": {
+        "_xyz": "109e6735f01f467d544843de7b5f80d63172e5d940ec48c6e225b67399bb8d59",
+        "_features_dc": "825ca681dc41744c06c220dadfc805418a3184a3cef1348167bda2d42e6584bd",
+        "_features_rest": "7d4e4d1b32e60293ae38822596619419ce6ca0bb9acc0fed5e29d79e5fd4f55d",
+        "_opacity": "1da36df6323b74b888bed88840e0d233712d66259fcda3bfe820ba0612184847",
+        "_scaling": "5230a93b425e6505ebbb9452e8d836171f562168b12fedd944b236eb330c8f21",
+        "_rotation": "d518805e603c10499aa2b5fefd53288a85d4d551d1fb50b152db907e10e4cf0e",
+        "filter_3D": "e00a25977aec2eaa7ad5ef07be6ead2f131f353b9307e85671d6a39c11b25dcb"
+      },
+      "parent_fingerprint": "df0736384eba8217c1d55df608fca9816459555172eaf295716a2eb739f9f750",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a"
+          },
+          "SHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a"
+        },
+        "N_ids": {
+          "asset_SHA256": "1c23fd8a9b5e4695e067bde191894fd1b1f9bc020ab977d510780f491e0e439e"
+        },
+        "operations": [],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_0185",
+        "image_size": [
+          1471,
+          952
+        ],
+        "test_names": [
+          "test_IMG_0186.JPG",
+          "test_IMG_0187.JPG",
+          "test_IMG_0188.JPG",
+          "test_IMG_0189.JPG",
+          "test_IMG_0190.JPG",
+          "test_IMG_0191.JPG",
+          "test_IMG_0192.JPG",
+          "test_IMG_0193.JPG",
+          "test_IMG_0194.JPG",
+          "test_IMG_0195.JPG",
+          "test_IMG_0196.JPG",
+          "test_IMG_0197.JPG",
+          "test_IMG_0198.JPG",
+          "test_IMG_0199.JPG",
+          "test_IMG_0200.JPG",
+          "test_IMG_0201.JPG",
+          "test_IMG_0202.JPG",
+          "test_IMG_0203.JPG",
+          "test_IMG_0204.JPG",
+          "test_IMG_0205.JPG",
+          "test_IMG_0206.JPG",
+          "test_IMG_0207.JPG",
+          "test_IMG_0208.JPG",
+          "test_IMG_0209.JPG",
+          "test_IMG_0210.JPG",
+          "test_IMG_0211.JPG",
+          "test_IMG_0212.JPG",
+          "test_IMG_0213.JPG",
+          "test_IMG_0214.JPG",
+          "test_IMG_0215.JPG",
+          "test_IMG_0216.JPG",
+          "test_IMG_0217.JPG",
+          "test_IMG_0218.JPG",
+          "test_IMG_0219.JPG",
+          "test_IMG_0220.JPG",
+          "test_IMG_0221.JPG",
+          "test_IMG_0222.JPG",
+          "test_IMG_0223.JPG",
+          "test_IMG_0224.JPG",
+          "test_IMG_0225.JPG",
+          "test_IMG_0226.JPG",
+          "test_IMG_0227.JPG",
+          "test_IMG_0228.JPG",
+          "test_IMG_0229.JPG",
+          "test_IMG_0230.JPG",
+          "test_IMG_0231.JPG",
+          "test_IMG_0232.JPG",
+          "test_IMG_0233.JPG",
+          "test_IMG_0234.JPG",
+          "test_IMG_0235.JPG",
+          "test_IMG_0236.JPG",
+          "test_IMG_0237.JPG",
+          "test_IMG_0238.JPG",
+          "test_IMG_0239.JPG",
+          "test_IMG_0240.JPG",
+          "test_IMG_0241.JPG",
+          "test_IMG_0242.JPG"
+        ],
+        "train_names": [
+          "IMG_0087.JPG",
+          "IMG_0088.JPG",
+          "IMG_0089.JPG",
+          "IMG_0090.JPG",
+          "IMG_0091.JPG",
+          "IMG_0092.JPG",
+          "IMG_0093.JPG",
+          "IMG_0094.JPG",
+          "IMG_0095.JPG",
+          "IMG_0096.JPG",
+          "IMG_0097.JPG",
+          "IMG_0098.JPG",
+          "IMG_0099.JPG",
+          "IMG_0100.JPG",
+          "IMG_0101.JPG",
+          "IMG_0102.JPG",
+          "IMG_0103.JPG",
+          "IMG_0104.JPG",
+          "IMG_0105.JPG",
+          "IMG_0106.JPG",
+          "IMG_0107.JPG",
+          "IMG_0108.JPG",
+          "IMG_0109.JPG",
+          "IMG_0110.JPG",
+          "IMG_0111.JPG",
+          "IMG_0112.JPG",
+          "IMG_0113.JPG",
+          "IMG_0114.JPG",
+          "IMG_0115.JPG",
+          "IMG_0116.JPG",
+          "IMG_0117.JPG",
+          "IMG_0118.JPG",
+          "IMG_0119.JPG",
+          "IMG_0120.JPG",
+          "IMG_0121.JPG",
+          "IMG_0122.JPG",
+          "IMG_0123.JPG",
+          "IMG_0124.JPG",
+          "IMG_0125.JPG",
+          "IMG_0126.JPG",
+          "IMG_0127.JPG",
+          "IMG_0128.JPG",
+          "IMG_0129.JPG",
+          "IMG_0130.JPG",
+          "IMG_0131.JPG",
+          "IMG_0132.JPG",
+          "IMG_0133.JPG",
+          "IMG_0134.JPG",
+          "IMG_0135.JPG",
+          "IMG_0136.JPG",
+          "IMG_0137.JPG",
+          "IMG_0138.JPG",
+          "IMG_0139.JPG",
+          "IMG_0140.JPG",
+          "IMG_0141.JPG",
+          "IMG_0142.JPG",
+          "IMG_0143.JPG",
+          "IMG_0144.JPG",
+          "IMG_0145.JPG",
+          "IMG_0146.JPG",
+          "IMG_0147.JPG",
+          "IMG_0148.JPG",
+          "IMG_0149.JPG",
+          "IMG_0150.JPG",
+          "IMG_0151.JPG",
+          "IMG_0152.JPG",
+          "IMG_0153.JPG",
+          "IMG_0154.JPG",
+          "IMG_0155.JPG",
+          "IMG_0156.JPG",
+          "IMG_0157.JPG",
+          "IMG_0158.JPG",
+          "IMG_0159.JPG",
+          "IMG_0160.JPG",
+          "IMG_0161.JPG",
+          "IMG_0162.JPG",
+          "IMG_0163.JPG",
+          "IMG_0164.JPG",
+          "IMG_0165.JPG",
+          "IMG_0166.JPG",
+          "IMG_0167.JPG",
+          "IMG_0168.JPG",
+          "IMG_0169.JPG",
+          "IMG_0170.JPG",
+          "IMG_0171.JPG",
+          "IMG_0172.JPG",
+          "IMG_0173.JPG",
+          "IMG_0174.JPG",
+          "IMG_0175.JPG",
+          "IMG_0176.JPG",
+          "IMG_0177.JPG",
+          "IMG_0178.JPG",
+          "IMG_0179.JPG",
+          "IMG_0180.JPG",
+          "IMG_0181.JPG",
+          "IMG_0182.JPG",
+          "IMG_0183.JPG",
+          "IMG_0184.JPG",
+          "test_IMG_0185.JPG"
+        ]
+      }
+    },
+    "i360_cube": {
+      "scene": "cube",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "c49a084be48cd07cc29067b0cdc468578c39c78f7577009e1c9c7c0cdd5c4715"
+      },
+      "reference_mask": {
+        "asset_SHA256": "672656a413346ff20bbb1cecbf642320ad83331c7bf537db0ab13c8e57650dcb"
+      },
+      "validity": {
+        "asset_SHA256": "2b91013a0bb1509ab3009614e2559594d1c15b52641cb41c1121561e1c0b5c9e"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "4de9591b114ba66545815f887ae756fe9934ccaa34d1e21c21404947c86cc85a"
+      },
+      "reference_manifest_SHA256": "4de9591b114ba66545815f887ae756fe9934ccaa34d1e21c21404947c86cc85a",
+      "training_inputs": {
+        "IMG_0642": {
+          "RGB": {
+            "asset_SHA256": "72028e28a93dc07e2f6a102e1f589604484ef127aa2ca088f17bf3864b870867"
+          },
+          "mask": {
+            "asset_SHA256": "8436af702e32ee9833769359f93cdc107300effb3edb48a08f4aa3f4e3a40a47"
+          }
+        },
+        "IMG_0653": {
+          "RGB": {
+            "asset_SHA256": "cf87962667fbc21d3f61356b3b1cb0a00573805bc2f16c65e691f9757272296d"
+          },
+          "mask": {
+            "asset_SHA256": "a1cbf631f6baf297222fcb4f6b1998eaf2897b795a303692d8b75bc12500c2e1"
+          }
+        },
+        "IMG_0665": {
+          "RGB": {
+            "asset_SHA256": "2b4c5e88b21a38e4c3dbb725029219c41eaf821937c944e063d2a435e9d3e6de"
+          },
+          "mask": {
+            "asset_SHA256": "aaeaa2acf7e9ee94212743180ef4e7aefd6c506dc9ddb2a393fa9cf678309a57"
+          }
+        },
+        "IMG_0676": {
+          "RGB": {
+            "asset_SHA256": "a4d4912cc089ed111feb796b2d2f8f19408f1c451c92be61a48a0b446666eca6"
+          },
+          "mask": {
+            "asset_SHA256": "ae26871a91564e6cf8231123cb25fdd463c4c934594fd50faeda5f710b248b38"
+          }
+        },
+        "IMG_0687": {
+          "RGB": {
+            "asset_SHA256": "7457aa6815fea69930e13a0f561835e7826e7e4e19e77aff5ab8a1c68d2fe731"
+          },
+          "mask": {
+            "asset_SHA256": "72275ecebb050997bb490a79e52734849b90b24e3440f3147881d3e974b3be9d"
+          }
+        },
+        "IMG_0698": {
+          "RGB": {
+            "asset_SHA256": "3c06e545ad333464133f379ce308c890a0d9d76f6cbfef657d29f65263c2c8e2"
+          },
+          "mask": {
+            "asset_SHA256": "910a3b56c00ea937748f5260a7a39de0edb8d7da817cf820d810affb2929c39b"
+          }
+        },
+        "IMG_0710": {
+          "RGB": {
+            "asset_SHA256": "1f1db668416a316fd484aec598a2f2cbb1d4fa27195b20cd664bf70469c82991"
+          },
+          "mask": {
+            "asset_SHA256": "1a6dbd406a048d8b3731f7564770773fe1544d9cff1e3913ea7c4cb86aa7da44"
+          }
+        },
+        "IMG_0721": {
+          "RGB": {
+            "asset_SHA256": "7db096bcf45a6e8bd55da3dca88dd5b6ab1eb0592516987d37178a360412fb94"
+          },
+          "mask": {
+            "asset_SHA256": "952efe601809055f744d4fc2cbcf6f8c10cb419aeca6d61e8b60e64f5cea20a9"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_0642",
+        "IMG_0653",
+        "IMG_0665",
+        "IMG_0676",
+        "IMG_0687",
+        "IMG_0698",
+        "IMG_0710",
+        "IMG_0721"
+      ],
+      "display_cameras": [
+        "test_IMG_0726",
+        "test_IMG_0752",
+        "test_IMG_0778"
+      ],
+      "parent_fields": {
+        "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+        "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+        "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+        "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+        "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+        "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+        "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+      },
+      "parent_fingerprint": "f5096ed3867b9d3a68e116713f9b63ff263dfa112fd39a90f480c187e92da33f",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "da981df1af0c33f815961e46ba01a28f45c8eb47d0a8a9c124354079e97918c0"
+          },
+          "SHA256": "da981df1af0c33f815961e46ba01a28f45c8eb47d0a8a9c124354079e97918c0"
+        },
+        "N_ids": {
+          "asset_SHA256": "7ce9e8212e2ffaab5e082b247e6421ee0458a5760e5c046115d6d94736ec7d8a"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "6a920a1f1804dc9b6dd500051215e3abacaafbf441b715be0b7d38be6023ddce"
+              },
+              "SHA256": "6a920a1f1804dc9b6dd500051215e3abacaafbf441b715be0b7d38be6023ddce"
+            }
+          },
+          {
+            "operation": "append_patch",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "f1ee2ae874453981083a7adc3bc4e8fcebb56812727e667b6ced6faf7ed5ff7d"
+              },
+              "SHA256": "f1ee2ae874453981083a7adc3bc4e8fcebb56812727e667b6ced6faf7ed5ff7d"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_0725",
+        "image_size": [
+          1475,
+          954
+        ],
+        "test_names": [
+          "test_IMG_0726.JPG",
+          "test_IMG_0727.JPG",
+          "test_IMG_0728.JPG",
+          "test_IMG_0729.JPG",
+          "test_IMG_0730.JPG",
+          "test_IMG_0731.JPG",
+          "test_IMG_0732.JPG",
+          "test_IMG_0733.JPG",
+          "test_IMG_0734.JPG",
+          "test_IMG_0735.JPG",
+          "test_IMG_0736.JPG",
+          "test_IMG_0737.JPG",
+          "test_IMG_0738.JPG",
+          "test_IMG_0739.JPG",
+          "test_IMG_0740.JPG",
+          "test_IMG_0741.JPG",
+          "test_IMG_0742.JPG",
+          "test_IMG_0743.JPG",
+          "test_IMG_0744.JPG",
+          "test_IMG_0745.JPG",
+          "test_IMG_0746.JPG",
+          "test_IMG_0747.JPG",
+          "test_IMG_0748.JPG",
+          "test_IMG_0749.JPG",
+          "test_IMG_0750.JPG",
+          "test_IMG_0751.JPG",
+          "test_IMG_0752.JPG",
+          "test_IMG_0753.JPG",
+          "test_IMG_0754.JPG",
+          "test_IMG_0755.JPG",
+          "test_IMG_0756.JPG",
+          "test_IMG_0757.JPG",
+          "test_IMG_0758.JPG",
+          "test_IMG_0759.JPG",
+          "test_IMG_0760.JPG",
+          "test_IMG_0761.JPG",
+          "test_IMG_0762.JPG",
+          "test_IMG_0763.JPG",
+          "test_IMG_0764.JPG",
+          "test_IMG_0765.JPG",
+          "test_IMG_0766.JPG",
+          "test_IMG_0767.JPG",
+          "test_IMG_0768.JPG",
+          "test_IMG_0769.JPG",
+          "test_IMG_0770.JPG",
+          "test_IMG_0771.JPG",
+          "test_IMG_0772.JPG",
+          "test_IMG_0773.JPG",
+          "test_IMG_0774.JPG",
+          "test_IMG_0775.JPG",
+          "test_IMG_0776.JPG",
+          "test_IMG_0777.JPG",
+          "test_IMG_0778.JPG"
+        ],
+        "train_names": [
+          "IMG_0642.JPG",
+          "IMG_0643.JPG",
+          "IMG_0644.JPG",
+          "IMG_0645.JPG",
+          "IMG_0646.JPG",
+          "IMG_0647.JPG",
+          "IMG_0648.JPG",
+          "IMG_0649.JPG",
+          "IMG_0650.JPG",
+          "IMG_0651.JPG",
+          "IMG_0652.JPG",
+          "IMG_0653.JPG",
+          "IMG_0654.JPG",
+          "IMG_0655.JPG",
+          "IMG_0656.JPG",
+          "IMG_0657.JPG",
+          "IMG_0658.JPG",
+          "IMG_0659.JPG",
+          "IMG_0660.JPG",
+          "IMG_0661.JPG",
+          "IMG_0662.JPG",
+          "IMG_0663.JPG",
+          "IMG_0664.JPG",
+          "IMG_0665.JPG",
+          "IMG_0666.JPG",
+          "IMG_0667.JPG",
+          "IMG_0668.JPG",
+          "IMG_0669.JPG",
+          "IMG_0670.JPG",
+          "IMG_0671.JPG",
+          "IMG_0672.JPG",
+          "IMG_0673.JPG",
+          "IMG_0674.JPG",
+          "IMG_0675.JPG",
+          "IMG_0676.JPG",
+          "IMG_0677.JPG",
+          "IMG_0678.JPG",
+          "IMG_0679.JPG",
+          "IMG_0680.JPG",
+          "IMG_0681.JPG",
+          "IMG_0682.JPG",
+          "IMG_0683.JPG",
+          "IMG_0684.JPG",
+          "IMG_0685.JPG",
+          "IMG_0686.JPG",
+          "IMG_0687.JPG",
+          "IMG_0688.JPG",
+          "IMG_0689.JPG",
+          "IMG_0690.JPG",
+          "IMG_0691.JPG",
+          "IMG_0692.JPG",
+          "IMG_0693.JPG",
+          "IMG_0694.JPG",
+          "IMG_0695.JPG",
+          "IMG_0696.JPG",
+          "IMG_0697.JPG",
+          "IMG_0698.JPG",
+          "IMG_0699.JPG",
+          "IMG_0700.JPG",
+          "IMG_0701.JPG",
+          "IMG_0702.JPG",
+          "IMG_0703.JPG",
+          "IMG_0704.JPG",
+          "IMG_0705.JPG",
+          "IMG_0706.JPG",
+          "IMG_0707.JPG",
+          "IMG_0708.JPG",
+          "IMG_0709.JPG",
+          "IMG_0710.JPG",
+          "IMG_0711.JPG",
+          "IMG_0712.JPG",
+          "IMG_0713.JPG",
+          "IMG_0714.JPG",
+          "IMG_0715.JPG",
+          "IMG_0716.JPG",
+          "IMG_0717.JPG",
+          "IMG_0718.JPG",
+          "IMG_0719.JPG",
+          "IMG_0720.JPG",
+          "IMG_0721.JPG",
+          "test_IMG_0725.JPG"
+        ]
+      }
+    },
+    "i360_doppelherz": {
+      "scene": "doppelherz",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "67157b202208f6c17a2437d2415607a22a3ada3bee1962296ada42e7c9db06d6"
+      },
+      "reference_mask": {
+        "asset_SHA256": "561feb8a2fff51112e4798dcffac1c43097ba34f2113982a8243be9ec76f7cb9"
+      },
+      "validity": {
+        "asset_SHA256": "f69f4688d5bfc278061f6523b6191ede524086fb454825c01a32664897a2ddf9"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "7e65f8ca04d72edd89a94e01163401ca3f76ee8c1c59e5cce288ca6487223e62"
+      },
+      "reference_manifest_SHA256": "7e65f8ca04d72edd89a94e01163401ca3f76ee8c1c59e5cce288ca6487223e62",
+      "training_inputs": {
+        "IMG_3478": {
+          "RGB": {
+            "asset_SHA256": "d663147f9321a521b3c6359baa426efc8b8bdc8986353f9ea91cbb12c26b4424"
+          },
+          "mask": {
+            "asset_SHA256": "5ca50271cb003ce905938ddf9b87b9f464a18889fad7c640f8a4a4f3ea5b5490"
+          }
+        },
+        "IMG_3491": {
+          "RGB": {
+            "asset_SHA256": "77f279761aefa5edd1e08fd970a363eb0a1c21f0be5b917e63b66c85737d42a3"
+          },
+          "mask": {
+            "asset_SHA256": "8bd7f5abb6ca3f8fda2beeb51edb1da1f212e1e730cf5b88f1d410d2795a3764"
+          }
+        },
+        "IMG_3504": {
+          "RGB": {
+            "asset_SHA256": "553cfffb0173896be43ae5ee27e4878adb734d7f2a74e521fd6290abec10e7fe"
+          },
+          "mask": {
+            "asset_SHA256": "151818c81699be87fd9aa43d6807d592fcf08be0770a52b72fe21921677b350f"
+          }
+        },
+        "IMG_3517": {
+          "RGB": {
+            "asset_SHA256": "1e0f840cf1ecaf609fc43991504442d3ca950a1f5d3a16b691d943dc41de9d36"
+          },
+          "mask": {
+            "asset_SHA256": "efda10e4e2e30c35f266f52195e08da110c550d436be31fac1def29a61e7cc04"
+          }
+        },
+        "IMG_3529": {
+          "RGB": {
+            "asset_SHA256": "dfaf20bc3916f571a733e49676f24607461ccfc566de4228ee6367d7776194f6"
+          },
+          "mask": {
+            "asset_SHA256": "993abf3c98da4ce359d96850d37ab3527b06ff20270563d0131bfa1e0be29f59"
+          }
+        },
+        "IMG_3542": {
+          "RGB": {
+            "asset_SHA256": "0d249477cb988c86380985dd2172984d4ab1108a2a8b30fd6c9c484f62b03d0f"
+          },
+          "mask": {
+            "asset_SHA256": "4cee47fcd884396245008880b2c21c909b79239dd927285c4e989685683f2c5d"
+          }
+        },
+        "IMG_3555": {
+          "RGB": {
+            "asset_SHA256": "0b03b3ede66730d871c2a1288da15292fc55a8f8890005201d01d61f4fcac0af"
+          },
+          "mask": {
+            "asset_SHA256": "531b1334377da80fcd340b89386cffde997f245306b1e9b3897ac86f284a6599"
+          }
+        },
+        "IMG_3568": {
+          "RGB": {
+            "asset_SHA256": "cfbe6bb7aa15e94482a591befe209b685dffadf60be62d5ea4f66beb20261aac"
+          },
+          "mask": {
+            "asset_SHA256": "c264545980529206a524fc1406822ab1b7f70cc889a62e471a60026565933eb8"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_3478",
+        "IMG_3491",
+        "IMG_3504",
+        "IMG_3517",
+        "IMG_3529",
+        "IMG_3542",
+        "IMG_3555",
+        "IMG_3568"
+      ],
+      "display_cameras": [
+        "test_IMG_3570",
+        "test_IMG_3581",
+        "test_IMG_3592"
+      ],
+      "parent_fields": {
+        "_xyz": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e",
+        "_features_dc": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824",
+        "_features_rest": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a",
+        "_opacity": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e",
+        "_scaling": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30",
+        "_rotation": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704",
+        "filter_3D": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+      },
+      "parent_fingerprint": "40f35ea45748bd7f18590cdc7b9723f734748e64b219ffdbd0eef900dc60f4c5",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547"
+          },
+          "SHA256": "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547"
+        },
+        "N_ids": {
+          "asset_SHA256": "aa36cd442b5a3a72522256b15d08f63bd9e0bd8841c35e211c3c7ba48402fef4"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7"
+              },
+              "SHA256": "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7"
+            }
+          },
+          {
+            "operation": "append_patch",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "fa5212f3f84478fe1bc79a3274f3fc151bb1a0db1cc60feea5ca14076fac2b96"
+              },
+              "SHA256": "fa5212f3f84478fe1bc79a3274f3fc151bb1a0db1cc60feea5ca14076fac2b96"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_3569",
+        "image_size": [
+          1472,
+          952
+        ],
+        "test_names": [
+          "test_IMG_3570.JPG",
+          "test_IMG_3571.JPG",
+          "test_IMG_3572.JPG",
+          "test_IMG_3573.JPG",
+          "test_IMG_3574.JPG",
+          "test_IMG_3575.JPG",
+          "test_IMG_3576.JPG",
+          "test_IMG_3577.JPG",
+          "test_IMG_3578.JPG",
+          "test_IMG_3579.JPG",
+          "test_IMG_3580.JPG",
+          "test_IMG_3581.JPG",
+          "test_IMG_3582.JPG",
+          "test_IMG_3583.JPG",
+          "test_IMG_3584.JPG",
+          "test_IMG_3585.JPG",
+          "test_IMG_3586.JPG",
+          "test_IMG_3587.JPG",
+          "test_IMG_3588.JPG",
+          "test_IMG_3589.JPG",
+          "test_IMG_3590.JPG",
+          "test_IMG_3591.JPG",
+          "test_IMG_3592.JPG"
+        ],
+        "train_names": [
+          "IMG_3478.JPG",
+          "IMG_3479.JPG",
+          "IMG_3480.JPG",
+          "IMG_3481.JPG",
+          "IMG_3482.JPG",
+          "IMG_3483.JPG",
+          "IMG_3484.JPG",
+          "IMG_3485.JPG",
+          "IMG_3486.JPG",
+          "IMG_3487.JPG",
+          "IMG_3488.JPG",
+          "IMG_3489.JPG",
+          "IMG_3490.JPG",
+          "IMG_3491.JPG",
+          "IMG_3492.JPG",
+          "IMG_3493.JPG",
+          "IMG_3494.JPG",
+          "IMG_3495.JPG",
+          "IMG_3496.JPG",
+          "IMG_3497.JPG",
+          "IMG_3498.JPG",
+          "IMG_3499.JPG",
+          "IMG_3500.JPG",
+          "IMG_3501.JPG",
+          "IMG_3502.JPG",
+          "IMG_3503.JPG",
+          "IMG_3504.JPG",
+          "IMG_3505.JPG",
+          "IMG_3506.JPG",
+          "IMG_3507.JPG",
+          "IMG_3508.JPG",
+          "IMG_3509.JPG",
+          "IMG_3510.JPG",
+          "IMG_3511.JPG",
+          "IMG_3512.JPG",
+          "IMG_3513.JPG",
+          "IMG_3514.JPG",
+          "IMG_3515.JPG",
+          "IMG_3516.JPG",
+          "IMG_3517.JPG",
+          "IMG_3518.JPG",
+          "IMG_3519.JPG",
+          "IMG_3520.JPG",
+          "IMG_3521.JPG",
+          "IMG_3522.JPG",
+          "IMG_3523.JPG",
+          "IMG_3524.JPG",
+          "IMG_3525.JPG",
+          "IMG_3526.JPG",
+          "IMG_3527.JPG",
+          "IMG_3528.JPG",
+          "IMG_3529.JPG",
+          "IMG_3530.JPG",
+          "IMG_3531.JPG",
+          "IMG_3532.JPG",
+          "IMG_3533.JPG",
+          "IMG_3534.JPG",
+          "IMG_3535.JPG",
+          "IMG_3536.JPG",
+          "IMG_3537.JPG",
+          "IMG_3538.JPG",
+          "IMG_3539.JPG",
+          "IMG_3540.JPG",
+          "IMG_3541.JPG",
+          "IMG_3542.JPG",
+          "IMG_3543.JPG",
+          "IMG_3544.JPG",
+          "IMG_3545.JPG",
+          "IMG_3546.JPG",
+          "IMG_3547.JPG",
+          "IMG_3548.JPG",
+          "IMG_3549.JPG",
+          "IMG_3550.JPG",
+          "IMG_3551.JPG",
+          "IMG_3552.JPG",
+          "IMG_3553.JPG",
+          "IMG_3554.JPG",
+          "IMG_3555.JPG",
+          "IMG_3556.JPG",
+          "IMG_3557.JPG",
+          "IMG_3558.JPG",
+          "IMG_3559.JPG",
+          "IMG_3560.JPG",
+          "IMG_3561.JPG",
+          "IMG_3562.JPG",
+          "IMG_3563.JPG",
+          "IMG_3564.JPG",
+          "IMG_3565.JPG",
+          "IMG_3566.JPG",
+          "IMG_3567.JPG",
+          "IMG_3568.JPG",
+          "test_IMG_3569.JPG"
+        ]
+      }
+    },
+    "i360_garden_toys": {
+      "scene": "garden_toys",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "ffbd9343c2cf1d207c0733386749cfa482202ec304ec514ea246fe310c83e7de"
+      },
+      "reference_mask": {
+        "asset_SHA256": "ba31fc138926baaadf3da14faf248c337a6674643032c4eedced15ccb0cf391f"
+      },
+      "validity": {
+        "asset_SHA256": "1b3871d1ee7a292363247fe2d3adbaf6a60254b72ece8580acd2c4a1f500a793"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "0594001835948e088751f5dacd2952757a3c4f28f5f717b11c0a34d44a751583"
+      },
+      "reference_manifest_SHA256": "0594001835948e088751f5dacd2952757a3c4f28f5f717b11c0a34d44a751583",
+      "training_inputs": {
+        "IMG_2252": {
+          "RGB": {
+            "asset_SHA256": "4f582c235a81d410ec60fb268d51a085746fd18ae620826262198b149c3a979b"
+          },
+          "mask": {
+            "asset_SHA256": "ac8c89d5be73435b465ec7ad12e66d7d09257715a4906806b3125a41b3718ea5"
+          }
+        },
+        "IMG_2268": {
+          "RGB": {
+            "asset_SHA256": "3c38194f8e75b3a0a006dc44bfe475317c9044df833d9c71c3bf8016e2ffcea2"
+          },
+          "mask": {
+            "asset_SHA256": "f5699e5716e32029f1beb4dfeb75f6b3056e0f7c44266acda504818af26474a6"
+          }
+        },
+        "IMG_2285": {
+          "RGB": {
+            "asset_SHA256": "4e2c6f0948561b3284d1d0e37d79027110b0a35a99a6f3a65a44fe8302005c42"
+          },
+          "mask": {
+            "asset_SHA256": "cbf3948745d40a196eb33b74af1fa18ab0f83731b73a3612312fd1d7032aecee"
+          }
+        },
+        "IMG_2301": {
+          "RGB": {
+            "asset_SHA256": "146b5a18f09a906a6c4387fb14cca26f553bf26227220ab86135515d1ac8ca72"
+          },
+          "mask": {
+            "asset_SHA256": "ee181df1278978e7ad025db2d2c29ec1a3212355ff2089f8a212da2a5561c2df"
+          }
+        },
+        "IMG_2317": {
+          "RGB": {
+            "asset_SHA256": "ca5cb23f5400e62745bbfe1786c249622136d58bcdbe2fe0d8065c15574cdd1b"
+          },
+          "mask": {
+            "asset_SHA256": "b8521acf118678311c52613d5be353998c1fbeac0aa80676842134115a72808d"
+          }
+        },
+        "IMG_2333": {
+          "RGB": {
+            "asset_SHA256": "85f71c6fda81ae073fbf0986db1cff74ad6221e7f75d5fc27f8eca504965be22"
+          },
+          "mask": {
+            "asset_SHA256": "b4533e4a091f5d0fc7d0c343570968d68265cc53553776c3e4a1b24605251052"
+          }
+        },
+        "IMG_2350": {
+          "RGB": {
+            "asset_SHA256": "2222164916a114175dfec418c03c028816c73b1a98dedc903404836d0233c8bf"
+          },
+          "mask": {
+            "asset_SHA256": "fe60d32b565f883785a42a333312897725b750c7046eb455b454d2e2ea9f3186"
+          }
+        },
+        "IMG_2366": {
+          "RGB": {
+            "asset_SHA256": "0946a65e7ee3a75cb2852505de9dd9b58ab235ff585951b12a1e0a1212d0ebfc"
+          },
+          "mask": {
+            "asset_SHA256": "df3b85b8fb526aee3234bf58272e8ef0a57f0073f5b22ee3d6e4265a95351648"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_2252",
+        "IMG_2268",
+        "IMG_2285",
+        "IMG_2301",
+        "IMG_2317",
+        "IMG_2333",
+        "IMG_2350",
+        "IMG_2366"
+      ],
+      "display_cameras": [
+        "test_IMG_2368",
+        "test_IMG_2380",
+        "test_IMG_2392"
+      ],
+      "parent_fields": {
+        "_xyz": "d3327212415b1e20980c15ea6691c401452b671cd32f9ac128c6c445ce9e1b08",
+        "_features_dc": "e4ab6a766de12c08efb69814f83678fff68259d2b136a8b4d3431a762de1ff3e",
+        "_features_rest": "83310702f87e9fcd112405426cb70c3b49014fdbde01cead32eb054cfcdb5227",
+        "_opacity": "b9a681d15739f1f41f22eff2100461275b52ed49315a0d91c1c286c3cad0c061",
+        "_scaling": "331a843b85c5c6f2c1d63def838f173f7f3fb4135809ec10431bb9f09ddbf913",
+        "_rotation": "8b11df44babd4b39e0de15aa83e0fe0b718f73445eb804b3b2e75f59c4a8a801",
+        "filter_3D": "aa47a1915c4642857a872bef917158defeaae97d3a7a9bc1d295f5051b9886d9"
+      },
+      "parent_fingerprint": "fc238d74e2152ed25b4c6514d92cb69a4f19bf73c9606b977a8ed177ee7dff19",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "cc35239588452f766204f8cc1013aaea34e24b86d9af9f06b213467b163209db"
+          },
+          "SHA256": "cc35239588452f766204f8cc1013aaea34e24b86d9af9f06b213467b163209db"
+        },
+        "N_ids": null,
+        "operations": [
+          {
+            "operation": "DC_xor",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "bda77e47a29add8b8cc67db46014c49cf7e114748b306a8877609ddfb0658c8b"
+              },
+              "SHA256": "bda77e47a29add8b8cc67db46014c49cf7e114748b306a8877609ddfb0658c8b"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_2367",
+        "image_size": [
+          1466,
+          952
+        ],
+        "test_names": [
+          "test_IMG_2368.JPG",
+          "test_IMG_2369.JPG",
+          "test_IMG_2370.JPG",
+          "test_IMG_2371.JPG",
+          "test_IMG_2372.JPG",
+          "test_IMG_2373.JPG",
+          "test_IMG_2374.JPG",
+          "test_IMG_2375.JPG",
+          "test_IMG_2376.JPG",
+          "test_IMG_2377.JPG",
+          "test_IMG_2378.JPG",
+          "test_IMG_2379.JPG",
+          "test_IMG_2380.JPG",
+          "test_IMG_2381.JPG",
+          "test_IMG_2382.JPG",
+          "test_IMG_2383.JPG",
+          "test_IMG_2384.JPG",
+          "test_IMG_2385.JPG",
+          "test_IMG_2386.JPG",
+          "test_IMG_2387.JPG",
+          "test_IMG_2388.JPG",
+          "test_IMG_2389.JPG",
+          "test_IMG_2390.JPG",
+          "test_IMG_2391.JPG",
+          "test_IMG_2392.JPG"
+        ],
+        "train_names": [
+          "IMG_2252.JPG",
+          "IMG_2253.JPG",
+          "IMG_2254.JPG",
+          "IMG_2255.JPG",
+          "IMG_2256.JPG",
+          "IMG_2257.JPG",
+          "IMG_2258.JPG",
+          "IMG_2259.JPG",
+          "IMG_2260.JPG",
+          "IMG_2261.JPG",
+          "IMG_2262.JPG",
+          "IMG_2263.JPG",
+          "IMG_2264.JPG",
+          "IMG_2265.JPG",
+          "IMG_2266.JPG",
+          "IMG_2267.JPG",
+          "IMG_2268.JPG",
+          "IMG_2269.JPG",
+          "IMG_2270.JPG",
+          "IMG_2271.JPG",
+          "IMG_2272.JPG",
+          "IMG_2273.JPG",
+          "IMG_2274.JPG",
+          "IMG_2275.JPG",
+          "IMG_2276.JPG",
+          "IMG_2277.JPG",
+          "IMG_2278.JPG",
+          "IMG_2279.JPG",
+          "IMG_2280.JPG",
+          "IMG_2281.JPG",
+          "IMG_2282.JPG",
+          "IMG_2283.JPG",
+          "IMG_2284.JPG",
+          "IMG_2285.JPG",
+          "IMG_2286.JPG",
+          "IMG_2287.JPG",
+          "IMG_2288.JPG",
+          "IMG_2289.JPG",
+          "IMG_2290.JPG",
+          "IMG_2291.JPG",
+          "IMG_2292.JPG",
+          "IMG_2293.JPG",
+          "IMG_2294.JPG",
+          "IMG_2295.JPG",
+          "IMG_2296.JPG",
+          "IMG_2297.JPG",
+          "IMG_2298.JPG",
+          "IMG_2299.JPG",
+          "IMG_2300.JPG",
+          "IMG_2301.JPG",
+          "IMG_2302.JPG",
+          "IMG_2303.JPG",
+          "IMG_2304.JPG",
+          "IMG_2305.JPG",
+          "IMG_2306.JPG",
+          "IMG_2307.JPG",
+          "IMG_2308.JPG",
+          "IMG_2309.JPG",
+          "IMG_2310.JPG",
+          "IMG_2311.JPG",
+          "IMG_2312.JPG",
+          "IMG_2313.JPG",
+          "IMG_2314.JPG",
+          "IMG_2315.JPG",
+          "IMG_2316.JPG",
+          "IMG_2317.JPG",
+          "IMG_2318.JPG",
+          "IMG_2319.JPG",
+          "IMG_2320.JPG",
+          "IMG_2321.JPG",
+          "IMG_2322.JPG",
+          "IMG_2323.JPG",
+          "IMG_2324.JPG",
+          "IMG_2325.JPG",
+          "IMG_2326.JPG",
+          "IMG_2327.JPG",
+          "IMG_2328.JPG",
+          "IMG_2329.JPG",
+          "IMG_2330.JPG",
+          "IMG_2331.JPG",
+          "IMG_2332.JPG",
+          "IMG_2333.JPG",
+          "IMG_2334.JPG",
+          "IMG_2335.JPG",
+          "IMG_2336.JPG",
+          "IMG_2337.JPG",
+          "IMG_2338.JPG",
+          "IMG_2339.JPG",
+          "IMG_2340.JPG",
+          "IMG_2341.JPG",
+          "IMG_2342.JPG",
+          "IMG_2343.JPG",
+          "IMG_2344.JPG",
+          "IMG_2345.JPG",
+          "IMG_2346.JPG",
+          "IMG_2347.JPG",
+          "IMG_2348.JPG",
+          "IMG_2349.JPG",
+          "IMG_2350.JPG",
+          "IMG_2351.JPG",
+          "IMG_2352.JPG",
+          "IMG_2353.JPG",
+          "IMG_2354.JPG",
+          "IMG_2355.JPG",
+          "IMG_2356.JPG",
+          "IMG_2357.JPG",
+          "IMG_2358.JPG",
+          "IMG_2359.JPG",
+          "IMG_2360.JPG",
+          "IMG_2361.JPG",
+          "IMG_2362.JPG",
+          "IMG_2363.JPG",
+          "IMG_2364.JPG",
+          "IMG_2365.JPG",
+          "IMG_2366.JPG",
+          "test_IMG_2367.JPG"
+        ]
+      }
+    },
+    "i360_car": {
+      "scene": "car",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "e93d08da51c5be4fd891768645bc160d1c5d7c0548bf4700a3b405bc59e63d28"
+      },
+      "reference_mask": {
+        "asset_SHA256": "81565b4c0bab4eb87675699e88010d8c98364d7878afa6cf8f40f099ef598f3c"
+      },
+      "validity": {
+        "asset_SHA256": "830e72689af02c7824b45eae4555289b1feed6c8cbe40e8135c004dd6798ee89"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "75d51e5e1d6ca594c3ecf8cf3a01f471356e46481f76e1a6241d63f93d8a32a3"
+      },
+      "reference_manifest_SHA256": "75d51e5e1d6ca594c3ecf8cf3a01f471356e46481f76e1a6241d63f93d8a32a3",
+      "training_inputs": {
+        "IMG_0001": {
+          "RGB": {
+            "asset_SHA256": "374fcb07f95029b6cfe9d639ca4b52cebe45e94bd807820b9bcfff49231682af"
+          },
+          "mask": {
+            "asset_SHA256": "16607eb8d2421c8fe2a69b440ae7b07afb3ceb0b74a43c5cf6e71078464e512a"
+          }
+        },
+        "IMG_0021": {
+          "RGB": {
+            "asset_SHA256": "ffb1aa0a00b64a545fcdd4dc5904ca0a0849941c5d93a5e0ec4e5fe1e8922c77"
+          },
+          "mask": {
+            "asset_SHA256": "2c10e804ef502bb58b7d1a0daa5b13bd32bd768aab45dae6e25e118d1540cc25"
+          }
+        },
+        "IMG_0031": {
+          "RGB": {
+            "asset_SHA256": "96e9dbd9e025c6051bfa648c156f72d90f75640f4f6d9eee5522d7932d778eed"
+          },
+          "mask": {
+            "asset_SHA256": "7b190681bda90a4bedc2e9d2dd2cad7d95fcccadd94eaeb2caac572cdf90ab98"
+          }
+        },
+        "IMG_0040": {
+          "RGB": {
+            "asset_SHA256": "e2c53c336053f604d5d221d8e6ab9b718ff15fef691259adde2f731e4a47a9ca"
+          },
+          "mask": {
+            "asset_SHA256": "7c894037fffa01952e464b5e360e75802122bbce24b421a673ebda07dd1da4af"
+          }
+        },
+        "IMG_0050": {
+          "RGB": {
+            "asset_SHA256": "6b2dd995f2816247da387b6ba157ba7fb43fce41a1606d9acf00a4b065786c0c"
+          },
+          "mask": {
+            "asset_SHA256": "24c6814324c904b48789f6466d6f2947fb692db76de4328cf9b1b99e132878f2"
+          }
+        },
+        "IMG_0062": {
+          "RGB": {
+            "asset_SHA256": "43e33bb7cc4fb4e450a18a5e963899c878f46e032a98d634cb78c3c8d56a5005"
+          },
+          "mask": {
+            "asset_SHA256": "c1996fd1ff3b8799f652834979a5b032a86c66ff1240f3aca3deef0278ca0488"
+          }
+        },
+        "IMG_0075": {
+          "RGB": {
+            "asset_SHA256": "b90d7213eb6ece348c745602e254f1f565c708f2db9e27a3e6b1134f5bd55b55"
+          },
+          "mask": {
+            "asset_SHA256": "ff9291fb5caaaf75fe3243f39cc9882c6d73940cf79e78f515c534e651447055"
+          }
+        },
+        "IMG_0093": {
+          "RGB": {
+            "asset_SHA256": "14205ce2a75f7506bcda72eab5fbc01ffb9da4615086919992d0e93233e71df3"
+          },
+          "mask": {
+            "asset_SHA256": "bed31819334bfb4ec69c227c0b660f72d8678d755b4eed63dd70d5dd73d557f5"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_0001",
+        "IMG_0021",
+        "IMG_0031",
+        "IMG_0040",
+        "IMG_0050",
+        "IMG_0062",
+        "IMG_0075",
+        "IMG_0093"
+      ],
+      "display_cameras": [
+        "test_IMG_0103",
+        "test_IMG_0122",
+        "test_IMG_0141"
+      ],
+      "parent_fields": {
+        "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+        "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+        "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+        "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+        "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+        "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+        "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+      },
+      "parent_fingerprint": "87c6a505d89211937ce545e0ac983e463f2ee52e252f48bf05ad3c87056aabef",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "f2108b87877ddb6451434ef26b5d54d1b5205544168fb675667c61e4610b7e64"
+          },
+          "SHA256": "f2108b87877ddb6451434ef26b5d54d1b5205544168fb675667c61e4610b7e64"
+        },
+        "N_ids": {
+          "asset_SHA256": "5bd34eebb0e8b1fef6fbb6076169a5a85724271c7c2021e6840c219af7fd65b5"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "26afef83a33ee98f119dc68e3937369568e9d643443bd2dab2a37f4d5c710f28"
+              },
+              "SHA256": "26afef83a33ee98f119dc68e3937369568e9d643443bd2dab2a37f4d5c710f28"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_0102",
+        "image_size": [
+          1920,
+          1079
+        ],
+        "test_names": [
+          "test_IMG_0103.JPG",
+          "test_IMG_0104.JPG",
+          "test_IMG_0105.JPG",
+          "test_IMG_0106.JPG",
+          "test_IMG_0107.JPG",
+          "test_IMG_0108.JPG",
+          "test_IMG_0109.JPG",
+          "test_IMG_0110.JPG",
+          "test_IMG_0111.JPG",
+          "test_IMG_0112.JPG",
+          "test_IMG_0113.JPG",
+          "test_IMG_0114.JPG",
+          "test_IMG_0115.JPG",
+          "test_IMG_0116.JPG",
+          "test_IMG_0117.JPG",
+          "test_IMG_0118.JPG",
+          "test_IMG_0119.JPG",
+          "test_IMG_0120.JPG",
+          "test_IMG_0121.JPG",
+          "test_IMG_0122.JPG",
+          "test_IMG_0123.JPG",
+          "test_IMG_0124.JPG",
+          "test_IMG_0125.JPG",
+          "test_IMG_0126.JPG",
+          "test_IMG_0127.JPG",
+          "test_IMG_0128.JPG",
+          "test_IMG_0129.JPG",
+          "test_IMG_0130.JPG",
+          "test_IMG_0131.JPG",
+          "test_IMG_0132.JPG",
+          "test_IMG_0133.JPG",
+          "test_IMG_0134.JPG",
+          "test_IMG_0135.JPG",
+          "test_IMG_0136.JPG",
+          "test_IMG_0137.JPG",
+          "test_IMG_0138.JPG",
+          "test_IMG_0139.JPG",
+          "test_IMG_0140.JPG",
+          "test_IMG_0141.JPG"
+        ],
+        "train_names": [
+          "IMG_0001.JPG",
+          "IMG_0002.JPG",
+          "IMG_0003.JPG",
+          "IMG_0004.JPG",
+          "IMG_0005.JPG",
+          "IMG_0006.JPG",
+          "IMG_0007.JPG",
+          "IMG_0008.JPG",
+          "IMG_0020.JPG",
+          "IMG_0021.JPG",
+          "IMG_0022.JPG",
+          "IMG_0023.JPG",
+          "IMG_0024.JPG",
+          "IMG_0025.JPG",
+          "IMG_0026.JPG",
+          "IMG_0027.JPG",
+          "IMG_0028.JPG",
+          "IMG_0029.JPG",
+          "IMG_0030.JPG",
+          "IMG_0031.JPG",
+          "IMG_0032.JPG",
+          "IMG_0033.JPG",
+          "IMG_0034.JPG",
+          "IMG_0035.JPG",
+          "IMG_0036.JPG",
+          "IMG_0037.JPG",
+          "IMG_0038.JPG",
+          "IMG_0039.JPG",
+          "IMG_0040.JPG",
+          "IMG_0041.JPG",
+          "IMG_0042.JPG",
+          "IMG_0043.JPG",
+          "IMG_0044.JPG",
+          "IMG_0045.JPG",
+          "IMG_0046.JPG",
+          "IMG_0047.JPG",
+          "IMG_0048.JPG",
+          "IMG_0049.JPG",
+          "IMG_0050.JPG",
+          "IMG_0051.JPG",
+          "IMG_0052.JPG",
+          "IMG_0053.JPG",
+          "IMG_0054.JPG",
+          "IMG_0055.JPG",
+          "IMG_0059.JPG",
+          "IMG_0060.JPG",
+          "IMG_0061.JPG",
+          "IMG_0062.JPG",
+          "IMG_0063.JPG",
+          "IMG_0064.JPG",
+          "IMG_0068.JPG",
+          "IMG_0069.JPG",
+          "IMG_0070.JPG",
+          "IMG_0071.JPG",
+          "IMG_0072.JPG",
+          "IMG_0073.JPG",
+          "IMG_0074.JPG",
+          "IMG_0075.JPG",
+          "IMG_0076.JPG",
+          "IMG_0077.JPG",
+          "IMG_0079.JPG",
+          "IMG_0080.JPG",
+          "IMG_0089.JPG",
+          "IMG_0090.JPG",
+          "IMG_0091.JPG",
+          "IMG_0092.JPG",
+          "IMG_0093.JPG",
+          "test_IMG_0102.JPG"
+        ]
+      }
+    },
+    "i360_cone_red": {
+      "scene": "cone_red",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "bca79e2d3d485bd618f550fe692d9a9a57d359cd4e38cae47f8755b3d63631b2"
+      },
+      "reference_mask": {
+        "asset_SHA256": "08f7b326f6ad23b105869dbc400926380c140aad6b7f1beb6a8252c28083c59a"
+      },
+      "validity": {
+        "asset_SHA256": "1b3871d1ee7a292363247fe2d3adbaf6a60254b72ece8580acd2c4a1f500a793"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "f4fccc4658b0c89f56b21b05e8963a7b5052a9883b55f3eb112be57da5084a57"
+      },
+      "reference_manifest_SHA256": "f4fccc4658b0c89f56b21b05e8963a7b5052a9883b55f3eb112be57da5084a57",
+      "training_inputs": {
+        "IMG_2951": {
+          "RGB": {
+            "asset_SHA256": "120f8071d036030133c797a79dc06937a4764bc49cf0b777bc05f9d9c846c368"
+          },
+          "mask": {
+            "asset_SHA256": "5fe4f9065b74e8ca8fb4adb4716eab1791404ef52cc3216d2f0e753e2dc0a2fa"
+          }
+        },
+        "IMG_2966": {
+          "RGB": {
+            "asset_SHA256": "15cd85e95445a71a475e6e477f280fbf899a57b2641a2866d156c3cdcbbded8f"
+          },
+          "mask": {
+            "asset_SHA256": "4af4aec8a3ad1cfd8c4514e3d44f73268ed4148b1eb137ff2178656e6a8b6540"
+          }
+        },
+        "IMG_2981": {
+          "RGB": {
+            "asset_SHA256": "8ffba5345519bf9be7e6b5aea49da64a7774d3b455f5f678d21b04e370d9da18"
+          },
+          "mask": {
+            "asset_SHA256": "1123f456bd3c955bd3f934ab3b84e5c87409655f04a4c5f6725a4ff163ff1897"
+          }
+        },
+        "IMG_2996": {
+          "RGB": {
+            "asset_SHA256": "5115f867506e01bb973d752dce0c236a6350a26725594346c1893850e3ccba9b"
+          },
+          "mask": {
+            "asset_SHA256": "565fc49405c3d4f5af68c2fcaaf44ade860864aaa21466575575372c23c10619"
+          }
+        },
+        "IMG_3010": {
+          "RGB": {
+            "asset_SHA256": "177967f2cdd6bf2077f557ff6f82220f71223da5400cd6cdf6f7a402f013c738"
+          },
+          "mask": {
+            "asset_SHA256": "ad48ea2690fdd3fddb16ef99cd74fb19a028bd8fc5fe922b94abeb260e101ebb"
+          }
+        },
+        "IMG_3025": {
+          "RGB": {
+            "asset_SHA256": "6b6479c37b2189a8a8baf1675dd1bafca1a159adfeb881ac629c5a9e3514307d"
+          },
+          "mask": {
+            "asset_SHA256": "ef345d2cf7311946245c316a513de9857e18151883ed8cac0227ea3b4e775740"
+          }
+        },
+        "IMG_3040": {
+          "RGB": {
+            "asset_SHA256": "61dca37960f5bb1af44e788fa7b09935ade0c5f2706d13e31d27cbc8957e7edb"
+          },
+          "mask": {
+            "asset_SHA256": "05fd76e4526937b180b7bbbd78fa9dd3a120eaebab04ce2be78886e0219b8092"
+          }
+        },
+        "IMG_3055": {
+          "RGB": {
+            "asset_SHA256": "685c344808ad56f54f4db948424650d412202416055d79a117c995c8405aee38"
+          },
+          "mask": {
+            "asset_SHA256": "6bd27ffbb0c445e78a776222b18b51546f808b88469b8b403178fb08b582ac43"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_2951",
+        "IMG_2966",
+        "IMG_2981",
+        "IMG_2996",
+        "IMG_3010",
+        "IMG_3025",
+        "IMG_3040",
+        "IMG_3055"
+      ],
+      "display_cameras": [
+        "test_IMG_3057",
+        "test_IMG_3074",
+        "test_IMG_3090"
+      ],
+      "parent_fields": {
+        "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+        "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+        "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+        "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+        "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+        "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+        "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+      },
+      "parent_fingerprint": "3a86549ac08c0fcc33cf3783a0a04344e5d3f0a3d2ca255071a2481c0126dfee",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "a0c38979414d2c74d30bcb455f13101deacc10d09fa98a597e566a0dd37d7219"
+          },
+          "SHA256": "a0c38979414d2c74d30bcb455f13101deacc10d09fa98a597e566a0dd37d7219"
+        },
+        "N_ids": {
+          "asset_SHA256": "3118daf98a300c95296cffcf4c8a840ea96b07e945cb29c4d961b54417603195"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "96b506ba8313d3698e9835b56d531a248bc7ba5ef557376e0f093f095e0bff65"
+              },
+              "SHA256": "96b506ba8313d3698e9835b56d531a248bc7ba5ef557376e0f093f095e0bff65"
+            }
+          },
+          {
+            "operation": "append_patch",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "7108d0fa2d59d9060211f6ffbfd18aa51cdf1af80695ee998bb7856bda92f01e"
+              },
+              "SHA256": "7108d0fa2d59d9060211f6ffbfd18aa51cdf1af80695ee998bb7856bda92f01e"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_3056",
+        "image_size": [
+          1466,
+          952
+        ],
+        "test_names": [
+          "test_IMG_3057.JPG",
+          "test_IMG_3058.JPG",
+          "test_IMG_3059.JPG",
+          "test_IMG_3060.JPG",
+          "test_IMG_3061.JPG",
+          "test_IMG_3062.JPG",
+          "test_IMG_3063.JPG",
+          "test_IMG_3064.JPG",
+          "test_IMG_3065.JPG",
+          "test_IMG_3066.JPG",
+          "test_IMG_3067.JPG",
+          "test_IMG_3068.JPG",
+          "test_IMG_3069.JPG",
+          "test_IMG_3070.JPG",
+          "test_IMG_3071.JPG",
+          "test_IMG_3072.JPG",
+          "test_IMG_3073.JPG",
+          "test_IMG_3074.JPG",
+          "test_IMG_3075.JPG",
+          "test_IMG_3076.JPG",
+          "test_IMG_3077.JPG",
+          "test_IMG_3078.JPG",
+          "test_IMG_3079.JPG",
+          "test_IMG_3080.JPG",
+          "test_IMG_3081.JPG",
+          "test_IMG_3082.JPG",
+          "test_IMG_3083.JPG",
+          "test_IMG_3084.JPG",
+          "test_IMG_3085.JPG",
+          "test_IMG_3086.JPG",
+          "test_IMG_3087.JPG",
+          "test_IMG_3088.JPG",
+          "test_IMG_3089.JPG",
+          "test_IMG_3090.JPG"
+        ],
+        "train_names": [
+          "IMG_2951.JPG",
+          "IMG_2952.JPG",
+          "IMG_2953.JPG",
+          "IMG_2954.JPG",
+          "IMG_2955.JPG",
+          "IMG_2956.JPG",
+          "IMG_2957.JPG",
+          "IMG_2958.JPG",
+          "IMG_2959.JPG",
+          "IMG_2960.JPG",
+          "IMG_2961.JPG",
+          "IMG_2962.JPG",
+          "IMG_2963.JPG",
+          "IMG_2964.JPG",
+          "IMG_2965.JPG",
+          "IMG_2966.JPG",
+          "IMG_2967.JPG",
+          "IMG_2968.JPG",
+          "IMG_2969.JPG",
+          "IMG_2970.JPG",
+          "IMG_2971.JPG",
+          "IMG_2972.JPG",
+          "IMG_2973.JPG",
+          "IMG_2974.JPG",
+          "IMG_2975.JPG",
+          "IMG_2976.JPG",
+          "IMG_2977.JPG",
+          "IMG_2978.JPG",
+          "IMG_2979.JPG",
+          "IMG_2980.JPG",
+          "IMG_2981.JPG",
+          "IMG_2982.JPG",
+          "IMG_2983.JPG",
+          "IMG_2984.JPG",
+          "IMG_2985.JPG",
+          "IMG_2986.JPG",
+          "IMG_2987.JPG",
+          "IMG_2988.JPG",
+          "IMG_2989.JPG",
+          "IMG_2990.JPG",
+          "IMG_2991.JPG",
+          "IMG_2992.JPG",
+          "IMG_2993.JPG",
+          "IMG_2994.JPG",
+          "IMG_2995.JPG",
+          "IMG_2996.JPG",
+          "IMG_2997.JPG",
+          "IMG_2998.JPG",
+          "IMG_2999.JPG",
+          "IMG_3000.JPG",
+          "IMG_3001.JPG",
+          "IMG_3002.JPG",
+          "IMG_3003.JPG",
+          "IMG_3004.JPG",
+          "IMG_3005.JPG",
+          "IMG_3006.JPG",
+          "IMG_3007.JPG",
+          "IMG_3008.JPG",
+          "IMG_3009.JPG",
+          "IMG_3010.JPG",
+          "IMG_3011.JPG",
+          "IMG_3012.JPG",
+          "IMG_3013.JPG",
+          "IMG_3014.JPG",
+          "IMG_3015.JPG",
+          "IMG_3016.JPG",
+          "IMG_3017.JPG",
+          "IMG_3018.JPG",
+          "IMG_3019.JPG",
+          "IMG_3020.JPG",
+          "IMG_3021.JPG",
+          "IMG_3022.JPG",
+          "IMG_3023.JPG",
+          "IMG_3024.JPG",
+          "IMG_3025.JPG",
+          "IMG_3026.JPG",
+          "IMG_3027.JPG",
+          "IMG_3028.JPG",
+          "IMG_3029.JPG",
+          "IMG_3030.JPG",
+          "IMG_3031.JPG",
+          "IMG_3032.JPG",
+          "IMG_3033.JPG",
+          "IMG_3034.JPG",
+          "IMG_3035.JPG",
+          "IMG_3036.JPG",
+          "IMG_3037.JPG",
+          "IMG_3038.JPG",
+          "IMG_3039.JPG",
+          "IMG_3040.JPG",
+          "IMG_3041.JPG",
+          "IMG_3042.JPG",
+          "IMG_3043.JPG",
+          "IMG_3044.JPG",
+          "IMG_3045.JPG",
+          "IMG_3046.JPG",
+          "IMG_3047.JPG",
+          "IMG_3048.JPG",
+          "IMG_3049.JPG",
+          "IMG_3050.JPG",
+          "IMG_3051.JPG",
+          "IMG_3052.JPG",
+          "IMG_3053.JPG",
+          "IMG_3054.JPG",
+          "IMG_3055.JPG",
+          "test_IMG_3056.JPG"
+        ]
+      }
+    },
+    "i360_cone_yellow": {
+      "scene": "cone_yellow",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "72120cfc9df0333d5cc1c05a33f4e38a05c18aeed4a21933c7e2a41b854d879f"
+      },
+      "reference_mask": {
+        "asset_SHA256": "dce3435f650dd1d761878996e0830e4b78f838560d6ce05ba3068e1b3fa1f74a"
+      },
+      "validity": {
+        "asset_SHA256": "1b3871d1ee7a292363247fe2d3adbaf6a60254b72ece8580acd2c4a1f500a793"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "2353f0cff6632359c5c78edcde0a73cc5702fcdb59165d83701c41291c873bcd"
+      },
+      "reference_manifest_SHA256": "2353f0cff6632359c5c78edcde0a73cc5702fcdb59165d83701c41291c873bcd",
+      "training_inputs": {
+        "IMG_1058": {
+          "RGB": {
+            "asset_SHA256": "472791de4a13e0402cd81a21a8d60ad3a4961a56d92dab9d2bb43524a46d6e2b"
+          },
+          "mask": {
+            "asset_SHA256": "01265bd7e4828aa190baecca7e5e2dc41468674b0aeffb5bea4e28c1d41ce6bf"
+          }
+        },
+        "IMG_1069": {
+          "RGB": {
+            "asset_SHA256": "35c0ae48e7012467ac92c3dbdae43417ac66f3a534b7023a8b4274edc87f7d4d"
+          },
+          "mask": {
+            "asset_SHA256": "47ddbe201cfc75bbb2a32bb5dd8fc51e27f354228aabe069bb0484805297922e"
+          }
+        },
+        "IMG_1079": {
+          "RGB": {
+            "asset_SHA256": "eb46d110e599dbd1d27168c752ab598f6b62ac8bb48977202c0a88f1081cb604"
+          },
+          "mask": {
+            "asset_SHA256": "8ade5242621e9c13aca4dfb1e2b6e761a607a0f02ee23f9ea67bd503858b5bcd"
+          }
+        },
+        "IMG_1090": {
+          "RGB": {
+            "asset_SHA256": "da57b456e22e44bf261d2843f6b40d8e72769bd466d68c3c188c6a4059fa6ec6"
+          },
+          "mask": {
+            "asset_SHA256": "5da9aa9a465795cbdf40cea42d0bd9b4d1b4433aaa396eabf0cf63572e11b4f3"
+          }
+        },
+        "IMG_1101": {
+          "RGB": {
+            "asset_SHA256": "9a3c9febf2b0f163dbd47d156907ca95b803a46e2ee0c13c77657d58ecf857e7"
+          },
+          "mask": {
+            "asset_SHA256": "69e22a6a70b53fa15e58f13b4783b1c03df4cc2772ffb11e2c0e6047d1b3fa0b"
+          }
+        },
+        "IMG_1112": {
+          "RGB": {
+            "asset_SHA256": "79ee3c9b5780dde02b0826b1805307da2ab5a42674fcd8595e1c42c7bb4c524f"
+          },
+          "mask": {
+            "asset_SHA256": "69d29c0701d4d96b8941f6c4fe0bf47aa84975e8fb660b17ef407870d12d9c17"
+          }
+        },
+        "IMG_1122": {
+          "RGB": {
+            "asset_SHA256": "4db2de10b6711f2bbcc6d6f9400e156ec564fdc7cf69276ec2ebbb51bdc95642"
+          },
+          "mask": {
+            "asset_SHA256": "987b2b09e2be57e20ad3e4854a28ef8c811650f4c92475a332a05531d5eea746"
+          }
+        },
+        "IMG_1133": {
+          "RGB": {
+            "asset_SHA256": "ac0232de6b0390f328852a038aaec2d136c8d736ac5e2b4e19d7712e8c52f73f"
+          },
+          "mask": {
+            "asset_SHA256": "f4a905a00b846fd311136df43d2b479e3410fff88e3ca08edb2d118aa323d362"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_1058",
+        "IMG_1069",
+        "IMG_1079",
+        "IMG_1090",
+        "IMG_1101",
+        "IMG_1112",
+        "IMG_1122",
+        "IMG_1133"
+      ],
+      "display_cameras": [
+        "test_IMG_1135",
+        "test_IMG_1148",
+        "test_IMG_1160"
+      ],
+      "parent_fields": {
+        "_xyz": "d8c8d8abbb9ffbb82f972dda9560890ee9c8c6c6d5766d108b3ed390ccc5fa58",
+        "_features_dc": "67026dc0eb39ecb57d2d573e9be98637996a17667011c7429895479cca34b607",
+        "_features_rest": "8c250f7f6d478cd3bd3ee8dd66cd79ceaf685e2d2f954e94a443d5f47c1aa8c1",
+        "_opacity": "ba57734131dd3ff208e29e1586446c7f59c45dfaf3c9978fa650ca992c88a743",
+        "_scaling": "4bd32670178be17d5912dca32bcb8275c3fff88c3a6ed91725ceef6bc8a7215f",
+        "_rotation": "8591c9d8114800a972e9d5a59bafb6ab71125707b63c8c17d3ccb30394f55cc7",
+        "filter_3D": "625e3c858118283de0fbc296b616fe5fb3843ee8990d559e8b2dd4bc6b6f2b36"
+      },
+      "parent_fingerprint": "5deab94516056f686b36c844728a6b713d3b80f0534711750bcaccfcc19b8f65",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b"
+          },
+          "SHA256": "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b"
+        },
+        "N_ids": {
+          "asset_SHA256": "114d9163b404206b2bbf6b59703c0cc2ac9460df34791a04a480d91faad4b9f9"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "731af2b7322ba16aab4cd1c10941b2d26f4c0c02304c4dece9861879a1dfc7ba"
+              },
+              "SHA256": "731af2b7322ba16aab4cd1c10941b2d26f4c0c02304c4dece9861879a1dfc7ba"
+            }
+          },
+          {
+            "operation": "append_patch",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "71667e2279c40d9225ad412f24292f497bb04ff74a505b8fb8e31bffbe02de26"
+              },
+              "SHA256": "71667e2279c40d9225ad412f24292f497bb04ff74a505b8fb8e31bffbe02de26"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_1134",
+        "image_size": [
+          1466,
+          952
+        ],
+        "test_names": [
+          "test_IMG_1135.JPG",
+          "test_IMG_1136.JPG",
+          "test_IMG_1137.JPG",
+          "test_IMG_1138.JPG",
+          "test_IMG_1139.JPG",
+          "test_IMG_1140.JPG",
+          "test_IMG_1141.JPG",
+          "test_IMG_1142.JPG",
+          "test_IMG_1143.JPG",
+          "test_IMG_1144.JPG",
+          "test_IMG_1145.JPG",
+          "test_IMG_1146.JPG",
+          "test_IMG_1147.JPG",
+          "test_IMG_1148.JPG",
+          "test_IMG_1149.JPG",
+          "test_IMG_1150.JPG",
+          "test_IMG_1151.JPG",
+          "test_IMG_1152.JPG",
+          "test_IMG_1153.JPG",
+          "test_IMG_1154.JPG",
+          "test_IMG_1155.JPG",
+          "test_IMG_1156.JPG",
+          "test_IMG_1157.JPG",
+          "test_IMG_1158.JPG",
+          "test_IMG_1159.JPG",
+          "test_IMG_1160.JPG"
+        ],
+        "train_names": [
+          "IMG_1058.JPG",
+          "IMG_1059.JPG",
+          "IMG_1060.JPG",
+          "IMG_1061.JPG",
+          "IMG_1062.JPG",
+          "IMG_1063.JPG",
+          "IMG_1064.JPG",
+          "IMG_1065.JPG",
+          "IMG_1066.JPG",
+          "IMG_1067.JPG",
+          "IMG_1068.JPG",
+          "IMG_1069.JPG",
+          "IMG_1070.JPG",
+          "IMG_1071.JPG",
+          "IMG_1072.JPG",
+          "IMG_1073.JPG",
+          "IMG_1074.JPG",
+          "IMG_1075.JPG",
+          "IMG_1076.JPG",
+          "IMG_1077.JPG",
+          "IMG_1078.JPG",
+          "IMG_1079.JPG",
+          "IMG_1080.JPG",
+          "IMG_1081.JPG",
+          "IMG_1082.JPG",
+          "IMG_1083.JPG",
+          "IMG_1084.JPG",
+          "IMG_1085.JPG",
+          "IMG_1086.JPG",
+          "IMG_1087.JPG",
+          "IMG_1088.JPG",
+          "IMG_1089.JPG",
+          "IMG_1090.JPG",
+          "IMG_1091.JPG",
+          "IMG_1092.JPG",
+          "IMG_1093.JPG",
+          "IMG_1094.JPG",
+          "IMG_1095.JPG",
+          "IMG_1096.JPG",
+          "IMG_1097.JPG",
+          "IMG_1098.JPG",
+          "IMG_1099.JPG",
+          "IMG_1100.JPG",
+          "IMG_1101.JPG",
+          "IMG_1102.JPG",
+          "IMG_1103.JPG",
+          "IMG_1104.JPG",
+          "IMG_1105.JPG",
+          "IMG_1106.JPG",
+          "IMG_1107.JPG",
+          "IMG_1108.JPG",
+          "IMG_1109.JPG",
+          "IMG_1110.JPG",
+          "IMG_1111.JPG",
+          "IMG_1112.JPG",
+          "IMG_1113.JPG",
+          "IMG_1114.JPG",
+          "IMG_1115.JPG",
+          "IMG_1116.JPG",
+          "IMG_1117.JPG",
+          "IMG_1118.JPG",
+          "IMG_1119.JPG",
+          "IMG_1120.JPG",
+          "IMG_1121.JPG",
+          "IMG_1122.JPG",
+          "IMG_1123.JPG",
+          "IMG_1124.JPG",
+          "IMG_1125.JPG",
+          "IMG_1126.JPG",
+          "IMG_1127.JPG",
+          "IMG_1128.JPG",
+          "IMG_1129.JPG",
+          "IMG_1130.JPG",
+          "IMG_1131.JPG",
+          "IMG_1132.JPG",
+          "IMG_1133.JPG",
+          "test_IMG_1134.JPG"
+        ]
+      }
+    },
+    "i360_fruits": {
+      "scene": "fruits",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "058f8f0d6897b9bb3521f5d097a90911127b488bda145ebbc5b202b3e96aa074"
+      },
+      "reference_mask": {
+        "asset_SHA256": "fe8b91f14e8af968770e5969f0dd50f93a012174a0103bd15bb673398f87cb70"
+      },
+      "validity": {
+        "asset_SHA256": "cd96e028f9a83e6f1b03683074ce4580bdb4bbd595e6b675c6eade085a7c0b24"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "e89406bb55d7053dc48a62c9c7d4ced0f9719a045940f30f3eb1e4954f28058e"
+      },
+      "reference_manifest_SHA256": "e89406bb55d7053dc48a62c9c7d4ced0f9719a045940f30f3eb1e4954f28058e",
+      "training_inputs": {
+        "IMG_2285": {
+          "RGB": {
+            "asset_SHA256": "d2d0286dffd894d100bcd25618d1c4e4a281935915ebab06957801ccbfdcaf77"
+          },
+          "mask": {
+            "asset_SHA256": "08c12a07825877dd420dfb46eaed3cd10db063fe7b6f178444c6554d8dac8fa8"
+          }
+        },
+        "IMG_2296": {
+          "RGB": {
+            "asset_SHA256": "ed644624c870b7d5141e8f3c5282d1ff98481a31a0131e8ad0908266dc525661"
+          },
+          "mask": {
+            "asset_SHA256": "871ec76ad02353a28327b85fc582869acdaea6fce1400902978a3bde7d138399"
+          }
+        },
+        "IMG_2307": {
+          "RGB": {
+            "asset_SHA256": "cfb96043b0a108bcb2a118c8eb28e19c297abf74ae6ae6686f42ecb9bea12a4f"
+          },
+          "mask": {
+            "asset_SHA256": "030e94ab945f5da3e4479b7be628a2a5989397db1020da80f1bedd7b3fee1f16"
+          }
+        },
+        "IMG_2318": {
+          "RGB": {
+            "asset_SHA256": "9ed64c92d05b7be997d36a462ac9ec659d98410c0c1f731ca2f41aa66b7a44e2"
+          },
+          "mask": {
+            "asset_SHA256": "09b0e3f57524c4e9c0c08ff6a4d21a5aaf4af92d4714f58ca3ec517b375a000f"
+          }
+        },
+        "IMG_2330": {
+          "RGB": {
+            "asset_SHA256": "feadf5997898310c5c6d67983cd05ee0fa2135410e19fc2612011b60394be796"
+          },
+          "mask": {
+            "asset_SHA256": "2b7d53bcc004b93c74cc1e18af048358771bca4498837b25567cedaef848c3c5"
+          }
+        },
+        "IMG_2341": {
+          "RGB": {
+            "asset_SHA256": "da5faa6ebd4a64b2e1dc7e57709774bee9efe6a556e92f46c0b084c1aa71529e"
+          },
+          "mask": {
+            "asset_SHA256": "b63d96aff6453d9d64f7fc01873cc5515f68c9ebe23a72d3e381bc89670e6f5b"
+          }
+        },
+        "IMG_2352": {
+          "RGB": {
+            "asset_SHA256": "bc17841542ebbb7c255ac71e7f6fffb306513dbd6a94424da9a53837422633e9"
+          },
+          "mask": {
+            "asset_SHA256": "5217b95556b918625e448daf417cff6eb89ddcc307c16e1d334d5fdba8557299"
+          }
+        },
+        "IMG_2363": {
+          "RGB": {
+            "asset_SHA256": "e102e6aa539b31ee16b3603c73924858b3bef46698b273b9fb5114e18b2a520d"
+          },
+          "mask": {
+            "asset_SHA256": "cfba83f9aeb60e6587fcee1176dccd5b218199a36a94e115dfd60762f06ada00"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_2285",
+        "IMG_2296",
+        "IMG_2307",
+        "IMG_2318",
+        "IMG_2330",
+        "IMG_2341",
+        "IMG_2352",
+        "IMG_2363"
+      ],
+      "display_cameras": [
+        "test_IMG_2366",
+        "test_IMG_2379",
+        "test_test_IMG_2365"
+      ],
+      "parent_fields": {
+        "_xyz": "94deb39af80f801311a035cf97e3f52a3d25cc06643be177338a58df181ec85a",
+        "_features_dc": "a654c63718ceb0eb959705499aae68373f69cdf423c6ba3b1188ad90306287a6",
+        "_features_rest": "e2bdbf844adb303af9cb86a6f03f00340be40f6a4d89d3175369a1cefc7cb7cf",
+        "_opacity": "fcacccca06d6c9d7239b5550286699ca9519134d58b99757eca79f31b3c682b3",
+        "_scaling": "129483302b5fffa5e0c2c0cf3eadaaab81b77e39480eb0fe175efab87e559d48",
+        "_rotation": "06605e879a18d34e534ffb297023a9ae347a23837399474f5b0812bae257ba16",
+        "filter_3D": "fae5537cd5881e5c7ef0db89ab475349d7198d3b97fb0d6f689e5dd8c49a2330"
+      },
+      "parent_fingerprint": "f8cb07f17711ed5ae1596f97f26df3df2c7ac6c3e38d8c7bfd36100ec28fb7fc",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "e785538b40a5a14b2019be8a63f3ada762b656253bc8159bde05ec6810f64ab5"
+          },
+          "SHA256": "e785538b40a5a14b2019be8a63f3ada762b656253bc8159bde05ec6810f64ab5"
+        },
+        "N_ids": null,
+        "operations": [
+          {
+            "operation": "append_patch",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "df0f949951924420647f136b608b6293128d9c77bc868e5a54b50f4b6c573e69"
+              },
+              "SHA256": "df0f949951924420647f136b608b6293128d9c77bc868e5a54b50f4b6c573e69"
+            }
+          }
+        ],
+        "protected_patch_key": "protected_patch_indices"
+      },
+      "job": {
+        "reference_name": "test_IMG_2364",
+        "image_size": [
+          1470,
+          954
+        ],
+        "test_names": [
+          "test_IMG_2366.JPG",
+          "test_IMG_2367.JPG",
+          "test_IMG_2368.JPG",
+          "test_IMG_2369.JPG",
+          "test_IMG_2370.JPG",
+          "test_IMG_2371.JPG",
+          "test_IMG_2372.JPG",
+          "test_IMG_2373.JPG",
+          "test_IMG_2374.JPG",
+          "test_IMG_2375.JPG",
+          "test_IMG_2376.JPG",
+          "test_IMG_2377.JPG",
+          "test_IMG_2378.JPG",
+          "test_IMG_2379.JPG",
+          "test_IMG_2380.JPG",
+          "test_IMG_2381.JPG",
+          "test_IMG_2382.JPG",
+          "test_IMG_2383.JPG",
+          "test_IMG_2384.JPG",
+          "test_IMG_2385.JPG",
+          "test_IMG_2386.JPG",
+          "test_IMG_2387.JPG",
+          "test_IMG_2388.JPG",
+          "test_IMG_2389.JPG",
+          "test_IMG_2390.JPG",
+          "test_IMG_2391.JPG",
+          "test_test_IMG_2365.JPG"
+        ],
+        "train_names": [
+          "IMG_2285.JPG",
+          "IMG_2286.JPG",
+          "IMG_2287.JPG",
+          "IMG_2288.JPG",
+          "IMG_2289.JPG",
+          "IMG_2290.JPG",
+          "IMG_2291.JPG",
+          "IMG_2292.JPG",
+          "IMG_2293.JPG",
+          "IMG_2294.JPG",
+          "IMG_2295.JPG",
+          "IMG_2296.JPG",
+          "IMG_2297.JPG",
+          "IMG_2298.JPG",
+          "IMG_2299.JPG",
+          "IMG_2300.JPG",
+          "IMG_2301.JPG",
+          "IMG_2302.JPG",
+          "IMG_2303.JPG",
+          "IMG_2304.JPG",
+          "IMG_2305.JPG",
+          "IMG_2306.JPG",
+          "IMG_2307.JPG",
+          "IMG_2308.JPG",
+          "IMG_2309.JPG",
+          "IMG_2310.JPG",
+          "IMG_2311.JPG",
+          "IMG_2312.JPG",
+          "IMG_2313.JPG",
+          "IMG_2314.JPG",
+          "IMG_2315.JPG",
+          "IMG_2316.JPG",
+          "IMG_2317.JPG",
+          "IMG_2318.JPG",
+          "IMG_2319.JPG",
+          "IMG_2320.JPG",
+          "IMG_2321.JPG",
+          "IMG_2322.JPG",
+          "IMG_2323.JPG",
+          "IMG_2324.JPG",
+          "IMG_2325.JPG",
+          "IMG_2326.JPG",
+          "IMG_2327.JPG",
+          "IMG_2328.JPG",
+          "IMG_2329.JPG",
+          "IMG_2330.JPG",
+          "IMG_2331.JPG",
+          "IMG_2332.JPG",
+          "IMG_2333.JPG",
+          "IMG_2334.JPG",
+          "IMG_2335.JPG",
+          "IMG_2336.JPG",
+          "IMG_2337.JPG",
+          "IMG_2338.JPG",
+          "IMG_2339.JPG",
+          "IMG_2340.JPG",
+          "IMG_2341.JPG",
+          "IMG_2342.JPG",
+          "IMG_2343.JPG",
+          "IMG_2344.JPG",
+          "IMG_2345.JPG",
+          "IMG_2346.JPG",
+          "IMG_2347.JPG",
+          "IMG_2348.JPG",
+          "IMG_2349.JPG",
+          "IMG_2350.JPG",
+          "IMG_2351.JPG",
+          "IMG_2352.JPG",
+          "IMG_2353.JPG",
+          "IMG_2354.JPG",
+          "IMG_2355.JPG",
+          "IMG_2356.JPG",
+          "IMG_2357.JPG",
+          "IMG_2358.JPG",
+          "IMG_2359.JPG",
+          "IMG_2360.JPG",
+          "IMG_2361.JPG",
+          "IMG_2362.JPG",
+          "IMG_2363.JPG",
+          "test_IMG_2364.JPG"
+        ]
+      }
+    },
+    "i360_redbull": {
+      "scene": "redbull",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "d0c72b869331d2144b0920c014ed47a143a37725068d0921b98977fed3bf444b"
+      },
+      "reference_mask": {
+        "asset_SHA256": "7a9a1b382c764cc0c2f0c2fadbc373b438a021188e5934c8eac4053cf29c87e5"
+      },
+      "validity": {
+        "asset_SHA256": "fd69f306b48979e470a2a9d4f1cfa3b5d4785a468ab673a43221c1fbbd261f75"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "e6dead2694025ede39e0189e0f38f43cee70f8092d36807ba479dc24d0bb04d0"
+      },
+      "reference_manifest_SHA256": "e6dead2694025ede39e0189e0f38f43cee70f8092d36807ba479dc24d0bb04d0",
+      "training_inputs": {
+        "IMG_2760": {
+          "RGB": {
+            "asset_SHA256": "792695bf097e9d47c1e7713cdb9b42fc8e2e61c69e4922167d8be82690c7cc5f"
+          },
+          "mask": {
+            "asset_SHA256": "77c33871e75471321980b4e0e0eed3774d37ab5d05256b38896422df65fc7c63"
+          }
+        },
+        "IMG_2774": {
+          "RGB": {
+            "asset_SHA256": "089b6fbe9037642fd6449ebe7e81b5ffeeba1086c91dd2c13ec3963f4ff77068"
+          },
+          "mask": {
+            "asset_SHA256": "97849b79c83b7340797825b7ad5824dd3df6ed9f833da959883afe84d69a357e"
+          }
+        },
+        "IMG_2789": {
+          "RGB": {
+            "asset_SHA256": "a15fcc28fca54e2c6075345cd968673d11556569ea647ab13738190e43dba608"
+          },
+          "mask": {
+            "asset_SHA256": "7943744f39e932561d89fb7980e8ca58434b1759e9c67f8006302f3aa7c7edc0"
+          }
+        },
+        "IMG_2803": {
+          "RGB": {
+            "asset_SHA256": "a16d125a712da79fa846a5e379370a85b921196564dc88d1a8af617133f8ca31"
+          },
+          "mask": {
+            "asset_SHA256": "34bafaac655b81bd0cf7d37350140a716d4aaca46c2bda46b66f4e8f18a576f9"
+          }
+        },
+        "IMG_2818": {
+          "RGB": {
+            "asset_SHA256": "bd24af0b35b85935409a301640011e1efb912421fd137eceffd3bc5afccaabcd"
+          },
+          "mask": {
+            "asset_SHA256": "bbc6e2f8c55a307887ae602c469dc264ecfc117e9def582bf204aea060a4527d"
+          }
+        },
+        "IMG_2832": {
+          "RGB": {
+            "asset_SHA256": "498937e331182a4e900285b4bc4037afc346cbc774271703276c52561936f13d"
+          },
+          "mask": {
+            "asset_SHA256": "ec302d5ae885de153b56d68354039b3b2014fc9b3a0ae178d3f1dc0b603a32c6"
+          }
+        },
+        "IMG_2847": {
+          "RGB": {
+            "asset_SHA256": "fb84cc37edcdcdc2bb76ce6f9d663c10f1793abb4058656464ca58a07602ecd4"
+          },
+          "mask": {
+            "asset_SHA256": "22cbbfd441ee4262abc1341bf4a83d2e29b782ae2835823fecc6e788c3b2ccea"
+          }
+        },
+        "IMG_2861": {
+          "RGB": {
+            "asset_SHA256": "74f08aa10a81453e7449e67b57665c45b74c5b338576ac996673e4018228e14b"
+          },
+          "mask": {
+            "asset_SHA256": "78a46041d45d0008e2b667cce9dcf0e4f094a36c3e57c9196a9731c3b48bb140"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_2760",
+        "IMG_2774",
+        "IMG_2789",
+        "IMG_2803",
+        "IMG_2818",
+        "IMG_2832",
+        "IMG_2847",
+        "IMG_2861"
+      ],
+      "display_cameras": [
+        "test_IMG_2863",
+        "test_IMG_2904",
+        "test_IMG_2944"
+      ],
+      "parent_fields": {
+        "_xyz": "0b682b81f31618370bd090ef3b98835b76476da37364bc26e68abd5229538fa6",
+        "_features_dc": "1311693f1d8ccc65b0ebd4131847cb9644e6612b80938cbbc54c9b33eea7adeb",
+        "_features_rest": "ec4936362068db88c11ad081c9a5fe98a623e31e229661670f279175fbaa733c",
+        "_opacity": "0ef0a4b83a1d3c122695daefddc80c84d577215338481d1839811b3f5639abeb",
+        "_scaling": "232fdffca4bded9b465ed3ff0d7db1ccdc92f69c30a475601b6ed7b01773f362",
+        "_rotation": "5ed651178d44e37dcbcfc88cd9b580f7e7aefb3181cebd5638f0ccb23c51c7fe",
+        "filter_3D": "ec1bdcd0af905dab45ce77d960c6684a4b951feb49da8f9ecd73045e4841850b"
+      },
+      "parent_fingerprint": "e2309db295ada698eb5baa12e77a221644aee24fa5a911bf89812166e3300720",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "8dbece57378a9d84b4e06b2d23ffdaa214965d67f51e9019edecc31fa18e300a"
+          },
+          "SHA256": "8dbece57378a9d84b4e06b2d23ffdaa214965d67f51e9019edecc31fa18e300a"
+        },
+        "N_ids": {
+          "asset_SHA256": "40b6f6301a14a827fbef256a8bb269e61a28867ca1eabb887395c976df02a01f"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "4276b10eaf785263402cf5bc00ff2351a5a94d56e4687d6a7276311b30e7580d"
+              },
+              "SHA256": "4276b10eaf785263402cf5bc00ff2351a5a94d56e4687d6a7276311b30e7580d"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_2862",
+        "image_size": [
+          1481,
+          956
+        ],
+        "test_names": [
+          "test_IMG_2863.JPG",
+          "test_IMG_2864.JPG",
+          "test_IMG_2865.JPG",
+          "test_IMG_2866.JPG",
+          "test_IMG_2867.JPG",
+          "test_IMG_2868.JPG",
+          "test_IMG_2869.JPG",
+          "test_IMG_2870.JPG",
+          "test_IMG_2871.JPG",
+          "test_IMG_2872.JPG",
+          "test_IMG_2873.JPG",
+          "test_IMG_2874.JPG",
+          "test_IMG_2875.JPG",
+          "test_IMG_2876.JPG",
+          "test_IMG_2877.JPG",
+          "test_IMG_2878.JPG",
+          "test_IMG_2879.JPG",
+          "test_IMG_2880.JPG",
+          "test_IMG_2881.JPG",
+          "test_IMG_2882.JPG",
+          "test_IMG_2883.JPG",
+          "test_IMG_2884.JPG",
+          "test_IMG_2885.JPG",
+          "test_IMG_2886.JPG",
+          "test_IMG_2887.JPG",
+          "test_IMG_2888.JPG",
+          "test_IMG_2889.JPG",
+          "test_IMG_2890.JPG",
+          "test_IMG_2891.JPG",
+          "test_IMG_2892.JPG",
+          "test_IMG_2893.JPG",
+          "test_IMG_2894.JPG",
+          "test_IMG_2895.JPG",
+          "test_IMG_2896.JPG",
+          "test_IMG_2897.JPG",
+          "test_IMG_2898.JPG",
+          "test_IMG_2899.JPG",
+          "test_IMG_2900.JPG",
+          "test_IMG_2901.JPG",
+          "test_IMG_2902.JPG",
+          "test_IMG_2903.JPG",
+          "test_IMG_2904.JPG",
+          "test_IMG_2905.JPG",
+          "test_IMG_2906.JPG",
+          "test_IMG_2907.JPG",
+          "test_IMG_2908.JPG",
+          "test_IMG_2909.JPG",
+          "test_IMG_2910.JPG",
+          "test_IMG_2911.JPG",
+          "test_IMG_2912.JPG",
+          "test_IMG_2913.JPG",
+          "test_IMG_2914.JPG",
+          "test_IMG_2915.JPG",
+          "test_IMG_2916.JPG",
+          "test_IMG_2917.JPG",
+          "test_IMG_2918.JPG",
+          "test_IMG_2919.JPG",
+          "test_IMG_2920.JPG",
+          "test_IMG_2921.JPG",
+          "test_IMG_2922.JPG",
+          "test_IMG_2923.JPG",
+          "test_IMG_2924.JPG",
+          "test_IMG_2925.JPG",
+          "test_IMG_2926.JPG",
+          "test_IMG_2927.JPG",
+          "test_IMG_2928.JPG",
+          "test_IMG_2929.JPG",
+          "test_IMG_2930.JPG",
+          "test_IMG_2931.JPG",
+          "test_IMG_2932.JPG",
+          "test_IMG_2933.JPG",
+          "test_IMG_2934.JPG",
+          "test_IMG_2935.JPG",
+          "test_IMG_2936.JPG",
+          "test_IMG_2937.JPG",
+          "test_IMG_2938.JPG",
+          "test_IMG_2939.JPG",
+          "test_IMG_2940.JPG",
+          "test_IMG_2941.JPG",
+          "test_IMG_2942.JPG",
+          "test_IMG_2943.JPG",
+          "test_IMG_2944.JPG"
+        ],
+        "train_names": [
+          "IMG_2760.JPG",
+          "IMG_2761.JPG",
+          "IMG_2762.JPG",
+          "IMG_2763.JPG",
+          "IMG_2764.JPG",
+          "IMG_2765.JPG",
+          "IMG_2766.JPG",
+          "IMG_2767.JPG",
+          "IMG_2768.JPG",
+          "IMG_2769.JPG",
+          "IMG_2770.JPG",
+          "IMG_2771.JPG",
+          "IMG_2772.JPG",
+          "IMG_2773.JPG",
+          "IMG_2774.JPG",
+          "IMG_2775.JPG",
+          "IMG_2776.JPG",
+          "IMG_2777.JPG",
+          "IMG_2778.JPG",
+          "IMG_2779.JPG",
+          "IMG_2780.JPG",
+          "IMG_2781.JPG",
+          "IMG_2782.JPG",
+          "IMG_2783.JPG",
+          "IMG_2784.JPG",
+          "IMG_2785.JPG",
+          "IMG_2786.JPG",
+          "IMG_2787.JPG",
+          "IMG_2788.JPG",
+          "IMG_2789.JPG",
+          "IMG_2790.JPG",
+          "IMG_2791.JPG",
+          "IMG_2792.JPG",
+          "IMG_2793.JPG",
+          "IMG_2794.JPG",
+          "IMG_2795.JPG",
+          "IMG_2796.JPG",
+          "IMG_2797.JPG",
+          "IMG_2798.JPG",
+          "IMG_2799.JPG",
+          "IMG_2800.JPG",
+          "IMG_2801.JPG",
+          "IMG_2802.JPG",
+          "IMG_2803.JPG",
+          "IMG_2804.JPG",
+          "IMG_2805.JPG",
+          "IMG_2806.JPG",
+          "IMG_2807.JPG",
+          "IMG_2808.JPG",
+          "IMG_2809.JPG",
+          "IMG_2810.JPG",
+          "IMG_2811.JPG",
+          "IMG_2812.JPG",
+          "IMG_2813.JPG",
+          "IMG_2814.JPG",
+          "IMG_2815.JPG",
+          "IMG_2816.JPG",
+          "IMG_2817.JPG",
+          "IMG_2818.JPG",
+          "IMG_2819.JPG",
+          "IMG_2820.JPG",
+          "IMG_2821.JPG",
+          "IMG_2822.JPG",
+          "IMG_2823.JPG",
+          "IMG_2824.JPG",
+          "IMG_2825.JPG",
+          "IMG_2826.JPG",
+          "IMG_2827.JPG",
+          "IMG_2828.JPG",
+          "IMG_2829.JPG",
+          "IMG_2830.JPG",
+          "IMG_2831.JPG",
+          "IMG_2832.JPG",
+          "IMG_2833.JPG",
+          "IMG_2834.JPG",
+          "IMG_2835.JPG",
+          "IMG_2836.JPG",
+          "IMG_2837.JPG",
+          "IMG_2838.JPG",
+          "IMG_2839.JPG",
+          "IMG_2840.JPG",
+          "IMG_2841.JPG",
+          "IMG_2842.JPG",
+          "IMG_2843.JPG",
+          "IMG_2844.JPG",
+          "IMG_2845.JPG",
+          "IMG_2846.JPG",
+          "IMG_2847.JPG",
+          "IMG_2848.JPG",
+          "IMG_2849.JPG",
+          "IMG_2850.JPG",
+          "IMG_2851.JPG",
+          "IMG_2852.JPG",
+          "IMG_2853.JPG",
+          "IMG_2854.JPG",
+          "IMG_2855.JPG",
+          "IMG_2856.JPG",
+          "IMG_2857.JPG",
+          "IMG_2858.JPG",
+          "IMG_2859.JPG",
+          "IMG_2860.JPG",
+          "IMG_2861.JPG",
+          "test_IMG_2862.JPG"
+        ]
+      }
+    },
+    "i360_toys": {
+      "scene": "toys",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "a5c4ac9364b119f9d0801e51b04188bf2d3cb6bbeb1470f796b2744bed4b2341"
+      },
+      "reference_mask": {
+        "asset_SHA256": "42dc9b1a42ec2c7a67c21842aea1f7c9499720520a291623d462d891d4365d4f"
+      },
+      "validity": {
+        "asset_SHA256": "5b8c2f895910cc120172114b09ec1dd030ae5202fc5c1987c25dbf760c2a45bc"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "6f97c3d1e595494ff3fc678eaac1cc87cae0b0f60afc93fcc76bc1cb90621858"
+      },
+      "reference_manifest_SHA256": "6f97c3d1e595494ff3fc678eaac1cc87cae0b0f60afc93fcc76bc1cb90621858",
+      "training_inputs": {
+        "IMG_1399": {
+          "RGB": {
+            "asset_SHA256": "97d70b3f2ab02e8535e6b3621bfe8ce0aeccce959608aa647ae33f8548917c3b"
+          },
+          "mask": {
+            "asset_SHA256": "4f58a4539e279afe93b8b5ab3772981df3171253c2d8e464ed73accfb714564e"
+          }
+        },
+        "IMG_1416": {
+          "RGB": {
+            "asset_SHA256": "74097b05228ecb1bae8d4ad2a79937e48c9f6d8151ca23a339277d864630482f"
+          },
+          "mask": {
+            "asset_SHA256": "d816b938b91021e24493fffea697472a0e12a2fb1f9424662c39321621fc51a2"
+          }
+        },
+        "IMG_1433": {
+          "RGB": {
+            "asset_SHA256": "e1248d7164896504c2fa5b34aa1021a371a9628b9dbcb720e1b646c99b9d731f"
+          },
+          "mask": {
+            "asset_SHA256": "079a7d20f27903494db9d10277390b590da8c31ed1b11cf72b450e545ffc3a0c"
+          }
+        },
+        "IMG_1450": {
+          "RGB": {
+            "asset_SHA256": "fa8c367b7dd26f96e99a034efdad1e189870c69c172e8037f954311cfab67b65"
+          },
+          "mask": {
+            "asset_SHA256": "fbd6f2e4e4f5cdcf9fb8c90cdaf0bb862bb31d7f8689d9f598c9cd2105fe815e"
+          }
+        },
+        "IMG_1467": {
+          "RGB": {
+            "asset_SHA256": "ba2d6ab9b47b8c446772914be1df4dbabf9ab21cab69619a30bc11d513e88757"
+          },
+          "mask": {
+            "asset_SHA256": "ecb9514f31e34c469ad6f77c9c9edde7969b216232ab09b2fd1b73217608528f"
+          }
+        },
+        "IMG_1484": {
+          "RGB": {
+            "asset_SHA256": "fd687792ea47c8e3d88b0e722dbaf0d6f3f5d0d70c9ecd02fe01816f730cfe89"
+          },
+          "mask": {
+            "asset_SHA256": "403a5975eb2f009ca6fdbf0c7c4c26fded1e2266ff7f8f11843efa625c509b84"
+          }
+        },
+        "IMG_1501": {
+          "RGB": {
+            "asset_SHA256": "ec82723876c3e5e85eaf68c42984f0058983951380580e702e4210386e5d8359"
+          },
+          "mask": {
+            "asset_SHA256": "68f8a8b3a8a1e29743cc014eff1f8b8ddbd69405a4f91454dfcf60c4c313a455"
+          }
+        },
+        "IMG_1518": {
+          "RGB": {
+            "asset_SHA256": "4c4c540b721998351e6fd66f5101d3ab5b986cd312532e746dce52ca9b086288"
+          },
+          "mask": {
+            "asset_SHA256": "ca87333e026f3292bbf8b932e2d9ddf264d00ec7ccb26cbef4cb615b9ed4b16d"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_1399",
+        "IMG_1416",
+        "IMG_1433",
+        "IMG_1450",
+        "IMG_1467",
+        "IMG_1484",
+        "IMG_1501",
+        "IMG_1518"
+      ],
+      "display_cameras": [
+        "test_IMG_1555",
+        "test_IMG_1559",
+        "test_IMG_1563"
+      ],
+      "parent_fields": {
+        "_xyz": "afacf07f9a92bfec0919a5880201b3529058031f6c453476c46d82a6cad6a518",
+        "_features_dc": "eabcaa834685f679b469f7a711c31e55d5c86bab3e063bbc3a1c5e061d89b163",
+        "_features_rest": "d9cc5f45425df801dbbe0b8b7ea657119b4243c2fb097ed3719053b537775799",
+        "_opacity": "3bc189f483ce8e5ae66b93235644947635c3bab88efe35ffeafe7e2c06b98b8e",
+        "_scaling": "803c0c39545664b3155ad806ebd930000eca7d9606427b3095ad8579d11dde9c",
+        "_rotation": "61c5ec1a7fa528c66dae4d4155a45d384b120799e90001564191dc06e2b360fb",
+        "filter_3D": "fe5e9243a0ab871fbe47161e7dc6386d1ecf94af52c64423c89d2e3a65c529a1"
+      },
+      "parent_fingerprint": "46f43cc82709a6864c3debb7f9f8fa2c7f22502cfe53b335b19621793fa8e434",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "5b7e4576369eb609a049ece5686c7e8c74de15e16201d4fd62c2a2585e9bfff7"
+          },
+          "SHA256": "5b7e4576369eb609a049ece5686c7e8c74de15e16201d4fd62c2a2585e9bfff7"
+        },
+        "N_ids": {
+          "asset_SHA256": "8394104b58b5554352522f32ba5fa5794e4361a2794b048e3d5dc40e706bdc75"
+        },
+        "operations": [
+          {
+            "operation": "DC_overlay",
+            "artifact": {
+              "path": {
+                "asset_SHA256": "19d1aa76eb7ca3ad414467dc5dcd7c5277929101d28533f0a5ae02c528ef281b"
+              },
+              "SHA256": "19d1aa76eb7ca3ad414467dc5dcd7c5277929101d28533f0a5ae02c528ef281b"
+            }
+          }
+        ],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_1554",
+        "image_size": [
+          1470,
+          952
+        ],
+        "test_names": [
+          "test_IMG_1555.JPG",
+          "test_IMG_1556.JPG",
+          "test_IMG_1557.JPG",
+          "test_IMG_1558.JPG",
+          "test_IMG_1559.JPG",
+          "test_IMG_1560.JPG",
+          "test_IMG_1561.JPG",
+          "test_IMG_1562.JPG",
+          "test_IMG_1563.JPG"
+        ],
+        "train_names": [
+          "IMG_1399.JPG",
+          "IMG_1400.JPG",
+          "IMG_1401.JPG",
+          "IMG_1402.JPG",
+          "IMG_1403.JPG",
+          "IMG_1404.JPG",
+          "IMG_1405.JPG",
+          "IMG_1406.JPG",
+          "IMG_1407.JPG",
+          "IMG_1408.JPG",
+          "IMG_1409.JPG",
+          "IMG_1410.JPG",
+          "IMG_1411.JPG",
+          "IMG_1412.JPG",
+          "IMG_1413.JPG",
+          "IMG_1414.JPG",
+          "IMG_1415.JPG",
+          "IMG_1416.JPG",
+          "IMG_1417.JPG",
+          "IMG_1418.JPG",
+          "IMG_1419.JPG",
+          "IMG_1420.JPG",
+          "IMG_1421.JPG",
+          "IMG_1422.JPG",
+          "IMG_1423.JPG",
+          "IMG_1424.JPG",
+          "IMG_1425.JPG",
+          "IMG_1426.JPG",
+          "IMG_1427.JPG",
+          "IMG_1428.JPG",
+          "IMG_1429.JPG",
+          "IMG_1430.JPG",
+          "IMG_1431.JPG",
+          "IMG_1432.JPG",
+          "IMG_1433.JPG",
+          "IMG_1434.JPG",
+          "IMG_1435.JPG",
+          "IMG_1436.JPG",
+          "IMG_1437.JPG",
+          "IMG_1438.JPG",
+          "IMG_1439.JPG",
+          "IMG_1440.JPG",
+          "IMG_1441.JPG",
+          "IMG_1442.JPG",
+          "IMG_1443.JPG",
+          "IMG_1444.JPG",
+          "IMG_1445.JPG",
+          "IMG_1446.JPG",
+          "IMG_1447.JPG",
+          "IMG_1448.JPG",
+          "IMG_1449.JPG",
+          "IMG_1450.JPG",
+          "IMG_1451.JPG",
+          "IMG_1452.JPG",
+          "IMG_1453.JPG",
+          "IMG_1454.JPG",
+          "IMG_1455.JPG",
+          "IMG_1456.JPG",
+          "IMG_1457.JPG",
+          "IMG_1458.JPG",
+          "IMG_1459.JPG",
+          "IMG_1460.JPG",
+          "IMG_1461.JPG",
+          "IMG_1462.JPG",
+          "IMG_1463.JPG",
+          "IMG_1464.JPG",
+          "IMG_1465.JPG",
+          "IMG_1466.JPG",
+          "IMG_1467.JPG",
+          "IMG_1468.JPG",
+          "IMG_1469.JPG",
+          "IMG_1470.JPG",
+          "IMG_1471.JPG",
+          "IMG_1472.JPG",
+          "IMG_1473.JPG",
+          "IMG_1474.JPG",
+          "IMG_1475.JPG",
+          "IMG_1476.JPG",
+          "IMG_1477.JPG",
+          "IMG_1478.JPG",
+          "IMG_1479.JPG",
+          "IMG_1480.JPG",
+          "IMG_1481.JPG",
+          "IMG_1482.JPG",
+          "IMG_1483.JPG",
+          "IMG_1484.JPG",
+          "IMG_1485.JPG",
+          "IMG_1486.JPG",
+          "IMG_1487.JPG",
+          "IMG_1488.JPG",
+          "IMG_1489.JPG",
+          "IMG_1490.JPG",
+          "IMG_1491.JPG",
+          "IMG_1492.JPG",
+          "IMG_1493.JPG",
+          "IMG_1494.JPG",
+          "IMG_1495.JPG",
+          "IMG_1496.JPG",
+          "IMG_1497.JPG",
+          "IMG_1498.JPG",
+          "IMG_1499.JPG",
+          "IMG_1500.JPG",
+          "IMG_1501.JPG",
+          "IMG_1502.JPG",
+          "IMG_1503.JPG",
+          "IMG_1504.JPG",
+          "IMG_1505.JPG",
+          "IMG_1506.JPG",
+          "IMG_1507.JPG",
+          "IMG_1508.JPG",
+          "IMG_1509.JPG",
+          "IMG_1510.JPG",
+          "IMG_1511.JPG",
+          "IMG_1512.JPG",
+          "IMG_1513.JPG",
+          "IMG_1514.JPG",
+          "IMG_1515.JPG",
+          "IMG_1516.JPG",
+          "IMG_1517.JPG",
+          "IMG_1518.JPG",
+          "test_IMG_1554.JPG"
+        ]
+      }
+    },
+    "i360_truck": {
+      "scene": "truck",
+      "dataset": "Inpaint360",
+      "reference_path": {
+        "asset_SHA256": "fdc1ba8ad1209c21fc8b1576a15befdfbdbec57612d11a99450b01d37a10fa60"
+      },
+      "reference_mask": {
+        "asset_SHA256": "7a981ca693675d5cb2b5ea121a60fd00df70b4fa886d02017e83f0d04bfa023e"
+      },
+      "validity": {
+        "asset_SHA256": "42c8f18a67d9c0de890ee1aa4adc9096a4806010dc8fbe9d73866ce10355af95"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "b2b8be4cc2f6e6e0987f5157fdf877ca18fd80f932a134f1cd2bca020702acb6"
+      },
+      "reference_manifest_SHA256": "b2b8be4cc2f6e6e0987f5157fdf877ca18fd80f932a134f1cd2bca020702acb6",
+      "training_inputs": {
+        "IMG_0831": {
+          "RGB": {
+            "asset_SHA256": "f0e8550ba558db51505aca7b600185de1bb372a0fa64daeafe1efd345da6aa14"
+          },
+          "mask": {
+            "asset_SHA256": "9527a3c1938e9c266f02f35ad810779a8b1597035c2b1951c831411d2f89eed0"
+          }
+        },
+        "IMG_0851": {
+          "RGB": {
+            "asset_SHA256": "dc310ee3c8f5e1164a4fe3fa145d535372628f0184635a12e608e3fc2bd8e0cd"
+          },
+          "mask": {
+            "asset_SHA256": "d5b2af60f7c9d2c77159de9aaf38053530dd904b70db94e1e345bb9e080dd756"
+          }
+        },
+        "IMG_0872": {
+          "RGB": {
+            "asset_SHA256": "832974081ec032d374290e222841a703d937b15b5c677c186014c3aad68ac116"
+          },
+          "mask": {
+            "asset_SHA256": "66cfba86b6109b1c673af490c1956e86171e0cefbc049156cacb785e6d2c635d"
+          }
+        },
+        "IMG_0892": {
+          "RGB": {
+            "asset_SHA256": "07d98788ac9dfd7c837cb63dd64f6e6f2f27bb1666e1fde993f6eb0a7b88bfa4"
+          },
+          "mask": {
+            "asset_SHA256": "505cde5246b25d7e6261571d5b4dbfd4b710fc1ec383723261572f7f84ca449a"
+          }
+        },
+        "IMG_0913": {
+          "RGB": {
+            "asset_SHA256": "e037a46a27436f8e05d824e3b6933c9b08e005c5ea5b02efba63c89a67554403"
+          },
+          "mask": {
+            "asset_SHA256": "992daba8f2ff61499610a2c8580c0250fdade0e0381fadeed566e8649cfdf78d"
+          }
+        },
+        "IMG_0933": {
+          "RGB": {
+            "asset_SHA256": "cb6f6609f47b8deb8a43f131427f0ec5e07dd51e8dec20a218023713cf29e4d4"
+          },
+          "mask": {
+            "asset_SHA256": "882306ffe6aec876295f732ba415117938f195fb7d47bb642cb8b161fbe7cb9f"
+          }
+        },
+        "IMG_0954": {
+          "RGB": {
+            "asset_SHA256": "4966db2d534bab54fdca0f4fc9805679cc9f7bdb7b5891281bfee7ab8abe80e8"
+          },
+          "mask": {
+            "asset_SHA256": "d38b4caff76e47ba8aff373111f5c3c992183620c137e69cea1b6046d458ed74"
+          }
+        },
+        "IMG_0974": {
+          "RGB": {
+            "asset_SHA256": "aaac3268851703d361c978651cb7242a957bbe4d78c6c407e339b2f773c0a89e"
+          },
+          "mask": {
+            "asset_SHA256": "ed44a57a1f0ef57a85840aa5a450c1a987afbc50fd438e96a18ee456eca1578e"
+          }
+        }
+      },
+      "keep_cameras": [
+        "IMG_0831",
+        "IMG_0851",
+        "IMG_0872",
+        "IMG_0892",
+        "IMG_0913",
+        "IMG_0933",
+        "IMG_0954",
+        "IMG_0974"
+      ],
+      "display_cameras": [
+        "test_IMG_0976",
+        "test_IMG_0995",
+        "test_IMG_1014"
+      ],
+      "parent_fields": {
+        "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+        "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+        "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+        "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+        "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+        "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+        "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+      },
+      "parent_fingerprint": "b6f7b0c27201de17a0d52e867406ed84daf619d6da85d3c37630dcbe55e64ff1",
+      "identity": {
+        "kind": "inpaint",
+        "base_ply": {
+          "path": {
+            "asset_SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7"
+          },
+          "SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7"
+        },
+        "N_ids": {
+          "asset_SHA256": "6a667a827df9bf824286cf93a1226a6918c6a9d578fa1f472c4511962b7692fb"
+        },
+        "operations": [],
+        "protected_patch_key": null
+      },
+      "job": {
+        "reference_name": "test_IMG_0975",
+        "image_size": [
+          1473,
+          954
+        ],
+        "test_names": [
+          "test_IMG_0976.JPG",
+          "test_IMG_0977.JPG",
+          "test_IMG_0978.JPG",
+          "test_IMG_0979.JPG",
+          "test_IMG_0980.JPG",
+          "test_IMG_0981.JPG",
+          "test_IMG_0982.JPG",
+          "test_IMG_0983.JPG",
+          "test_IMG_0984.JPG",
+          "test_IMG_0985.JPG",
+          "test_IMG_0986.JPG",
+          "test_IMG_0987.JPG",
+          "test_IMG_0988.JPG",
+          "test_IMG_0989.JPG",
+          "test_IMG_0990.JPG",
+          "test_IMG_0991.JPG",
+          "test_IMG_0992.JPG",
+          "test_IMG_0993.JPG",
+          "test_IMG_0994.JPG",
+          "test_IMG_0995.JPG",
+          "test_IMG_0996.JPG",
+          "test_IMG_0997.JPG",
+          "test_IMG_0998.JPG",
+          "test_IMG_0999.JPG",
+          "test_IMG_1000.JPG",
+          "test_IMG_1001.JPG",
+          "test_IMG_1002.JPG",
+          "test_IMG_1003.JPG",
+          "test_IMG_1004.JPG",
+          "test_IMG_1005.JPG",
+          "test_IMG_1006.JPG",
+          "test_IMG_1007.JPG",
+          "test_IMG_1008.JPG",
+          "test_IMG_1009.JPG",
+          "test_IMG_1010.JPG",
+          "test_IMG_1011.JPG",
+          "test_IMG_1012.JPG",
+          "test_IMG_1013.JPG",
+          "test_IMG_1014.JPG"
+        ],
+        "train_names": [
+          "IMG_0831.JPG",
+          "IMG_0832.JPG",
+          "IMG_0833.JPG",
+          "IMG_0834.JPG",
+          "IMG_0835.JPG",
+          "IMG_0836.JPG",
+          "IMG_0837.JPG",
+          "IMG_0838.JPG",
+          "IMG_0839.JPG",
+          "IMG_0840.JPG",
+          "IMG_0841.JPG",
+          "IMG_0842.JPG",
+          "IMG_0843.JPG",
+          "IMG_0844.JPG",
+          "IMG_0845.JPG",
+          "IMG_0846.JPG",
+          "IMG_0847.JPG",
+          "IMG_0848.JPG",
+          "IMG_0849.JPG",
+          "IMG_0850.JPG",
+          "IMG_0851.JPG",
+          "IMG_0852.JPG",
+          "IMG_0853.JPG",
+          "IMG_0854.JPG",
+          "IMG_0855.JPG",
+          "IMG_0856.JPG",
+          "IMG_0857.JPG",
+          "IMG_0858.JPG",
+          "IMG_0859.JPG",
+          "IMG_0860.JPG",
+          "IMG_0861.JPG",
+          "IMG_0862.JPG",
+          "IMG_0863.JPG",
+          "IMG_0864.JPG",
+          "IMG_0865.JPG",
+          "IMG_0866.JPG",
+          "IMG_0867.JPG",
+          "IMG_0868.JPG",
+          "IMG_0869.JPG",
+          "IMG_0870.JPG",
+          "IMG_0871.JPG",
+          "IMG_0872.JPG",
+          "IMG_0873.JPG",
+          "IMG_0874.JPG",
+          "IMG_0875.JPG",
+          "IMG_0876.JPG",
+          "IMG_0877.JPG",
+          "IMG_0878.JPG",
+          "IMG_0879.JPG",
+          "IMG_0880.JPG",
+          "IMG_0881.JPG",
+          "IMG_0882.JPG",
+          "IMG_0883.JPG",
+          "IMG_0884.JPG",
+          "IMG_0885.JPG",
+          "IMG_0886.JPG",
+          "IMG_0887.JPG",
+          "IMG_0888.JPG",
+          "IMG_0889.JPG",
+          "IMG_0890.JPG",
+          "IMG_0891.JPG",
+          "IMG_0892.JPG",
+          "IMG_0893.JPG",
+          "IMG_0894.JPG",
+          "IMG_0895.JPG",
+          "IMG_0896.JPG",
+          "IMG_0897.JPG",
+          "IMG_0898.JPG",
+          "IMG_0899.JPG",
+          "IMG_0900.JPG",
+          "IMG_0901.JPG",
+          "IMG_0902.JPG",
+          "IMG_0903.JPG",
+          "IMG_0904.JPG",
+          "IMG_0905.JPG",
+          "IMG_0906.JPG",
+          "IMG_0907.JPG",
+          "IMG_0908.JPG",
+          "IMG_0909.JPG",
+          "IMG_0910.JPG",
+          "IMG_0911.JPG",
+          "IMG_0912.JPG",
+          "IMG_0913.JPG",
+          "IMG_0914.JPG",
+          "IMG_0915.JPG",
+          "IMG_0916.JPG",
+          "IMG_0917.JPG",
+          "IMG_0918.JPG",
+          "IMG_0919.JPG",
+          "IMG_0920.JPG",
+          "IMG_0921.JPG",
+          "IMG_0922.JPG",
+          "IMG_0923.JPG",
+          "IMG_0924.JPG",
+          "IMG_0925.JPG",
+          "IMG_0926.JPG",
+          "IMG_0927.JPG",
+          "IMG_0928.JPG",
+          "IMG_0929.JPG",
+          "IMG_0930.JPG",
+          "IMG_0931.JPG",
+          "IMG_0932.JPG",
+          "IMG_0933.JPG",
+          "IMG_0934.JPG",
+          "IMG_0935.JPG",
+          "IMG_0936.JPG",
+          "IMG_0937.JPG",
+          "IMG_0938.JPG",
+          "IMG_0939.JPG",
+          "IMG_0940.JPG",
+          "IMG_0941.JPG",
+          "IMG_0942.JPG",
+          "IMG_0943.JPG",
+          "IMG_0944.JPG",
+          "IMG_0945.JPG",
+          "IMG_0946.JPG",
+          "IMG_0947.JPG",
+          "IMG_0948.JPG",
+          "IMG_0949.JPG",
+          "IMG_0950.JPG",
+          "IMG_0951.JPG",
+          "IMG_0952.JPG",
+          "IMG_0953.JPG",
+          "IMG_0954.JPG",
+          "IMG_0955.JPG",
+          "IMG_0956.JPG",
+          "IMG_0957.JPG",
+          "IMG_0958.JPG",
+          "IMG_0959.JPG",
+          "IMG_0960.JPG",
+          "IMG_0961.JPG",
+          "IMG_0962.JPG",
+          "IMG_0963.JPG",
+          "IMG_0964.JPG",
+          "IMG_0965.JPG",
+          "IMG_0966.JPG",
+          "IMG_0967.JPG",
+          "IMG_0968.JPG",
+          "IMG_0969.JPG",
+          "IMG_0970.JPG",
+          "IMG_0971.JPG",
+          "IMG_0972.JPG",
+          "IMG_0973.JPG",
+          "IMG_0974.JPG",
+          "test_IMG_0975.JPG"
+        ]
+      }
+    },
+    "usid_carton": {
+      "scene": "carton",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "b6ee8e3fa0c4d442a1260ed1d7258f3c6abb88b54e023dd61265e5c7c3be293c"
+      },
+      "reference_mask": {
+        "asset_SHA256": "9651198480b1cf420f3bfd9c5fb06a9ac1e70036d986fed9d6c5e3509cc35819"
+      },
+      "validity": {
+        "asset_SHA256": "a67cf6012a57f3530aeb9524b85e40171bfb0fcdaa6dbc66e95356a30dcfc6a3"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "09615ce8ef3aba37affc58f5e06168f04cb416d0a7cb6ba575f09bb753c89e34"
+      },
+      "reference_manifest_SHA256": "09615ce8ef3aba37affc58f5e06168f04cb416d0a7cb6ba575f09bb753c89e34",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "2fdb18ded12cdd473eb4684691bd6498f154a93d01357c8c5c7c7df9129abd07"
+          },
+          "mask": {
+            "asset_SHA256": "a0e06bb364ced7797456558cf54dc15a52503f5d38c3593d53b8cc0ea4f81f2b"
+          }
+        },
+        "00027": {
+          "RGB": {
+            "asset_SHA256": "00ce56a878ce4fb2faaefda1ce05b5d5981cd9c11640f4efc0b0a6e4b6a070f7"
+          },
+          "mask": {
+            "asset_SHA256": "05bffe4d12b5bc753bfcdc8310193143ae73da90a134f16754e0317e548553ea"
+          }
+        },
+        "00052": {
+          "RGB": {
+            "asset_SHA256": "075027357f6ea669299c531ce1005728a7443c261a1c04877f84daaada8b3a21"
+          },
+          "mask": {
+            "asset_SHA256": "2badc798ab653b6aabb879697d642e7e4755de7b147288d99dacfcefacaa2fa3"
+          }
+        },
+        "00079": {
+          "RGB": {
+            "asset_SHA256": "093efd520d026839ab90fcdd4a12851e4d0c1385c77c22d389df4de8ef482500"
+          },
+          "mask": {
+            "asset_SHA256": "0dbf20310c24bd1c180ead6ec86bfdc0a7fbb331236cd9fa11b4e4e785a11607"
+          }
+        },
+        "00106": {
+          "RGB": {
+            "asset_SHA256": "a5c539b5a0f8ffa81e012e0b95da179315eead421cb076912eff6f648ac4a8e3"
+          },
+          "mask": {
+            "asset_SHA256": "b11944273af5a17f193df6824374796cc404addf1e51db9db0cb7fb1330b2ab5"
+          }
+        },
+        "00132": {
+          "RGB": {
+            "asset_SHA256": "cd1e8da35404313d94faf870d1a6e745540d39973d4b3fb0aac475cfd46b6c96"
+          },
+          "mask": {
+            "asset_SHA256": "7ee9e65b0edf84b0426c1f6e740fb702439eb96a53e1906605fadeff1764545e"
+          }
+        },
+        "00158": {
+          "RGB": {
+            "asset_SHA256": "47d9ab2ccfbf25863448bf5543fafc38c4244201da09b737363ba601e99e81f4"
+          },
+          "mask": {
+            "asset_SHA256": "b12cb389733d0a61bb2991fc28f9e4ea0c5ff101dc42e9d545c28a0768968d7f"
+          }
+        },
+        "00184": {
+          "RGB": {
+            "asset_SHA256": "c1a6a202e1c000ee1f0ddcce7b05d8c5cc6bd21b374d188992cdcdc9d0cff2b0"
+          },
+          "mask": {
+            "asset_SHA256": "eef0ac37cd3ed05a17ebaa3034f1e4a1655e085a922fddece37c451fb4397db3"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00027",
+        "00052",
+        "00079",
+        "00106",
+        "00132",
+        "00158",
+        "00184"
+      ],
+      "display_cameras": [
+        "00188",
+        "00242",
+        "00291"
+      ],
+      "parent_fields": {
+        "_xyz": "106daae3a04171be2f0997a7761ce080fdc38d93c4c4326c21537164b8214e2f",
+        "_features_dc": "37507f9a4a429b2138d2c59189c0f3bcb733f11ed7fc2a4e61729378ee3c7289",
+        "_features_rest": "2ab106f9e4a01e927a8ea2190c28295992b35b23c10422286d53025c7f26695e",
+        "_opacity": "48c5b96ce9fe24f8e7003528242b6ab1b007126d38df006d8bee72bd786b6c96",
+        "_scaling": "d6ee7ad218963aa545d9be6cf5c3c37ef785d172cff6f25cb7c6f109579f28fc",
+        "_rotation": "72980d50f3d4d9265bedebae6c54096fb6a97a211b64a0f77f5c346a8b7e0fca",
+        "filter_3D": "5dacbdb398ae86e0bd1db34348219bca2e6ff9140e0106fcf4726ba29da5b688"
+      },
+      "parent_fingerprint": "577beeefd02bff57ebc86f9bc7c6e255df8ee013e6d57f01c9ca38616975164b",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "b84a3b4f3c6c3387891cac133228236f9df68df4c268e54601de046bc57c5201"
+          },
+          "base_xor": {
+            "asset_SHA256": "73e400da7ec558933a10b913732463f791dae54da84cb50a6564e777e152e68c"
+          },
+          "parent": {
+            "asset_SHA256": "77c1ef8b454b65d6550a65884d80d1b23524c53fd0d3b9e26b31719f66bd579e"
+          },
+          "polish": {
+            "asset_SHA256": "d5b57e0fe7de9d83b80be7367aee68a28f8b42f91ff7e97ecd7c5ae4c6097775"
+          },
+          "hard_plane": {
+            "asset_SHA256": "4e9709411b6db37abbf25fcff87f6a0dff27fafe20df160cdc991044ba6dca8a"
+          }
+        },
+        "parent_kind": "S13"
+      },
+      "job": {
+        "reference_name": "00185",
+        "image_size": [
+          960,
+          540
+        ],
+        "test_names": [
+          "00188.jpg",
+          "00191.jpg",
+          "00193.jpg",
+          "00195.jpg",
+          "00200.jpg",
+          "00201.jpg",
+          "00204.jpg",
+          "00208.jpg",
+          "00210.jpg",
+          "00215.jpg",
+          "00216.jpg",
+          "00220.jpg",
+          "00222.jpg",
+          "00227.jpg",
+          "00228.jpg",
+          "00232.jpg",
+          "00234.jpg",
+          "00237.jpg",
+          "00242.jpg",
+          "00245.jpg",
+          "00246.jpg",
+          "00249.jpg",
+          "00254.jpg",
+          "00255.jpg",
+          "00258.jpg",
+          "00261.jpg",
+          "00266.jpg",
+          "00269.jpg",
+          "00272.jpg",
+          "00273.jpg",
+          "00276.jpg",
+          "00279.jpg",
+          "00284.jpg",
+          "00287.jpg",
+          "00290.jpg",
+          "00291.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00002.jpg",
+          "00003.jpg",
+          "00004.jpg",
+          "00005.jpg",
+          "00006.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00010.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00013.jpg",
+          "00014.jpg",
+          "00015.jpg",
+          "00016.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00030.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00035.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00043.jpg",
+          "00044.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00047.jpg",
+          "00048.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00056.jpg",
+          "00057.jpg",
+          "00058.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00071.jpg",
+          "00072.jpg",
+          "00073.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00082.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00086.jpg",
+          "00087.jpg",
+          "00088.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00095.jpg",
+          "00096.jpg",
+          "00097.jpg",
+          "00098.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00105.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00112.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00119.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00124.jpg",
+          "00125.jpg",
+          "00126.jpg",
+          "00127.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00132.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00137.jpg",
+          "00138.jpg",
+          "00139.jpg",
+          "00140.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00143.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00153.jpg",
+          "00154.jpg",
+          "00155.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00160.jpg",
+          "00161.jpg",
+          "00162.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00168.jpg",
+          "00169.jpg",
+          "00170.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg",
+          "00183.jpg",
+          "00184.jpg",
+          "00185.jpg"
+        ]
+      }
+    },
+    "usid_cone": {
+      "scene": "cone",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "34c339816e9de1570e78846bf9957d2acaf24df3596996d53934a59419af07c0"
+      },
+      "reference_mask": {
+        "asset_SHA256": "e3565495cbfc8f357dda9dbab878ef95379e9110dfcc632fb8267b8d4bc4387b"
+      },
+      "validity": {
+        "asset_SHA256": "a67cf6012a57f3530aeb9524b85e40171bfb0fcdaa6dbc66e95356a30dcfc6a3"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "c8cc541fc574d33684c1bb00b4a87d8827afd519ea61aa0a0738ef77cc5cb443"
+      },
+      "reference_manifest_SHA256": "c8cc541fc574d33684c1bb00b4a87d8827afd519ea61aa0a0738ef77cc5cb443",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "5360b0c46fca5af3e00234c61f98b97c998999a8edbd362f5709fe5c307a9e3c"
+          },
+          "mask": {
+            "asset_SHA256": "d21ac1e1259777d127e13ac549c8848b31972803e494d076326f32b9845413b1"
+          }
+        },
+        "00026": {
+          "RGB": {
+            "asset_SHA256": "5d4a71ea52ce354ea567a6f591ecf87a8a843c6fca224aa9953cb9a6a7f61320"
+          },
+          "mask": {
+            "asset_SHA256": "66ce5e216c41da9980b1495b1b61f8771b511cc8633a24d21845c1bd371f84e3"
+          }
+        },
+        "00052": {
+          "RGB": {
+            "asset_SHA256": "09670e35ebe7b095e9eb874e72955af2e7493dfd6dab10b5747596e13c3c7b01"
+          },
+          "mask": {
+            "asset_SHA256": "f4fd9a946ff875a2e1471046c3fddef598024170231a4871d4997ec7e6427f7e"
+          }
+        },
+        "00078": {
+          "RGB": {
+            "asset_SHA256": "18d24c97e7c4a742d8c6bdf956e6fb0da1eeb7150974e1a05824e67a83dc3209"
+          },
+          "mask": {
+            "asset_SHA256": "7e15d6a5d07638f4f8f56f6e62ed55997ecf79421c0be0d75b644c76f4ef7772"
+          }
+        },
+        "00103": {
+          "RGB": {
+            "asset_SHA256": "07ba28bb1f3f2fb252451af2dc1c505a66c26bf5884c811e2dc485b33ed7dbfb"
+          },
+          "mask": {
+            "asset_SHA256": "ab47f2e493af7f38e9d5b56d96243ef5574047b1ba52ce717e39be8014ffc924"
+          }
+        },
+        "00129": {
+          "RGB": {
+            "asset_SHA256": "e415dc6f332a2945af5e5e1c9894adedd78751097473ecf539edc2afc6e9b5ac"
+          },
+          "mask": {
+            "asset_SHA256": "2c673755154535ae2b082cb5a5efa63c353a00ce7b16421069f644f8979a71de"
+          }
+        },
+        "00156": {
+          "RGB": {
+            "asset_SHA256": "837468bedad2540ff1ea23cdbb3eb6e704c7f10a82877760cf09e72e0ed00141"
+          },
+          "mask": {
+            "asset_SHA256": "61d42abd68f694da3ef285f3014413067cb1ab2390b446a6de740d0249317e47"
+          }
+        },
+        "00181": {
+          "RGB": {
+            "asset_SHA256": "26272843e20359f2552cf2df69ce45e40d6d01a398c6024527ad8bebb55383b7"
+          },
+          "mask": {
+            "asset_SHA256": "a0a0093bc1acc27c92197428c44b0d6276c96d98be1c28828a499f40aae2eccb"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00026",
+        "00052",
+        "00078",
+        "00103",
+        "00129",
+        "00156",
+        "00181"
+      ],
+      "display_cameras": [
+        "00185",
+        "00243",
+        "00283"
+      ],
+      "parent_fields": {
+        "_xyz": "da6591b3bcfde79a93ee45dfa7add247e179ec3f61ec6e85e0126d799a7640a4",
+        "_features_dc": "7f692ba4b5196b7bcc0fcd30dc2869d1db52b6e9ed1fa59993015d7391d0dc16",
+        "_features_rest": "af67b3d97ae36f32f2402a4bc658dd77bc834ca84554d294653acea70b488309",
+        "_opacity": "1c30950385b8166f2a7d4867593102aafacf2fc689021d39c8b5037f6990378b",
+        "_scaling": "20c0f79f2c241c445235880cb8be32a9ae936e3e5cb5adb1e03d7ea8554e82c0",
+        "_rotation": "b91c71ed7b1177935425854808ae17b5466645fe55c49a1a3c4c4effa7aa8ba4",
+        "filter_3D": "9a56d771a99c735945cb6df6c2273feb9c79f879b39ea43296543e93e41b6cb1"
+      },
+      "parent_fingerprint": "9ccf010652b07c3c6e2f948e6f8e7a797b35472e74513a4347186ecf13cb42b1",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "a0aaa25fe95eb9ea8df3e5796ca00e5a7ae6637de3c8fce6ca9c15a77ba653d9"
+          },
+          "base_xor": {
+            "asset_SHA256": "5066a5e3d1be55fa734a42564d2db7380c79c8528905f4b41cf9bb8deab59aea"
+          },
+          "parent": {
+            "asset_SHA256": "37ace0ac3da9244602382cea95c8c2a9caeacd9983ef1b7546bceb95ea9196b0"
+          },
+          "polish": {
+            "asset_SHA256": "d123d6332be82ae27ddf23ce226d791cc41c6f777f0f0b4edebaba14bd8e6415"
+          },
+          "hard_plane": {
+            "asset_SHA256": "caa8a1d2824882362dc44c2e66361e08a3e99c3009a9fd2daea550da50c4ac9a"
+          }
+        },
+        "parent_kind": "S13"
+      },
+      "job": {
+        "reference_name": "00182",
+        "image_size": [
+          960,
+          540
+        ],
+        "test_names": [
+          "00185.jpg",
+          "00187.jpg",
+          "00190.jpg",
+          "00192.jpg",
+          "00195.jpg",
+          "00199.jpg",
+          "00201.jpg",
+          "00205.jpg",
+          "00209.jpg",
+          "00210.jpg",
+          "00215.jpg",
+          "00217.jpg",
+          "00219.jpg",
+          "00243.jpg",
+          "00248.jpg",
+          "00251.jpg",
+          "00253.jpg",
+          "00255.jpg",
+          "00260.jpg",
+          "00263.jpg",
+          "00264.jpg",
+          "00267.jpg",
+          "00272.jpg",
+          "00275.jpg",
+          "00276.jpg",
+          "00279.jpg",
+          "00283.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00002.jpg",
+          "00003.jpg",
+          "00004.jpg",
+          "00005.jpg",
+          "00006.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00010.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00013.jpg",
+          "00014.jpg",
+          "00015.jpg",
+          "00016.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00030.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00035.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00043.jpg",
+          "00044.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00047.jpg",
+          "00048.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00056.jpg",
+          "00057.jpg",
+          "00058.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00071.jpg",
+          "00072.jpg",
+          "00073.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00082.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00086.jpg",
+          "00087.jpg",
+          "00088.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00095.jpg",
+          "00096.jpg",
+          "00097.jpg",
+          "00098.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00105.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00112.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00119.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00124.jpg",
+          "00125.jpg",
+          "00126.jpg",
+          "00127.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00132.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00137.jpg",
+          "00138.jpg",
+          "00139.jpg",
+          "00140.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00143.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00153.jpg",
+          "00154.jpg",
+          "00155.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00160.jpg",
+          "00161.jpg",
+          "00162.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00168.jpg",
+          "00169.jpg",
+          "00170.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg"
+        ]
+      }
+    },
+    "usid_cookie": {
+      "scene": "cookie",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "49250919e69532d172c87c0c7d61ab1be13d14ce0b694a4f8551a6e96d5189cc"
+      },
+      "reference_mask": {
+        "asset_SHA256": "df95f9a16ffd38618f4f094e4d6c9149b92ba23c4278785d695cf76d2f9a950a"
+      },
+      "validity": {
+        "asset_SHA256": "a67cf6012a57f3530aeb9524b85e40171bfb0fcdaa6dbc66e95356a30dcfc6a3"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "38d350c12590bd539e5886a1c050ab2fb65771f415e89d9f05a0249873fa2245"
+      },
+      "reference_manifest_SHA256": "38d350c12590bd539e5886a1c050ab2fb65771f415e89d9f05a0249873fa2245",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "be99c8abfb653d90601d6129886fbe190ccca41a9ec7ce520a80fe9acc1dab77"
+          },
+          "mask": {
+            "asset_SHA256": "a495e88a18bf048354a2088e5c4968dd1b110900d0b5c344833998198047a172"
+          }
+        },
+        "00027": {
+          "RGB": {
+            "asset_SHA256": "b3b40e9243ffb0808ff660c443d8dd40fdaa16d9055bb07e2dd7eb5706e45567"
+          },
+          "mask": {
+            "asset_SHA256": "e9cc492e05c1ef6d1c9317285545f2da6f57de28ac03e29533c7d6ea5af9d6a2"
+          }
+        },
+        "00052": {
+          "RGB": {
+            "asset_SHA256": "b3fde1ad90b4e2ec22dde18e6a9bfca9114c7627ee0ef3fb9c075043d3e831d2"
+          },
+          "mask": {
+            "asset_SHA256": "2b806f62d522afd292d05cb9f6ebeb7f0c17ebee10698d6d49b2face57d899c3"
+          }
+        },
+        "00079": {
+          "RGB": {
+            "asset_SHA256": "103d862f60dd8910d93a6c39715889816a74eaf624d6eebbf97ff764a01a488a"
+          },
+          "mask": {
+            "asset_SHA256": "59274b1bdc9343073111e9aa87c9f7dfc342944f1658779aaf4c0b577d963f60"
+          }
+        },
+        "00104": {
+          "RGB": {
+            "asset_SHA256": "b8646d237a65ad4a31395d978f25050e479dbb00767fcafb1ade10a8604f60a0"
+          },
+          "mask": {
+            "asset_SHA256": "29c50be88b590571cae593ca6dbc215c053500af06414e66e957d3abf11a8364"
+          }
+        },
+        "00131": {
+          "RGB": {
+            "asset_SHA256": "8115c060f41d952bc7dd572de7d0957e962d709ebcd2c6640e1854dcd474d580"
+          },
+          "mask": {
+            "asset_SHA256": "7d28277905e7545f4bf04a6c5ba0dd30fa7772ba437da016ece5519c861c261c"
+          }
+        },
+        "00157": {
+          "RGB": {
+            "asset_SHA256": "82dda7f46bdf69ba79e874a9d0df896d24f4eb9a6e54a6ed874ab23708892c64"
+          },
+          "mask": {
+            "asset_SHA256": "3a046634f5b28cd98eaf9b47158763729abb0581216615147a12d7e11b677063"
+          }
+        },
+        "00183": {
+          "RGB": {
+            "asset_SHA256": "b0a3046b3a9272a07a78c308ce4494bce10bb4ba975eb1914aca41a0851d2013"
+          },
+          "mask": {
+            "asset_SHA256": "ee5b052127e5fd97b9eec9d2aa12e2d805d3a822ed0c76211a9033895c608b70"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00027",
+        "00052",
+        "00079",
+        "00104",
+        "00131",
+        "00157",
+        "00183"
+      ],
+      "display_cameras": [
+        "00185",
+        "00238",
+        "00284"
+      ],
+      "parent_fields": {
+        "_xyz": "4dfb35ede6389b9d1a3b641477a2f455173385db77d842c78bc4574b30f1d92c",
+        "_features_dc": "ed8bf6654219e8eec61e06313d54ae727bed527b15434fd9497dab7a2eb27eb2",
+        "_features_rest": "460b6c8c308e50ab6bb991bbb2e042da127263223ee7e0beec22c72f9e50880b",
+        "_opacity": "34700eb3561239bbe2c64cc5f41d87200be6af7c9fca5405391829e3844fd930",
+        "_scaling": "a7b16b09438162312e7355cd184adae8ba6cbeb0eccee330453a104e3e42a5ea",
+        "_rotation": "d4056e604bc98ab9e611c196bf38620e3f018250f56283bbca764376a0ae461f",
+        "filter_3D": "53794e66f5d15bb5b022b02304879caaf723b7360c6261b4a713fceddda9127c"
+      },
+      "parent_fingerprint": "c597b9acb2259557e5af444908a563276b37a8b575452dde30f6ab44e7c537cc",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "a5bdefd9c7833902a5e9a9a03e5822aadb41556f42b8e217d97f07383bda0729"
+          },
+          "base_xor": {
+            "asset_SHA256": "e15ec77c625a66148cb22989c4698f96f569b41421c85a07cdcde18a84704452"
+          },
+          "parent": {
+            "asset_SHA256": "9c70cb3374328bf0e494983b922bb27a5d8cd038bbf63d6eb674af0c9935c728"
+          },
+          "polish": {
+            "asset_SHA256": "b52af410e2c4c0f750ba125ea0cdc0fa280a4c1c8a91a118a51769c26606b6c1"
+          },
+          "hard_plane": {
+            "asset_SHA256": "45907d223c108a97a3b38337c132df0d7a3ea99d0abf709ce8097554809e11d6"
+          }
+        },
+        "parent_kind": "S13"
+      },
+      "job": {
+        "reference_name": "00184",
+        "image_size": [
+          960,
+          540
+        ],
+        "test_names": [
+          "00185.jpg",
+          "00190.jpg",
+          "00193.jpg",
+          "00194.jpg",
+          "00199.jpg",
+          "00200.jpg",
+          "00205.jpg",
+          "00207.jpg",
+          "00209.jpg",
+          "00212.jpg",
+          "00216.jpg",
+          "00219.jpg",
+          "00221.jpg",
+          "00224.jpg",
+          "00227.jpg",
+          "00232.jpg",
+          "00234.jpg",
+          "00238.jpg",
+          "00241.jpg",
+          "00242.jpg",
+          "00247.jpg",
+          "00248.jpg",
+          "00253.jpg",
+          "00256.jpg",
+          "00259.jpg",
+          "00262.jpg",
+          "00263.jpg",
+          "00266.jpg",
+          "00269.jpg",
+          "00274.jpg",
+          "00275.jpg",
+          "00280.jpg",
+          "00282.jpg",
+          "00284.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00002.jpg",
+          "00003.jpg",
+          "00004.jpg",
+          "00005.jpg",
+          "00006.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00010.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00013.jpg",
+          "00014.jpg",
+          "00015.jpg",
+          "00016.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00030.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00035.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00043.jpg",
+          "00044.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00047.jpg",
+          "00048.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00056.jpg",
+          "00057.jpg",
+          "00058.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00071.jpg",
+          "00072.jpg",
+          "00073.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00082.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00086.jpg",
+          "00087.jpg",
+          "00088.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00095.jpg",
+          "00096.jpg",
+          "00097.jpg",
+          "00098.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00105.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00112.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00119.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00124.jpg",
+          "00125.jpg",
+          "00126.jpg",
+          "00127.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00132.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00137.jpg",
+          "00138.jpg",
+          "00139.jpg",
+          "00140.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00143.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00153.jpg",
+          "00154.jpg",
+          "00155.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00160.jpg",
+          "00161.jpg",
+          "00162.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00168.jpg",
+          "00169.jpg",
+          "00170.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg",
+          "00183.jpg",
+          "00184.jpg"
+        ]
+      }
+    },
+    "usid_newcone": {
+      "scene": "newcone",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "6aaeea37fb9f7002ac33f20395ac0def3ac315439f38d572e5dc392a7606737b"
+      },
+      "reference_mask": {
+        "asset_SHA256": "77795e0b5f4845efc3d3445a8e2c2c96cde0c4b5b5a7ddc9220eee16c49e7c42"
+      },
+      "validity": {
+        "asset_SHA256": "a67cf6012a57f3530aeb9524b85e40171bfb0fcdaa6dbc66e95356a30dcfc6a3"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "0e9af4c5f9e77a171ef3f3aa25dab4b1262ea6eadb21e97b2083c3998f8aa9c3"
+      },
+      "reference_manifest_SHA256": "0e9af4c5f9e77a171ef3f3aa25dab4b1262ea6eadb21e97b2083c3998f8aa9c3",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "859e06869b1d442c9fb8119371dd66a822c415ba24395759245f432d4e641d54"
+          },
+          "mask": {
+            "asset_SHA256": "48648040854f681c254e962da090385d248af4c7d4ccdcfea715571d0ff0a5a8"
+          }
+        },
+        "00027": {
+          "RGB": {
+            "asset_SHA256": "96b2502b394c0f4dbe3a2d288f5d22ec2ddb1caf73ec8eb9ed1e1d09da7d7984"
+          },
+          "mask": {
+            "asset_SHA256": "0f34448ae22d648a68564d5c0febef859228960d394f57c0c327d6dcd4f99f13"
+          }
+        },
+        "00054": {
+          "RGB": {
+            "asset_SHA256": "f604bd98e5591263b37584bde13a052538db1f9dc6d31c52eae7369985b9b960"
+          },
+          "mask": {
+            "asset_SHA256": "9060365a528436e60852d1e12cdb56a798c06774e850837643a9aab52e1bf608"
+          }
+        },
+        "00081": {
+          "RGB": {
+            "asset_SHA256": "b22af9c5f1f019fb7518e3ad0bb2a447bd89186cec41488fd94954912177f413"
+          },
+          "mask": {
+            "asset_SHA256": "7aa32898937e4af47282ad22dc2256e20cb4ea8eb37f31c99f5a677faac5b616"
+          }
+        },
+        "00108": {
+          "RGB": {
+            "asset_SHA256": "7376c31e81e9f9e72348c2fb1ac9cc2c3fd04099f46a5b363b36a2b05947d6e0"
+          },
+          "mask": {
+            "asset_SHA256": "02fdd3f74d903def76c501f9e125442cc95b8caca4e59cab9b01430079f43b59"
+          }
+        },
+        "00134": {
+          "RGB": {
+            "asset_SHA256": "208228cc3c47eb349f52ac3db529c56d6629feee7b393ec76e60cd86b49c757b"
+          },
+          "mask": {
+            "asset_SHA256": "5074946acd6c6d6a303aaf221fe6ebcb118cb4e3bb2c16e1408c6e4a8f2f07c0"
+          }
+        },
+        "00162": {
+          "RGB": {
+            "asset_SHA256": "b27c538a9016d2c5d8ee246ee9328c8b61646a7cc160595967e0319805d5728a"
+          },
+          "mask": {
+            "asset_SHA256": "f0de8b2761254bfc845863196ba2faf81b2ac2b96b836aff4950b4a1e7db67e0"
+          }
+        },
+        "00189": {
+          "RGB": {
+            "asset_SHA256": "19d2e1cc8b95f0d18e2b8d4af20855bb6029b20479602905e696573de21b5716"
+          },
+          "mask": {
+            "asset_SHA256": "6f1c3de4948e1790b181fb4a2ecf6deead877ead0f5774e5ca9330a75c2a9e68"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00027",
+        "00054",
+        "00081",
+        "00108",
+        "00134",
+        "00162",
+        "00189"
+      ],
+      "display_cameras": [
+        "00193",
+        "00242",
+        "00291"
+      ],
+      "parent_fields": {
+        "_xyz": "cc329a1639bbe4721fdc5b6b86c349bb971dde56d1cf6df420faeefb259ad135",
+        "_features_dc": "a2fbe0faf3e69b0e4e8a78f268f0dd4dba4ff21c397e07b8ddcf8652b41ed736",
+        "_features_rest": "b611197bd76d96381cb28388d21305d9614d20e748fd3fd6db8253c91aa4bbc9",
+        "_opacity": "504c8bf3044a7bfabb850f7163d83cd777791483811be41ed33df32b743cf14f",
+        "_scaling": "6dfef4297a9d6cb33756bb4f6ce9e9e260f4ab108d46fbc0ad1b74449db8141b",
+        "_rotation": "02530b917506588107ecba62fb08dac75d44a73f753eae8f02870a20584062a5",
+        "filter_3D": "028d803d5b23de972309edf09bfa1f9383048378c1349256896495e639a5b794"
+      },
+      "parent_fingerprint": "0e471fd252ef43290435f66598ab1f415f6a999290b5cde361e5dcc90f247665",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "a637c31a9c235b6ccd934660628701bc633189c78f149d00baacf81dbafac479"
+          },
+          "base_xor": {
+            "asset_SHA256": "f66413bffa97cc67cd3a0247575cab912a986f30fd64ec9459c0f4a99693ac05"
+          },
+          "parent": {
+            "asset_SHA256": "abdbe2ba1ec17e15b42c30842b1b474495bc5ef8c84c38be30091920134576ad"
+          },
+          "polish": {
+            "asset_SHA256": "a3af1e6bc32e6453e294de34c8cc7ab6d81326f2041f1c20be14e0cd3a88a5ce"
+          },
+          "hard_plane": {
+            "asset_SHA256": "f8dcf2cedcb1b5175d4a58eb664b933470a63cbd3aab5b949c05bd75643ab3fe"
+          }
+        },
+        "parent_kind": "S13"
+      },
+      "job": {
+        "reference_name": "00190",
+        "image_size": [
+          960,
+          540
+        ],
+        "test_names": [
+          "00193.jpg",
+          "00195.jpg",
+          "00199.jpg",
+          "00202.jpg",
+          "00203.jpg",
+          "00206.jpg",
+          "00209.jpg",
+          "00212.jpg",
+          "00215.jpg",
+          "00219.jpg",
+          "00221.jpg",
+          "00225.jpg",
+          "00228.jpg",
+          "00230.jpg",
+          "00234.jpg",
+          "00238.jpg",
+          "00241.jpg",
+          "00242.jpg",
+          "00245.jpg",
+          "00248.jpg",
+          "00252.jpg",
+          "00255.jpg",
+          "00259.jpg",
+          "00261.jpg",
+          "00263.jpg",
+          "00266.jpg",
+          "00270.jpg",
+          "00273.jpg",
+          "00275.jpg",
+          "00280.jpg",
+          "00283.jpg",
+          "00284.jpg",
+          "00289.jpg",
+          "00291.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00002.jpg",
+          "00003.jpg",
+          "00004.jpg",
+          "00005.jpg",
+          "00006.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00010.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00013.jpg",
+          "00014.jpg",
+          "00015.jpg",
+          "00016.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00030.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00035.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00043.jpg",
+          "00044.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00047.jpg",
+          "00048.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00056.jpg",
+          "00057.jpg",
+          "00058.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00071.jpg",
+          "00072.jpg",
+          "00073.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00082.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00086.jpg",
+          "00087.jpg",
+          "00088.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00095.jpg",
+          "00096.jpg",
+          "00097.jpg",
+          "00098.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00105.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00112.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00119.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00124.jpg",
+          "00125.jpg",
+          "00126.jpg",
+          "00127.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00132.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00137.jpg",
+          "00138.jpg",
+          "00139.jpg",
+          "00140.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00143.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00153.jpg",
+          "00154.jpg",
+          "00155.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00160.jpg",
+          "00161.jpg",
+          "00162.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00168.jpg",
+          "00169.jpg",
+          "00170.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg",
+          "00183.jpg",
+          "00184.jpg",
+          "00185.jpg",
+          "00186.jpg",
+          "00187.jpg",
+          "00188.jpg",
+          "00189.jpg",
+          "00190.jpg"
+        ]
+      }
+    },
+    "usid_plant": {
+      "scene": "plant",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "7a5e5da15c7438aa1b0c2fb28e925e95c742f38c59f98e3d32dac3055d3e05df"
+      },
+      "reference_mask": {
+        "asset_SHA256": "2b4c32bfb5b7971c7caf679c39a0d5969cae11c2c09031552296e688d3c03b6d"
+      },
+      "validity": {
+        "asset_SHA256": "b131b488447f3afc67c427cd53bc2c92fee247ac70bf457170cc2842a5484f93"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "9280f088ccb8be024503618edd4f51510988914cf20c2e4cf67682b24d4978c5"
+      },
+      "reference_manifest_SHA256": "9280f088ccb8be024503618edd4f51510988914cf20c2e4cf67682b24d4978c5",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "4e94fbd295c4089408604e4801fcaa38bd502bfaafe25893a411305edbf725be"
+          },
+          "mask": {
+            "asset_SHA256": "d77da75d3bf3c4eae163a47cffec17ffc4cae030a9a4f0377d50626ce2e54f7a"
+          }
+        },
+        "00036": {
+          "RGB": {
+            "asset_SHA256": "25643117ab1d11c16e964bdd1c5d25be6154dbbb7ce115dcf63678c726f14a37"
+          },
+          "mask": {
+            "asset_SHA256": "05225e780ea79b3c8024a750ef328be1cb6837879cbde8e5a715e5ba6b0d2678"
+          }
+        },
+        "00068": {
+          "RGB": {
+            "asset_SHA256": "885cb90b3025e3c0f17d5e16bef61a8c537fa25c5c7548b9c9372cf57db22348"
+          },
+          "mask": {
+            "asset_SHA256": "4e5469ff04de5b941ba6466fec3a3c86ecde65c37cdf633c91a03faad06af634"
+          }
+        },
+        "00103": {
+          "RGB": {
+            "asset_SHA256": "a5d8a0a50855a8c0b03d0aa8e80629af703819b27b8769e584b6d3752aad446b"
+          },
+          "mask": {
+            "asset_SHA256": "bcdcfa2741053ba9f03a73e7cd1e0564dcc3ca08e154bf31dd78426e967f05e8"
+          }
+        },
+        "00141": {
+          "RGB": {
+            "asset_SHA256": "f4ceb90aaef30dd571c7f99a1263c0e09aad3aa2ddeece6c4d8a657fc16c6c41"
+          },
+          "mask": {
+            "asset_SHA256": "00d86b6a798e78113dc17529a2fbe9eff5abc14c834ea3cbc3b75eea60986267"
+          }
+        },
+        "00177": {
+          "RGB": {
+            "asset_SHA256": "eaa537df9e634854cd9d4be31f06fdb126a89306c39a9db2a8afda94765f3053"
+          },
+          "mask": {
+            "asset_SHA256": "fa3363f397565a9face1df933c2d069c10bb1ec74d3dd098cd715c78679fda94"
+          }
+        },
+        "00208": {
+          "RGB": {
+            "asset_SHA256": "8c3be8bc3e86306945c1fd4dafdf9d56be2ff049e84c60fe113b68bb0e221d7e"
+          },
+          "mask": {
+            "asset_SHA256": "cb23ea36e22cf32ba6ff9dd0a0ae81dffe60714de93af1e3130270491ab7767a"
+          }
+        },
+        "00250": {
+          "RGB": {
+            "asset_SHA256": "d431cb7a76aa261b22ab13ab051a95e1cbf893a963c3ea41f68b205c656c0bcc"
+          },
+          "mask": {
+            "asset_SHA256": "5445133617b0c06658d0d51035b37996db709a1e24e1ba4359f4e62a8d1c00d3"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00036",
+        "00068",
+        "00103",
+        "00141",
+        "00177",
+        "00208",
+        "00250"
+      ],
+      "display_cameras": [
+        "00254",
+        "00337",
+        "00433"
+      ],
+      "parent_fields": {
+        "_xyz": "78ae5298d97e9ad6b7274485e46f24cd95e49df4d893b035096c1d6b67c8109b",
+        "_features_dc": "1423553894dde89b084dc39dc0b03b396caee11ebd63d25e169c263311a5713a",
+        "_features_rest": "5d361ba5eddcdec5eaba4155c54583cb9bcba337e60d4042c11a3a3c6e7a273e",
+        "_opacity": "a460e21c7c282f506cdac48f949f9ebf3b565ae46b4379372a5a940c9c69cbe4",
+        "_scaling": "fc29ec85ca2abdc551355def2e25b0dec486c8f7fa096f5f29aefd2e5d8db520",
+        "_rotation": "0613c7b9e0f5bb240000372803dfc5fcc76f5f0b39bf422f0f1d67b9461f323c",
+        "filter_3D": "7905f276c6e0dd29bf19eaf8ca69bf4447e29d7af23d78c06455d8c38bbcea17"
+      },
+      "parent_fingerprint": "eb3912ceed5a9756efd8b61ebffcd82f056d55c644b4df67661b69d0d336adf6",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "f8fb584b3d6f8be20935ad0a16e35f8dfc7213435005329f6d40648a214f2af4"
+          },
+          "base_xor": {
+            "asset_SHA256": "92e9bd2e717af6564814c0d668ff5ac68953d1be7b5206bdf81758e4b6e4f527"
+          },
+          "parent": {
+            "asset_SHA256": "851029bd3a491770a000f8fe1b530eb45dade08942530311e5c307cd98a63910"
+          },
+          "polish": {
+            "asset_SHA256": "e6c08bd9e64927e3af4fc59ea2e0f097f8cad8b11ec3eef7bd55bc199563d0c3"
+          },
+          "hard_plane": {
+            "asset_SHA256": "8b85d8c198e9ec6c01a5232dd53b2d3d82564ec3694637842992eb77b6fc8c4c"
+          }
+        },
+        "parent_kind": "S13"
+      },
+      "job": {
+        "reference_name": "00251",
+        "image_size": [
+          960,
+          720
+        ],
+        "test_names": [
+          "00254.jpg",
+          "00259.jpg",
+          "00265.jpg",
+          "00274.jpg",
+          "00279.jpg",
+          "00291.jpg",
+          "00298.jpg",
+          "00303.jpg",
+          "00306.jpg",
+          "00311.jpg",
+          "00315.jpg",
+          "00320.jpg",
+          "00322.jpg",
+          "00328.jpg",
+          "00330.jpg",
+          "00337.jpg",
+          "00340.jpg",
+          "00345.jpg",
+          "00347.jpg",
+          "00351.jpg",
+          "00360.jpg",
+          "00366.jpg",
+          "00372.jpg",
+          "00390.jpg",
+          "00406.jpg",
+          "00409.jpg",
+          "00420.jpg",
+          "00422.jpg",
+          "00428.jpg",
+          "00433.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00003.jpg",
+          "00005.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00057.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00072.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00087.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg",
+          "00183.jpg",
+          "00184.jpg",
+          "00185.jpg",
+          "00186.jpg",
+          "00187.jpg",
+          "00188.jpg",
+          "00189.jpg",
+          "00190.jpg",
+          "00191.jpg",
+          "00192.jpg",
+          "00193.jpg",
+          "00194.jpg",
+          "00195.jpg",
+          "00196.jpg",
+          "00200.jpg",
+          "00201.jpg",
+          "00202.jpg",
+          "00203.jpg",
+          "00204.jpg",
+          "00205.jpg",
+          "00207.jpg",
+          "00208.jpg",
+          "00209.jpg",
+          "00210.jpg",
+          "00211.jpg",
+          "00212.jpg",
+          "00216.jpg",
+          "00217.jpg",
+          "00218.jpg",
+          "00219.jpg",
+          "00224.jpg",
+          "00225.jpg",
+          "00226.jpg",
+          "00227.jpg",
+          "00228.jpg",
+          "00230.jpg",
+          "00237.jpg",
+          "00238.jpg",
+          "00239.jpg",
+          "00240.jpg",
+          "00241.jpg",
+          "00242.jpg",
+          "00243.jpg",
+          "00247.jpg",
+          "00248.jpg",
+          "00249.jpg",
+          "00250.jpg",
+          "00251.jpg"
+        ]
+      }
+    },
+    "usid_skateboard": {
+      "scene": "skateboard",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "00a41a9fecbb3f600753220fe015ae7cb2b8510769020918c6c4875aedc83998"
+      },
+      "reference_mask": {
+        "asset_SHA256": "8e1573a9ed3ea0a9d6bbcfe5297108f20dcfa3e882fc3d334e23489cb3c64ed1"
+      },
+      "validity": {
+        "asset_SHA256": "a67cf6012a57f3530aeb9524b85e40171bfb0fcdaa6dbc66e95356a30dcfc6a3"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "f48f701f2cd9b109040a82ef5123f5cd5a948416376f42b1e3549997ef999ddb"
+      },
+      "reference_manifest_SHA256": "f48f701f2cd9b109040a82ef5123f5cd5a948416376f42b1e3549997ef999ddb",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "4e889aa26fc580d097e823cedb3794bb33fd60cb9a85f05d33ad7558ff1964ea"
+          },
+          "mask": {
+            "asset_SHA256": "ca1651b3062e3ca85b7983f3c991920928723a88408ef8a2deb48c769c71a3c5"
+          }
+        },
+        "00027": {
+          "RGB": {
+            "asset_SHA256": "7ec1b788ead9d4cf461edf105269e6aed7fa56648360c5c9b6fa7e79fe5e6e7c"
+          },
+          "mask": {
+            "asset_SHA256": "34c97fd7bcc37c3d64570cf0635bd221eb406375f9e2f9998dca158b63588b58"
+          }
+        },
+        "00052": {
+          "RGB": {
+            "asset_SHA256": "0a90e607b5bf77832670b811c4499cbd7e60e4c7b733914d9f3cd4c91f477068"
+          },
+          "mask": {
+            "asset_SHA256": "27acad7bd6b4d0bb7071ef9ac66c91f6f7a611fc63c7146f203729a2c4242b70"
+          }
+        },
+        "00079": {
+          "RGB": {
+            "asset_SHA256": "068e2c061fb9262938a3dfc1c1e0b7f5d784159f87154583dc881fbf88172e37"
+          },
+          "mask": {
+            "asset_SHA256": "db21ad9e233ea3f50cbba0124194bf58c7eed72fb5189dce2cc7d13573487f5a"
+          }
+        },
+        "00106": {
+          "RGB": {
+            "asset_SHA256": "767e3f754c8ecd214e10094445c08296d34ab4d1927a213c20f01b3393e1e75a"
+          },
+          "mask": {
+            "asset_SHA256": "b03ec41c9b129fd0b4d6ec2dce244f3fe0bf13fbf1852ffc9813da869f38713c"
+          }
+        },
+        "00132": {
+          "RGB": {
+            "asset_SHA256": "5c4202bab08f5dfa0ccfe796a6255f6aec057a287626ea5fc6c8e084974bb698"
+          },
+          "mask": {
+            "asset_SHA256": "27e2644ec5f164f0d226105e86df838ffa6aeae631a0d294fbc128a5e749e4dd"
+          }
+        },
+        "00158": {
+          "RGB": {
+            "asset_SHA256": "610179332fb71c606db870f2a0bac62cfc54ef1acc94602e2c5b2e83381517d0"
+          },
+          "mask": {
+            "asset_SHA256": "50347e90bad953056cf549cad3c1e7bcc72087dac1cac77266a51098c377ea9b"
+          }
+        },
+        "00184": {
+          "RGB": {
+            "asset_SHA256": "8858f3ee8c87cc5c4a26ead1b629d2a861e6a207b511f67fa2ddfab849feac50"
+          },
+          "mask": {
+            "asset_SHA256": "03f114b8c9b0beead816d132c50e6370a43e1e001829d7821e98ddba00193ac7"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00027",
+        "00052",
+        "00079",
+        "00106",
+        "00132",
+        "00158",
+        "00184"
+      ],
+      "display_cameras": [
+        "00189",
+        "00238",
+        "00286"
+      ],
+      "parent_fields": {
+        "_xyz": "f889b04574eae7f505bcd83c35ca2fa9687c344c2f580dfba9a097916bae343d",
+        "_features_dc": "a662c7bde492c057e34c2fcb4ca2627d96bb8f1a336ee31fbc5e0448c83584e4",
+        "_features_rest": "7cdcb9510bc1cd587e0f490686423557b243cb75cb0457b1026bc830ccf3bdaa",
+        "_opacity": "a04d347c5eba070577fba7a089af0c521b070208afccb8b2473884e10c9bffbb",
+        "_scaling": "41d8075a293074ada28dcf417d50509f821b4a4817a58e0de8013eb779660284",
+        "_rotation": "0faf34f1569698d38c4452c79a0ecee09c6b3e90dca369b5f8498f80d2cfc6b0",
+        "filter_3D": "6127d8600e8e935fb36b4a124153302e52729e8a0147dd7a89922cd28b383860"
+      },
+      "parent_fingerprint": "652c9db9d8ff38c79455b7fcd01b2c1202f19677c47d5d14b306255d931b6347",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "08b87fabe9c7d5bad08df1fba93f8144471758db321a2f2a19a13487cb4f5d33"
+          },
+          "base_xor": {
+            "asset_SHA256": "2be7df73f1174d3d37f604cb372d4740ded2114ed5fb924dc0efb95dcfb8e710"
+          },
+          "parent": {
+            "asset_SHA256": "4f633f2c4ad1e899be8d74cec5e925e63209a5658f700d92e7c631d39f868830"
+          },
+          "polish": {
+            "asset_SHA256": "165672bf05b752dbd0422583d8cd600034c60b2aa88c661209cf1d5364d03bcc"
+          },
+          "hard_plane": {
+            "asset_SHA256": "68dc15b296afd39e2d955f3e35888ebc68ac0c18078912793fcb26c147e52bc9"
+          }
+        },
+        "parent_kind": "S13"
+      },
+      "job": {
+        "reference_name": "00186",
+        "image_size": [
+          960,
+          540
+        ],
+        "test_names": [
+          "00189.jpg",
+          "00192.jpg",
+          "00193.jpg",
+          "00197.jpg",
+          "00199.jpg",
+          "00202.jpg",
+          "00206.jpg",
+          "00208.jpg",
+          "00213.jpg",
+          "00216.jpg",
+          "00219.jpg",
+          "00222.jpg",
+          "00223.jpg",
+          "00226.jpg",
+          "00230.jpg",
+          "00233.jpg",
+          "00237.jpg",
+          "00238.jpg",
+          "00243.jpg",
+          "00244.jpg",
+          "00247.jpg",
+          "00252.jpg",
+          "00253.jpg",
+          "00257.jpg",
+          "00261.jpg",
+          "00262.jpg",
+          "00265.jpg",
+          "00269.jpg",
+          "00273.jpg",
+          "00275.jpg",
+          "00277.jpg",
+          "00282.jpg",
+          "00285.jpg",
+          "00286.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00002.jpg",
+          "00003.jpg",
+          "00004.jpg",
+          "00005.jpg",
+          "00006.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00010.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00013.jpg",
+          "00014.jpg",
+          "00015.jpg",
+          "00016.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00030.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00035.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00043.jpg",
+          "00044.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00047.jpg",
+          "00048.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00056.jpg",
+          "00057.jpg",
+          "00058.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00071.jpg",
+          "00072.jpg",
+          "00073.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00082.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00086.jpg",
+          "00087.jpg",
+          "00088.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00095.jpg",
+          "00096.jpg",
+          "00097.jpg",
+          "00098.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00105.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00112.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00119.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00124.jpg",
+          "00125.jpg",
+          "00126.jpg",
+          "00127.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00132.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00137.jpg",
+          "00138.jpg",
+          "00139.jpg",
+          "00140.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00143.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00153.jpg",
+          "00154.jpg",
+          "00155.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00160.jpg",
+          "00161.jpg",
+          "00162.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00168.jpg",
+          "00169.jpg",
+          "00170.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg",
+          "00183.jpg",
+          "00184.jpg",
+          "00185.jpg",
+          "00186.jpg"
+        ]
+      }
+    },
+    "usid_sunflower": {
+      "scene": "sunflower",
+      "dataset": "360-USID",
+      "reference_path": {
+        "asset_SHA256": "7fa9f51e35e5a35e824092feab7c715ae963998a8b5c67cbc5c74868d08749fd"
+      },
+      "reference_mask": {
+        "asset_SHA256": "f85e2143472096ca1315ddccd8cffb93575f9a231adfe14f916214ccd5590088"
+      },
+      "validity": {
+        "asset_SHA256": "a67cf6012a57f3530aeb9524b85e40171bfb0fcdaa6dbc66e95356a30dcfc6a3"
+      },
+      "reference_manifest_source": {
+        "asset_SHA256": "2125f749cea8deb926a475235af9e54252d804f9d1f2d479cf6ed2974672a6e6"
+      },
+      "reference_manifest_SHA256": "2125f749cea8deb926a475235af9e54252d804f9d1f2d479cf6ed2974672a6e6",
+      "training_inputs": {
+        "00000": {
+          "RGB": {
+            "asset_SHA256": "625923a3706bb2175da1d158fcece490be3444e0cc1b80d15435bcd57ff8dfd1"
+          },
+          "mask": {
+            "asset_SHA256": "2703c3839a56abe4272af1456c4705a58ab7b0aace4ea82834147024e351ac1d"
+          }
+        },
+        "00027": {
+          "RGB": {
+            "asset_SHA256": "6b01e451a3e551a5ebc12fd68f285f8b85788de8dea283607d4e2aa16e118d75"
+          },
+          "mask": {
+            "asset_SHA256": "12ae2f5520bc9985c7d0395820c50859d1e6a80187dbc451364b8ea63ab52354"
+          }
+        },
+        "00052": {
+          "RGB": {
+            "asset_SHA256": "997704e6ca4ccbd501a547f21b133c09eb62af9f94257008370c34b3feada05f"
+          },
+          "mask": {
+            "asset_SHA256": "aa9dd606842c092b6a7e3f544f2ad773f874ff234f482728caaa75743627d71b"
+          }
+        },
+        "00079": {
+          "RGB": {
+            "asset_SHA256": "792f283e40d10fcb8e313154acd5622b16347143cc20958d7e74fb402e7850d8"
+          },
+          "mask": {
+            "asset_SHA256": "c4a20fb7a1054567a90f2de5af3eab433942e3fa154509443c15bbbf8ab19d88"
+          }
+        },
+        "00106": {
+          "RGB": {
+            "asset_SHA256": "3434215dde7f5828d8c641f4c5a59b0e2ee81251acdc2391cefcc8ebccad5eb2"
+          },
+          "mask": {
+            "asset_SHA256": "0400f27f362263dad3c44acbfceda4980bd0757c9f8da8ca2c8ae757d06f5aeb"
+          }
+        },
+        "00132": {
+          "RGB": {
+            "asset_SHA256": "50675eb7b45ccbc106c2f5812fcdb6444fd86cbbbdd6c36415f5f9c02d5e2035"
+          },
+          "mask": {
+            "asset_SHA256": "356ac36d63e373509e0dfd61d0674653f6b7ce527dae333057df2010990d6ccd"
+          }
+        },
+        "00158": {
+          "RGB": {
+            "asset_SHA256": "7c2c8dc08c5a073ddc944d4111ceeb2dbf5f747ac8470ea41886a8b9d1c59030"
+          },
+          "mask": {
+            "asset_SHA256": "9c0d4466e5cf1f852d5630c6d77313e68827cadcddc4c9c0e24778c855d33236"
+          }
+        },
+        "00184": {
+          "RGB": {
+            "asset_SHA256": "dfa3e462d3ac0dbf5ba0d5d9f4910f28b780c4c59d75de95f1033be43e07e202"
+          },
+          "mask": {
+            "asset_SHA256": "1411895c540e61e57417b20bacb2f65adf427c28c2978b6a6d7659c4fc96a1c8"
+          }
+        }
+      },
+      "keep_cameras": [
+        "00000",
+        "00027",
+        "00052",
+        "00079",
+        "00106",
+        "00132",
+        "00158",
+        "00184"
+      ],
+      "display_cameras": [
+        "00189",
+        "00240",
+        "00289"
+      ],
+      "parent_fields": {
+        "_xyz": "bdf1f25142168fe160a4d2b76081f4ff664828c78baf47e285a5994219d01056",
+        "_features_dc": "782325db71110f1eefa2665e2cf35c0a209c175161dd49eb4c4537a1bd331fec",
+        "_features_rest": "1d6fdfb8d02d5cdc5c7ba0e32c10c0ccd3de642aa27a1d5676f774b152f57d97",
+        "_opacity": "9c25a8db5227b767da40c7b12fee2839ba6396d88f4218794159e748d982141b",
+        "_scaling": "228f180b2c024f5ddf1bad627b8c667b6a153d4ef92c15201bbe49a5de177712",
+        "_rotation": "36d0951bc89b34cdce1191f19b7906f0c02754d2ad33cb2e9206352b1ea3ea2f",
+        "filter_3D": "45a58267fed169a7f707bc962de23d6b0f67facd2a7d8ef1f369ca5d6b4bf50d"
+      },
+      "parent_fingerprint": "91d159a83d51728d922637557ab884b4a217bed9a306f2f575f91c09a8bf9676",
+      "identity": {
+        "kind": "usid",
+        "chain": {
+          "base_ply": {
+            "asset_SHA256": "5f30736c96589bc392e016638f370e8afa2ef1020f8f33b54921b87e2ddc4dee"
+          },
+          "base_xor": {
+            "asset_SHA256": "b156258953ac26e5557a4f887ca8ec38727df4a2d00d966a247d406b3857fb6a"
+          },
+          "parent": {
+            "asset_SHA256": "102982b5ef1c2e53cfef2a1a86d0d6aeea9ed4820bbe5442609a9ee606c2c6e8"
+          },
+          "polish": {
+            "asset_SHA256": "50acfda428f71bd31df42bf2197e15f9addd52dfba2c2b361785a8ce7a22ed4f"
+          }
+        },
+        "parent_kind": "DGH"
+      },
+      "job": {
+        "reference_name": "00186",
+        "image_size": [
+          960,
+          540
+        ],
+        "test_names": [
+          "00189.jpg",
+          "00191.jpg",
+          "00195.jpg",
+          "00197.jpg",
+          "00201.jpg",
+          "00202.jpg",
+          "00206.jpg",
+          "00208.jpg",
+          "00213.jpg",
+          "00214.jpg",
+          "00219.jpg",
+          "00222.jpg",
+          "00223.jpg",
+          "00226.jpg",
+          "00229.jpg",
+          "00232.jpg",
+          "00236.jpg",
+          "00240.jpg",
+          "00243.jpg",
+          "00245.jpg",
+          "00249.jpg",
+          "00250.jpg",
+          "00255.jpg",
+          "00258.jpg",
+          "00259.jpg",
+          "00264.jpg",
+          "00267.jpg",
+          "00269.jpg",
+          "00273.jpg",
+          "00276.jpg",
+          "00279.jpg",
+          "00280.jpg",
+          "00283.jpg",
+          "00288.jpg",
+          "00289.jpg"
+        ],
+        "train_names": [
+          "00000.jpg",
+          "00001.jpg",
+          "00002.jpg",
+          "00003.jpg",
+          "00004.jpg",
+          "00005.jpg",
+          "00006.jpg",
+          "00007.jpg",
+          "00008.jpg",
+          "00009.jpg",
+          "00010.jpg",
+          "00011.jpg",
+          "00012.jpg",
+          "00013.jpg",
+          "00014.jpg",
+          "00015.jpg",
+          "00016.jpg",
+          "00017.jpg",
+          "00018.jpg",
+          "00019.jpg",
+          "00020.jpg",
+          "00021.jpg",
+          "00022.jpg",
+          "00023.jpg",
+          "00024.jpg",
+          "00025.jpg",
+          "00026.jpg",
+          "00027.jpg",
+          "00028.jpg",
+          "00029.jpg",
+          "00030.jpg",
+          "00031.jpg",
+          "00032.jpg",
+          "00033.jpg",
+          "00034.jpg",
+          "00035.jpg",
+          "00036.jpg",
+          "00037.jpg",
+          "00038.jpg",
+          "00039.jpg",
+          "00040.jpg",
+          "00041.jpg",
+          "00042.jpg",
+          "00043.jpg",
+          "00044.jpg",
+          "00045.jpg",
+          "00046.jpg",
+          "00047.jpg",
+          "00048.jpg",
+          "00049.jpg",
+          "00050.jpg",
+          "00051.jpg",
+          "00052.jpg",
+          "00053.jpg",
+          "00054.jpg",
+          "00055.jpg",
+          "00056.jpg",
+          "00057.jpg",
+          "00058.jpg",
+          "00059.jpg",
+          "00060.jpg",
+          "00061.jpg",
+          "00062.jpg",
+          "00063.jpg",
+          "00064.jpg",
+          "00065.jpg",
+          "00066.jpg",
+          "00067.jpg",
+          "00068.jpg",
+          "00069.jpg",
+          "00070.jpg",
+          "00071.jpg",
+          "00072.jpg",
+          "00073.jpg",
+          "00074.jpg",
+          "00075.jpg",
+          "00076.jpg",
+          "00077.jpg",
+          "00078.jpg",
+          "00079.jpg",
+          "00080.jpg",
+          "00081.jpg",
+          "00082.jpg",
+          "00083.jpg",
+          "00084.jpg",
+          "00085.jpg",
+          "00086.jpg",
+          "00087.jpg",
+          "00088.jpg",
+          "00089.jpg",
+          "00090.jpg",
+          "00091.jpg",
+          "00092.jpg",
+          "00093.jpg",
+          "00094.jpg",
+          "00095.jpg",
+          "00096.jpg",
+          "00097.jpg",
+          "00098.jpg",
+          "00099.jpg",
+          "00100.jpg",
+          "00101.jpg",
+          "00102.jpg",
+          "00103.jpg",
+          "00104.jpg",
+          "00105.jpg",
+          "00106.jpg",
+          "00107.jpg",
+          "00108.jpg",
+          "00109.jpg",
+          "00110.jpg",
+          "00111.jpg",
+          "00112.jpg",
+          "00113.jpg",
+          "00114.jpg",
+          "00115.jpg",
+          "00116.jpg",
+          "00117.jpg",
+          "00118.jpg",
+          "00119.jpg",
+          "00120.jpg",
+          "00121.jpg",
+          "00122.jpg",
+          "00123.jpg",
+          "00124.jpg",
+          "00125.jpg",
+          "00126.jpg",
+          "00127.jpg",
+          "00128.jpg",
+          "00129.jpg",
+          "00130.jpg",
+          "00131.jpg",
+          "00132.jpg",
+          "00133.jpg",
+          "00134.jpg",
+          "00135.jpg",
+          "00136.jpg",
+          "00137.jpg",
+          "00138.jpg",
+          "00139.jpg",
+          "00140.jpg",
+          "00141.jpg",
+          "00142.jpg",
+          "00143.jpg",
+          "00144.jpg",
+          "00145.jpg",
+          "00146.jpg",
+          "00147.jpg",
+          "00148.jpg",
+          "00149.jpg",
+          "00150.jpg",
+          "00151.jpg",
+          "00152.jpg",
+          "00153.jpg",
+          "00154.jpg",
+          "00155.jpg",
+          "00156.jpg",
+          "00157.jpg",
+          "00158.jpg",
+          "00159.jpg",
+          "00160.jpg",
+          "00161.jpg",
+          "00162.jpg",
+          "00163.jpg",
+          "00164.jpg",
+          "00165.jpg",
+          "00166.jpg",
+          "00167.jpg",
+          "00168.jpg",
+          "00169.jpg",
+          "00170.jpg",
+          "00171.jpg",
+          "00172.jpg",
+          "00173.jpg",
+          "00174.jpg",
+          "00175.jpg",
+          "00176.jpg",
+          "00177.jpg",
+          "00178.jpg",
+          "00179.jpg",
+          "00180.jpg",
+          "00181.jpg",
+          "00182.jpg",
+          "00183.jpg",
+          "00184.jpg",
+          "00185.jpg",
+          "00186.jpg"
+        ]
+      }
+    }
+  },
+  "uses_test_GT_RGB": false
+}

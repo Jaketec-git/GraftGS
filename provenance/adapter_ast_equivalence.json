@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "methods": {
+    "identities": true,
+    "reset": true,
+    "fwd": true,
+    "project": true,
+    "visible": true,
+    "contribution": true,
+    "hashes": true,
+    "errors": true,
+    "save_png": true,
+    "prepare_support": true,
+    "make_children": true,
+    "apply_extra": true,
+    "apply_params": true,
+    "diagnostics": true,
+    "run_arm": true
+  },
+  "excluded": [
+    "__init__: separately validated environment and IO adapter",
+    "audit: historical orchestration, replaced by independent checks"
+  ],
+  "original_worker_SHA256": "3a99833038bd5517132266e5c455ca644940fff00902e956c2f2406570d04b94",
+  "portable_worker_SHA256": "0de928e78718671f859e5512086ea7650dada3398939ab2a384d2ce7210476e1"
+}

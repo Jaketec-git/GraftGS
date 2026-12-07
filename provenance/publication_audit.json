@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "base_archive_SHA256": "46450e16250a5191462b1d8301074907ad7e90fa67cf8cd59b51283a659f7179",
+  "scientific_files_byte_identical": 851,
+  "notices_added": [
+    {
+      "file": "vendor/pointnet2/UNLICENSE",
+      "source_URL": "https://raw.githubusercontent.com/erikwijmans/Pointnet2_PyTorch/b5ceb6d9ca0467ea34beb81023f96ee82228f626/UNLICENSE",
+      "SHA256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "upstream_bytes_unchanged": true
+    },
+    {
+      "file": "third_party/lpips-pytorch/LICENSE",
+      "source_URL": "https://raw.githubusercontent.com/S-aiueo32/lpips-pytorch/016e0ae19ceff83450590738948941a7eb9b95b7/LICENSE",
+      "SHA256": "d2a45cce6c924be3d58df21c2b192228069f28f1b2133221828171116cba695c",
+      "upstream_bytes_unchanged": true
+    },
+    {
+      "file": "third_party/perceptual-similarity/LICENSE",
+      "source_URL": "https://raw.githubusercontent.com/richzhang/PerceptualSimilarity/master/LICENSE",
+      "SHA256": "59d091d66b48f09a8a5107216f2007d9e775ffb4cc467a25733ec25f7c5c8fa1",
+      "upstream_bytes_unchanged": true
+    },
+    {
+      "file": "third_party/knn-cuda/UPSTREAM_KERNEL_LICENSE.md",
+      "source_URL": "https://raw.githubusercontent.com/vincentfpgarcia/kNN-CUDA/master/LICENSE.md",
+      "SHA256": "a6d12704760ba8ed62880175bb7649028a963f5ef0fcf5683ece39a61d8f2b96",
+      "upstream_bytes_unchanged": true
+    },
+    {
+      "file": "vendor/simple_knn/LICENSE.md",
+      "same_bytes_as": "third_party/gaussian-splatting/LICENSE.md",
+      "SHA256": "cd5c95b3cfff3acc1bd412420c770f88809331c3db6872df11a970147aa8e81f"
+    },
+    {
+      "file": "vendor/gpgs_base/lpipsPyTorch/LICENSE",
+      "same_bytes_as": "third_party/lpips-pytorch/LICENSE",
+      "SHA256": "d2a45cce6c924be3d58df21c2b192228069f28f1b2133221828171116cba695c"
+    },
+    {
+      "file": "vendor/gpgs_base/Point-MAE/LICENSE",
+      "same_bytes_as": "third_party/point-mae/LICENSE",
+      "SHA256": "b1aefcdc346d0f1d16b5a05c4a6d2294c0ee7091339e5e1b58e6d0e02dc07ccb"
+    }
+  ],
+  "upstream_revision": "c166832667d9478493b3021e6f0ef10a52036d28",
+  "original_KNN_wheel_SHA256": "fd8cc8c8eae5f397f903ad85d9565c5a27a544362433328380ee7ccd998b3a08",
+  "scientific_training_or_model_changes": false,
+  "source_comparison_summaries": {
+    "gpgs_file_origin_audit.json": {
+      "exact": 766,
+      "changed": 15,
+      "not_in_upstream": 4
+    },
+    "other_components_origin_audit.json": {
+      "exact": 54,
+      "changed": 16,
+      "not_in_upstream": 9
+    }
+  },
+  "official_dependency_URL_status": {
+    "pointmae": 206,
+    "vgg19": 206,
+    "KNN_CUDA_original": 404
+  },
+  "permission_status_at_original_audit": "pending",
+  "publication_authorization": {
+    "date": "2026-12-07",
+    "status": "confirmed_by_project_owner",
+    "basis": "Project owner instruction; existing component notices retained"
+  },
+  "release_scientific_changes": false
+}

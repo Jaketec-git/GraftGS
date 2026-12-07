@@ -1,0 +1,22 @@
+{
+  "DGH": {
+    "updates": 500,
+    "all_scalars_finite": true,
+    "SHA256": "7354474e256980f9dbf6d5345af37e997ac89b580ec328ddfa81e9756beb8a83"
+  },
+  "ColorFit": {
+    "updates": 1000,
+    "all_scalars_finite": true,
+    "SHA256": "e90e136ca0ab53e4a5586f5f2d613b2141c458ee98781840f4e6c417e749dd8c"
+  },
+  "MaterialFit": {
+    "updates": 1000,
+    "all_scalars_finite": true,
+    "SHA256": "c4827cfc34ccdeb1fff91c642c4f54b429c7bdf706a7dec0537be0bacd098b40"
+  },
+  "SurfaceCapacity": {
+    "updates": 1000,
+    "all_scalars_finite": true,
+    "SHA256": "cf26ed5e5a7b4508b1bfe4a572c589e4d4ad4af6e1d58d32d49fd1a6d6875383"
+  }
+}

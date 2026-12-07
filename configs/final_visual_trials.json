@@ -1,0 +1,73 @@
+{
+  "version": "GraftGS-Visual-20261130-v4",
+  "protocol": {
+    "parent": "Ours-Visual-v1-20261130",
+    "inheritance": "load complete current terminal and exact seven-field assert before each arm; independent arms branch from current, never earlier S13/DGH",
+    "arms": {
+      "ColorFit": {
+        "steps": 1000,
+        "train": "selected current completion DC",
+        "lr_color": 0.002
+      },
+      "MaterialFit": {
+        "steps": 1000,
+        "train": "same DC + tangent logscale +/- log1.15 + opacity logits +/- .35",
+        "lr_color": 0.002,
+        "lr_tangent": 0.001,
+        "lr_opacity": 0.002
+      },
+      "SurfaceCapacity": {
+        "steps": 1000,
+        "train": "same DC + added low-opacity4-child thin tangent layer DC/tangent/opacity; current old geometry/opacity fixed",
+        "max_source_points": 12000,
+        "children_per_source": 4,
+        "initial_alpha": 0.02,
+        "max_alpha": 0.25,
+        "lr_color": 0.002,
+        "lr_extra_color": 0.004,
+        "lr_extra_opacity": 0.015,
+        "lr_extra_tangent": 0.001
+      }
+    },
+    "seed": 0,
+    "optimizer": {
+      "name": "Adam",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0
+    },
+    "loss": "ref_RGB + .5 ref_highpass_sigma2 + 3 trusted_background + 20 outside_contribution_preserve + 2 cross_view_increment_consistency + .005 color_increment_amp + .01 shape_alpha_amp",
+    "camera_schedule": "same original training round-robin8, one reference plus one training camera per step",
+    "reference": "one existing lawful J; no projected absolute test/hole targets; no testGT RGB",
+    "geometry": "all current centers/rotations/frozen normal-axis scales/highSH/filter fixed; extra centers fixed in source covariance tangent plane; source must be thin and visible in >=2 original training views; these are estimated supports, not GT",
+    "selection": "registered completion identities only; ref hole+4, median depth tolerance2%, opacity>-8, protected fruits patch excluded; max200000 ranked by parent reference absolute error times alpha, no test RGB",
+    "correspondence": "fixed current median depth, source selected point visibility within2% inref andtraining, target masks permitcompletion, current selected contribution>0.25; <=2048 pertrainview; compare changes, not raw view-dependent color",
+    "visual_priority": true,
+    "benchmark_metrics": false,
+    "preflight": "both i360_bag and usid_cone, each three arms x50 discarded; resets complete current before formal",
+    "store": "per arm compact delta+one terminal, scalars/logs/identity receipts; no optimizer/intermediate model/video; mainline untouched until actual visual review",
+    "display": "full resolution fixed first/middle/last native views, same per scene for every arm; local deliver firstview all18 eacharm plus compact multiview boards",
+    "resource": "GPU6 only,CPU0/1,math1,5GiB,80pause70resume85for10s,currentbootXid,exclusive60s",
+    "no_automatic_followup": true,
+    "extra_support": "thin source sigma_min/sigma_mid<.25; visible in>=2 original training views; >=4 nearby thin compatible completion neighbours (normal dot>.9, normal offset<.005 reference depth, distance<max(3*sigma_max,.02 reference depth)); model-derived local tangent support, not measured background or GT",
+    "extra_geometry": "4 children/source offsets +/-0.25 tangent sigma, tangent scale0.45source, normal sigma=min(source,1e-5 depth), parent rotation; fixed centers/rotations/normal sigma; highSH/filter0; no parent suppression; max12000sources",
+    "bounds": {
+      "RGB_delta": 0.25,
+      "extra_RGB_delta": 0.35,
+      "tangent_log_delta": "ColorFit fixed; Material +/-log1.15; extra +/-log1.25",
+      "extra_alpha": [
+        0.0001,
+        0.25
+      ]
+    },
+    "internal_change_checks": "fixed three test poses and eight original training poses; no GT; preservation loss and hard parameter permissions, not formal accuracy or all-view proof"
+  },
+  "seed": 0,
+  "updates": 1000,
+  "registered_server_config_SHA256": "823599712b56b0b4b5fc5103499ae5b0f9218cba63059703cb1cb824a9af68fc",
+  "new_PP": false,
+  "test_GT_RGB_used": false
+}

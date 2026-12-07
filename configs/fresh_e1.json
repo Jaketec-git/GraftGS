@@ -1,0 +1,23 @@
+{
+  "name": "A5P",
+  "seed": 0,
+  "iterations": 3000,
+  "supervision_fix": true,
+  "finite_alpha": true,
+  "new_alpha": 0.1,
+  "validation_selection": "training indices 5,15,...; reference always trained",
+  "geometry_regularization_from_iter": 500,
+  "alpha_occupied_threshold": 0.5,
+  "relative_depth_tolerance": 0.03,
+  "absolute_depth_tolerance": 0.01,
+  "surface_fusion": true,
+  "texture_constraint": false,
+  "shared_multiview": false,
+  "surface_plane_weight": 0.1,
+  "surface_normal_weight": 0.005,
+  "O_gradient_scale": 0,
+  "B_gradient_scale": 0.1,
+  "N_gradient_scale": 1,
+  "B_scale_semantics": "0.1 times proposed Adam parameter delta, not merely raw gradient",
+  "surface_loss_start": "Every E1 iteration, as in the registered successful implementation; depth-normal regularization starts after 500"
+}

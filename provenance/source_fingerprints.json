@@ -1,0 +1,16 @@
+{
+  "frozen_server_registration_SHA256": "823599712b56b0b4b5fc5103499ae5b0f9218cba63059703cb1cb824a9af68fc",
+  "sources": {
+    "cpu_audit.py": "7a266a32de0e3f666f0d5540488fe0a9c8c5c3a85015ff331a3af97cd3095b11",
+    "geometry_cameras.py": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b",
+    "legacy_frequency.py": "40e0bc4669f2077b3a66d0443941b04f1230f002912621484c0e74b1823c3ea2",
+    "legacy_usid_loader.py": "a533dfc61c51adb4d5038f19b18607dd29ebc8f2a70f7f0dbd0b81cd396d663d",
+    "mainline_model.py": "f495fd2fc1a964c527d186f8f9364de12a37822b8ce16a43ca0a1dff58b85797",
+    "scene_guard.py": "93c926250b833aac1676fa2be226f9c1daa966dfa00f214e93272cd9e962dd6d",
+    "scene_worker.py": "d79c3cbe21be2a6e2bd41c452805df15f73876099bb8124daeeda816fe4b85d5",
+    "science_common.py": "278e92cfda369c5be01a5fd0434f2fefed9e600c1a8b0235c4593b38565c0f38",
+    "sitecustomize.py": "c7d9bef80cc38ed22a76046cbc9a7864f3d923dd09c427fe583f1bc50fddbaf6",
+    "trial_worker.py": "3a99833038bd5517132266e5c455ca644940fff00902e956c2f2406570d04b94"
+  },
+  "note": "Original deployed sources are retained privately. Selected algorithm and reconstruction files below are byte-identical; machine-specific launchers are not public training entry points."
+}

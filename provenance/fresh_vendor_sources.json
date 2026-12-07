@@ -1,0 +1,449 @@
+{
+  "original_source_bundle_sha256": "992e7116f072ee3f06d5a46091ab7cac71d0071bf9cf739c2e037d73293dac73",
+  "files": {
+    "vendor\\e1_overlay\\experiment_helpers.py": {
+      "sha256": "591013c254ecae61451d225783c8d3e749d65c8e7529728ae2771df295f8c405",
+      "bytes": 3548
+    },
+    "vendor\\e1_overlay\\make_ply_from_depth.py": {
+      "sha256": "c0f374b7f2f4e62858dd584baebdc974d88018fad1832f700437264c13fda7d1",
+      "bytes": 11126
+    },
+    "vendor\\e1_overlay\\proj_transfer.py": {
+      "sha256": "18d5dadd9b23761b16b43777573b1b5947a502d861215eb9ac7fd21d8c2bd790",
+      "bytes": 16416
+    },
+    "vendor\\e1_overlay\\surface_constraints.py": {
+      "sha256": "a062b3317018f3c0f20ee5850fce55736f1b55bbd903dd068f5266c359e5ff2e",
+      "bytes": 6936
+    },
+    "vendor\\e1_overlay\\texture_constraints.py": {
+      "sha256": "b84280ea00bd106955e437e8c12d1676e59d1cd053a1985d9cfa0063d65c3dee",
+      "bytes": 3460
+    },
+    "vendor\\e1_overlay\\train.py": {
+      "sha256": "26fd60b2912b28bada58071718fd49ee3d323101177b4e563620ecec39ca41df",
+      "bytes": 16054
+    },
+    "vendor\\e1_overlay\\train_compose.py": {
+      "sha256": "819f883e4b9d3c707924d73a2192f40672cfbd936bead780b61c06089dd896a8",
+      "bytes": 21811
+    },
+    "vendor\\e1_overlay\\train_decompose.py": {
+      "sha256": "adfe9e869e32eb8597afab2ca693d5c3846825e14d61fe3e3df2e50e5891f31d",
+      "bytes": 10676
+    },
+    "vendor\\gpgs_base\\decompose_ply.py": {
+      "sha256": "d24c02b5d8fe4ed14f33986a0e4759734c05a061bd2b112a1c35a0fdb6bd3370",
+      "bytes": 10580
+    },
+    "vendor\\gpgs_base\\dilation.py": {
+      "sha256": "237ba8f66dd11987fd254a53453b42648063abfd1b14010c7c8d7f4b6cfc6bca",
+      "bytes": 615
+    },
+    "vendor\\gpgs_base\\make_ply_from_depth.py": {
+      "sha256": "9986eb71ff87b06486bc0ab19cc9ef909c24b2755bb362b02787e0cda9450c46",
+      "bytes": 11250
+    },
+    "vendor\\gpgs_base\\proj_transfer.py": {
+      "sha256": "1f54fb04a3b52c6d741ed4a9a642cbc342eb183e5a27153961763d788f25eef4",
+      "bytes": 16585
+    },
+    "vendor\\gpgs_base\\render.py": {
+      "sha256": "ea980d6d6bd13ff9bb4edf38d8f25fa05f77031fda5183473d7c3ad9ca393e21",
+      "bytes": 2956
+    },
+    "vendor\\gpgs_base\\render_depth.py": {
+      "sha256": "7e2dca168bbdd7aeaa35ecebf7d2da28bfa3113c6858564c1ba527dfd5a7e0d0",
+      "bytes": 4718
+    },
+    "vendor\\gpgs_base\\render_path.py": {
+      "sha256": "5d314b1a4a35af31c901e0b34508199aea2ddb93a28c8a25ae450d979c7f63e9",
+      "bytes": 3086
+    },
+    "vendor\\gpgs_base\\render_test.py": {
+      "sha256": "acfb2b1e5267373b9fbcaa04a036b3ecd3b0f7592e2051184951b2c251c5f6c6",
+      "bytes": 3668
+    },
+    "vendor\\gpgs_base\\train.py": {
+      "sha256": "1ffcbb6b482f539e0b0da960968e4885daaa67d25cd6d42e800d1758a1ca4422",
+      "bytes": 16127
+    },
+    "vendor\\gpgs_base\\train_compose.py": {
+      "sha256": "5f33305eb9785434103b67af631edd844c462216de13a636cf232049f9a59147",
+      "bytes": 18027
+    },
+    "vendor\\gpgs_base\\train_decompose.py": {
+      "sha256": "2be19401bc2759196e7e4231e95eae8c3a28761674d3645a02755928ae61e7b5",
+      "bytes": 10700
+    },
+    "vendor\\gpgs_base\\valid_region.py": {
+      "sha256": "7d561e34a122d32d64fb96956f6d4158c93fd3594d51570a14241a1dd8cbb1a0",
+      "bytes": 2195
+    },
+    "vendor\\e1_overlay\\refine_model\\refine_data_loader.py": {
+      "sha256": "9048c1a0172157d70e5914897fa1470e5a49ebac5e87ccab33117dc16d7f5aa6",
+      "bytes": 7370
+    },
+    "vendor\\e1_overlay\\scene\\dataset_readers.py": {
+      "sha256": "8aefcf58dc971723a62f8467ecfe63542622d68ddc68c8adf7412e19c3999c2e",
+      "bytes": 12916
+    },
+    "vendor\\e1_overlay\\scene\\gaussian_model.py": {
+      "sha256": "24cab7a5f61ba74a6077535500f1aeee417e37b37135ec4d7ed997b4d38876a5",
+      "bytes": 48034
+    },
+    "vendor\\gpgs_base\\arguments\\__init__.py": {
+      "sha256": "659c615f055d044210e17becae7a851709e01f91c7b1a880c6edb770dd94c28a",
+      "bytes": 5428
+    },
+    "vendor\\gpgs_base\\gaussian_renderer\\network_gui.py": {
+      "sha256": "7e392b8122a8e1359b4550769eac06190806a8c2eeb7f5aa7cbd025738dedf89",
+      "bytes": 2716
+    },
+    "vendor\\gpgs_base\\gaussian_renderer\\__init__.py": {
+      "sha256": "fac41bb16692cc8ae69f8fde6beb1d5c4c29bf23cbb7c03ed9eaf211f975b1dd",
+      "bytes": 7591
+    },
+    "vendor\\gpgs_base\\lpipsPyTorch\\__init__.py": {
+      "sha256": "a657ce7355782eb970f95fd0d2e26eec5b9023212d2b655814da6e15b70510b4",
+      "bytes": 635
+    },
+    "vendor\\gpgs_base\\Point-MAE\\main.py": {
+      "sha256": "82762843739b0851587d9b5fb7fab5eaa60181f9db4465225049cd935b0400a6",
+      "bytes": 3987
+    },
+    "vendor\\gpgs_base\\Point-MAE\\main_debug.py": {
+      "sha256": "cb4aa3ac7f54be6476fbd97160723316865ff79c681d319f59d59d6e107cf5a9",
+      "bytes": 3973
+    },
+    "vendor\\gpgs_base\\Point-MAE\\main_vis.py": {
+      "sha256": "ccc82a4cb28a84970c67221314e2f49c909ac375ba5a893f055e7824d7056fa3",
+      "bytes": 3425
+    },
+    "vendor\\gpgs_base\\Point-MAE\\main_vis_debug.py": {
+      "sha256": "d4c9457477b35e3400c6a5570db3dedab9cfb82de765705c17b264269d21cd38",
+      "bytes": 4272
+    },
+    "vendor\\gpgs_base\\Point-MAE\\txt2ply.py": {
+      "sha256": "3dce55a52ee2b9e5d0f64e83ea11b2a3fc30d27fea89984a769e9c4609cb09b0",
+      "bytes": 1251
+    },
+    "vendor\\gpgs_base\\refine_model\\refine_data_loader.py": {
+      "sha256": "8e6a23ffd70c7a7543456427943dc56e73f68f583dec52a30953c985951644f9",
+      "bytes": 7436
+    },
+    "vendor\\gpgs_base\\refine_model\\simple_model.py": {
+      "sha256": "3066816d5680c961e135d50b3a4acf909c4dc4fd7ae20426366b113e8f9833cd",
+      "bytes": 2132
+    },
+    "vendor\\gpgs_base\\refine_model\\test_refine.py": {
+      "sha256": "21832596e53762f4c312946099cf13b57bda8a3a5174af6d509035e6771ecdbf",
+      "bytes": 5719
+    },
+    "vendor\\gpgs_base\\refine_model\\train_refine.py": {
+      "sha256": "5f4fa9d4e950af87a941fc86cee74a5a334cd3a5c3b6111eea57a3e419927a12",
+      "bytes": 4503
+    },
+    "vendor\\gpgs_base\\scene\\appearance_network.py": {
+      "sha256": "74159912a1cc971ea074e1011fb0a427822d29417d1a760ba6ee306122677d20",
+      "bytes": 1871
+    },
+    "vendor\\gpgs_base\\scene\\cameras.py": {
+      "sha256": "c2ef43e0a2ad2b90dccccf6ef558868a29976b55b9f22973bf41e843d406e560",
+      "bytes": 3743
+    },
+    "vendor\\gpgs_base\\scene\\colmap_loader.py": {
+      "sha256": "2794dca63cc8ed2d1f86850046e848c11e4a7cf72e6a3c5d12f4087cbf5ed34a",
+      "bytes": 12004
+    },
+    "vendor\\gpgs_base\\scene\\dataset_readers.py": {
+      "sha256": "40c0f0482d2f856ae0e323d8d9ef05c431a63ceb440812aa7e37509a95d46030",
+      "bytes": 12915
+    },
+    "vendor\\gpgs_base\\scene\\gaussian_model.py": {
+      "sha256": "8239f041573399dfdab6999f6527bd26676d33a28aaed81a23f8dafdc7f02b5d",
+      "bytes": 47363
+    },
+    "vendor\\gpgs_base\\scene\\__init__.py": {
+      "sha256": "2ab861555c57066728674c4b34b7c61389e9aa311df4790e20967f1ea343ac30",
+      "bytes": 4665
+    },
+    "vendor\\gpgs_base\\utils\\camera_utils.py": {
+      "sha256": "99b16289453b851ae1ab5b6ad73c72681ddffb1032f41343a989fc47e720943b",
+      "bytes": 3971
+    },
+    "vendor\\gpgs_base\\utils\\colmap_read_model.py": {
+      "sha256": "072aec912496fd04b12d54ecaae934f19fe87ebfeab002449b99de36dd54e558",
+      "bytes": 13273
+    },
+    "vendor\\gpgs_base\\utils\\colmap_wrapper.py": {
+      "sha256": "3631634ec72da6b9e9baaac3cc610aed2c1a29bc56d18d3786d5619de8b21ddc",
+      "bytes": 2633
+    },
+    "vendor\\gpgs_base\\utils\\depth_utils copy.py": {
+      "sha256": "23d88561b7967abafc614ae386d3e0bf32dcca3468c8f28beb6b81ba48ee91d1",
+      "bytes": 1364
+    },
+    "vendor\\gpgs_base\\utils\\depth_utils.py": {
+      "sha256": "742a886126293f39172309585b452c6f7876aa70c3fc8b960f370aec23484cc6",
+      "bytes": 7903
+    },
+    "vendor\\gpgs_base\\utils\\general_utils.py": {
+      "sha256": "b66bf390e6bd862f4e7003cf7ba37f2b4259d0287680736009b9c1593b09ed81",
+      "bytes": 7209
+    },
+    "vendor\\gpgs_base\\utils\\graphics_utils.py": {
+      "sha256": "7be47f7528907c92cb8130573cd1b8d6ed5e4080baa85d4013a89c8e1af61ed8",
+      "bytes": 7702
+    },
+    "vendor\\gpgs_base\\utils\\image_utils.py": {
+      "sha256": "872a4507773b9378db9e0fefc90104dc474b27551af18ada73f000a7a00a4ba0",
+      "bytes": 554
+    },
+    "vendor\\gpgs_base\\utils\\loss_utils.py": {
+      "sha256": "eda8a8b49d4e76af22cac99934ef00c949464daa74b5611c8d429805a88c8c4e",
+      "bytes": 5246
+    },
+    "vendor\\gpgs_base\\utils\\mcube_utils.py": {
+      "sha256": "6581455713fc632f066538c05936a8c310fd982a3bf42363ba661333e41557bd",
+      "bytes": 3461
+    },
+    "vendor\\gpgs_base\\utils\\mesh_utils.py": {
+      "sha256": "e0ff85bd82021834cbd7d51bf09e05c68d63b30c145ae5c9b0f3eedda0eeb565",
+      "bytes": 13121
+    },
+    "vendor\\gpgs_base\\utils\\pose_utils.py": {
+      "sha256": "c1026ee7a7036e1878ee2313a6294694a39a65d2db3cacc00cf0f8741b1a6dd1",
+      "bytes": 9640
+    },
+    "vendor\\gpgs_base\\utils\\project.py": {
+      "sha256": "8eb53c5f30879db8e3a447609923a50d61d3d6072387526ea0615988db9b0d08",
+      "bytes": 5367
+    },
+    "vendor\\gpgs_base\\utils\\render_utils.py": {
+      "sha256": "ce017544a1d79f583adf6559f952b4846efe6e781e0f097e1715a514173118fe",
+      "bytes": 10659
+    },
+    "vendor\\gpgs_base\\utils\\sam2_utils.py": {
+      "sha256": "d1d2974b68c783e01e75645afef3953047334a861ecd0c438be2d371301bff23",
+      "bytes": 5194
+    },
+    "vendor\\gpgs_base\\utils\\sh_utils.py": {
+      "sha256": "7d1ff267546390635e6d1f68c4f88c4a8b052482d5c9be1d32f06bc69e9a96e7",
+      "bytes": 4371
+    },
+    "vendor\\gpgs_base\\utils\\system_utils.py": {
+      "sha256": "be01c02d3118c5d53808bc04efccd00c35a705a43a87c3583ea2f4752bc48553",
+      "bytes": 785
+    },
+    "vendor\\gpgs_base\\utils\\tetmesh.py": {
+      "sha256": "d2aa2b6c7e289b206c32cdd48a7b1ba5bd7fb11ffda5ada4929e77678229fddf",
+      "bytes": 8507
+    },
+    "vendor\\gpgs_base\\utils\\vis_utils.py": {
+      "sha256": "19f09064ca9abb8d7ea3d45b82d4ea4fb06fe1516ec4f67b71f0b0e34dd7ed13",
+      "bytes": 2805
+    },
+    "vendor\\gpgs_base\\lpipsPyTorch\\modules\\lpips.py": {
+      "sha256": "3bece0b9cf9943af5b043026458819d259df9bfe7c2a1d3ffc6c905e7e5aa2b4",
+      "bytes": 1151
+    },
+    "vendor\\gpgs_base\\lpipsPyTorch\\modules\\networks.py": {
+      "sha256": "dfa6f152b0e3fbc23ac3bfaea52b46e9473e64ad539ea22ab030c57af51c7f14",
+      "bytes": 2692
+    },
+    "vendor\\gpgs_base\\lpipsPyTorch\\modules\\utils.py": {
+      "sha256": "1bd4a7d4e7b43215497675ed852936fe4f27e7ea3068afe0b0e1f7cfb6c48570",
+      "bytes": 885
+    },
+    "vendor\\gpgs_base\\Point-MAE\\cfgs\\custom.yaml": {
+      "sha256": "8b84e2567e75048be500279117f782d8f3612585270f6a8cc4872be3dd07f439",
+      "bytes": 878
+    },
+    "vendor\\gpgs_base\\Point-MAE\\cfgs\\pretrain.yaml": {
+      "sha256": "31bd072e587a7fed0207d7c2f984ac5661e2e789f591afe0c065b6ec62915cd1",
+      "bytes": 884
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\build.py": {
+      "sha256": "8d1705e603f752f90013a8b5244f7a705c75cb1926040168cbf7f78f053aaf9b",
+      "bytes": 362
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\CustomDataset.py": {
+      "sha256": "61ecc3202d1987febc8fc0a3fb7e69d2b6c7988ecbbb06f53eb7462876412a15",
+      "bytes": 5566
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\data_transforms.py": {
+      "sha256": "59437c228e4566faf95c409e2a977a1b992c372f6414d04a42a05d7c73a2be9e",
+      "bytes": 4190
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\generate_few_shot_data.py": {
+      "sha256": "34115b5a189d7ba9bd1be427efbc79b53fd9c96c9618ffcb6c6970359f61ee3d",
+      "bytes": 2746
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\io.py": {
+      "sha256": "f43aaa6d83a837ca05f02316635a295103b4953685856af64f018e1fa2a3826a",
+      "bytes": 1296
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\ModelNetDataset.py": {
+      "sha256": "2973596f1f1b816df359967a6781c65ddb6f7afdb7f7c30c6c47b2ef458bd6a0",
+      "bytes": 5674
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\ModelNetDatasetFewShot.py": {
+      "sha256": "8d3e1dc7c8ea9c1b9af236fc3af067bdf2e5ac86540c1cc53723701180ad78f8",
+      "bytes": 2029
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\ScanObjectNNDataset.py": {
+      "sha256": "dd8c34140213b15689cdd83b9781d7cb2b1b030bd815cfe2a6ce5df896d28879",
+      "bytes": 2983
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\ShapeNet55Dataset.py": {
+      "sha256": "44f59c0378498c2422e63cb9789ca19b7138ebaf7a40144d54d7f75f56aafb1f",
+      "bytes": 2532
+    },
+    "vendor\\gpgs_base\\Point-MAE\\datasets\\__init__.py": {
+      "sha256": "388a596ce6c81376b2517844b30ffe7e16457db0f2adcbfc70d1809d7afebea5",
+      "bytes": 212
+    },
+    "vendor\\gpgs_base\\Point-MAE\\models\\build.py": {
+      "sha256": "dfe785cb29cea44621100fffb1de0c105b641ae5f981d628a3eef4b87c37d6d6",
+      "bytes": 325
+    },
+    "vendor\\gpgs_base\\Point-MAE\\models\\Point_MAE.py": {
+      "sha256": "273f234ae41dba48798984514f57d5c37546d34ec02f020cba20a76c649d4b23",
+      "bytes": 21735
+    },
+    "vendor\\gpgs_base\\Point-MAE\\models\\__init__.py": {
+      "sha256": "9903beecdb77a87c1c9c8e7be4115d09bc8ade14c41ccbd117e01cc2651ef9c1",
+      "bytes": 63
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\builder.py": {
+      "sha256": "0c64c62e97d9b92f1f63fff8eab1343469a5957edfb4be932ca2ee8a3feb89c5",
+      "bytes": 7409
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\runner.py": {
+      "sha256": "c7c403ea3c8743d43ae93bf5cd89a2c71a9fc442ed30fa85c68f1514d83d24b2",
+      "bytes": 5241
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\runner_finetune.py": {
+      "sha256": "2f89df1a87ee960b8158057ec19dd32d1de066b9ef5ed0a1f9c2f28f78f683e9",
+      "bytes": 16502
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\runner_infer.py": {
+      "sha256": "e34e01f0cbe3ade7f5cad0d81ef80ffd09a85b6564d005c78f2855b6d323b699",
+      "bytes": 11319
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\runner_iter.py": {
+      "sha256": "629947600fdc156fa69c1ff896b427307551f8c8fbc5a8aa851590527508e300",
+      "bytes": 5606
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\runner_pretrain.py": {
+      "sha256": "bb45b4357f6d7c1dbf328ffad060438caee2e9d785b10d497fb64bb219198f23",
+      "bytes": 10241
+    },
+    "vendor\\gpgs_base\\Point-MAE\\tools\\__init__.py": {
+      "sha256": "05ab6f7b586d8edd59f78e1dfc93e8a7349f6c0a5438fe1b6a0f87a511028581",
+      "bytes": 330
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\AverageMeter.py": {
+      "sha256": "bdce86e38de78660f283f078dbfb8df94b4b81ffc29732b64eafca62ee74c106",
+      "bytes": 1361
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\checkpoint.py": {
+      "sha256": "05864ee0fbbd1d7d45a0744f4c265a594dd0f989fc07f923e28f671a721e9c25",
+      "bytes": 4056
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\config.py": {
+      "sha256": "511e562c3238b91202e58930b06c912dd0604e035ddc8205c300a88c63108fe2",
+      "bytes": 2368
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\dist_utils.py": {
+      "sha256": "5f2d0e493a47481b11dead43f9d6a3763b5eead1aea36839a2f7fb5373f85a20",
+      "bytes": 1497
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\logger.py": {
+      "sha256": "d5ce96284512f59bfe386c857c9e3587fbd9afd605d4140f3383bfe7d0a03f69",
+      "bytes": 4922
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\misc.py": {
+      "sha256": "7b1dd64188efe7dddbc34b32546a33a967ad94bd2168478ff4bca63b9bba6a7c",
+      "bytes": 7959
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\parser.py": {
+      "sha256": "71411998cdc101b11345e698b2b54a1029a7dcd211cb983966b8b8e50abac37f",
+      "bytes": 4880
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\parser_debug.py": {
+      "sha256": "5d549487aa270734e61072195dd91bd2a8cc5d239c6ffef61cc68a971b0dd8e4",
+      "bytes": 5218
+    },
+    "vendor\\gpgs_base\\Point-MAE\\utils\\registry.py": {
+      "sha256": "e45b34d30984293c4093ea35376496a4f96c75df82a4a6850a1b295fcf147790",
+      "bytes": 10823
+    },
+    "vendor\\gpgs_base\\Point-MAE\\cfgs\\dataset_configs\\Custom.yaml": {
+      "sha256": "b7251e855909137cb833cafe0a098e7e51a1f798ec8faee8713d0cdeab718fd0",
+      "bytes": 35
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\chamfer_dist\\chamfer.cu": {
+      "sha256": "44214537a9135fc7f7691684cc3972b7f1a00e931ea035482744a1eb5211a8bb",
+      "bytes": 9130
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\chamfer_dist\\chamfer_cuda.cpp": {
+      "sha256": "abbf40d5f6e30c553bd0e5f1813b0e5f3493c3c2c8a010947e056f088b07efd7",
+      "bytes": 1617
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\chamfer_dist\\setup.py": {
+      "sha256": "e212a67b47d05ae9c7eeb239a992954d27c658cde3be2b03681237479120c950",
+      "bytes": 515
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\chamfer_dist\\test.py": {
+      "sha256": "f4e69e8797ec068cf441580967325b7c73adc000699a581d45433640650a3dd8",
+      "bytes": 950
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\chamfer_dist\\__init__.py": {
+      "sha256": "d1a88f9502e491472e82d2a459342ef9a20c8dadaa0758394baf19ef0dd74916",
+      "bytes": 2753
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\emd\\emd.py": {
+      "sha256": "f89515766b6db3355fe7920e7b793b7b3fde0868d393952f230fe0efc61947d7",
+      "bytes": 2076
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\emd\\setup.py": {
+      "sha256": "ac284c66df346ea6d6eaa7ff38fb08520c239833249f558f71893e2be57f1505",
+      "bytes": 642
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\emd\\test_emd_loss.py": {
+      "sha256": "b5dfce08ab3cfba25f290f6535498dddba850d4c8f296f2a70deab89ff286a61",
+      "bytes": 1223
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\emd\\__init__.py": {
+      "sha256": "b3727921215bdd4b7113d35a1147dac744a425921c71a9c567831a4af32177cb",
+      "bytes": 63
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\emd\\cuda\\emd.cpp": {
+      "sha256": "391e20612da9982a26fb072a7bb7f6af995e9a3e33279fc31e07096157794e74",
+      "bytes": 744
+    },
+    "vendor\\gpgs_base\\Point-MAE\\extensions\\emd\\cuda\\emd_kernel.cu": {
+      "sha256": "bbf64e8a1cdfacc5fa625a60019227cb564be352a5869fa05a17471d863ce358",
+      "bytes": 11821
+    },
+    "vendor\\gpgs_base\\refine_model\\FDL\\setup.py": {
+      "sha256": "b436f3c9a199f0df416ea3fd430e07071a3b32fbdd015d441ad9c00c528f2710",
+      "bytes": 665
+    },
+    "vendor\\gpgs_base\\refine_model\\FDL\\FDL_pytorch\\FDL.py": {
+      "sha256": "606115a3a005cf7eebc9f007cb9f5cb393e7ea48e54d339a5ac4a6a36b6f49a1",
+      "bytes": 3285
+    },
+    "vendor\\gpgs_base\\refine_model\\FDL\\FDL_pytorch\\models.py": {
+      "sha256": "4afe0c9244031a33872ad53a9a74639bfcb2da0eb69a83f1b48c5db2fea3e8d0",
+      "bytes": 6661
+    },
+    "vendor\\gpgs_base\\refine_model\\FDL\\FDL_pytorch\\__init__.py": {
+      "sha256": "4836541d49445b6fdd2346188b063f56d260a9917ac8a14f3562ab4883484aee",
+      "bytes": 25
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Install the exact CUDA-enabled torch/torchvision build separately (README).
+-r requirements-reconstruction.txt
+scipy==1.13.1
+Pillow==11.3.0
+# PyTorch 2.0.0+cu118, torchvision 0.15.1+cu118; CUDA toolkit 11.8.
+# Rasterizer: pinned GPGS source revision, verified by tools/verify_backend.py.

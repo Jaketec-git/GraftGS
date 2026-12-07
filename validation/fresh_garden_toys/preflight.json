@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "dataset": "Inpaint360",
+  "scene": "garden_toys",
+  "profile": "E1_DGH_Visual-v1",
+  "training_images": 116,
+  "reference_camera": "test_IMG_2367",
+  "mask_convention": "white_remove",
+  "resolution": 2,
+  "mask_resolution": 2,
+  "inspection_cameras": [
+    "IMG_2252",
+    "IMG_2309",
+    "IMG_2366"
+  ],
+  "CPU_tests_passed": 38,
+  "entrypoint_imports_passed": 10,
+  "clean_second_install_passed": true,
+  "clean_installer_SHA256": "3b25ceec46844ed0edd3db3caeb0c9e389d1eff66c3c74b3f42ba5a7715e30dc",
+  "clean_installer_log_SHA256": "115387ccea8a566722c8e7e0b3bdec616e59358c8d2daaeb60502217d6aed329",
+  "CPU_test_log_SHA256": "4ca11e430262d825ece19e4624f9b71827be6f72c9748c1b9a03d79957ef0972",
+  "historical_terminal_used_as_input": false,
+  "all_scientific_stages_complete": true,
+  "independent_terminal_reload_complete": true,
+  "actual_model_read_audit_complete": true,
+  "original_scientific_source_files_byte_identical": 851,
+  "full_route_calibration": "COLMAP 3.6 CPU",
+  "GPU_calibration_scope": "One image pair only; not used by this completed scientific run",
+  "inspected_training_views": [
+    "IMG_2252",
+    "IMG_2309",
+    "IMG_2366"
+  ],
+  "benchmark_metrics_computed": false
+}

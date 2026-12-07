@@ -1,0 +1,1033 @@
+{
+  "schema": "sha256_asset_lock_v1",
+  "assets": {
+    "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7": {
+      "SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+      "filename": "mainline.json",
+      "roles": [
+        "parent_manifest"
+      ],
+      "bytes": 109599,
+      "distributed_in_git": false
+    },
+    "db392c4f68be493abe8a3f8df959e2d344f974fcc304bd718de4e7626b523835": {
+      "SHA256": "db392c4f68be493abe8a3f8df959e2d344f974fcc304bd718de4e7626b523835",
+      "filename": "release.json",
+      "roles": [
+        "legacy_parent_manifest"
+      ],
+      "bytes": 78339,
+      "distributed_in_git": false
+    },
+    "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a": {
+      "SHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 412692885,
+      "distributed_in_git": false
+    },
+    "cd1bc0efcff78213886abc5d3e5b05456c90a95dd67b1517d498d59e3f229eba": {
+      "SHA256": "cd1bc0efcff78213886abc5d3e5b05456c90a95dd67b1517d498d59e3f229eba",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 156108,
+      "distributed_in_git": false
+    },
+    "4abee36b99b115e0b48dfd9209a5181aee1193ee7870e48e8eb5818aadafd3ac": {
+      "SHA256": "4abee36b99b115e0b48dfd9209a5181aee1193ee7870e48e8eb5818aadafd3ac",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 308100,
+      "distributed_in_git": false
+    },
+    "72ce49b562ac81095ef57769217ece99f3a95832f45b1fd69dd364c97109342c": {
+      "SHA256": "72ce49b562ac81095ef57769217ece99f3a95832f45b1fd69dd364c97109342c",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1865949,
+      "distributed_in_git": false
+    },
+    "da981df1af0c33f815961e46ba01a28f45c8eb47d0a8a9c124354079e97918c0": {
+      "SHA256": "da981df1af0c33f815961e46ba01a28f45c8eb47d0a8a9c124354079e97918c0",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 214061192,
+      "distributed_in_git": false
+    },
+    "6a920a1f1804dc9b6dd500051215e3abacaafbf441b715be0b7d38be6023ddce": {
+      "SHA256": "6a920a1f1804dc9b6dd500051215e3abacaafbf441b715be0b7d38be6023ddce",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 841397,
+      "distributed_in_git": false
+    },
+    "f1ee2ae874453981083a7adc3bc4e8fcebb56812727e667b6ced6faf7ed5ff7d": {
+      "SHA256": "f1ee2ae874453981083a7adc3bc4e8fcebb56812727e667b6ced6faf7ed5ff7d",
+      "filename": "surface_fit500_patch.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 5588103,
+      "distributed_in_git": false
+    },
+    "9a7d63b6a897e186bdc7ae647f2075439b438fe5d8a1f126f435f3381c64e855": {
+      "SHA256": "9a7d63b6a897e186bdc7ae647f2075439b438fe5d8a1f126f435f3381c64e855",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 411127,
+      "distributed_in_git": false
+    },
+    "c8f2acc196921cdb9f71a0b250eff964c2e58b97a6bc142ab07ca2cadacd3ffa": {
+      "SHA256": "c8f2acc196921cdb9f71a0b250eff964c2e58b97a6bc142ab07ca2cadacd3ffa",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 786668,
+      "distributed_in_git": false
+    },
+    "f9f4863e8fcbca57aed0f1c5254b0da745859904193bb9cd59d527e5ccd1a9eb": {
+      "SHA256": "f9f4863e8fcbca57aed0f1c5254b0da745859904193bb9cd59d527e5ccd1a9eb",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2074938,
+      "distributed_in_git": false
+    },
+    "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547": {
+      "SHA256": "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 453933441,
+      "distributed_in_git": false
+    },
+    "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7": {
+      "SHA256": "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 233035,
+      "distributed_in_git": false
+    },
+    "fa5212f3f84478fe1bc79a3274f3fc151bb1a0db1cc60feea5ca14076fac2b96": {
+      "SHA256": "fa5212f3f84478fe1bc79a3274f3fc151bb1a0db1cc60feea5ca14076fac2b96",
+      "filename": "surface_fit500_patch.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 2408895,
+      "distributed_in_git": false
+    },
+    "b0819df28e4eb055c66ca29e125aabf9a505c773ea18c7721c71aaa52474bb76": {
+      "SHA256": "b0819df28e4eb055c66ca29e125aabf9a505c773ea18c7721c71aaa52474bb76",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 95846,
+      "distributed_in_git": false
+    },
+    "9a20ab3c67a60cacd90706a9e15a68081e9e7e7a8c26c6fa01d9e903af0a7771": {
+      "SHA256": "9a20ab3c67a60cacd90706a9e15a68081e9e7e7a8c26c6fa01d9e903af0a7771",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 181074,
+      "distributed_in_git": false
+    },
+    "9b0415cec94738b533a6104a5d5336c03fcc91a94cc653aa4b383a8c317ac2b3": {
+      "SHA256": "9b0415cec94738b533a6104a5d5336c03fcc91a94cc653aa4b383a8c317ac2b3",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1169124,
+      "distributed_in_git": false
+    },
+    "cc35239588452f766204f8cc1013aaea34e24b86d9af9f06b213467b163209db": {
+      "SHA256": "cc35239588452f766204f8cc1013aaea34e24b86d9af9f06b213467b163209db",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 655468929,
+      "distributed_in_git": false
+    },
+    "bda77e47a29add8b8cc67db46014c49cf7e114748b306a8877609ddfb0658c8b": {
+      "SHA256": "bda77e47a29add8b8cc67db46014c49cf7e114748b306a8877609ddfb0658c8b",
+      "filename": "color_delta.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 163656,
+      "distributed_in_git": false
+    },
+    "d2c3ba9db7c23b353a8b8a70deccf98b8968d4a1fc8d4188a7b197e671787133": {
+      "SHA256": "d2c3ba9db7c23b353a8b8a70deccf98b8968d4a1fc8d4188a7b197e671787133",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 23259,
+      "distributed_in_git": false
+    },
+    "8086348b513d30f74275e31125c692796dded05a12d5016a37d198d3bc4c4782": {
+      "SHA256": "8086348b513d30f74275e31125c692796dded05a12d5016a37d198d3bc4c4782",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 47599,
+      "distributed_in_git": false
+    },
+    "d9c4ff65779d197a825ea7a8cea8c6a76a3d986e98a719d7c9940712425ad5bb": {
+      "SHA256": "d9c4ff65779d197a825ea7a8cea8c6a76a3d986e98a719d7c9940712425ad5bb",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 54054,
+      "distributed_in_git": false
+    },
+    "f2108b87877ddb6451434ef26b5d54d1b5205544168fb675667c61e4610b7e64": {
+      "SHA256": "f2108b87877ddb6451434ef26b5d54d1b5205544168fb675667c61e4610b7e64",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 902413305,
+      "distributed_in_git": false
+    },
+    "26afef83a33ee98f119dc68e3937369568e9d643443bd2dab2a37f4d5c710f28": {
+      "SHA256": "26afef83a33ee98f119dc68e3937369568e9d643443bd2dab2a37f4d5c710f28",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 12848184,
+      "distributed_in_git": false
+    },
+    "e588df4ce6f734e41f7a03cc7a85ae6bb9437b918c35571a8437a97af1290717": {
+      "SHA256": "e588df4ce6f734e41f7a03cc7a85ae6bb9437b918c35571a8437a97af1290717",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2433457,
+      "distributed_in_git": false
+    },
+    "28d63a0111784b94cc8665953e20db50a9c6afb58859aea99d317253b32fde20": {
+      "SHA256": "28d63a0111784b94cc8665953e20db50a9c6afb58859aea99d317253b32fde20",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 4947028,
+      "distributed_in_git": false
+    },
+    "a54bb4a664303dbfec76411e26b131788279ecb75acd9e5835b147c36e33c1e8": {
+      "SHA256": "a54bb4a664303dbfec76411e26b131788279ecb75acd9e5835b147c36e33c1e8",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 4049727,
+      "distributed_in_git": false
+    },
+    "a0c38979414d2c74d30bcb455f13101deacc10d09fa98a597e566a0dd37d7219": {
+      "SHA256": "a0c38979414d2c74d30bcb455f13101deacc10d09fa98a597e566a0dd37d7219",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 1071503037,
+      "distributed_in_git": false
+    },
+    "96b506ba8313d3698e9835b56d531a248bc7ba5ef557376e0f093f095e0bff65": {
+      "SHA256": "96b506ba8313d3698e9835b56d531a248bc7ba5ef557376e0f093f095e0bff65",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 512844,
+      "distributed_in_git": false
+    },
+    "7108d0fa2d59d9060211f6ffbfd18aa51cdf1af80695ee998bb7856bda92f01e": {
+      "SHA256": "7108d0fa2d59d9060211f6ffbfd18aa51cdf1af80695ee998bb7856bda92f01e",
+      "filename": "fit500_patch.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 662507,
+      "distributed_in_git": false
+    },
+    "f2ba8f746f623cb0c38963074485e4b9c1dce04a0265bed28d13b98505080990": {
+      "SHA256": "f2ba8f746f623cb0c38963074485e4b9c1dce04a0265bed28d13b98505080990",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 350462,
+      "distributed_in_git": false
+    },
+    "488d2182b93e46f861260e8fe4a619071e91ec2f1bc88b9701b46bc775b034aa": {
+      "SHA256": "488d2182b93e46f861260e8fe4a619071e91ec2f1bc88b9701b46bc775b034aa",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 666388,
+      "distributed_in_git": false
+    },
+    "4596654acd0f6f6b422360f2c0b3290f552e2a178e19a69091a9fad903c3fea0": {
+      "SHA256": "4596654acd0f6f6b422360f2c0b3290f552e2a178e19a69091a9fad903c3fea0",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1885012,
+      "distributed_in_git": false
+    },
+    "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b": {
+      "SHA256": "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 670642857,
+      "distributed_in_git": false
+    },
+    "731af2b7322ba16aab4cd1c10941b2d26f4c0c02304c4dece9861879a1dfc7ba": {
+      "SHA256": "731af2b7322ba16aab4cd1c10941b2d26f4c0c02304c4dece9861879a1dfc7ba",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 1016831,
+      "distributed_in_git": false
+    },
+    "71667e2279c40d9225ad412f24292f497bb04ff74a505b8fb8e31bffbe02de26": {
+      "SHA256": "71667e2279c40d9225ad412f24292f497bb04ff74a505b8fb8e31bffbe02de26",
+      "filename": "fit500_patch.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 811626,
+      "distributed_in_git": false
+    },
+    "9170e7cad944b4543061e26c215006637ed7c908ca21bdcf575a3c139052bf3f": {
+      "SHA256": "9170e7cad944b4543061e26c215006637ed7c908ca21bdcf575a3c139052bf3f",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 674242,
+      "distributed_in_git": false
+    },
+    "176ab6a7dd0243607dd5ffefc32609ad9730f9705f19e24620999faefd8207e8": {
+      "SHA256": "176ab6a7dd0243607dd5ffefc32609ad9730f9705f19e24620999faefd8207e8",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1275611,
+      "distributed_in_git": false
+    },
+    "e26d13ad35434ffe7c3e6c31f75ca1ddab92999604223f55dede320e23f53c06": {
+      "SHA256": "e26d13ad35434ffe7c3e6c31f75ca1ddab92999604223f55dede320e23f53c06",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2226498,
+      "distributed_in_git": false
+    },
+    "e785538b40a5a14b2019be8a63f3ada762b656253bc8159bde05ec6810f64ab5": {
+      "SHA256": "e785538b40a5a14b2019be8a63f3ada762b656253bc8159bde05ec6810f64ab5",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 241276940,
+      "distributed_in_git": false
+    },
+    "df0f949951924420647f136b608b6293128d9c77bc868e5a54b50f4b6c573e69": {
+      "SHA256": "df0f949951924420647f136b608b6293128d9c77bc868e5a54b50f4b6c573e69",
+      "filename": "terminal_patch.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 1955887,
+      "distributed_in_git": false
+    },
+    "5084bd5eca0f987bbadf2ad342c1b92dff1a7ff3caa9abc2774b6c4121742222": {
+      "SHA256": "5084bd5eca0f987bbadf2ad342c1b92dff1a7ff3caa9abc2774b6c4121742222",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 130001,
+      "distributed_in_git": false
+    },
+    "1b8b5e7dc31ae5317946473e05c505c9d15ee094f9d069544299b31fe32f874e": {
+      "SHA256": "1b8b5e7dc31ae5317946473e05c505c9d15ee094f9d069544299b31fe32f874e",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 248402,
+      "distributed_in_git": false
+    },
+    "4e30c26424c18a486544948c0589f753819ec3e1489d4f9f09844a8901b650bb": {
+      "SHA256": "4e30c26424c18a486544948c0589f753819ec3e1489d4f9f09844a8901b650bb",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1622464,
+      "distributed_in_git": false
+    },
+    "8dbece57378a9d84b4e06b2d23ffdaa214965d67f51e9019edecc31fa18e300a": {
+      "SHA256": "8dbece57378a9d84b4e06b2d23ffdaa214965d67f51e9019edecc31fa18e300a",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 509928093,
+      "distributed_in_git": false
+    },
+    "4276b10eaf785263402cf5bc00ff2351a5a94d56e4687d6a7276311b30e7580d": {
+      "SHA256": "4276b10eaf785263402cf5bc00ff2351a5a94d56e4687d6a7276311b30e7580d",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 806010,
+      "distributed_in_git": false
+    },
+    "7ab6d191d257a0a947a22bfc1fffd5408d7a10ba54b22ed199fc8144a7003b37": {
+      "SHA256": "7ab6d191d257a0a947a22bfc1fffd5408d7a10ba54b22ed199fc8144a7003b37",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 242149,
+      "distributed_in_git": false
+    },
+    "d1ed2351076c9d9186efc13e4d4c8e819fd54d4795d46c7c566f686ed410f28b": {
+      "SHA256": "d1ed2351076c9d9186efc13e4d4c8e819fd54d4795d46c7c566f686ed410f28b",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 484993,
+      "distributed_in_git": false
+    },
+    "ea8c56f25116f324a4b29ea12e9cf9866da89f9de9a326a28d346e802e447336": {
+      "SHA256": "ea8c56f25116f324a4b29ea12e9cf9866da89f9de9a326a28d346e802e447336",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1895289,
+      "distributed_in_git": false
+    },
+    "5b7e4576369eb609a049ece5686c7e8c74de15e16201d4fd62c2a2585e9bfff7": {
+      "SHA256": "5b7e4576369eb609a049ece5686c7e8c74de15e16201d4fd62c2a2585e9bfff7",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 339125769,
+      "distributed_in_git": false
+    },
+    "19d1aa76eb7ca3ad414467dc5dcd7c5277929101d28533f0a5ae02c528ef281b": {
+      "SHA256": "19d1aa76eb7ca3ad414467dc5dcd7c5277929101d28533f0a5ae02c528ef281b",
+      "filename": "color_update.npz",
+      "roles": [
+        "parent_model_operation"
+      ],
+      "bytes": 815686,
+      "distributed_in_git": false
+    },
+    "d6c69a33f96ec7b8addc235d7eb66a73c5462f85394e646eca38e5bb48a57b18": {
+      "SHA256": "d6c69a33f96ec7b8addc235d7eb66a73c5462f85394e646eca38e5bb48a57b18",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 359622,
+      "distributed_in_git": false
+    },
+    "284c1c32da39a6ff5ae6bed1144f4e1044150cff976074a1108efc0e2fb6d951": {
+      "SHA256": "284c1c32da39a6ff5ae6bed1144f4e1044150cff976074a1108efc0e2fb6d951",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 726971,
+      "distributed_in_git": false
+    },
+    "2405a9f169ae0e3da33a3714ff371a120f529efcc6970bbb810b3cd646a927dc": {
+      "SHA256": "2405a9f169ae0e3da33a3714ff371a120f529efcc6970bbb810b3cd646a927dc",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2024482,
+      "distributed_in_git": false
+    },
+    "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7": {
+      "SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "base_model"
+      ],
+      "bytes": 297560637,
+      "distributed_in_git": false
+    },
+    "1f770da7001b73c2baed68b931fa0ff6848a3f9fae5758e20f46abc7e38b49d4": {
+      "SHA256": "1f770da7001b73c2baed68b931fa0ff6848a3f9fae5758e20f46abc7e38b49d4",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 589887,
+      "distributed_in_git": false
+    },
+    "5d6fc8c3aae7e27064f1e035c60a6416e687fdc4ba568f444dd4c4aa4f455d4c": {
+      "SHA256": "5d6fc8c3aae7e27064f1e035c60a6416e687fdc4ba568f444dd4c4aa4f455d4c",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1204566,
+      "distributed_in_git": false
+    },
+    "72b91c7d6f341aa2a771e21abea1e0da1d498991b07fcbc8abfbf8a2bb5db3de": {
+      "SHA256": "72b91c7d6f341aa2a771e21abea1e0da1d498991b07fcbc8abfbf8a2bb5db3de",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2309580,
+      "distributed_in_git": false
+    },
+    "b84a3b4f3c6c3387891cac133228236f9df68df4c268e54601de046bc57c5201": {
+      "SHA256": "b84a3b4f3c6c3387891cac133228236f9df68df4c268e54601de046bc57c5201",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1042930269,
+      "distributed_in_git": false
+    },
+    "73e400da7ec558933a10b913732463f791dae54da84cb50a6564e777e152e68c": {
+      "SHA256": "73e400da7ec558933a10b913732463f791dae54da84cb50a6564e777e152e68c",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 18047873,
+      "distributed_in_git": false
+    },
+    "77c1ef8b454b65d6550a65884d80d1b23524c53fd0d3b9e26b31719f66bd579e": {
+      "SHA256": "77c1ef8b454b65d6550a65884d80d1b23524c53fd0d3b9e26b31719f66bd579e",
+      "filename": "77c1ef8b454b65d6550a65884d80d1b23524c53fd0d3b9e26b31719f66bd579e",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 2153404,
+      "distributed_in_git": false
+    },
+    "d5b57e0fe7de9d83b80be7367aee68a28f8b42f91ff7e97ecd7c5ae4c6097775": {
+      "SHA256": "d5b57e0fe7de9d83b80be7367aee68a28f8b42f91ff7e97ecd7c5ae4c6097775",
+      "filename": "d5b57e0fe7de9d83b80be7367aee68a28f8b42f91ff7e97ecd7c5ae4c6097775",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 312903,
+      "distributed_in_git": false
+    },
+    "4e9709411b6db37abbf25fcff87f6a0dff27fafe20df160cdc991044ba6dca8a": {
+      "SHA256": "4e9709411b6db37abbf25fcff87f6a0dff27fafe20df160cdc991044ba6dca8a",
+      "filename": "4e9709411b6db37abbf25fcff87f6a0dff27fafe20df160cdc991044ba6dca8a",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 3024793,
+      "distributed_in_git": false
+    },
+    "62415304c014b66c6ff6640bc4940c9d04df6cb4a0c1d056ce3f73b731b98c4e": {
+      "SHA256": "62415304c014b66c6ff6640bc4940c9d04df6cb4a0c1d056ce3f73b731b98c4e",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 702398,
+      "distributed_in_git": false
+    },
+    "e765620e01966b7ef809cdd62aae1fc00094bd3fdc488fdb9222974c2725a187": {
+      "SHA256": "e765620e01966b7ef809cdd62aae1fc00094bd3fdc488fdb9222974c2725a187",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1372348,
+      "distributed_in_git": false
+    },
+    "966a663a8dacbe922facc3d98d0e58248bd0f41a2607e4ff1e10e9ce07b4308a": {
+      "SHA256": "966a663a8dacbe922facc3d98d0e58248bd0f41a2607e4ff1e10e9ce07b4308a",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2258778,
+      "distributed_in_git": false
+    },
+    "a0aaa25fe95eb9ea8df3e5796ca00e5a7ae6637de3c8fce6ca9c15a77ba653d9": {
+      "SHA256": "a0aaa25fe95eb9ea8df3e5796ca00e5a7ae6637de3c8fce6ca9c15a77ba653d9",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1455268041,
+      "distributed_in_git": false
+    },
+    "5066a5e3d1be55fa734a42564d2db7380c79c8528905f4b41cf9bb8deab59aea": {
+      "SHA256": "5066a5e3d1be55fa734a42564d2db7380c79c8528905f4b41cf9bb8deab59aea",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 22270879,
+      "distributed_in_git": false
+    },
+    "37ace0ac3da9244602382cea95c8c2a9caeacd9983ef1b7546bceb95ea9196b0": {
+      "SHA256": "37ace0ac3da9244602382cea95c8c2a9caeacd9983ef1b7546bceb95ea9196b0",
+      "filename": "37ace0ac3da9244602382cea95c8c2a9caeacd9983ef1b7546bceb95ea9196b0",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1544886,
+      "distributed_in_git": false
+    },
+    "d123d6332be82ae27ddf23ce226d791cc41c6f777f0f0b4edebaba14bd8e6415": {
+      "SHA256": "d123d6332be82ae27ddf23ce226d791cc41c6f777f0f0b4edebaba14bd8e6415",
+      "filename": "d123d6332be82ae27ddf23ce226d791cc41c6f777f0f0b4edebaba14bd8e6415",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 213624,
+      "distributed_in_git": false
+    },
+    "caa8a1d2824882362dc44c2e66361e08a3e99c3009a9fd2daea550da50c4ac9a": {
+      "SHA256": "caa8a1d2824882362dc44c2e66361e08a3e99c3009a9fd2daea550da50c4ac9a",
+      "filename": "caa8a1d2824882362dc44c2e66361e08a3e99c3009a9fd2daea550da50c4ac9a",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1855538,
+      "distributed_in_git": false
+    },
+    "1555eb2280e54131578c7aaa69b6cf6afc4a6c353de5a4a5f96496c10fca397b": {
+      "SHA256": "1555eb2280e54131578c7aaa69b6cf6afc4a6c353de5a4a5f96496c10fca397b",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 414229,
+      "distributed_in_git": false
+    },
+    "cb0557a5104a74116ab114db4d6ee6c1ded4d273a72174724f5f3be649c1f2ff": {
+      "SHA256": "cb0557a5104a74116ab114db4d6ee6c1ded4d273a72174724f5f3be649c1f2ff",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 808882,
+      "distributed_in_git": false
+    },
+    "be72902942ba49ab50e7f7a6e9eaf942d6835fe696cbe6a92a9c4732c0d393a7": {
+      "SHA256": "be72902942ba49ab50e7f7a6e9eaf942d6835fe696cbe6a92a9c4732c0d393a7",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1996900,
+      "distributed_in_git": false
+    },
+    "a5bdefd9c7833902a5e9a9a03e5822aadb41556f42b8e217d97f07383bda0729": {
+      "SHA256": "a5bdefd9c7833902a5e9a9a03e5822aadb41556f42b8e217d97f07383bda0729",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 523842021,
+      "distributed_in_git": false
+    },
+    "e15ec77c625a66148cb22989c4698f96f569b41421c85a07cdcde18a84704452": {
+      "SHA256": "e15ec77c625a66148cb22989c4698f96f569b41421c85a07cdcde18a84704452",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 9492294,
+      "distributed_in_git": false
+    },
+    "9c70cb3374328bf0e494983b922bb27a5d8cd038bbf63d6eb674af0c9935c728": {
+      "SHA256": "9c70cb3374328bf0e494983b922bb27a5d8cd038bbf63d6eb674af0c9935c728",
+      "filename": "9c70cb3374328bf0e494983b922bb27a5d8cd038bbf63d6eb674af0c9935c728",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1530875,
+      "distributed_in_git": false
+    },
+    "b52af410e2c4c0f750ba125ea0cdc0fa280a4c1c8a91a118a51769c26606b6c1": {
+      "SHA256": "b52af410e2c4c0f750ba125ea0cdc0fa280a4c1c8a91a118a51769c26606b6c1",
+      "filename": "b52af410e2c4c0f750ba125ea0cdc0fa280a4c1c8a91a118a51769c26606b6c1",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 209367,
+      "distributed_in_git": false
+    },
+    "45907d223c108a97a3b38337c132df0d7a3ea99d0abf709ce8097554809e11d6": {
+      "SHA256": "45907d223c108a97a3b38337c132df0d7a3ea99d0abf709ce8097554809e11d6",
+      "filename": "45907d223c108a97a3b38337c132df0d7a3ea99d0abf709ce8097554809e11d6",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1851049,
+      "distributed_in_git": false
+    },
+    "21c334262378e88b2480532644877faf1c001f49d666a0ff9425c72c97d6e754": {
+      "SHA256": "21c334262378e88b2480532644877faf1c001f49d666a0ff9425c72c97d6e754",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 402958,
+      "distributed_in_git": false
+    },
+    "442b9c9b32e645859abe4898feadf36e186b2ff2d5145f85f8a46d82e6f89a75": {
+      "SHA256": "442b9c9b32e645859abe4898feadf36e186b2ff2d5145f85f8a46d82e6f89a75",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 784778,
+      "distributed_in_git": false
+    },
+    "1dcfee167b3bdb14d2687189143fdd8255a85944980832b0409de71688d757c6": {
+      "SHA256": "1dcfee167b3bdb14d2687189143fdd8255a85944980832b0409de71688d757c6",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2017660,
+      "distributed_in_git": false
+    },
+    "a637c31a9c235b6ccd934660628701bc633189c78f149d00baacf81dbafac479": {
+      "SHA256": "a637c31a9c235b6ccd934660628701bc633189c78f149d00baacf81dbafac479",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 878979825,
+      "distributed_in_git": false
+    },
+    "f66413bffa97cc67cd3a0247575cab912a986f30fd64ec9459c0f4a99693ac05": {
+      "SHA256": "f66413bffa97cc67cd3a0247575cab912a986f30fd64ec9459c0f4a99693ac05",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 13292826,
+      "distributed_in_git": false
+    },
+    "abdbe2ba1ec17e15b42c30842b1b474495bc5ef8c84c38be30091920134576ad": {
+      "SHA256": "abdbe2ba1ec17e15b42c30842b1b474495bc5ef8c84c38be30091920134576ad",
+      "filename": "abdbe2ba1ec17e15b42c30842b1b474495bc5ef8c84c38be30091920134576ad",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1339340,
+      "distributed_in_git": false
+    },
+    "a3af1e6bc32e6453e294de34c8cc7ab6d81326f2041f1c20be14e0cd3a88a5ce": {
+      "SHA256": "a3af1e6bc32e6453e294de34c8cc7ab6d81326f2041f1c20be14e0cd3a88a5ce",
+      "filename": "a3af1e6bc32e6453e294de34c8cc7ab6d81326f2041f1c20be14e0cd3a88a5ce",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 153574,
+      "distributed_in_git": false
+    },
+    "f8dcf2cedcb1b5175d4a58eb664b933470a63cbd3aab5b949c05bd75643ab3fe": {
+      "SHA256": "f8dcf2cedcb1b5175d4a58eb664b933470a63cbd3aab5b949c05bd75643ab3fe",
+      "filename": "f8dcf2cedcb1b5175d4a58eb664b933470a63cbd3aab5b949c05bd75643ab3fe",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1416783,
+      "distributed_in_git": false
+    },
+    "39faab706179219a98505700fbfa8de4a1f0ef74e51c5b60c880d1ef9f2a85e4": {
+      "SHA256": "39faab706179219a98505700fbfa8de4a1f0ef74e51c5b60c880d1ef9f2a85e4",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 284322,
+      "distributed_in_git": false
+    },
+    "88ecdd4ed9ddd335b27c97501b01ef8e635eadf930796ba6c8719b8343122ea0": {
+      "SHA256": "88ecdd4ed9ddd335b27c97501b01ef8e635eadf930796ba6c8719b8343122ea0",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 550521,
+      "distributed_in_git": false
+    },
+    "bd2291d45201f50ea5d456c3cba9cf9b8859b29026510e7c241143554eeeab14": {
+      "SHA256": "bd2291d45201f50ea5d456c3cba9cf9b8859b29026510e7c241143554eeeab14",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1916790,
+      "distributed_in_git": false
+    },
+    "f8fb584b3d6f8be20935ad0a16e35f8dfc7213435005329f6d40648a214f2af4": {
+      "SHA256": "f8fb584b3d6f8be20935ad0a16e35f8dfc7213435005329f6d40648a214f2af4",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 800459649,
+      "distributed_in_git": false
+    },
+    "92e9bd2e717af6564814c0d668ff5ac68953d1be7b5206bdf81758e4b6e4f527": {
+      "SHA256": "92e9bd2e717af6564814c0d668ff5ac68953d1be7b5206bdf81758e4b6e4f527",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 12555405,
+      "distributed_in_git": false
+    },
+    "851029bd3a491770a000f8fe1b530eb45dade08942530311e5c307cd98a63910": {
+      "SHA256": "851029bd3a491770a000f8fe1b530eb45dade08942530311e5c307cd98a63910",
+      "filename": "851029bd3a491770a000f8fe1b530eb45dade08942530311e5c307cd98a63910",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1142131,
+      "distributed_in_git": false
+    },
+    "e6c08bd9e64927e3af4fc59ea2e0f097f8cad8b11ec3eef7bd55bc199563d0c3": {
+      "SHA256": "e6c08bd9e64927e3af4fc59ea2e0f097f8cad8b11ec3eef7bd55bc199563d0c3",
+      "filename": "e6c08bd9e64927e3af4fc59ea2e0f097f8cad8b11ec3eef7bd55bc199563d0c3",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 116355,
+      "distributed_in_git": false
+    },
+    "8b85d8c198e9ec6c01a5232dd53b2d3d82564ec3694637842992eb77b6fc8c4c": {
+      "SHA256": "8b85d8c198e9ec6c01a5232dd53b2d3d82564ec3694637842992eb77b6fc8c4c",
+      "filename": "8b85d8c198e9ec6c01a5232dd53b2d3d82564ec3694637842992eb77b6fc8c4c",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1308751,
+      "distributed_in_git": false
+    },
+    "54ddccc917702a4f6fb88b047081dea061c860681f38d02cade67dd97cbac7b3": {
+      "SHA256": "54ddccc917702a4f6fb88b047081dea061c860681f38d02cade67dd97cbac7b3",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 275647,
+      "distributed_in_git": false
+    },
+    "bef6df8ea435093440b391e181af7adb92a433bc7d3eef8b02d6940220434e36": {
+      "SHA256": "bef6df8ea435093440b391e181af7adb92a433bc7d3eef8b02d6940220434e36",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 536896,
+      "distributed_in_git": false
+    },
+    "0cdc819e4c6165a6d41e84484a70740e605d444eafa3ebbe63bb3942bc51afd0": {
+      "SHA256": "0cdc819e4c6165a6d41e84484a70740e605d444eafa3ebbe63bb3942bc51afd0",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1917266,
+      "distributed_in_git": false
+    },
+    "08b87fabe9c7d5bad08df1fba93f8144471758db321a2f2a19a13487cb4f5d33": {
+      "SHA256": "08b87fabe9c7d5bad08df1fba93f8144471758db321a2f2a19a13487cb4f5d33",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 1189194849,
+      "distributed_in_git": false
+    },
+    "2be7df73f1174d3d37f604cb372d4740ded2114ed5fb924dc0efb95dcfb8e710": {
+      "SHA256": "2be7df73f1174d3d37f604cb372d4740ded2114ed5fb924dc0efb95dcfb8e710",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 25258197,
+      "distributed_in_git": false
+    },
+    "4f633f2c4ad1e899be8d74cec5e925e63209a5658f700d92e7c631d39f868830": {
+      "SHA256": "4f633f2c4ad1e899be8d74cec5e925e63209a5658f700d92e7c631d39f868830",
+      "filename": "4f633f2c4ad1e899be8d74cec5e925e63209a5658f700d92e7c631d39f868830",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 2840861,
+      "distributed_in_git": false
+    },
+    "165672bf05b752dbd0422583d8cd600034c60b2aa88c661209cf1d5364d03bcc": {
+      "SHA256": "165672bf05b752dbd0422583d8cd600034c60b2aa88c661209cf1d5364d03bcc",
+      "filename": "165672bf05b752dbd0422583d8cd600034c60b2aa88c661209cf1d5364d03bcc",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 489724,
+      "distributed_in_git": false
+    },
+    "68dc15b296afd39e2d955f3e35888ebc68ac0c18078912793fcb26c147e52bc9": {
+      "SHA256": "68dc15b296afd39e2d955f3e35888ebc68ac0c18078912793fcb26c147e52bc9",
+      "filename": "68dc15b296afd39e2d955f3e35888ebc68ac0c18078912793fcb26c147e52bc9",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 4390669,
+      "distributed_in_git": false
+    },
+    "00bee97265f408d58364e1d908832dca2f15532ac934cde9ab0795d22c96cea6": {
+      "SHA256": "00bee97265f408d58364e1d908832dca2f15532ac934cde9ab0795d22c96cea6",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 1063477,
+      "distributed_in_git": false
+    },
+    "059216058dda7520d0d83edbe24f9fd2225dd637a95c4ab73f5f093c631f1a2a": {
+      "SHA256": "059216058dda7520d0d83edbe24f9fd2225dd637a95c4ab73f5f093c631f1a2a",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2061178,
+      "distributed_in_git": false
+    },
+    "ca5e9affa924672fdc08303d2dfd1ccf34014d78495fa7044c6694f25cd39c03": {
+      "SHA256": "ca5e9affa924672fdc08303d2dfd1ccf34014d78495fa7044c6694f25cd39c03",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 2580960,
+      "distributed_in_git": false
+    },
+    "5f30736c96589bc392e016638f370e8afa2ef1020f8f33b54921b87e2ddc4dee": {
+      "SHA256": "5f30736c96589bc392e016638f370e8afa2ef1020f8f33b54921b87e2ddc4dee",
+      "filename": "point_cloud.ply",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 330598593,
+      "distributed_in_git": false
+    },
+    "b156258953ac26e5557a4f887ca8ec38727df4a2d00d966a247d406b3857fb6a": {
+      "SHA256": "b156258953ac26e5557a4f887ca8ec38727df4a2d00d966a247d406b3857fb6a",
+      "filename": "terminal_model.npz",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 4410891,
+      "distributed_in_git": false
+    },
+    "102982b5ef1c2e53cfef2a1a86d0d6aeea9ed4820bbe5442609a9ee606c2c6e8": {
+      "SHA256": "102982b5ef1c2e53cfef2a1a86d0d6aeea9ed4820bbe5442609a9ee606c2c6e8",
+      "filename": "102982b5ef1c2e53cfef2a1a86d0d6aeea9ed4820bbe5442609a9ee606c2c6e8",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 12822,
+      "distributed_in_git": false
+    },
+    "50acfda428f71bd31df42bf2197e15f9addd52dfba2c2b361785a8ce7a22ed4f": {
+      "SHA256": "50acfda428f71bd31df42bf2197e15f9addd52dfba2c2b361785a8ce7a22ed4f",
+      "filename": "50acfda428f71bd31df42bf2197e15f9addd52dfba2c2b361785a8ce7a22ed4f",
+      "roles": [
+        "parent_model_dependency"
+      ],
+      "bytes": 10422,
+      "distributed_in_git": false
+    },
+    "7914e56a204b67687922ced382ae7c53a58a24e4883e03678f07c99d74e25503": {
+      "SHA256": "7914e56a204b67687922ced382ae7c53a58a24e4883e03678f07c99d74e25503",
+      "filename": "ColorFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 3875,
+      "distributed_in_git": false
+    },
+    "8391d5c4b0c21a4c086ae0f7f5e0d4ad8fed72aa51a2ff0e1fc01b7db98aef20": {
+      "SHA256": "8391d5c4b0c21a4c086ae0f7f5e0d4ad8fed72aa51a2ff0e1fc01b7db98aef20",
+      "filename": "MaterialFit_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 7000,
+      "distributed_in_git": false
+    },
+    "03afe7c667045bd815da29935fabc33939cee4c6ba31de7712fbb210811fc827": {
+      "SHA256": "03afe7c667045bd815da29935fabc33939cee4c6ba31de7712fbb210811fc827",
+      "filename": "SurfaceCapacity_terminal.npz",
+      "roles": [
+        "final_model_compact"
+      ],
+      "bytes": 6166,
+      "distributed_in_git": false
+    }
+  },
+  "large_model_files_in_git": false,
+  "download_urls_available": false
+}

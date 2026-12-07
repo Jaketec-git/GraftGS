@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "model_version": "GraftGS-Visual-20261130-v4",
+  "public_repository": "https://github.com/Jaketec-git/GraftGS",
+  "public_push_performed": false,
+  "new_formal_training_updates": 0,
+  "discarded_installation_smoke_updates": 12,
+  "cpu_regression_tests": 22,
+  "verified_model_and_input_assets": 476,
+  "reconstructed_models": 72,
+  "reconstructed_fields_per_model": 7,
+  "native_exact_model_checks": 9,
+  "native_exact_views": 27,
+  "independently_recompiled_backend_additional_exact_views": 1,
+  "LPIPS_historical_exact_pairs": 3,
+  "final_stage_AST_equivalent_methods": 15,
+  "renderer_source_files_checked": 251,
+  "evaluation_camera_counts": {
+    "Inpaint360": 414,
+    "360-USID": 230
+  },
+  "scientific_failures_this_audit": 0,
+  "adapter_preparation_failures_preserved": [
+    "source_v1 duplicate Snapshot.asset override, before any update",
+    "source_v2 content integrity regression test exposed timestamp cache, no GPU launched"
+  ],
+  "existing_environment_packages_changed": false,
+  "isolated_backend_recompiled": true,
+  "original_backend_binary_unchanged": true,
+  "full_new_environment_from_network_tested": false,
+  "new_1000_step_full_retraining_tested": false,
+  "GitHub_Actions_executed": false,
+  "all_audit_processes_naturally_exited": true,
+  "receipt_SHA256": {
+    "audit/clean_backend_cli_v4.json": "d0a0050f7006245ab1211aa38b23d9c95beca87074405219d2b6969e18e3e28e",
+    "audit/cpu_tests_v3.log": "0366f218210b8e02c87c2eeadc4d64953808f3762648ba8e3bbbe8766cdca921",
+    "audit/final_assets_v4.log": "1c5b764a85b8496457933ac0a242a4b4ad4bf468cc0bc38dfc3ac675bee14607",
+    "audit/final_cpu_v4_complete.json": "ac59d16d660cb5e2f5285e0badfc4b6b67360e9e9a24596962b8988e39836dbf",
+    "audit/final_evaluation_cli_v4.log": "10278519fefae7a4fcb1d2399083dfadb9a53436ebd036a9c16fa391bb1aa9a7",
+    "audit/final_static_v4.log": "20a1ccc7a414cae00bdb2a0d74ab0e215c3cf84f38ac5a4524d00ea5af871325",
+    "audit/final_tests_v4.log": "4ff1a6cd46475a14122f66e7af5c6e059ea30f35babbec1b3028925c5326052d",
+    "audit/gpu_guard_failure.json": "f44f19d8b439b7e1d058f1b0ac41158cf1425d06f796eab4c65dbcce15c1f323",
+    "audit/gpu_v3_guard_complete.json": "56eaf06adda9a95cd7455c60b9f872834a0d8ce18fd28c79e6d506967e33f4bc",
+    "audit/isolated_backend_build.log": "b5417dfdd98f258523c7fa8a38019c00683eadb90bfa32bd1fb637084441afe7",
+    "audit/isolated_backend_build_launch.json": "d1b59fa01b028d09496a218a57ae56857ebf450c2f16e2e35427728631835400",
+    "audit/reconstruction_v3.json": "8b88e91fafd561f884587837b38744a68f1e16415ffa006cdca85fadef90d2ae",
+    "evaluation_fixture_v4/integration_receipt.json": "1afe754538908d8cc95560cfa7485022f3fa7feef22a7abbf624a38f3f9a1f7b",
+    "gpu_audit_v1/failure.json": "c4f4722fd8aa7b184f0f57e9d34d14497a18186ca979c92eb34e98a7cb4683cf",
+    "gpu_audit_v3/complete.json": "e71318c6ba4bce6fa9d14481f4bb3e39578bcf1ee44aa5e47d0f7947f3861e72",
+    "gpu_audit_v3/metric_parity.json": "47e8fe29db428c8ae0bcb75c73ca5e6d4a2b4345fc70014f3b1bb36f9c559ea6",
+    "gpu_audit_v3/native_parity.json": "f1ef9d628d1984b7c654525a10ca54bfd86bf18d132f2edd00260bc33cc0ac0c",
+    "gpu_audit_v3/training_smoke.json": "cc5c45fca122568fc26219a780c2560e7f57582b73454018a15d7d1267ece59b",
+    "public_render_guard_v4/complete.json": "1e33d11397bc10659b3bd6a789ce502211a5121d8f9b870cfb8bf68bd2b460ba",
+    "public_render_v4/render_receipt.json": "4b285aa3adadb7d95d66a1885b09c75985e71516e95490ddfaca910264efc0fc",
+    "evaluation_fixture_v4/results/per_view.json": "0f7e8d08c90875d70c334f03542b47350a4ecc2e83da6d5ea965ed8dbfa09248",
+    "evaluation_fixture_v4/results/summary.json": "0a7a76ec957ba882888a268fc849ddf15d70b47d0538680b15982657271ade02"
+  },
+  "remaining_release_requirements": [
+    "public stable model/input asset delivery with verified hashes",
+    "project and inherited code/data distribution terms",
+    "separate earlier-stage pipeline if raw-input reproduction is claimed"
+  ]
+}

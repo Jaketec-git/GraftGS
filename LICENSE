@@ -1,0 +1,24 @@
+GraftGS — research and non-commercial source license
+
+Copyright (c) 2026 GraftGS contributors
+
+For original contributions owned by the GraftGS contributors, permission is
+granted, free of charge, to use, reproduce, modify and redistribute the source
+and its modifications for research and other non-commercial purposes, subject
+to retaining this notice and identifying modifications. Commercial use requires
+separate permission from the relevant rights holders.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE.
+
+Scope: this grant covers project-owned contributions only. Third-party source,
+derived modifications, libraries and weights remain subject to their applicable
+original terms and notices, including the Gaussian-Splatting research and
+non-commercial terms and the kNN-CUDA kernel's CC BY-NC-SA 3.0 terms. This file
+does not relicense those components or remove their attribution, share-alike,
+or other conditions. See THIRD_PARTY.md and the notices beside each component.
+Dataset imagery, supplied references and external model weights are not
+redistributed or licensed by this project.

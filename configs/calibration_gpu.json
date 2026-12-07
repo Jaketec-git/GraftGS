@@ -1,0 +1,19 @@
+{
+  "feature_extractor_mapper": "COLMAP 3.6",
+  "matching_package": "pycolmap-cuda12==4.2.1",
+  "camera_model": "PINHOLE",
+  "single_camera": true,
+  "max_image_size": 1600,
+  "max_num_features": 8192,
+  "matching_threads": 1,
+  "matching_device": "cuda:0 (allocated visible GPU)",
+  "max_ratio": 0.8,
+  "max_distance": 0.7,
+  "cross_check": true,
+  "max_num_matches": 32768,
+  "exhaustive_block_size": 50,
+  "verification_random_seed": 0,
+  "verification_threads": 1,
+  "other_verification_options": "PyCOLMAP 4.2.1 defaults, recorded verbatim before execution",
+  "all_declared_views_required": true
+}

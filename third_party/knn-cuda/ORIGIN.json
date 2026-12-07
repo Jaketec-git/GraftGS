@@ -1,0 +1,10 @@
+{
+  "package": "KNN_CUDA",
+  "version": "0.2",
+  "bytes": 5667,
+  "SHA256": "fd8cc8c8eae5f397f903ad85d9565c5a27a544362433328380ee7ccd998b3a08",
+  "upstream_url": "https://github.com/unlimblue/KNN_CUDA/releases/download/0.2/KNN_CUDA-0.2-py3-none-any.whl",
+  "source": "Unmodified official release wheel retained in the previously registered dependency downloads.",
+  "contains": "Python wrapper and CUDA/C++ source only; JIT compilation occurs in the new environment.",
+  "notice": "Original source authorship headers retained. This wheel contains no separate license file; distribution terms require confirmation, not a blanket MIT claim."
+}

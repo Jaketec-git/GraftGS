@@ -1,0 +1,22 @@
+{
+  "source_experiment": "GraftGS-Visual-20261130-v4",
+  "formal_updates": 54000,
+  "discarded_preflight_updates": 600,
+  "CPU_independent_reconstructions": 54,
+  "GPU_independent_reconstructions": 54,
+  "GPU_native_float_and_RGB8_exact_renders": 162,
+  "fresh_compact_SHA_checks": 54,
+  "fresh_source_SHA_checks": 10,
+  "existing_input_files": 469,
+  "input_contents_audit": "Reused completed experiment SHA audit; this preparation newly checked existence, not all 469 contents again.",
+  "all_test_views_manually_reviewed": false,
+  "historical_parent_images_pixel_equal": 33,
+  "new_training_updates_for_release": 0,
+  "new_GPU_renders_for_release": 0,
+  "registration_serialization": {
+    "server_file_SHA256": "823599712b56b0b4b5fc5103499ae5b0f9218cba63059703cb1cb824a9af68fc",
+    "local_copy_file_SHA256": "b5ec04a10aa894edb705b9716ecdd1948f84c9f0e423742bc260d5339e4d614b",
+    "decoded_JSON_equal": true,
+    "explanation": "Windows local JSON serialization has different bytes; frozen server registration digest is authoritative."
+  }
+}
