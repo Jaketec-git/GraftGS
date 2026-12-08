@@ -1,24 +1,27 @@
-# GraftGS — Inpaint360 results and interactive Cube
+# GraftGS — Inpaint360 images and interactive 3D
 
 Live page: https://jaketec-git.github.io/GraftGS/
 
-The muted automatic scene tour and thumbnail selection display all 11 scenes as synchronized four-panel videos. Cube also has an on-demand, real WebGL2 Gaussian-splat viewer. The panel order is Original (top left), Ground truth (top right), Removed (bottom left), and GraftGS (bottom right). Desktop and mobile retain this same layout. Playback, seeking, full screen, scene switching, and the Auto tour toggle remain available.
+Two independent sections are visible on the same page:
 
-Original is the original scene Gaussian reconstruction rendered before object removal, not an object-present photograph at the test camera. GT uses actual object-free test photographs. Each video contains three real, shared camera views held for 64 frames each, at 24 fps (192 frames / 8 seconds). All four panels cut together at frames 64 and 128. The older interpolated camera path must not be mixed into these clips. The video path is not a seamless loop.
+- The upper image carousel displays all 11 scenes in four panels: Original / Ground truth / Removed / GraftGS. It advances every six seconds, wraps continuously, and supports manual selection, pause and full screen. Existing WebP posters show the first delivered shared real camera of each scene. The next image is prefetched; videos are not downloaded by the page.
+- The lower section shows Cube's Removed and GraftGS models as a real WebGL2 Gaussian-splat comparison. Desktop uses two columns and mobile uses two rows. Changing an image scene never changes or resets the 3D viewer.
 
-## Cube 3D
+Original is a reconstruction rendered before object removal, not an object-present photograph at the test camera. GT is a real object-free photograph. The preserved source videos contain three real shared cameras with 64-frame holds at 24 fps and hard cuts at frames 64 and 128. They are available in the image section's source links. No new image assets, synthetic intermediate GT views, video interpolation, training or native renders were created for the layout change.
 
-Choose **Explore Cube in 3D** to load the three complete models. Drag any model panel to orbit, scroll or pinch to zoom, and Shift-drag/right-drag to pan. Arrow keys, +/−, and R provide keyboard alternatives. All three model cameras share the same pose and field of view. The GT photograph remains fixed while orbiting. View 1–3 restore a supplied real camera and its matching GT photograph; no arbitrary-view GT reconstruction is implied. Selecting another scene returns to video, and re-entering 3D reuses the loaded models.
+## Interactive Cube
 
-The models have 921,817 / 745,997 / 973,970 points (Original / Removed / GraftGS). Separate GRAFTGS1 web derivatives total 114,780,138 bytes, versus 665,734,236 bytes of native source PLYs. Model download/decompression runs in a worker only after entering 3D. A progress indicator, cancellation, and retry are provided. The existing video remains the fallback. Rendering runs on demand and pauses while the viewer is hidden. Raw source PLYs are not published.
+Click **Load interactive comparison** to download only Removed (745,997 points) and GraftGS (973,970 points), totaling 71,512,980 bytes. The original model remains in the historical public asset package but is not requested by this viewer. The two complete web derivatives and engine are unchanged from the prior reviewed release.
 
-The GRAFTGS1 format stores gzip-compressed, Morton-ordered 256-point geometry blocks, 11/10/11-bit local positions and log scales, normalized smallest-three quaternions, 8-bit DC color/opacity, and all 45 degree-3 SH coefficients with symmetric per-coefficient ranges. No points are explicitly omitted. Quantization can round very small opacities to zero; this is a lossy browser derivative. The supplied filter_3D is baked into scales and opacity before compression. The rendering adapter preserves zero additional covariance blur, the native determinant correction, SH signs/order, alpha cap/threshold, black background, and existing RGB coding without tone mapping. WebGL sorting, footprint bounds, precision, and quantization differ from CUDA; native pixel equivalence is not claimed. Source/model hashes, conversion bounds, camera matrices, and provenance are recorded in assets/cube-3d/manifest.json.
+Drag either panel to orbit, scroll or pinch to zoom, and Shift-drag/right-drag to pan. Arrow keys rotate; Shift-arrow keys pan; +/− zoom; R resets. Both camera transforms and fields of view remain identical. View buttons 1–3 restore the delivered reference camera poses. There is no arbitrary-view GT panel in the 3D section. GT stays in the image comparison above.
 
-PlayCanvas 2.24.3 is vendored under its MIT license in assets/vendor. It is loaded only for 3D. The renderer does not use a third-party hosted viewer or require a runtime CDN.
+Model download and decompression run in a worker after the user opens 3D, with progress, cancellation and retry. Rendering is on demand and inactive when the 3D section is off screen. The image tour has its own clock, pauses in a hidden browser tab, and keeps its own selected scene. Neither section switches the other section's mode.
 
-One packed MP4 ensures synchronization and progressive byte-range loading. Web copies use 960-pixel-wide panes, equal Lanczos scaling, H.264 CRF 23, faststart, and keyframes at each view transition. WebP posters and lazy thumbnails keep initial loading small. A viewport-sized video frame preserves the full image and correct label positions, including in full screen. Only the selected scene video is requested. Original public handoff files remain unchanged under assets/results/inpaint360-fourgrid; private handoff material is excluded.
+The GRAFTGS1 format retains all points and all 45 degree-3 SH coefficients, using gzip transport and quantized geometry/color/opacity. Very small opacities can round to zero. The native filter_3D is baked into scales and opacity. The rendering adapter uses zero extra covariance blur, the native determinant correction, SH ordering/signs, alpha cap/threshold, black background and RGB coding with no tone mapping. Browser quantization, sorting and rasterization differ from CUDA; pixel equivalence is not claimed. Full model provenance and compression details remain in assets/cube-3d/manifest.json.
 
-Fruits and Garden toys use the corrected deletion model upstream of the After base. The other nine scenes use matching independent historical deletion models, not the direct ancestor of GraftGS. This is a visual comparison, not a common-initialization controlled comparison. Historical teacher fitting, reconstruction differences, and visible artifacts are disclosed in the per-scene metadata and collapsed result details. No scientific models, masks, training, or original handoff media were changed for this website update.
+PlayCanvas 2.24.3 is vendored with its MIT license. No runtime CDN or external hosted viewer is needed. Raw source PLYs and private handoff material are excluded.
+
+Fruits and Garden toys use the corrected deletion model upstream of the After base. The other nine scenes, including Cube, use matching independent historical deletion models, not the direct ancestor of GraftGS. These visual comparisons are not common-initialization controlled experiments. Historical teacher fitting, reconstruction differences and residual artifacts remain disclosed. No scientific model or mask changed.
 
 ## Check and preview
 
@@ -30,8 +33,8 @@ node tools/preview.mjs
 node tools/build.mjs
 ```
 
-The checker verifies the public handoff manifest, composed video hashes, four-panel contract, exact source sequence, web model sizes/hashes, paths and page targets. The local preview supports both / and /GraftGS/ and HTTP byte ranges. The build copies public assets into dist/.
+The checker verifies public handoff hashes, preserved source media, the four-panel image and two-model 3D contracts, assets, syntax and page targets. Browser QA covers the automatic image sequence, independent controls, linked camera movement, responsive layout and real WebGL rendering. The preview supports /GraftGS/ and HTTP byte ranges. The build copies public assets into dist/.
 
 ## Publication
 
-The dedicated gh-pages branch of Jaketec-git/GraftGS, root folder, is the active GitHub Pages source. Publish the reviewed build with a normal non-force push of HEAD:refs/heads/gh-pages. Keep the publication checkout's .gitattributes rule '* -text' to preserve source metadata bytes. Never upload private handoff materials or credentials. Scientific code release work remains separate.
+The dedicated gh-pages branch of Jaketec-git/GraftGS, root folder, is the GitHub Pages source. Publish the reviewed build with a normal non-force HEAD:refs/heads/gh-pages push. Preserve the publication checkout's .gitattributes rule '* -text'. Scientific code release work remains separate.

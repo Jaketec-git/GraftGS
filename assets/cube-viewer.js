@@ -42,21 +42,22 @@ class WebSplatData {
 }
 
 export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady}) {
-  if (!('DecompressionStream' in window) || !window.WebGL2RenderingContext) throw new Error('This browser cannot open the 3D viewer. The video tour is still available.');
+  if (!('DecompressionStream' in window) || !window.WebGL2RenderingContext) throw new Error('This browser cannot open the 3D viewer. The image comparisons are still available above.');
   const response=await fetch('./assets/cube-3d/manifest.json?v=20261208-3d1');
   if (!response.ok) throw new Error('The Cube model list could not be loaded.');
   const manifest=await response.json();
+  const models=['removed','graftgs'].map(id=>manifest.models.find(model=>model.id===id));
+  if(models.some(model=>!model)) throw new Error('The before and after models are missing.');
   const app=new pc.Application(canvas, {graphicsDeviceOptions:{alpha:false,antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:true}});
   app.autoRender=false;
   app.scene.gammaCorrection=pc.GAMMA_NONE;
   app.scene.toneMapping=pc.TONEMAP_NONE;
   const cameras=[], instances=[], resources=[], layers=[];
-  const positions=[[0,.5,.5,.5],[0,0,.5,.5],[.5,0,.5,.5]];
-  const state={ready:false,active:true,failed:false,loaded:0,pose:0,preset:0,renderedFrames:0,sorts:0};
+  const state={ready:false,active:true,failed:false,loaded:0,pose:0,preset:0,renderedFrames:0,sorts:0,models:models.map(m=>m.id),layout:'side-by-side'};
   let worker=null, pendingReject=null, disposed=false, renderUntil=0;
   let position=new pc.Vec3(), rotation=new pc.Quat();
   let target=new pc.Vec3(...manifest.orbitTarget), worldUp=new pc.Vec3();
-  const total=manifest.models.reduce((sum,m)=>sum+m.bytes,0), pointers=new Map();
+  const total=models.reduce((sum,m)=>sum+m.bytes,0), pointers=new Map();
   const abort=new AbortController();
   const requestRender=()=>{if(!disposed && state.active && !document.hidden) {renderUntil=performance.now()+180;app.renderNextFrame=true;}};
   app.on('update',()=>{if(state.active&&!document.hidden&&performance.now()<renderUntil)app.renderNextFrame=true;});
@@ -66,12 +67,12 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
       cameraMatrices:cameras.map(c=>Array.from(c.getWorldTransform().data)),reference:manifest.cameras[currentReference].id,
       renderer:app.graphicsDevice.deviceType});
   });
-  for(let i=0;i<3;i++) {
-    const layer=new pc.Layer({name:`Cube ${manifest.models[i].id}`});
+  for(let i=0;i<models.length;i++) {
+    const layer=new pc.Layer({name:`Cube ${models[i].id}`});
     app.scene.layers.push(layer);layers.push(layer);
-    const cam=new pc.Entity(`Camera ${manifest.models[i].id}`);
+    const cam=new pc.Entity(`Camera ${models[i].id}`);
     cam.addComponent('camera',{clearColor:new pc.Color(0,0,0,1),layers:[layer.id],nearClip:.01,farClip:100,
-      rect:new pc.Vec4(...positions[i]),scissorRect:new pc.Vec4(...positions[i]),priority:i,
+      rect:new pc.Vec4(i*.5,0,.5,1),scissorRect:new pc.Vec4(i*.5,0,.5,1),priority:i,
       fov:manifest.cameras[0].fov,aspectRatioMode:pc.ASPECT_MANUAL,aspectRatio:1475/954,
       gammaCorrection:pc.GAMMA_NONE,toneMapping:pc.TONEMAP_NONE});
     app.root.addChild(cam);cameras.push(cam);
@@ -92,15 +93,20 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
     worldUp.set(m[0][1],m[1][1],m[2][1]).normalize();
     target.set(...manifest.orbitTarget);
     for(const camera of cameras) camera.camera.fov=c.fov;
-    document.getElementById('cube-gt').src=c.gt;
-    document.getElementById('cube-gt').alt=`Fixed ground-truth photograph, ${c.label}, ${c.id}`;
     applyPose();
   }
   function resize() {
     if(disposed || !frame.clientWidth) return;
     // Cap the display resolution; retain the same complete models on every device.
     const width=Math.max(2,Math.round(Math.min(1920,frame.clientWidth*Math.min(devicePixelRatio,1.5))/2)*2);
-    const height=Math.max(2,Math.round(width*954/1475/2)*2);
+    const stacked=frame.clientHeight>frame.clientWidth;
+    state.layout=stacked?'stacked':'side-by-side';
+    const positions=stacked?[[0,.5,1,.5],[0,0,1,.5]]:[[0,0,.5,1],[.5,0,.5,1]];
+    cameras.forEach((camera,i)=>{
+      camera.camera.rect=new pc.Vec4(...positions[i]);
+      camera.camera.scissorRect=new pc.Vec4(...positions[i]);
+    });
+    const height=Math.max(2,Math.round(width*frame.clientHeight/frame.clientWidth/2)*2);
     app.graphicsDevice.resizeCanvas(width,height);requestRender();
   }
   const observer=new ResizeObserver(resize);observer.observe(frame);
@@ -113,7 +119,7 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
     position.copy(target).add(offset);rotation.mul2(delta,rotation).normalize();applyPose(true);
   }
   function pan(dx,dy) {
-    const h=frame.clientHeight/2, distance=position.distance(target);
+    const h=frame.clientHeight/(state.layout==='stacked'?2:1), distance=position.distance(target);
     const scale=2*distance*Math.tan(cameras[0].camera.fov*Math.PI/360)/Math.max(h,1);
     const right=rotation.transformVector(pc.Vec3.RIGHT,new pc.Vec3()).mulScalar(-dx*scale);
     const up=rotation.transformVector(pc.Vec3.UP,new pc.Vec3()).mulScalar(dy*scale);
@@ -156,12 +162,13 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
     surface.addEventListener('keydown',event=>{
       if(!state.ready)return;
       const actions={ArrowLeft:()=>rotate(-20,0),ArrowRight:()=>rotate(20,0),ArrowUp:()=>rotate(0,-20),ArrowDown:()=>rotate(0,20),'+':()=>zoom(.88),'=':()=>zoom(.88),'-':()=>zoom(1.12),'r':()=>setPreset(currentReference),'R':()=>setPreset(currentReference)};
+      if(event.shiftKey) Object.assign(actions,{ArrowLeft:()=>pan(-20,0),ArrowRight:()=>pan(20,0),ArrowUp:()=>pan(0,-20),ArrowDown:()=>pan(0,20)});
       if(actions[event.key]){event.preventDefault();actions[event.key]();}
     },{signal:abort.signal});
   }
   canvas.addEventListener('webglcontextlost',event=>{
     event.preventDefault();state.failed=true;state.ready=false;state.active=false;
-    onStatus('The graphics context was lost. Retry 3D or use the video tour.',true);
+    onStatus('The graphics context was lost. Retry 3D; the image gallery is still available.',true);
   },{signal:abort.signal});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)requestRender();},{signal:abort.signal});
   setPreset(0);resize();app.start();
@@ -184,8 +191,8 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
   async function load() {
     try {
       let base=0;
-      for(let i=0;i<manifest.models.length;i++) {
-        const spec=manifest.models[i], buffer=await loadModel(spec,base);
+      for(let i=0;i<models.length;i++) {
+        const spec=models[i], buffer=await loadModel(spec,base);
         if(disposed) return;
         const data=new WebSplatData(buffer);
         const resource=new pc.GSplatCompressedResource(app.graphicsDevice,data);
@@ -208,7 +215,7 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
       }
       state.ready=true;onReady(manifest);onStatus('3D ready · linked views');requestRender();
     } catch(error) {
-      if(!disposed) {state.failed=true;onStatus(`${error.message} Retry 3D or use the video tour.`,true);}
+      if(!disposed) {state.failed=true;onStatus(`${error.message} Retry 3D; the image gallery is still available.`,true);}
     }
   }
   load();
@@ -220,7 +227,7 @@ export async function createCubeViewer({canvas, frame, onStatus, onPose, onReady
     reset(){setPreset(currentReference);},
     resize,
     setActive(active){state.active=active;canvas.dataset.active=String(active);pointers.clear();if(active)requestRender();},
-    snapshot(){return {...state,canvas:[canvas.width,canvas.height],points:manifest.models.map(m=>m.points),
+    snapshot(){return {...state,canvas:[canvas.width,canvas.height],points:models.map(m=>m.points),
       cameraMatrices:cameras.map(c=>Array.from(c.getWorldTransform().data)),reference:manifest.cameras[currentReference].id,
       renderer:app.graphicsDevice.deviceType};},
     destroy(){disposed=true;state.active=false;abort.abort();observer.disconnect();worker?.terminate();pendingReject?.(new Error('Cancelled'));app.destroy();for(const resource of resources)resource.destroy();}

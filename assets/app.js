@@ -1,349 +1,201 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const video = $('scene-video'), stage = $('stage'), player = $('player');
-  const frame = $('video-frame');
-  const progress = $('timeline');
-  let scenes = [], selected = 0, selectionToken = 0;
-  let wantsPlay = true, autoTour = true, inView = true, blocked = false, failed = false;
-  let frameCallback = null, fallbackFrame = null;
-  let mode3d = false, cubeViewer = null, cubePromise = null, cubeToken = 0, cubeEpoch = 0;
-  video.muted = true;
-  video.defaultMuted = true;
-  video.playsInline = true;
+  const duration = 6000;
+  let scenes = [], selected = 0, requested = 0, selectionToken = 0;
+  let playing = true, loading = true, imageFailed = false, elapsed = 0, lastTick = performance.now();
+  let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
 
-  function formatTime(value) {
-    const seconds = Math.floor(Number.isFinite(value) ? value : 0);
-    return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+  function updateTourStatus() {
+    $('play-pause').textContent = imageFailed ? 'Retry' : playing ? 'Pause' : 'Play';
+    $('play-pause').setAttribute('aria-label', imageFailed ? 'Retry image' : playing ? 'Pause image tour' : 'Play image tour');
+    $('player-state').textContent = imageFailed ? 'Image unavailable' : loading ? 'Loading image…' : playing ? 'Auto tour · 6 s per scene' : 'Paused';
   }
 
-  function updateControls(message) {
-    if (mode3d) return;
-    const paused = !wantsPlay || blocked || failed;
-    $('play-text').textContent = paused ? 'Play' : 'Pause';
-    $('play-symbol').textContent = paused ? '▶' : 'Ⅱ';
-    $('play-pause').setAttribute('aria-label', paused ? 'Play video' : 'Pause video');
-    $('play-overlay').hidden = !blocked && !failed;
-    $('play-overlay').textContent = failed ? 'Retry video' : 'Play video';
-    if (message) $('player-state').textContent = message;
-    else if (failed) $('player-state').textContent = 'Video unavailable';
-    else if (blocked) $('player-state').textContent = 'Tap to play';
-    else if (!wantsPlay) $('player-state').textContent = 'Paused';
-    else if (!inView || document.hidden) $('player-state').textContent = 'Paused while away';
-    else if (video.readyState < 2) $('player-state').textContent = 'Loading video…';
-    else $('player-state').textContent = 'Playing · muted';
-  }
-
-  function updateTime() {
-    if (mode3d) return;
-    const duration = scenes[selected]?.duration || 8;
-    const time = Math.min(video.currentTime || 0, duration);
-    progress.value = time;
-    progress.style.setProperty('--progress', `${100 * time / duration}%`);
-    progress.setAttribute('aria-valuetext', `${formatTime(time)} of ${formatTime(duration)}`);
-    $('time-label').textContent = `${formatTime(time)} / ${formatTime(duration)}`;
-    const view = Math.min(2, Math.floor((time + .0001) * 24 / 64));
-    $('view-state').textContent = `View ${view + 1} / 3`;
-    $('view-state').title = scenes[selected]?.cameraIds[view] || '';
-  }
-
-  function fitFrame() {
+  function fitImage() {
     const scene = scenes[selected];
     if (!scene) return;
-    const ratio = mode3d ? 1475 / 954 : scene.width / scene.height;
+    const stage = $('image-stage'), ratio = scene.width / scene.height;
     const width = Math.min(stage.clientWidth, stage.clientHeight * ratio);
-    frame.style.width = `${width}px`;
-    frame.style.height = `${width / ratio}px`;
-    $('three-frame').style.width = `${width}px`;
-    $('three-frame').style.height = `${width / ratio}px`;
-    cubeViewer?.resize();
+    $('image-frame').style.width = `${width}px`;
+    $('image-frame').style.height = `${width / ratio}px`;
   }
 
-  function drawFrame() {
-    if (video.readyState < 2 || !video.videoWidth) return;
-    stage.classList.add('has-frame');
+  const imageURL = scene => matchMedia('(max-width: 640px)').matches ? scene.mobilePoster : scene.poster;
+  function preloadNext() {
+    if (scenes.length < 2) return;
+    const image = new Image();
+    image.decoding = 'async'; image.fetchPriority = 'low';
+    image.src = imageURL(scenes[(selected + 1) % scenes.length]);
   }
 
-  function stopFrameLoop() {
-    if (frameCallback !== null) video.cancelVideoFrameCallback(frameCallback);
-    if (fallbackFrame !== null) cancelAnimationFrame(fallbackFrame);
-    frameCallback = fallbackFrame = null;
-  }
-
-  function startFrameLoop() {
-    stopFrameLoop();
-    function next() {
-      drawFrame();
-      updateTime();
-      if (video.paused || video.ended) {frameCallback = fallbackFrame = null; return;}
-      if (video.requestVideoFrameCallback) frameCallback = video.requestVideoFrameCallback(next);
-      else fallbackFrame = requestAnimationFrame(next);
-    }
-    next();
-  }
-
-  async function playIfVisible() {
-    if (mode3d || !scenes.length || !wantsPlay || !inView || document.hidden || failed) {
-      video.pause();
-      updateControls();
-      return;
-    }
-    const token = selectionToken;
-    try {
-      await video.play();
-      if (token !== selectionToken) return;
-      blocked = false;
-      updateControls();
-    } catch (error) {
-      if (token !== selectionToken || error.name === 'AbortError') return;
-      if (error.name === 'NotAllowedError') blocked = true;
-      else failed = true;
-      updateControls();
-    }
-  }
-
-  function selectScene(index, userAction = false) {
+  async function selectScene(index) {
     if (!scenes.length) return;
-    if (mode3d) leave3d(false);
-    selected = (index + scenes.length) % scenes.length;
-    const scene = scenes[selected];
-    ++selectionToken;
-    stopFrameLoop();
-    video.pause();
-    blocked = failed = false;
-    if (userAction) wantsPlay = true;
-    stage.classList.remove('has-frame');
-    stage.style.setProperty('--wide-ratio', `${scene.width} / ${scene.height}`);
-    $('mobile-poster').srcset = scene.mobilePoster;
-    $('wide-poster').src = scene.poster;
-    $('wide-poster').alt = `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`;
-    $('wide-poster').width = scene.width;
-    $('wide-poster').height = scene.height;
-    $('scene-title').textContent = scene.label;
-    $('scene-counter').textContent = `${String(selected + 1).padStart(2, '0')} / ${scenes.length}`;
-    video.setAttribute('aria-label', `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`);
-    $('result-version').textContent = `${scene.label} · ${scene.version}`;
-    $('lineage-note').textContent = scene.directAncestor
-      ? 'Before is the corrected object-removal model directly upstream of the After base model.'
-      : 'Before is a genuine matching deletion model from an independent historical run. It is not the direct ancestor of After; this visual display is not a common-initialization controlled comparison.';
-    $('teacher-note').textContent = scene.historicalTeacherFitting
-      ? 'The After model includes historical post-processed teacher fitting. The displayed native renders have no new image retouching; residual artifacts remain visible.'
-      : 'The displayed native renders have no new image retouching; residual artifacts remain visible.';
-    $('source-original').href = scene.sourceVideos.original;
-    $('source-gt').href = scene.sourceVideos.gt;
-    $('source-comparison').href = scene.sourceVideos.comparison;
-    $('source-metadata').href = scene.metadata;
-    for (const button of $('scene-gallery').children) {
-      button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
+    const token = ++selectionToken;
+    requested = (index + scenes.length) % scenes.length;
+    const next = requested, scene = scenes[next];
+    loading = true; imageFailed = false; updateTourStatus();
+    try {
+      const image = new Image(); image.decoding = 'async'; image.src = imageURL(scene);
+      await image.decode();
+      if (token !== selectionToken) return;
+      selected = next;
+      $('mobile-poster').srcset = scene.mobilePoster;
+      $('scene-image').src = scene.poster;
+      $('scene-image').alt = `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`;
+      $('scene-image').width = scene.width; $('scene-image').height = scene.height;
+      $('image-stage').style.setProperty('--image-ratio', `${scene.width} / ${scene.height}`);
+      $('scene-title').textContent = scene.label;
+      $('scene-counter').textContent = `${String(selected + 1).padStart(2, '0')} / ${scenes.length}`;
+      $('player').dataset.scene = scene.id;
+      $('result-version').textContent = `${scene.label} · ${scene.version}`;
+      $('lineage-note').textContent = scene.directAncestor
+        ? 'Before is the corrected object-removal model directly upstream of the After base model.'
+        : 'Before is a genuine matching deletion model from an independent historical run, not the direct ancestor of After. This is not a common-initialization controlled comparison.';
+      $('teacher-note').textContent = scene.historicalTeacherFitting
+        ? 'The After model includes historical post-processed teacher fitting. The native renders have no new retouching; residual artifacts remain visible.'
+        : 'The native renders have no new retouching; residual artifacts remain visible.';
+      $('source-original').href = scene.sourceVideos.original;
+      $('source-gt').href = scene.sourceVideos.gt;
+      $('source-comparison').href = scene.sourceVideos.comparison;
+      $('source-metadata').href = scene.metadata;
+      for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
+      elapsed = 0; lastTick = performance.now(); loading = false;
+      $('scene-progress').value = 0; $('page-error').hidden = true;
+      fitImage(); updateTourStatus(); preloadNext();
+    } catch {
+      if (token !== selectionToken) return;
+      loading = false; imageFailed = true;
+      $('page-error').hidden = false;
+      $('page-error').textContent = 'This scene image could not be loaded. Retry or choose another scene.';
+      updateTourStatus();
     }
-    progress.max = scene.duration;
-    progress.disabled = true;
-    fitFrame();
-    video.src = scene.video;
-    video.load();
-    updateTime();
-    updateControls();
-    if (userAction && (!inView || player.getBoundingClientRect().top < -80)) {
-      player.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
-    }
-    // One progressive MP4 at a time. No eager download of the other ten scenes.
-    playIfVisible();
   }
 
   function makeGallery() {
     const fragment = document.createDocumentFragment();
     scenes.forEach((scene, index) => {
       const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'scene-card';
-      button.dataset.scene = scene.id;
-      button.setAttribute('aria-label', `Play ${scene.label}`);
-      button.setAttribute('aria-pressed', 'false');
-      const imageWrap = document.createElement('div');
-      imageWrap.className = 'scene-image';
-      const img = document.createElement('img');
-      img.src = scene.thumbnail;
-      img.alt = '';
-      img.width = 384;
-      img.height = Math.round(384 * scene.height / scene.width);
-      img.loading = 'lazy';
-      img.decoding = 'async';
-      const indicator = document.createElement('span');
-      indicator.className = 'scene-active';
-      indicator.setAttribute('aria-hidden', 'true');
-      for (let i = 0; i < 3; i++) indicator.append(document.createElement('i'));
-      imageWrap.append(img, indicator);
-      const label = document.createElement('span');
-      label.className = 'scene-name';
-      const title = document.createElement('span');
-      title.textContent = scene.label;
-      const number = document.createElement('small');
-      number.textContent = scene.id === 'cube' ? '3D' : String(index + 1).padStart(2, '0');
-      label.append(title, number);
-      button.append(imageWrap, label);
-      button.addEventListener('click', () => selectScene(index, true));
-      fragment.append(button);
+      button.type = 'button'; button.className = 'scene-card'; button.dataset.scene = scene.id;
+      button.setAttribute('aria-label', `Show ${scene.label}`); button.setAttribute('aria-pressed', 'false');
+      const wrap = document.createElement('div'); wrap.className = 'scene-image';
+      const image = document.createElement('img');
+      image.src = scene.thumbnail; image.alt = ''; image.width = 384;
+      image.height = Math.round(384 * scene.height / scene.width); image.loading = 'lazy'; image.decoding = 'async';
+      const label = document.createElement('span'); label.className = 'scene-name'; label.textContent = scene.label;
+      wrap.append(image); button.append(wrap, label);
+      button.addEventListener('click', () => selectScene(index)); fragment.append(button);
     });
     $('scene-gallery').replaceChildren(fragment);
   }
 
-  function togglePlayback() {
-    if (blocked || failed) {
-      wantsPlay = true;
-      if (failed) {selectScene(selected, true); return;}
-      blocked = false;
-    } else wantsPlay = !wantsPlay;
-    playIfVisible();
-  }
-
-  $('play-pause').addEventListener('click', togglePlayback);
-  $('play-overlay').addEventListener('click', togglePlayback);
-  $('previous').addEventListener('click', () => selectScene(selected - 1, true));
-  $('next').addEventListener('click', () => selectScene(selected + 1, true));
-  $('auto-tour').addEventListener('click', () => {
-    autoTour = !autoTour;
-    $('auto-tour').setAttribute('aria-checked', String(autoTour));
-    $('auto-tour').title = autoTour ? 'Automatically advance through all 11 scenes' : 'Repeat the selected scene';
+  // The image tour never changes, unloads, or resets the independent 3D comparison.
+  setInterval(() => {
+    const now = performance.now(), delta = now - lastTick; lastTick = now;
+    if (document.hidden || !playing || loading || imageFailed || !scenes.length) return;
+    elapsed += delta;
+    $('scene-progress').value = Math.min(1, elapsed / duration);
+    if (elapsed >= duration) selectScene(selected + 1);
+  }, 100);
+  $('previous').addEventListener('click', () => selectScene(requested - 1));
+  $('next').addEventListener('click', () => selectScene(requested + 1));
+  $('play-pause').addEventListener('click', () => {
+    if (imageFailed) { selectScene(requested); return; }
+    playing = !playing; lastTick = performance.now(); updateTourStatus();
   });
-  async function toggleFullscreen() {
+  new ResizeObserver(fitImage).observe($('image-stage'));
+
+  async function fullscreen(target, status) {
     try {
       if (document.fullscreenElement) await document.exitFullscreen();
-      else if (player.requestFullscreen) await player.requestFullscreen();
-      else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
-    } catch { if (mode3d) $('player-state').textContent = 'Full screen is unavailable'; else updateControls('Full screen is unavailable'); }
+      else await target.requestFullscreen();
+    } catch { status.textContent = 'Full screen is unavailable'; }
   }
-  $('fullscreen').addEventListener('click', toggleFullscreen);
-  $('cube-fullscreen').addEventListener('click', toggleFullscreen);
-  progress.addEventListener('input', () => {
-    if (!Number.isFinite(video.duration)) return;
-    video.currentTime = Math.min(Number(progress.value), Math.max(0, video.duration - 0.025));
-    updateTime();
-  });
-  video.addEventListener('loadedmetadata', () => {
-    const scene = scenes[selected];
-    if (!scene) return;
-    if (video.videoWidth !== scene.width || video.videoHeight !== scene.height || Math.abs(video.duration - scene.duration) > .1) {
-      failed = true;
-      video.pause();
-      updateControls('Video dimensions do not match');
-      return;
-    }
-    fitFrame();
-    progress.disabled = false;
-  });
-  video.addEventListener('loadeddata', drawFrame);
-  video.addEventListener('canplay', () => {if (!blocked) playIfVisible();});
-  video.addEventListener('playing', () => {blocked = false; drawFrame(); startFrameLoop(); updateControls();});
-  video.addEventListener('pause', () => {stopFrameLoop(); updateControls();});
-  video.addEventListener('waiting', () => {if (wantsPlay && inView) updateControls('Buffering…');});
-  video.addEventListener('seeked', () => {drawFrame(); updateTime();});
-  video.addEventListener('timeupdate', updateTime);
-  video.addEventListener('ended', () => {
-    if (mode3d || !wantsPlay || !inView || document.hidden) return;
-    if (autoTour) selectScene(selected + 1);
-    else {video.currentTime = 0; playIfVisible();}
-  });
-  video.addEventListener('error', () => {failed = true; updateControls();});
-  document.addEventListener('visibilitychange', () => playIfVisible());
-  new IntersectionObserver(entries => {
-    inView = entries[0].isIntersecting && entries[0].intersectionRatio > .08;
-    cubeViewer?.setActive(mode3d && inView);
-    playIfVisible();
-  }, {threshold: [0, .08, .2]}).observe(stage);
-  new ResizeObserver(fitFrame).observe(stage);
+  $('fullscreen').addEventListener('click', () => fullscreen($('player'), $('player-state')));
+  $('cube-fullscreen').addEventListener('click', () => fullscreen($('cube-player'), $('cube-state')));
 
-  function leave3d(resume = true) {
-    if (!scenes.length) return;
-    mode3d=false;++cubeToken;
-    cubeViewer?.setActive(false);
-    if (cubeViewer && !cubeViewer.ready) {++cubeEpoch;cubeViewer.destroy();cubeViewer=null;cubePromise=null;}
-    frame.hidden=false;$('three-frame').hidden=true;
-    $('video-controls').hidden=false;$('cube-controls').hidden=true;$('cube-render-note').hidden=true;
-    $('mode-video').setAttribute('aria-pressed','true');$('mode-3d').setAttribute('aria-pressed','false');
-    $('mode-hint').textContent='Three linked models · 110 MB on first visit';
-    stage.style.setProperty('--wide-ratio',`${scenes[selected].width} / ${scenes[selected].height}`);
-    fitFrame();updateTime();if(resume){wantsPlay=true;playIfVisible();}
+  function enableCubeControls(enabled) {
+    $('three-frame').dataset.ready = String(enabled);
+    for (const button of $('cube-controls').querySelectorAll('[data-camera],#cube-reset')) button.disabled = !enabled;
   }
-
-  async function enter3d() {
-    if (!scenes.length) return;
-    if (mode3d && cubePromise && !cubeViewer?.failed) return;
-    const index=scenes.findIndex(s=>s.id==='cube');
-    if(selected!==index) selectScene(index,true);
-    mode3d=true;const token=++cubeToken;
-    video.pause();stopFrameLoop();frame.hidden=true;$('three-frame').hidden=false;
-    $('video-controls').hidden=true;$('cube-controls').hidden=false;$('cube-render-note').hidden=false;
-    $('mode-video').setAttribute('aria-pressed','false');$('mode-3d').setAttribute('aria-pressed','true');
-    $('mode-hint').textContent='Drag and zoom · three views move together';
-    stage.style.setProperty('--wide-ratio','1475 / 954');fitFrame();
-    if(cubeViewer?.ready) {
-      cubeViewer.setActive(inView);$('player-state').textContent='3D ready · linked views';
-      const pose=cubeViewer.snapshot();
-      $('view-state').textContent=pose.preset<0?'Free view':`Matched · View ${pose.preset+1}`;
-      return;
-    }
-    if(cubeViewer){cubeViewer.destroy();cubeViewer=null;cubePromise=null;}
-    const epoch=++cubeEpoch;
-    $('cube-loading').hidden=false;$('cube-retry').hidden=true;$('cube-load-progress').hidden=false;
-    $('cube-load-progress').value=0;$('cube-load-text').textContent='Loading Cube · about 110 MB on first visit';
-    $('player-state').textContent='Preparing 3D…';$('view-state').textContent='Reference · View 1';
-    for(const name of ['original','removed','graftgs'])$(`cube-${name}-poster`).hidden=false;
-    for(const button of $('cube-controls').querySelectorAll('[data-camera],#cube-reset'))button.disabled=true;
+  function cubeError(message) {
+    cubeLoading = false; enableCubeControls(false);
+    $('cube-loading').hidden = false; $('cube-load-text').textContent = message;
+    $('cube-state').textContent = '3D unavailable';
+    $('cube-load-progress').hidden = true; $('cube-start').hidden = true;
+    $('cube-retry').hidden = false; $('cube-cancel').hidden = true;
+    $('cube-size-note').hidden = true;
+  }
+  function cancelCube() {
+    ++cubeEpoch; cubeViewer?.destroy(); cubeViewer = null; cubeLoading = false;
+    enableCubeControls(false);
+    $('cube-canvas').removeAttribute('data-diagnostics');
+    $('cube-canvas').dataset.active = 'false';
+    for (const id of ['removed', 'graftgs']) $(`cube-${id}-poster`).hidden = false;
+    $('cube-loading').hidden = false; $('cube-load-progress').hidden = true;
+    $('cube-start').hidden = false; $('cube-retry').hidden = true; $('cube-cancel').hidden = true;
+    $('cube-size-note').hidden = false; $('cube-load-text').textContent = 'Two linked 3D scenes · drag, zoom and explore';
+    $('cube-state').textContent = 'Ready to explore';
+  }
+  async function startCube() {
+    if (cubeLoading || cubeViewer?.ready) return;
+    cubeViewer?.destroy(); cubeViewer = null;
+    const epoch = ++cubeEpoch; cubeLoading = true; enableCubeControls(false);
+    $('cube-loading').hidden = false; $('cube-start').hidden = true; $('cube-retry').hidden = true;
+    $('cube-cancel').hidden = false; $('cube-load-progress').hidden = false; $('cube-load-progress').value = 0;
+    $('cube-size-note').hidden = true; $('cube-load-text').textContent = 'Loading the before and after models…';
+    $('cube-state').textContent = 'Preparing 3D…';
+    for (const id of ['removed', 'graftgs']) $(`cube-${id}-poster`).hidden = false;
     try {
-      cubePromise ??= import('./cube-viewer.js?v=20261208-3d1');
-      const {createCubeViewer}=await cubePromise;
-      if(token!==cubeToken)return;
-      const viewer=await createCubeViewer({canvas:$('cube-canvas'),frame:$('three-frame'),
-        onStatus(text,error=false,progressValue){
-          if(epoch!==cubeEpoch||!mode3d)return;
-          $('player-state').textContent=text;$('cube-load-text').textContent=text;
-          if(progressValue!==undefined)$('cube-load-progress').value=progressValue;
-          if(error){$('cube-loading').hidden=false;$('cube-retry').hidden=false;$('cube-load-progress').hidden=true;}
+      const {createCubeViewer} = await import('./cube-viewer.js?v=20261208-sections1');
+      if (epoch !== cubeEpoch) return;
+      const viewer = await createCubeViewer({canvas: $('cube-canvas'), frame: $('three-frame'),
+        onStatus(text, error = false, progress) {
+          if (epoch !== cubeEpoch) return;
+          if (error) { cubeError(text); return; }
+          $('cube-state').textContent = text; $('cube-load-text').textContent = text;
+          if (progress !== undefined) $('cube-load-progress').value = progress;
         },
-        onPose({preset,reference}) {
-          $('view-state').textContent=preset<0?'Free view':`Matched · View ${preset+1}`;
-          $('gt-reference-label').textContent=`${preset<0?'Fixed reference':'Matched camera'} · View ${reference+1}`;
-          for(const button of $('cube-controls').querySelectorAll('[data-camera]'))button.setAttribute('aria-pressed',String(Number(button.dataset.camera)===preset));
+        onPose({preset}) {
+          if (epoch !== cubeEpoch) return;
+          for (const button of $('cube-controls').querySelectorAll('[data-camera]')) button.setAttribute('aria-pressed', String(Number(button.dataset.camera) === preset));
+          if (!cubeLoading) $('cube-state').textContent = preset < 0 ? 'Free view · cameras linked' : `View ${preset + 1} · cameras linked`;
         },
-        onReady(){
-          if(epoch!==cubeEpoch||!mode3d)return;
-          $('cube-loading').hidden=true;
-          for(const button of $('cube-controls').querySelectorAll('[data-camera],#cube-reset'))button.disabled=false;
+        onReady() {
+          if (epoch !== cubeEpoch) return;
+          cubeLoading = false; $('cube-loading').hidden = true; enableCubeControls(true);
         }
       });
-      if(token!==cubeToken){viewer.destroy();return;}
-      cubeViewer=viewer;cubeViewer.setActive(inView);
-    } catch(error) {
-      if(token!==cubeToken)return;
-      $('cube-load-text').textContent=error.message;$('player-state').textContent='3D unavailable';
-      $('cube-retry').hidden=false;$('cube-load-progress').hidden=true;cubePromise=null;
-    }
+      if (epoch !== cubeEpoch) { viewer.destroy(); return; }
+      cubeViewer = viewer; cubeViewer.setActive(cubeInView && !document.hidden);
+    } catch (error) { if (epoch === cubeEpoch) cubeError(error.message); }
   }
-  $('mode-3d').addEventListener('click',enter3d);
-  $('mode-video').addEventListener('click',()=>leave3d());
-  $('cube-cancel').addEventListener('click',()=>leave3d());
-  $('cube-retry').addEventListener('click',enter3d);
-  $('cube-reset').addEventListener('click',()=>cubeViewer?.reset());
-  for(const button of $('cube-controls').querySelectorAll('[data-camera]'))button.addEventListener('click',()=>cubeViewer?.preset(Number(button.dataset.camera)));
-  // Read-only diagnostics for verifying actual camera synchronization and rendering.
-  window.graftgsViewerState=()=>({mode:mode3d?'3d':'video',scene:scenes[selected]?.id,viewer:cubeViewer?.snapshot()||null});
+  $('cube-start').addEventListener('click', startCube);
+  $('cube-retry').addEventListener('click', startCube);
+  $('cube-cancel').addEventListener('click', cancelCube);
+  $('cube-reset').addEventListener('click', () => cubeViewer?.reset());
+  for (const button of $('cube-controls').querySelectorAll('[data-camera]')) button.addEventListener('click', () => cubeViewer?.preset(Number(button.dataset.camera)));
+  new IntersectionObserver(entries => {
+    cubeInView = entries[0].isIntersecting;
+    cubeViewer?.setActive(cubeInView && !document.hidden);
+  }, {threshold: 0}).observe($('cube-stage'));
+  document.addEventListener('visibilitychange', () => {
+    lastTick = performance.now(); cubeViewer?.setActive(cubeInView && !document.hidden);
+  });
 
   fetch('./assets/results.json?v=20261208-fourgrid1').then(response => {
     if (!response.ok) throw new Error('Scene manifest unavailable');
     return response.json();
   }).then(manifest => {
     if (manifest.schemaVersion !== 3 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
-    scenes = manifest.scenes;
-    makeGallery();
-    const requested = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;
-    const index = scenes.findIndex(scene => scene.id === requested);
+    scenes = manifest.scenes; makeGallery();
+    const id = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;
+    const index = scenes.findIndex(scene => scene.id === id);
     selectScene(index < 0 ? 0 : index);
   }).catch(() => {
-    failed = true;
-    wantsPlay = false;
-    $('page-error').hidden = false;
-    $('page-error').textContent = 'The scene list could not be loaded. Refresh the page to try again.';
-    updateControls('Unable to load scenes');
-    $('play-overlay').hidden = true;
+    playing = false; loading = false;
+    $('page-error').hidden = false; $('page-error').textContent = 'The scene list could not be loaded. Refresh to try again.';
+    $('player-state').textContent = 'Images unavailable';
+    for (const id of ['play-pause', 'previous', 'next']) $(id).disabled = true;
   });
 })();
