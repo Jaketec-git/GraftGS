@@ -15,30 +15,36 @@
     $('video-retry').textContent = failed ? 'Retry video' : 'Play video';
     $('player-state').textContent = message || (failed ? 'Video unavailable' : blocked ? 'Tap to play' : !playing ? 'Paused' : document.hidden ? 'Paused while away' : video.readyState < 2 ? 'Loading video…' : 'Auto tour · muted');
   }
-  function updateTimeline() {
-    const scene = scenes[selected], time = video.currentTime || 0;
-    const view = Math.min(3, 1 + Math.floor((time + .0001) * 24 / 64));
-    $('scene-progress').value = Math.min(1, time / (scene?.duration || 8));
-    $('video-view').textContent = `View ${view} / 3`;
+  function updateTimeline(mediaTime) {
+    const scene = scenes[selected]; if (!scene) return;
+    const time = typeof mediaTime === 'number' ? mediaTime : video.currentTime || 0;
+    const frame = Math.max(0, Math.min(scene.frames - 1, Math.floor((time + .000001) * scene.fps)));
+    let view = 1;
+    while (view < scene.uniqueViewCount && scene.cutFrames[view - 1] <= frame) ++view;
+    $('scene-progress').value = Math.min(1, time / scene.duration);
+    $('video-view').textContent = `View ${view} / ${scene.uniqueViewCount}`;
     $('video-view').dataset.view = view;
-    $('video-view').title = scene?.cameraIds[view - 1] || '';
+    $('video-view').dataset.frame = frame;
+    $('video-view').title = scene.cameraIds[view - 1];
   }
   function stopFrames() {
     if (frameCallback !== null && video.cancelVideoFrameCallback) video.cancelVideoFrameCallback(frameCallback);
     frameCallback = null;
   }
-  function showFrame() {
+  function showFrame(mediaTime) {
     if (video.readyState >= 2 && video.videoWidth && !failed) $('image-frame').classList.add('has-frame');
-    updateTimeline();
+    updateTimeline(mediaTime);
   }
   function startFrames() {
     stopFrames();
-    const next = () => {
-      showFrame();
+    const next = (_now, metadata) => {
+      // Use the presented frame timestamp, so even two-frame camera holds match the label.
+      showFrame(metadata.mediaTime);
       if (!video.paused && !video.ended && video.requestVideoFrameCallback) frameCallback = video.requestVideoFrameCallback(next);
       else frameCallback = null;
     };
-    next();
+    if (video.requestVideoFrameCallback) frameCallback = video.requestVideoFrameCallback(next);
+    else showFrame();
   }
   function fitImage() {
     const scene = scenes[selected]; if (!scene) return;
@@ -132,7 +138,9 @@
   video.addEventListener('loadeddata', showFrame);
   video.addEventListener('playing', () => { blocked = false; startFrames(); updateTourStatus(); });
   video.addEventListener('pause', () => { stopFrames(); updateTourStatus(); });
-  video.addEventListener('timeupdate', showFrame);
+  video.addEventListener('timeupdate', () => {
+    if (!video.requestVideoFrameCallback || video.paused || video.ended) showFrame();
+  });
   video.addEventListener('waiting', () => { if (playing) updateTourStatus('Buffering…'); });
   video.addEventListener('ended', () => { if (playing && !document.hidden) selectScene(selected + 1); });
   video.addEventListener('error', () => { failed = true; updateTourStatus(); });
@@ -216,11 +224,18 @@
     syncTour(); cubeViewer?.setActive(cubeInView && !document.hidden);
   });
 
-  fetch('./assets/results.json?v=20261208-fourgrid1').then(response => {
+  fetch('./assets/results.json?v=20261208-multiview1').then(response => {
     if (!response.ok) throw new Error('Scene manifest unavailable');
     return response.json();
   }).then(manifest => {
-    if (manifest.schemaVersion !== 3 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
+    if (manifest.schemaVersion !== 4 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
+    for (const scene of manifest.scenes) {
+      if (!Number.isInteger(scene.uniqueViewCount) || scene.uniqueViewCount < 1 || scene.uniqueViewCount > scene.frames ||
+          scene.cameraIds.length !== scene.uniqueViewCount || new Set(scene.cameraIds).size !== scene.uniqueViewCount ||
+          scene.cutFrames.length !== scene.uniqueViewCount - 1 || scene.frames / scene.fps !== scene.duration ||
+          scene.cutFrames.some((frame, i) => frame !== Math.floor((i + 1) * scene.frames / scene.uniqueViewCount))) throw new Error('Unexpected camera sequence');
+    }
+    if (manifest.scenes.reduce((sum, scene) => sum + scene.uniqueViewCount, 0) !== manifest.uniqueViewCount) throw new Error('Unexpected view count');
     scenes = manifest.scenes; makeGallery();
     const id = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;
     const index = scenes.findIndex(scene => scene.id === id);

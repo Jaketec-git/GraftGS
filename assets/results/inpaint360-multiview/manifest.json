@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "dataset": "Inpaint360",
+  "scene_order": [
+    "cube",
+    "bag",
+    "car",
+    "cone_red",
+    "cone_yellow",
+    "doppelherz",
+    "fruits",
+    "garden_toys",
+    "redbull",
+    "toys",
+    "truck"
+  ],
+  "unique_real_view_count": 414,
+  "per_scene_counts": {
+    "cube": 53,
+    "bag": 57,
+    "car": 39,
+    "cone_red": 34,
+    "cone_yellow": 26,
+    "doppelherz": 23,
+    "fruits": 27,
+    "garden_toys": 25,
+    "redbull": 82,
+    "toys": 9,
+    "truck": 39
+  },
+  "frames_per_scene": 192,
+  "fps": 24,
+  "duration_seconds": 8,
+  "new_model_renders": 1143,
+  "byte_reused_model_PNGs": 99,
+  "training_updates": 0,
+  "source_GT_JPEGs_or_private_paths_included": false,
+  "files": [
+    {
+      "path": "bag/after.png",
+      "bytes": 2113413,
+      "SHA256": "5b23adc2583d40eebed394364fda94dfd052d5cbf71180fa7f6e4be49005b893"
+    },
+    {
+      "path": "bag/before.png",
+      "bytes": 2108471,
+      "SHA256": "7699b5577b45c11bdd1e1104dd05b3ece9cf565ba13407aa1c2af3f97b150b40"
+    },
+    {
+      "path": "bag/camera_trajectory.json",
+      "bytes": 92289,
+      "SHA256": "ef1b5f24774739d0ba3d51c07ad23ddc6c12ea60dfe84330d0a666206dc1c087"
+    },
+    {
+      "path": "bag/comparison.mp4",
+      "bytes": 26164826,
+      "SHA256": "85e7fe6026128361a3f7067af8555d36fd127411961cc5532a0acafea71f7b76"
+    },
+    {
+      "path": "bag/frame_records.json",
+      "bytes": 420859,
+      "SHA256": "56f22bc2788a8f67d7f8456dbb6d5f7b388e569b5efc2472c1916d4fa97b1a35"
+    },
+    {
+      "path": "bag/gt.mp4",
+      "bytes": 15437339,
+      "SHA256": "b3edb1ef9ac8ae98ffc8847238fa685e3e10a2225c756db90f80c2d75a37b21f"
+    },
+    {
+      "path": "bag/gt.png",
+      "bytes": 2371100,
+      "SHA256": "2d9b6b095139362d81e2fb765713d226a4054829b92d345319c6b2bbb8d75c7f"
+    },
+    {
+      "path": "bag/metadata.json",
+      "bytes": 15442,
+      "SHA256": "52502e8a2f3e0486595183f2dd233a32e4c669445edde5db7dc293292decd0e9"
+    },
+    {
+      "path": "bag/original.mp4",
+      "bytes": 13393522,
+      "SHA256": "f02b2b7096205be63205b971e62929ad5bc2e6c6a9fba5b573cf9db802480552"
+    },
+    {
+      "path": "bag/original.png",
+      "bytes": 2128230,
+      "SHA256": "47972d950a43c85a017675445d16a206c4e579898fecc8b900297bbfb7f7adeb"
+    },
+    {
+      "path": "car/after.png",
+      "bytes": 3664279,
+      "SHA256": "b1cdc0a8e0a8ee8798fc0593b8a742d885f0ff56554a1372c48dadb99c232217"
+    },
+    {
+      "path": "car/before.png",
+      "bytes": 3366822,
+      "SHA256": "7f02b8d479a1467740b917acce4c66e8899da53396c2bbb9e9dea930199b1580"
+    },
+    {
+      "path": "car/camera_trajectory.json",
+      "bytes": 63610,
+      "SHA256": "9158894d27aff94552f25779a3bf68f52ded24fa59ff08beda2f2a38412911d7"
+    },
+    {
+      "path": "car/comparison.mp4",
+      "bytes": 21183615,
+      "SHA256": "160f59843ef17215c87777e979c8353d9b82e99a590349029292ba8453c09144"
+    },
+    {
+      "path": "car/frame_records.json",
+      "bytes": 374284,
+      "SHA256": "d8bcb9d70e72887a3658078ba8a1f74c41900540fddcb00565297164108f3562"
+    },
+    {
+      "path": "car/gt.mp4",
+      "bytes": 11694125,
+      "SHA256": "2ce6f5368f4cbf6ad0189cf67b09db36e36c5f6df4da08039fca76956931569d"
+    },
+    {
+      "path": "car/gt.png",
+      "bytes": 3487039,
+      "SHA256": "47e97924a1d2adcdb296f183e9ba5374aa5e5dd922f46d8fd874f9aa5518437c"
+    },
+    {
+      "path": "car/metadata.json",
+      "bytes": 15107,
+      "SHA256": "2c5782d88aee21b97be7b0a18a1f7007c0e9f7258b3c30f51132ce057800096b"
+    },
+    {
+      "path": "car/original.mp4",
+      "bytes": 9923968,
+      "SHA256": "c55fc457d1d1c28d0f352e055409d1b6cd42cab64c3fec3094dfc6d285359eb4"
+    },
+    {
+      "path": "car/original.png",
+      "bytes": 3325794,
+      "SHA256": "680886dbf12050bd3da9bb1717acdaa2529e7a94ad9e4aaa0d8339ee3851f4ac"
+    },
+    {
+      "path": "cone_red/after.png",
+      "bytes": 2957310,
+      "SHA256": "16f132c60763664f8de45788d011db15e00352db86f9e8cb8e19a9dc5b329934"
+    },
+    {
+      "path": "cone_red/before.png",
+      "bytes": 2952663,
+      "SHA256": "416cd4a07dabf32e1f3eec761ef4d4d8bcee4704719c8b04544c11c087f1a3af"
+    },
+    {
+      "path": "cone_red/camera_trajectory.json",
+      "bytes": 55463,
+      "SHA256": "ae4ec8402d6d670494c0acf23ff27b0eed521d7b41861ce1f3f2107b58d8275e"
+    },
+    {
+      "path": "cone_red/comparison.mp4",
+      "bytes": 27337444,
+      "SHA256": "5e80ae60aed23dc316521e34e95a6fdc1deeb2e8052ee6dc9a06454e49e69d23"
+    },
+    {
+      "path": "cone_red/frame_records.json",
+      "bytes": 361147,
+      "SHA256": "5954e890e8177d41cad230d657c0ab1960ca077418d04073f2e96391e9f9533f"
+    },
+    {
+      "path": "cone_red/gt.mp4",
+      "bytes": 14305049,
+      "SHA256": "09b44eca8f6a08c690336b52410d319686a651eb7a785e144518125070a2fd44"
+    },
+    {
+      "path": "cone_red/gt.png",
+      "bytes": 3094494,
+      "SHA256": "0029adc994c63cc7174672f1dd34ca1f50205ceb3d845cb89bb815d984acf904"
+    },
+    {
+      "path": "cone_red/metadata.json",
+      "bytes": 15135,
+      "SHA256": "b4037523e1c127e286b3a347c1035e1842a87c39760a8d90c76d8f70961ebca8"
+    },
+    {
+      "path": "cone_red/original.mp4",
+      "bytes": 13497456,
+      "SHA256": "5b3d5384fefcf3ef52bede63cc6d4d0bbc6c68427ac226f91f588172490f1204"
+    },
+    {
+      "path": "cone_red/original.png",
+      "bytes": 2929168,
+      "SHA256": "3be43249c737cbb2eabe809a960c102c7f2b8900dc1dc57ed3531fbdb6108771"
+    },
+    {
+      "path": "cone_yellow/after.png",
+      "bytes": 2518552,
+      "SHA256": "74ca2b293d37d98a1fea93218a2c07278e7e7bbe6a036221543187c6ded05979"
+    },
+    {
+      "path": "cone_yellow/before.png",
+      "bytes": 2490268,
+      "SHA256": "5aa8c5d509235ff9c54172b8cd7228915b97b5ea9b262a1844015bcd162315ce"
+    },
+    {
+      "path": "cone_yellow/camera_trajectory.json",
+      "bytes": 42615,
+      "SHA256": "6075951ea9337974856c19a2e6a61ff8c42e704bff6f7acf01032d5b7071404f"
+    },
+    {
+      "path": "cone_yellow/comparison.mp4",
+      "bytes": 18409368,
+      "SHA256": "c5c1f0fa103223409557921f398bb1aad7a5f020c4f5bfec30e4b7645b0de8a1"
+    },
+    {
+      "path": "cone_yellow/frame_records.json",
+      "bytes": 340364,
+      "SHA256": "03fa1c6c172e79fc867124124a3945c1ccf9ddd5c45beac59d0393247b9258f8"
+    },
+    {
+      "path": "cone_yellow/gt.mp4",
+      "bytes": 10420809,
+      "SHA256": "89ea94d10788c64b38e7eeef4563c2c28b277aa135842f0baee4a1f06511e43f"
+    },
+    {
+      "path": "cone_yellow/gt.png",
+      "bytes": 2715079,
+      "SHA256": "6d0ff3bfc537f06529ccbcafceeeb7a07b2e561de68b33d7be122316181f9f88"
+    },
+    {
+      "path": "cone_yellow/metadata.json",
+      "bytes": 14904,
+      "SHA256": "f029be615ade7b66b6dd0e135322cd15fdb0cd0191668159854cdbd1cf4f58be"
+    },
+    {
+      "path": "cone_yellow/original.mp4",
+      "bytes": 9107533,
+      "SHA256": "30513b437b47af1db80cba93aba805026961026b5007688d79a46eefc7ae771b"
+    },
+    {
+      "path": "cone_yellow/original.png",
+      "bytes": 2461418,
+      "SHA256": "9016a9fa9245d7eab0404de7aaf7ac0b0821a66bddebeda0dd3c1e005d92fd02"
+    },
+    {
+      "path": "cube/after.png",
+      "bytes": 1347694,
+      "SHA256": "562723adb906e2653cb4c58c808a59ca864a348bf36a8f719a7d6079c61b81ce"
+    },
+    {
+      "path": "cube/before.png",
+      "bytes": 1323206,
+      "SHA256": "ce834bc37730332ae7610a24c18201d2566794d7f96aa8ea45d65ee07aa6cc07"
+    },
+    {
+      "path": "cube/camera_trajectory.json",
+      "bytes": 85985,
+      "SHA256": "73ed3298c4ab1c5306ef7cf64281b18ba106b0f45793bb568874776a1b9a9ad4"
+    },
+    {
+      "path": "cube/comparison.mp4",
+      "bytes": 9460208,
+      "SHA256": "4956e5cff482d2cb2b8eab311c114df5faecdca997ceed5e770c6b5ed0449970"
+    },
+    {
+      "path": "cube/frame_records.json",
+      "bytes": 410476,
+      "SHA256": "21e97616804c2169b7c48384adf1fc85fc82755da515db3238559cd1ef755075"
+    },
+    {
+      "path": "cube/gt.mp4",
+      "bytes": 4827773,
+      "SHA256": "eb29c99dc82711ae0d232ea21a67500c87eb535f29f1674725b04a9ede426b6e"
+    },
+    {
+      "path": "cube/gt.png",
+      "bytes": 1782233,
+      "SHA256": "07489eb6c5917001c3f379683c9fff248fcf63524af4b8b0b99917d4c7432c92"
+    },
+    {
+      "path": "cube/metadata.json",
+      "bytes": 15249,
+      "SHA256": "87a56a5458c97c5d5a954ac1ccf4718bab4f85aa30daffba13c0f357b97aaaef"
+    },
+    {
+      "path": "cube/original.mp4",
+      "bytes": 5780094,
+      "SHA256": "42e97c05cd4756acd7726d16a610dfd8b106fd7320d4dd1fcfbaac0362b2228e"
+    },
+    {
+      "path": "cube/original.png",
+      "bytes": 1383551,
+      "SHA256": "f787df1b6cebdc154875421f0eb34c45459125b98f912d89c6d418ab6063824c"
+    },
+    {
+      "path": "doppelherz/after.png",
+      "bytes": 1843612,
+      "SHA256": "4dd8f7b8992420a00b9b4937472487726452d601f9eac31b295bdf5f7d5f2fc0"
+    },
+    {
+      "path": "doppelherz/before.png",
+      "bytes": 1812588,
+      "SHA256": "83c515d973c630553b5d0b44a0b6624ae69d636c43aa16cbcd80ae23b2a6574f"
+    },
+    {
+      "path": "doppelherz/camera_trajectory.json",
+      "bytes": 37828,
+      "SHA256": "c569dc29caa13aabfd73275b420cd05b85411d660c1851205e6ea7b40efd79c3"
+    },
+    {
+      "path": "doppelherz/comparison.mp4",
+      "bytes": 8594498,
+      "SHA256": "78a5045f03f002b9210855205b0b6dd82da058b1f9ebf4841bfd7b6c7d215c73"
+    },
+    {
+      "path": "doppelherz/frame_records.json",
+      "bytes": 332566,
+      "SHA256": "397e14c76f66c89e8297b42e811d0631cc8810a1a9efd2ead4319e67a402a6f2"
+    },
+    {
+      "path": "doppelherz/gt.mp4",
+      "bytes": 4991639,
+      "SHA256": "03ab860535004482d09c5ef9fb13510beff8efecf58991d7ddff19900d3402b8"
+    },
+    {
+      "path": "doppelherz/gt.png",
+      "bytes": 2171575,
+      "SHA256": "05cda59abdc5978f388018c01ad6bf14558f3e3679ea23002b7bfc6956e1f4ae"
+    },
+    {
+      "path": "doppelherz/metadata.json",
+      "bytes": 14817,
+      "SHA256": "fa26c5449380cb9406f68fbb64d27da02835dfeb0b1b36ff8f50f5e2b85fb632"
+    },
+    {
+      "path": "doppelherz/original.mp4",
+      "bytes": 4313276,
+      "SHA256": "366f0f46b884e49ee262ab5ce48a3d82fb57932335807b23285bd98e353ca64b"
+    },
+    {
+      "path": "doppelherz/original.png",
+      "bytes": 1830306,
+      "SHA256": "fd6cc1d582b23c3381bab2930a0a4ab46238fb8637edc1b27d54e76af6d19106"
+    },
+    {
+      "path": "fruits/after.png",
+      "bytes": 1069417,
+      "SHA256": "d2e87f4fb815806da78376a8387a13ee74c66763c5d43314c6901acc0a049290"
+    },
+    {
+      "path": "fruits/before.png",
+      "bytes": 1060278,
+      "SHA256": "f3b7e3c74d6a878d897b7c36a6f04ae73e25bcac4156ee64368d404113de90fe"
+    },
+    {
+      "path": "fruits/camera_trajectory.json",
+      "bytes": 44277,
+      "SHA256": "92de19419e769e8b8789e24fd6d85e91986f5bb8a20a2f97a9e1136e36d0167d"
+    },
+    {
+      "path": "fruits/comparison.mp4",
+      "bytes": 6506201,
+      "SHA256": "1f88c21f0a8422d09e3122e073c5c71814f7dead7f8e419c35e7c8d5936e2ee5"
+    },
+    {
+      "path": "fruits/frame_records.json",
+      "bytes": 343011,
+      "SHA256": "4862158f8048b5d0dd1d79d324ca9b14d8f7d99c0a07b8fc298acc4a0c00f75a"
+    },
+    {
+      "path": "fruits/gt.mp4",
+      "bytes": 3928470,
+      "SHA256": "2d7e391b414728218dfe697a533dc5c5f2ecf09f397a39faf644e62688fa9af4"
+    },
+    {
+      "path": "fruits/gt.png",
+      "bytes": 1588983,
+      "SHA256": "74067cc815c09e3823cb5e16b629cc9069587f6cbcdeff6bac7f299d72be7c23"
+    },
+    {
+      "path": "fruits/metadata.json",
+      "bytes": 14759,
+      "SHA256": "5447c605c52dd373f3b031f297374b66c4a6a984f8cdcf61e2db06e1987f3ce8"
+    },
+    {
+      "path": "fruits/original.mp4",
+      "bytes": 3382266,
+      "SHA256": "27a9d023c66b09b2fb3e5bdaae69e8056f91e5e3ee957503b1172ca61b675820"
+    },
+    {
+      "path": "fruits/original.png",
+      "bytes": 1082675,
+      "SHA256": "1c9a97d884bcb98eee8cd2e0a853a217996b58a05d38f63b714038f32c88a922"
+    },
+    {
+      "path": "garden_toys/after.png",
+      "bytes": 2644754,
+      "SHA256": "dc7ec56c35748e325bfe064fee183abada8f181e81af61f4a0539de4381284b5"
+    },
+    {
+      "path": "garden_toys/before.png",
+      "bytes": 2671739,
+      "SHA256": "22e077991ef1e91bb72e104df2ef094232139817ee444aab9de25c6e5f107da8"
+    },
+    {
+      "path": "garden_toys/camera_trajectory.json",
+      "bytes": 41041,
+      "SHA256": "e13f26438961d2b62748ed98e314b552ffd32e24d2a23ca5c6eb701fd45cef93"
+    },
+    {
+      "path": "garden_toys/comparison.mp4",
+      "bytes": 20924809,
+      "SHA256": "4018c5c5263e10a37208e54b12fcdeaafd3782ae73116d88659f940640d3bb40"
+    },
+    {
+      "path": "garden_toys/frame_records.json",
+      "bytes": 337766,
+      "SHA256": "6678da39b997661bf4221f9b57c4e91422954e57f8d74905a1ed9ffb9677b07a"
+    },
+    {
+      "path": "garden_toys/gt.mp4",
+      "bytes": 11362282,
+      "SHA256": "c1f54d86ff78d9ebcbc6a76407005c10d5e3445463d2779cedf019138402a804"
+    },
+    {
+      "path": "garden_toys/gt.png",
+      "bytes": 2758551,
+      "SHA256": "d11cfae72fcd3736c95b5825af0512b96deb2d6a64f9383b1ca215518e2c8823"
+    },
+    {
+      "path": "garden_toys/metadata.json",
+      "bytes": 14712,
+      "SHA256": "c48eb2491deb035dde4258e8c38c1468d1cb5929be36c8a06304442d958fb365"
+    },
+    {
+      "path": "garden_toys/original.mp4",
+      "bytes": 10507252,
+      "SHA256": "0efed35ee680185a090a175fd223bf47aa741c6ca7c4fe646de8561b53e2a3eb"
+    },
+    {
+      "path": "garden_toys/original.png",
+      "bytes": 2668594,
+      "SHA256": "06699ecb74307589c11a62446ff5e1a1b1a9f406b1ecc71ed9737d559bf00ec0"
+    },
+    {
+      "path": "redbull/after.png",
+      "bytes": 2168180,
+      "SHA256": "a5c2ea7d2e9c722bf4adc1260f823a1437d3059c009923287b4362e5a79eaf92"
+    },
+    {
+      "path": "redbull/before.png",
+      "bytes": 2172966,
+      "SHA256": "48fdb32532c2a256a558d7202bb2c670ec3a4b82b6dc86b432b76148fb93f603"
+    },
+    {
+      "path": "redbull/camera_trajectory.json",
+      "bytes": 132474,
+      "SHA256": "102a28bf18b8be5640f424fc4a8fb411f92f3cf9aa54d025963fa4cd890b2d1f"
+    },
+    {
+      "path": "redbull/comparison.mp4",
+      "bytes": 29644253,
+      "SHA256": "49aee721e3259875562f32e50d1a177d3f378ab0398505150f88238f8e53043c"
+    },
+    {
+      "path": "redbull/frame_records.json",
+      "bytes": 485740,
+      "SHA256": "61858f210842cdaf7a8b019f6a4f771d507eb634dd1b599f1ac3cd39938ccf36"
+    },
+    {
+      "path": "redbull/gt.mp4",
+      "bytes": 16999258,
+      "SHA256": "bc4ebb67c63cbe4f44dffd189f5c3249d28afd0759de098900eec9e5a32cb387"
+    },
+    {
+      "path": "redbull/gt.png",
+      "bytes": 2265598,
+      "SHA256": "d5375a9db9d4981061be8f24e600e28b2728c8fcdfc1996cdc88c9bd841d4131"
+    },
+    {
+      "path": "redbull/metadata.json",
+      "bytes": 16378,
+      "SHA256": "560cac26a5036a3dc1d78693f04fb6bc1550901af774a8e6a309f89864aa412c"
+    },
+    {
+      "path": "redbull/original.mp4",
+      "bytes": 15090183,
+      "SHA256": "eecb506d8d068787b04a13670595dabb38d49ff469a9408b20af8707fbaddd1c"
+    },
+    {
+      "path": "redbull/original.png",
+      "bytes": 2198883,
+      "SHA256": "2252d53d936114c10130952ecb1853857ef782e8143a4986b661690ee68719cd"
+    },
+    {
+      "path": "toys/after.png",
+      "bytes": 2236113,
+      "SHA256": "c06ea1d9a363d110ff9930c5f219a14fc9a5816a6797700d84999570c32342be"
+    },
+    {
+      "path": "toys/before.png",
+      "bytes": 2201553,
+      "SHA256": "9c5a8acc6613236d6ee7092929227ad0dd9686509718342d07c3af04b16eb78f"
+    },
+    {
+      "path": "toys/camera_trajectory.json",
+      "bytes": 15345,
+      "SHA256": "b988b184b616917ae545a445cb21563b92ddf71a2f45f0577a92d4a91e638295"
+    },
+    {
+      "path": "toys/comparison.mp4",
+      "bytes": 7102934,
+      "SHA256": "7827a678aa03a4e54b6c1b61bb13cef0816d6ef954a939ad767788433c265e5d"
+    },
+    {
+      "path": "toys/frame_records.json",
+      "bytes": 296087,
+      "SHA256": "8915db25ae7e553e8cde9ae5ae12fe01df067639794f82c4178538dc374b5a0b"
+    },
+    {
+      "path": "toys/gt.mp4",
+      "bytes": 3981441,
+      "SHA256": "3c9b1e802e059ae9a28d2339eb784657ee2386bae5efb467f88eda99b959052d"
+    },
+    {
+      "path": "toys/gt.png",
+      "bytes": 2429479,
+      "SHA256": "a84cb666b29bd8975143410e331201471e6743d48718bc663b0355fc0e7b917e"
+    },
+    {
+      "path": "toys/metadata.json",
+      "bytes": 14206,
+      "SHA256": "1c99c40934e8551b94018e6bd59ee896993c33e22056214489f50e4de3e36951"
+    },
+    {
+      "path": "toys/original.mp4",
+      "bytes": 3560160,
+      "SHA256": "c6943d222f7dee75437aa63e50b0b4eb624fe3c01ebfc03c1c3959feaf8ba76e"
+    },
+    {
+      "path": "toys/original.png",
+      "bytes": 2230463,
+      "SHA256": "3dad631e2b19c604802e4b8f55ea6eefa13bfb94990f8af157f4dbd84cc6b128"
+    },
+    {
+      "path": "truck/after.png",
+      "bytes": 1499059,
+      "SHA256": "e8a788dc3a6984689120dbfa7fb0c3b768b10d3f623281a2f850139f7d15f2ab"
+    },
+    {
+      "path": "truck/before.png",
+      "bytes": 1502485,
+      "SHA256": "abb41d2735c1412ae4c0c22b19bf8b95f333d1752e0f2e663d54f8c7a7aaff13"
+    },
+    {
+      "path": "truck/camera_trajectory.json",
+      "bytes": 63467,
+      "SHA256": "72376abba6b95c895300561dee2938a2225039971bf58816ff1cc7f3aa6bc360"
+    },
+    {
+      "path": "truck/comparison.mp4",
+      "bytes": 10498243,
+      "SHA256": "d12663e13fe92c9a99b33c8643803f3977514661b21623d3cc91ea6c00665882"
+    },
+    {
+      "path": "truck/frame_records.json",
+      "bytes": 374128,
+      "SHA256": "2385859beac013eb51a411801950f7f5a55d34b72a126b8150fcaa64e4096ab4"
+    },
+    {
+      "path": "truck/gt.mp4",
+      "bytes": 6147334,
+      "SHA256": "85cf660aca45293b37a23b380bfea6bb60312f7214fd84bc826c830d42a15701"
+    },
+    {
+      "path": "truck/gt.png",
+      "bytes": 1746464,
+      "SHA256": "60f6a36698b0c33a1087d8e28eef6a82386b747ddaf8404b1900f50f6c6f40a0"
+    },
+    {
+      "path": "truck/metadata.json",
+      "bytes": 14906,
+      "SHA256": "7f231734981c9c7c89c3c3b3b564900d57ed8fe6c07d093f54c307b38c1c40b7"
+    },
+    {
+      "path": "truck/original.mp4",
+      "bytes": 5678598,
+      "SHA256": "5ad5ee2beb79c41b88970c9e0730c1c7ff696bda463d8a5d6af3fa3b015a7de4"
+    },
+    {
+      "path": "truck/original.png",
+      "bytes": 1547749,
+      "SHA256": "2610800a5f8b14d3ea130c86888ca67c49befe6d3e8283f0780cc075ded04f3e"
+    },
+    {
+      "path": "网页接入说明.txt",
+      "bytes": 3812,
+      "SHA256": "3bcddb60efc74c4ea202ab9d75086b504c4b92a2310f3d85ef4e2fd5b7b0d464"
+    }
+  ]
+}

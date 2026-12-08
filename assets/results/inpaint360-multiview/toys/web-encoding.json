@@ -1,0 +1,37 @@
+{
+  "scene": "toys",
+  "sourceManifestSHA256": "734acb703f9e5d83bb06dbc95ef8d4f6213098720a2ed7306e17065c2faa90eb",
+  "sourceSHA256": {
+    "original": "c6943d222f7dee75437aa63e50b0b4eb624fe3c01ebfc03c1c3959feaf8ba76e",
+    "gt": "3c9b1e802e059ae9a28d2339eb784657ee2386bae5efb467f88eda99b959052d",
+    "comparison": "7827a678aa03a4e54b6c1b61bb13cef0816d6ef954a939ad767788433c265e5d"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "f21565188f43e66afd30a4ccf2d7f9a493f79cbde86c5b97634d2c86f52311a1",
+  "bytes": 6276164,
+  "width": 1920,
+  "height": 1240,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "uniqueViewCount": 9,
+  "cutFrames": [
+    21,
+    42,
+    64,
+    85,
+    106,
+    128,
+    149,
+    170
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / no audio",
+  "note": "Single packed video from the three synchronized public source videos; equal pane scaling. Lossy web derivative. No frame interpolation, retouching, camera reordering, color correction or scientific rendering."
+}

@@ -1,0 +1,27 @@
+GraftGS Inpaint360 多真实机位四宫格接入（2026-12-08）
+
+用本目录 Inpaint360_FourGridMultiViewAssets 替换网页上方旧三机位四宫格素材。下方独立Cube交互保持；本任务未修改网页或上线。
+11场共414个真实测试机位，每场24fps、192帧、8秒；重复帧不是新机位。所有机位均严格按冻结scene_manifest.json的tests[]原顺序，无挑帧、删视角、插值相机或生成GT。
+每场 original.mp4、gt.mp4 为单路，comparison.mp4 左Removed右GraftGS。三路共用相机/PTS/切换边界。网页可再合成每格960宽的单个四宫格视频；不要混回旧平滑comparison。
+网页须读取每场metadata.json中的unique_view_count、ordered_camera_ids、cut_frames；显示View i/N并根据新segments切换，不能保留写死的View1/3和64/128。camera_trajectory.json可无歧义展开192帧。
+Original是删除前高斯模型的原生render，不是同机位带物体实拍；GT是真实object-free test JPEG按RGB+BICUBIC冻结resolution2处理。四路再共同用LANCZOS缩放到1280宽偶数高度。
+各场 original.png/gt.png/before.png/after.png 为第一个真实机位无损原生PNG。全部1656张四路源PNG留在实验端审计目录；本地_local_only提供首/中/末核验材料，不能部署。
+
+机位数和帧序：
+cube: N=53; test_IMG_0726 → test_IMG_0778; 相邻最大旋转差=46.66度；末→首旋转差=31.06度。
+bag: N=57; test_IMG_0186 → test_IMG_0242; 相邻最大旋转差=82.71度；末→首旋转差=57.30度。
+car: N=39; test_IMG_0103 → test_IMG_0141; 相邻最大旋转差=22.41度；末→首旋转差=116.06度。
+cone_red: N=34; test_IMG_3057 → test_IMG_3090; 相邻最大旋转差=27.73度；末→首旋转差=75.31度。
+cone_yellow: N=26; test_IMG_1135 → test_IMG_1160; 相邻最大旋转差=99.14度；末→首旋转差=137.41度。
+doppelherz: N=23; test_IMG_3570 → test_IMG_3592; 相邻最大旋转差=39.42度；末→首旋转差=12.98度。
+fruits: N=27; test_IMG_2366 → test_test_IMG_2365; 相邻最大旋转差=140.92度；末→首旋转差=20.39度。
+garden_toys: N=25; test_IMG_2368 → test_IMG_2392; 相邻最大旋转差=23.74度；末→首旋转差=36.13度。
+redbull: N=82; test_IMG_2863 → test_IMG_2944; 相邻最大旋转差=56.33度；末→首旋转差=78.31度。
+toys: N=9; test_IMG_1555 → test_IMG_1563; 相邻最大旋转差=51.90度；末→首旋转差=119.80度。
+truck: N=39; test_IMG_0976 → test_IMG_1014; 相邻最大旋转差=48.68度；末→首旋转差=140.84度。
+
+真实拍摄存在跨段跳变，本方案为更密集真实机位序列，不是连续平滑360度环绕，不保证无缝。fruits末机位test_test_IMG_2365是冻结清单中的真实标识，已核对应JPEG/相机，未擅自改名。
+当前Ours-Visual-v1各场完整模型保持，9场Removed不是After直接祖先，属于展示比较而非共同起点因果消融；历史PP教师拟合来源继续披露，本轮没有新增图像PP。模型残片、接缝、纹理扭曲等均原样保留。
+本轮0训练/0模型mask修改；1143次新原生渲染＋99张已有模型PNG字节复用，合计1242张模型图。GT为414张独立照片：原始GT JPEG在预检中414次RGB解码，导出中414次解码，独立抽查33次重新处理，勿称0GT读取；派生PNG的格式核验读取另计。GT只用于展示/格式核验，不训练、不评价选优。
+全414机位四路来源/模型七字段锁/相机SHA/1656PNG SHA与像素/全部6336视频PTS/每个硬切两侧共2484解码样本检查已完成。人工目视范围另见本地审核记录，不声称全414视角人工检查。
+public目录无私有服务器路径、原始GT JPEG、权重或训练日志。原交付包保持；只在网页核对通过后替换上方素材。

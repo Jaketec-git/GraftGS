@@ -1,0 +1,51 @@
+{
+  "scene": "doppelherz",
+  "sourceManifestSHA256": "734acb703f9e5d83bb06dbc95ef8d4f6213098720a2ed7306e17065c2faa90eb",
+  "sourceSHA256": {
+    "original": "366f0f46b884e49ee262ab5ce48a3d82fb57932335807b23285bd98e353ca64b",
+    "gt": "03ab860535004482d09c5ef9fb13510beff8efecf58991d7ddff19900d3402b8",
+    "comparison": "78a5045f03f002b9210855205b0b6dd82da058b1f9ebf4841bfd7b6c7d215c73"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "433af3750898eed4b369dcd0a9b6604966d72f10fa4bc70ca7ce51729038d576",
+  "bytes": 8279560,
+  "width": 1920,
+  "height": 1240,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "uniqueViewCount": 23,
+  "cutFrames": [
+    8,
+    16,
+    25,
+    33,
+    41,
+    50,
+    58,
+    66,
+    75,
+    83,
+    91,
+    100,
+    108,
+    116,
+    125,
+    133,
+    141,
+    150,
+    158,
+    166,
+    175,
+    183
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / no audio",
+  "note": "Single packed video from the three synchronized public source videos; equal pane scaling. Lossy web derivative. No frame interpolation, retouching, camera reordering, color correction or scientific rendering."
+}

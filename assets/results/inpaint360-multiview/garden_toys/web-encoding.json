@@ -1,0 +1,53 @@
+{
+  "scene": "garden_toys",
+  "sourceManifestSHA256": "734acb703f9e5d83bb06dbc95ef8d4f6213098720a2ed7306e17065c2faa90eb",
+  "sourceSHA256": {
+    "original": "0efed35ee680185a090a175fd223bf47aa741c6ca7c4fe646de8561b53e2a3eb",
+    "gt": "c1f54d86ff78d9ebcbc6a76407005c10d5e3445463d2779cedf019138402a804",
+    "comparison": "4018c5c5263e10a37208e54b12fcdeaafd3782ae73116d88659f940640d3bb40"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "6f2732485bd2ff2c4c66c3bbcb4cdfa4160d88e93204091326a6f47f27de5808",
+  "bytes": 20266609,
+  "width": 1920,
+  "height": 1248,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "uniqueViewCount": 25,
+  "cutFrames": [
+    7,
+    15,
+    23,
+    30,
+    38,
+    46,
+    53,
+    61,
+    69,
+    76,
+    84,
+    92,
+    99,
+    107,
+    115,
+    122,
+    130,
+    138,
+    145,
+    153,
+    161,
+    168,
+    176,
+    184
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / no audio",
+  "note": "Single packed video from the three synchronized public source videos; equal pane scaling. Lossy web derivative. No frame interpolation, retouching, camera reordering, color correction or scientific rendering."
+}

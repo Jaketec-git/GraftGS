@@ -4,16 +4,16 @@ Live page: https://jaketec-git.github.io/GraftGS/
 
 Two independent sections are visible on the same page:
 
-- The upper video carousel displays all 11 scenes in four synchronized panels: Original / Ground truth / Removed / GraftGS. Every 8-second video contains three real reference views, switching at 2.67 and 5.33 seconds. The tour advances automatically on the video ended event and wraps after scene 11. Playback is muted and inline, with pause, manual selection, retry and full screen. Only the selected packed MP4 is downloaded; a WebP poster is shown until its first decoded frame.
+- The upper video carousel displays all 11 scenes in four synchronized panels: Original / Ground truth / Removed / GraftGS. Every 8-second video includes all frozen real test views for its scene. The 11 scenes total 414 views, with 53 for Cube. A single packed MP4 keeps all four panels synchronized, and the indicator uses the presented frame timestamp and per-scene cut boundaries. The tour advances automatically on the video ended event and wraps after scene 11. Playback is muted and inline, with pause, manual selection, retry and full screen. Only the selected packed MP4 is downloaded; a WebP poster is shown until its first decoded frame.
 - The lower section shows Cube's Removed and GraftGS models as a real WebGL2 Gaussian-splat comparison. Desktop uses two columns and mobile uses two rows. Changing a video scene never changes or resets the 3D viewer.
 
-Original is a reconstruction rendered before object removal, not an object-present photograph at the test camera. GT is a real object-free photograph. The preserved source videos contain three real shared cameras with 64-frame holds at 24 fps and hard cuts at frames 64 and 128. They are available in the video section's source links. No new image assets, synthetic intermediate GT views, video interpolation, training or native renders were created for the layout change.
+Original is a reconstruction rendered before object removal, not an object-present photograph at the test camera. GT is a real object-free photograph. The preserved source videos follow each frozen tests[] list without reordering or omissions. For N views, each real view j begins at floor(j*192/N), at 24 fps for 192 frames. All four panels cut together; capture gaps are preserved, with no continuous or seamless orbit claim. They are available in the video section's source links. This website update composes only the new delivered videos and first-view images into web derivatives. It performs no scientific rendering, training, synthetic GT generation, video interpolation or model changes.
 
 ## Interactive Cube
 
 Click **Load interactive comparison** to download only Removed (745,997 points) and GraftGS (973,970 points), totaling 71,512,980 bytes. The original model remains in the historical public asset package but is not requested by this viewer. The two complete web derivatives and engine are unchanged from the prior reviewed release.
 
-Drag either panel to orbit, scroll or pinch to zoom, and Shift-drag/right-drag to pan. Arrow keys rotate; Shift-arrow keys pan; +/− zoom; R resets. Both camera transforms and fields of view remain identical. View buttons 1–3 restore the delivered reference camera poses. There is no arbitrary-view GT panel in the 3D section. GT is shown at the three real reference cameras in the video comparison above.
+Drag either panel to orbit, scroll or pinch to zoom, and Shift-drag/right-drag to pan. Arrow keys rotate; Shift-arrow keys pan; +/− zoom; R resets. Both camera transforms and fields of view remain identical. View buttons 1–3 restore the delivered reference camera poses. There is no arbitrary-view GT panel in the 3D section. GT is shown at all 53 captured Cube cameras in the video comparison above.
 
 Model download and decompression run in a worker after the user opens 3D, with progress, cancellation and retry. Rendering is on demand and inactive when the 3D section is off screen. The video tour advances when playback ends, pauses in a hidden browser tab, and keeps its own selected scene. Neither section switches the other section's mode.
 
@@ -38,3 +38,5 @@ The checker verifies public handoff hashes, preserved source media, the four-pan
 ## Publication
 
 The dedicated gh-pages branch of Jaketec-git/GraftGS, root folder, is the GitHub Pages source. Publish the reviewed build with a normal non-force HEAD:refs/heads/gh-pages push. Preserve the publication checkout's .gitattributes rule '* -text'. Scientific code release work remains separate.
+
+The active public video package is assets/results/inpaint360-multiview. The superseded smooth two-panel and three-view four-panel packages remain in the local source archives and Git history, and are excluded from the current Pages build to keep the published site below the hosting size limit. Public source clips and camera metadata remain linked from the page.

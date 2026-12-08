@@ -1,0 +1,5117 @@
+{
+  "scene": "redbull",
+  "dataset": "Inpaint360",
+  "unique_view_count": 82,
+  "ordered_camera_ids": [
+    "test_IMG_2863",
+    "test_IMG_2864",
+    "test_IMG_2865",
+    "test_IMG_2866",
+    "test_IMG_2867",
+    "test_IMG_2868",
+    "test_IMG_2869",
+    "test_IMG_2870",
+    "test_IMG_2871",
+    "test_IMG_2872",
+    "test_IMG_2873",
+    "test_IMG_2874",
+    "test_IMG_2875",
+    "test_IMG_2876",
+    "test_IMG_2877",
+    "test_IMG_2878",
+    "test_IMG_2879",
+    "test_IMG_2880",
+    "test_IMG_2881",
+    "test_IMG_2882",
+    "test_IMG_2883",
+    "test_IMG_2884",
+    "test_IMG_2885",
+    "test_IMG_2886",
+    "test_IMG_2887",
+    "test_IMG_2888",
+    "test_IMG_2889",
+    "test_IMG_2890",
+    "test_IMG_2891",
+    "test_IMG_2892",
+    "test_IMG_2893",
+    "test_IMG_2894",
+    "test_IMG_2895",
+    "test_IMG_2896",
+    "test_IMG_2897",
+    "test_IMG_2898",
+    "test_IMG_2899",
+    "test_IMG_2900",
+    "test_IMG_2901",
+    "test_IMG_2902",
+    "test_IMG_2903",
+    "test_IMG_2904",
+    "test_IMG_2905",
+    "test_IMG_2906",
+    "test_IMG_2907",
+    "test_IMG_2908",
+    "test_IMG_2909",
+    "test_IMG_2910",
+    "test_IMG_2911",
+    "test_IMG_2912",
+    "test_IMG_2913",
+    "test_IMG_2914",
+    "test_IMG_2915",
+    "test_IMG_2916",
+    "test_IMG_2917",
+    "test_IMG_2918",
+    "test_IMG_2919",
+    "test_IMG_2920",
+    "test_IMG_2921",
+    "test_IMG_2922",
+    "test_IMG_2923",
+    "test_IMG_2924",
+    "test_IMG_2925",
+    "test_IMG_2926",
+    "test_IMG_2927",
+    "test_IMG_2928",
+    "test_IMG_2929",
+    "test_IMG_2930",
+    "test_IMG_2931",
+    "test_IMG_2932",
+    "test_IMG_2933",
+    "test_IMG_2934",
+    "test_IMG_2935",
+    "test_IMG_2936",
+    "test_IMG_2937",
+    "test_IMG_2938",
+    "test_IMG_2939",
+    "test_IMG_2940",
+    "test_IMG_2941",
+    "test_IMG_2942",
+    "test_IMG_2943",
+    "test_IMG_2944"
+  ],
+  "frozen_test_manifest_SHA256": "c58bd349257dd09abb871cb6b41dbd56f7a579da4ba4af4b2678f070dcf81bfb",
+  "source_camera_SHA256": {
+    "images.bin": "fa8c0660821718a31a3df5620ee1b33576da700f2c43d60b63e58e9977595a52",
+    "cameras.bin": "07955e6bf7aa8249b0959331857d9c0a10a10ac1e40c3d18207abcc4e0201ed4"
+  },
+  "order_rule": "Exact array order of tests[] in the SHA-locked scene_manifest.json, without reordering or omissions.",
+  "fps": 24,
+  "frame_count": 192,
+  "duration_seconds": 8,
+  "native_size": [
+    1481,
+    956
+  ],
+  "web_pane_size": [
+    1280,
+    826
+  ],
+  "cut_frames": [
+    2,
+    4,
+    7,
+    9,
+    11,
+    14,
+    16,
+    18,
+    21,
+    23,
+    25,
+    28,
+    30,
+    32,
+    35,
+    37,
+    39,
+    42,
+    44,
+    46,
+    49,
+    51,
+    53,
+    56,
+    58,
+    60,
+    63,
+    65,
+    67,
+    70,
+    72,
+    74,
+    77,
+    79,
+    81,
+    84,
+    86,
+    88,
+    91,
+    93,
+    96,
+    98,
+    100,
+    103,
+    105,
+    107,
+    110,
+    112,
+    114,
+    117,
+    119,
+    121,
+    124,
+    126,
+    128,
+    131,
+    133,
+    135,
+    138,
+    140,
+    142,
+    145,
+    147,
+    149,
+    152,
+    154,
+    156,
+    159,
+    161,
+    163,
+    166,
+    168,
+    170,
+    173,
+    175,
+    177,
+    180,
+    182,
+    184,
+    187,
+    189
+  ],
+  "seamless_loop": false,
+  "camera_axes": "+x right, +y down, +z forward; unmodified COLMAP world; row-major W2C on column vectors",
+  "segments": [
+    {
+      "view_index": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 2,
+      "camera_id": "test_IMG_2863",
+      "camera_SHA256": "f23e5dbc18cc3b8268a0d2bad1405fb0501f0ce8bfd7eef33e8b415887cf50a0",
+      "camera": {
+        "image_name": "test_IMG_2863",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.11872884631156921,
+            0.6217474937438965,
+            -0.7741663455963135,
+            -0.23817813396453857
+          ],
+          [
+            -0.6277954578399658,
+            0.6510641574859619,
+            0.4266009032726288,
+            -1.9149292707443237
+          ],
+          [
+            0.7692700028419495,
+            0.43536826968193054,
+            0.4676303565502167,
+            2.2291362285614014
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 1,
+      "start_frame": 2,
+      "end_frame_exclusive": 4,
+      "camera_id": "test_IMG_2864",
+      "camera_SHA256": "4076311a18347aaf7d6b77716be57fc63bff94f11df7c49f01db76e0dce229eb",
+      "camera": {
+        "image_name": "test_IMG_2864",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.16365985572338104,
+            0.5882062911987305,
+            -0.7919777631759644,
+            -0.2552785277366638
+          ],
+          [
+            -0.6114835739135742,
+            0.5694958567619324,
+            0.5493289828300476,
+            -1.862863302230835
+          ],
+          [
+            0.7741468548774719,
+            0.5741844773292542,
+            0.2664748728275299,
+            2.192502498626709
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 2,
+      "start_frame": 4,
+      "end_frame_exclusive": 7,
+      "camera_id": "test_IMG_2865",
+      "camera_SHA256": "5ba5c7875c27c495ba65840f98a03d7b3b7ab19476d2986ba716a1e6f3507ab0",
+      "camera": {
+        "image_name": "test_IMG_2865",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.43307146430015564,
+            0.5684037208557129,
+            -0.6995471715927124,
+            -0.2941730320453644
+          ],
+          [
+            -0.543821394443512,
+            0.45416292548179626,
+            0.7056871056556702,
+            -1.8320825099945068
+          ],
+          [
+            0.7188236117362976,
+            0.6860417127609253,
+            0.11242511868476868,
+            2.347482442855835
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 3,
+      "start_frame": 7,
+      "end_frame_exclusive": 9,
+      "camera_id": "test_IMG_2866",
+      "camera_SHA256": "f93cb928d304dc3733e99c69c5099fd7dd1ff8cc737c17316e2f0c93688cc83a",
+      "camera": {
+        "image_name": "test_IMG_2866",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.6990336179733276,
+            0.44137445092201233,
+            -0.5626193881034851,
+            -0.3937682509422302
+          ],
+          [
+            -0.4650942087173462,
+            0.3170083165168762,
+            0.8265549540519714,
+            -1.689706802368164
+          ],
+          [
+            0.5431752800941467,
+            0.8394607305526733,
+            -0.01631874591112137,
+            1.853351354598999
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 4,
+      "start_frame": 9,
+      "end_frame_exclusive": 11,
+      "camera_id": "test_IMG_2867",
+      "camera_SHA256": "245134034872f18a4ffea2ea219cdf7394d5aca03085f740d3a72ee7a153fdac",
+      "camera": {
+        "image_name": "test_IMG_2867",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.839738130569458,
+            0.3462929427623749,
+            -0.4182356595993042,
+            -0.4001641571521759
+          ],
+          [
+            -0.3627191483974457,
+            0.2154408097267151,
+            0.9066532254219055,
+            -1.8059486150741577
+          ],
+          [
+            0.40407267212867737,
+            0.9130533933639526,
+            -0.055306773632764816,
+            1.9552868604660034
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 5,
+      "start_frame": 11,
+      "end_frame_exclusive": 14,
+      "camera_id": "test_IMG_2868",
+      "camera_SHA256": "fdc775325d212e4a6f46a9ffd5fc24c465292ae773b43240f9a1e1ae153041e7",
+      "camera": {
+        "image_name": "test_IMG_2868",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9873477220535278,
+            0.10857871174812317,
+            -0.11556458473205566,
+            -0.26986250281333923
+          ],
+          [
+            -0.08904813230037689,
+            0.22336220741271973,
+            0.9706594347953796,
+            -1.7287582159042358
+          ],
+          [
+            0.1312057077884674,
+            0.9686691761016846,
+            -0.21086741983890533,
+            2.319490671157837
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 6,
+      "start_frame": 14,
+      "end_frame_exclusive": 16,
+      "camera_id": "test_IMG_2869",
+      "camera_SHA256": "4efe39e13502f43adbf65ed0b644bb8127b48393dca0736e857ab3f8a8ca58a4",
+      "camera": {
+        "image_name": "test_IMG_2869",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9985532164573669,
+            -0.046806734055280685,
+            0.02646862529218197,
+            -0.158653125166893
+          ],
+          [
+            0.015501849353313446,
+            0.22075733542442322,
+            0.9752055406570435,
+            -1.8543894290924072
+          ],
+          [
+            -0.05148933082818985,
+            0.974204957485199,
+            -0.21971234679222107,
+            2.4463040828704834
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 7,
+      "start_frame": 16,
+      "end_frame_exclusive": 18,
+      "camera_id": "test_IMG_2870",
+      "camera_SHA256": "3c1f941dfcd334a2179dce2a78b319bc520091cafdd075e5a44c1c6924e7f799",
+      "camera": {
+        "image_name": "test_IMG_2870",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.978455662727356,
+            -0.1308775693178177,
+            0.15967319905757904,
+            0.03849135711789131
+          ],
+          [
+            0.12278329581022263,
+            0.25288018584251404,
+            0.9596748948097229,
+            -1.924392819404602
+          ],
+          [
+            -0.1659781038761139,
+            0.9586045742034912,
+            -0.2313624769449234,
+            2.295940399169922
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 8,
+      "start_frame": 18,
+      "end_frame_exclusive": 21,
+      "camera_id": "test_IMG_2871",
+      "camera_SHA256": "f9e21b33a0c89774f0bdb1f91461a2984145450a0965bea7f98727e2fc847ab0",
+      "camera": {
+        "image_name": "test_IMG_2871",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.927039384841919,
+            -0.23885488510131836,
+            0.28904375433921814,
+            0.11662271618843079
+          ],
+          [
+            0.22367548942565918,
+            0.266418993473053,
+            0.9375447630882263,
+            -1.9599199295043945
+          ],
+          [
+            -0.30094391107559204,
+            0.9337929487228394,
+            -0.19355493783950806,
+            2.425405979156494
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 9,
+      "start_frame": 21,
+      "end_frame_exclusive": 23,
+      "camera_id": "test_IMG_2872",
+      "camera_SHA256": "8b45cf096a1e191e638d1d2175f0a65fbb97961ace0e65f2d9dec7a7e63e1652",
+      "camera": {
+        "image_name": "test_IMG_2872",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.8089548945426941,
+            -0.3746473789215088,
+            0.45302465558052063,
+            0.06454654783010483
+          ],
+          [
+            0.3513650894165039,
+            0.3096904456615448,
+            0.8835351467132568,
+            -2.0904176235198975
+          ],
+          [
+            -0.4713115394115448,
+            0.8739171624183655,
+            -0.11888760328292847,
+            2.532625436782837
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 10,
+      "start_frame": 23,
+      "end_frame_exclusive": 25,
+      "camera_id": "test_IMG_2873",
+      "camera_SHA256": "9104f1b43a761c2e30d637267b31afbb535f22362c9eba16f1b770276bee7c86",
+      "camera": {
+        "image_name": "test_IMG_2873",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.6502661108970642,
+            -0.4762508273124695,
+            0.5918945670127869,
+            0.011915294453501701
+          ],
+          [
+            0.46863481402397156,
+            0.3617537319660187,
+            0.8059253692626953,
+            -2.073596954345703
+          ],
+          [
+            -0.5979426503181458,
+            0.8014482855796814,
+            -0.012048459611833096,
+            2.243337631225586
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 11,
+      "start_frame": 25,
+      "end_frame_exclusive": 28,
+      "camera_id": "test_IMG_2874",
+      "camera_SHA256": "d2ecafb27dc1f218f2d71f8c5f1a236bba4b1aad3674cef6623b3d33777834e7",
+      "camera": {
+        "image_name": "test_IMG_2874",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.5401738882064819,
+            -0.5385885238647461,
+            0.6466332674026489,
+            0.075700543820858
+          ],
+          [
+            0.5241503119468689,
+            0.385824590921402,
+            0.7592139840126038,
+            -2.050175905227661
+          ],
+          [
+            -0.6583909392356873,
+            0.7490405440330505,
+            0.07388895750045776,
+            2.149280071258545
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 12,
+      "start_frame": 28,
+      "end_frame_exclusive": 30,
+      "camera_id": "test_IMG_2875",
+      "camera_SHA256": "a024ab89f2b0ae8e420d0ced9f16ce447600e59e2e97c2cab063c548820fb2dc",
+      "camera": {
+        "image_name": "test_IMG_2875",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.33625444769859314,
+            -0.5941813588142395,
+            0.7306719422340393,
+            0.0255567766726017
+          ],
+          [
+            0.5755382180213928,
+            0.4844623804092407,
+            0.6588261723518372,
+            -2.0933172702789307
+          ],
+          [
+            -0.7454453110694885,
+            0.6420628428459167,
+            0.17907147109508514,
+            2.3299455642700195
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 13,
+      "start_frame": 30,
+      "end_frame_exclusive": 32,
+      "camera_id": "test_IMG_2876",
+      "camera_SHA256": "0c6fcd07d0d71d25126c0f2e905990a4fe39d08b7e64c2385af9200cbc8e1ae3",
+      "camera": {
+        "image_name": "test_IMG_2876",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.07718246430158615,
+            -0.6176862716674805,
+            0.7826279401779175,
+            -0.05796375870704651
+          ],
+          [
+            0.5933938026428223,
+            0.6023425459861755,
+            0.5339169502258301,
+            -2.1695845127105713
+          ],
+          [
+            -0.8012032508850098,
+            0.5056155920028687,
+            0.32004091143608093,
+            2.4396860599517822
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 14,
+      "start_frame": 32,
+      "end_frame_exclusive": 35,
+      "camera_id": "test_IMG_2877",
+      "camera_SHA256": "2f385db26c4f57846e20de099f08af1ca8d4369865f27b782189020f6b1e4266",
+      "camera": {
+        "image_name": "test_IMG_2877",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.00597893912345171,
+            -0.6225541830062866,
+            0.7825538516044617,
+            0.08927474915981293
+          ],
+          [
+            0.612859845161438,
+            0.6206532120704651,
+            0.4890730381011963,
+            -2.129940986633301
+          ],
+          [
+            -0.7901690006256104,
+            0.4766716957092285,
+            0.3852493166923523,
+            2.428499221801758
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 15,
+      "start_frame": 35,
+      "end_frame_exclusive": 37,
+      "camera_id": "test_IMG_2878",
+      "camera_SHA256": "77350bf36e269ee451c2931c829e0591bd5cd82462b2a945f60dec8333515cba",
+      "camera": {
+        "image_name": "test_IMG_2878",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.2145870178937912,
+            -0.6185972094535828,
+            0.7558372020721436,
+            0.21122519671916962
+          ],
+          [
+            0.5983728766441345,
+            0.6948943138122559,
+            0.398838073015213,
+            -2.154831886291504
+          ],
+          [
+            -0.7719470858573914,
+            0.36668702960014343,
+            0.5192670822143555,
+            2.510087490081787
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 16,
+      "start_frame": 37,
+      "end_frame_exclusive": 39,
+      "camera_id": "test_IMG_2879",
+      "camera_SHA256": "f7ba825fb81edbbca4e9eb8969ddcb1a7aa88cfb4d06a5a80633b3a7e5a7078e",
+      "camera": {
+        "image_name": "test_IMG_2879",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.40433457493782043,
+            -0.5717487335205078,
+            0.7138745784759521,
+            0.2774634063243866
+          ],
+          [
+            0.5482951402664185,
+            0.7762457132339478,
+            0.31115102767944336,
+            -2.268998861312866
+          ],
+          [
+            -0.7320423126220703,
+            0.2656048834323883,
+            0.6273500323295593,
+            2.5114545822143555
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 17,
+      "start_frame": 39,
+      "end_frame_exclusive": 42,
+      "camera_id": "test_IMG_2880",
+      "camera_SHA256": "d9e5be3fc207a03b0173a69cdda2365611c86a7b22e576f3184208663d7f7188",
+      "camera": {
+        "image_name": "test_IMG_2880",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.6174353957176208,
+            -0.492662638425827,
+            0.6132349371910095,
+            0.07541218400001526
+          ],
+          [
+            0.47806766629219055,
+            0.8541050553321838,
+            0.20483139157295227,
+            -2.2442541122436523
+          ],
+          [
+            -0.6246798038482666,
+            0.1666976362466812,
+            0.7628807425498962,
+            2.4122986793518066
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 18,
+      "start_frame": 42,
+      "end_frame_exclusive": 44,
+      "camera_id": "test_IMG_2881",
+      "camera_SHA256": "5993935105a2b1af93e26cd7c90a60b9b018b3f0021e66fe489860107cf2eebd",
+      "camera": {
+        "image_name": "test_IMG_2881",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.7786445021629333,
+            -0.3955244719982147,
+            0.48710688948631287,
+            -0.2613423466682434
+          ],
+          [
+            0.38183024525642395,
+            0.9147043824195862,
+            0.13236919045448303,
+            -2.2335777282714844
+          ],
+          [
+            -0.49791407585144043,
+            0.08292360603809357,
+            0.8632526993751526,
+            2.5469260215759277
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 19,
+      "start_frame": 44,
+      "end_frame_exclusive": 46,
+      "camera_id": "test_IMG_2882",
+      "camera_SHA256": "edc7f0ab61e3995c99ecc2d46ef0be826fb12b9a659d998659a1fc47232f5109",
+      "camera": {
+        "image_name": "test_IMG_2882",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.8884730935096741,
+            -0.26211363077163696,
+            0.37671202421188354,
+            -0.4211885631084442
+          ],
+          [
+            0.23959650099277496,
+            0.9650276303291321,
+            0.10637266933917999,
+            -2.1570770740509033
+          ],
+          [
+            -0.39141926169395447,
+            -0.004250371363013983,
+            0.9202026724815369,
+            2.713350534439087
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 20,
+      "start_frame": 46,
+      "end_frame_exclusive": 49,
+      "camera_id": "test_IMG_2883",
+      "camera_SHA256": "902356dae70b41a4ccdb60a1b6eedd4c0d04657f64f00edc1eb3cb110a072f29",
+      "camera": {
+        "image_name": "test_IMG_2883",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9840377569198608,
+            -0.09712295234203339,
+            0.14911997318267822,
+            -0.2569659948348999
+          ],
+          [
+            0.08793797343969345,
+            0.9938691854476929,
+            0.06701464205980301,
+            -2.051257848739624
+          ],
+          [
+            -0.1547144055366516,
+            -0.052831631153821945,
+            0.9865456223487854,
+            2.654202699661255
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "evaluation_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 21,
+      "start_frame": 49,
+      "end_frame_exclusive": 51,
+      "camera_id": "test_IMG_2884",
+      "camera_SHA256": "f253a5c4f707174d1dd50162b6e540e25e382c9af2820c7eb232722e2230f5d4",
+      "camera": {
+        "image_name": "test_IMG_2884",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9989665150642395,
+            -0.021823115646839142,
+            0.03987106308341026,
+            -0.29432767629623413
+          ],
+          [
+            0.02021949551999569,
+            0.9989874362945557,
+            0.04019005969166756,
+            -2.1441924571990967
+          ],
+          [
+            -0.04070776700973511,
+            -0.039342351257801056,
+            0.9983962178230286,
+            2.555483818054199
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 22,
+      "start_frame": 51,
+      "end_frame_exclusive": 53,
+      "camera_id": "test_IMG_2885",
+      "camera_SHA256": "4cab70b3e43f061764a5db08ede87ccdb633662f38f06a1a2108c469e42aeefe",
+      "camera": {
+        "image_name": "test_IMG_2885",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9941209554672241,
+            0.09294028580188751,
+            -0.05554840713739395,
+            -0.09870825707912445
+          ],
+          [
+            -0.09227485209703445,
+            0.9956289529800415,
+            0.014432180672883987,
+            -2.2281365394592285
+          ],
+          [
+            0.056646935641765594,
+            -0.009221612475812435,
+            0.9983516931533813,
+            2.477383613586426
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 23,
+      "start_frame": 53,
+      "end_frame_exclusive": 56,
+      "camera_id": "test_IMG_2886",
+      "camera_SHA256": "7ab21ec0f7308d8fcded4b766bfe2fcbdc9bb521c6dffdce176f33a5addf2a50",
+      "camera": {
+        "image_name": "test_IMG_2886",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9333844780921936,
+            0.23982152342796326,
+            -0.2669813930988312,
+            -0.199568971991539
+          ],
+          [
+            -0.23483440279960632,
+            0.9706989526748657,
+            0.05095381662249565,
+            -2.2474722862243652
+          ],
+          [
+            0.27137839794158936,
+            0.015136918053030968,
+            0.9623537063598633,
+            2.542438268661499
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 24,
+      "start_frame": 56,
+      "end_frame_exclusive": 58,
+      "camera_id": "test_IMG_2887",
+      "camera_SHA256": "100c70a358b756c7c6d73473dd22565843c6012e2018e32033322f4b5a13183c",
+      "camera": {
+        "image_name": "test_IMG_2887",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.6726164817810059,
+            0.46881386637687683,
+            -0.5725387334823608,
+            -0.4796132743358612
+          ],
+          [
+            -0.4625721871852875,
+            0.8702877759933472,
+            0.1691925972700119,
+            -2.001344680786133
+          ],
+          [
+            0.5775933265686035,
+            0.1510387808084488,
+            0.802230179309845,
+            2.310429334640503
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 25,
+      "start_frame": 58,
+      "end_frame_exclusive": 60,
+      "camera_id": "test_IMG_2888",
+      "camera_SHA256": "91857feffb40f034367e75a73d267352b549b50ba5ed626998d849623bfc0403",
+      "camera": {
+        "image_name": "test_IMG_2888",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.5135548114776611,
+            0.5510234832763672,
+            -0.6577496528625488,
+            -0.5357716083526611
+          ],
+          [
+            -0.5447990894317627,
+            0.8016164898872375,
+            0.24618078768253326,
+            -2.0751445293426514
+          ],
+          [
+            0.6629143953323364,
+            0.23191407322883606,
+            0.7118710279464722,
+            2.2917585372924805
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 26,
+      "start_frame": 60,
+      "end_frame_exclusive": 63,
+      "camera_id": "test_IMG_2889",
+      "camera_SHA256": "667a7fb0a99657397bbe847794987646daad65fc942020475f5205c5bcd44a52",
+      "camera": {
+        "image_name": "test_IMG_2889",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.36827051639556885,
+            0.6067695021629333,
+            -0.7044200301170349,
+            -0.4498986303806305
+          ],
+          [
+            -0.5867549777030945,
+            0.73940509557724,
+            0.33014950156211853,
+            -2.049384355545044
+          ],
+          [
+            0.7211764454841614,
+            0.2917376458644867,
+            0.6283261179924011,
+            2.306896924972534
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 27,
+      "start_frame": 63,
+      "end_frame_exclusive": 65,
+      "camera_id": "test_IMG_2890",
+      "camera_SHA256": "a281bff8fd9d87fdb851f279c1e17c679af4bcc24017ce0c6b7096dad5ae7057",
+      "camera": {
+        "image_name": "test_IMG_2890",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.15701040625572205,
+            0.6334483623504639,
+            -0.7576878666877747,
+            -0.5171494483947754
+          ],
+          [
+            -0.616436779499054,
+            0.6622613072395325,
+            0.42592915892601013,
+            -2.056300640106201
+          ],
+          [
+            0.7715914845466614,
+            0.40019136667251587,
+            0.494462788105011,
+            2.2837300300598145
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 28,
+      "start_frame": 65,
+      "end_frame_exclusive": 67,
+      "camera_id": "test_IMG_2891",
+      "camera_SHA256": "e952def30703aec655aafc4e62897a7808dcde84d74531137eb71d9735c576fa",
+      "camera": {
+        "image_name": "test_IMG_2891",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.03555603697896004,
+            0.6325509548187256,
+            -0.7737022042274475,
+            -0.5037131309509277
+          ],
+          [
+            -0.6124977469444275,
+            0.5979514122009277,
+            0.5170112252235413,
+            -1.9735597372055054
+          ],
+          [
+            0.7896722555160522,
+            0.4922737181186676,
+            0.36617523431777954,
+            2.2283496856689453
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 29,
+      "start_frame": 67,
+      "end_frame_exclusive": 70,
+      "camera_id": "test_IMG_2892",
+      "camera_SHA256": "14e43c22fb1f12b8bf89540b6e02c14e109de254e06b719c7147fd537f52c4bf",
+      "camera": {
+        "image_name": "test_IMG_2892",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.20523783564567566,
+            0.6411935091018677,
+            -0.7394242882728577,
+            -0.6117025017738342
+          ],
+          [
+            -0.624187707901001,
+            0.49616214632987976,
+            0.6035004258155823,
+            -1.8208979368209839
+          ],
+          [
+            0.7538349032402039,
+            0.5854007005691528,
+            0.2983938753604889,
+            2.0376248359680176
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 30,
+      "start_frame": 70,
+      "end_frame_exclusive": 72,
+      "camera_id": "test_IMG_2893",
+      "camera_SHA256": "f4a0879ffdb6b5cb91e30b814cde2f00d7b4c58434cc663a4f53a8cc34c0ca4a",
+      "camera": {
+        "image_name": "test_IMG_2893",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.3823064863681793,
+            0.5868304967880249,
+            -0.7137728929519653,
+            -0.4488571882247925
+          ],
+          [
+            -0.5577389597892761,
+            0.4693242907524109,
+            0.6845889091491699,
+            -1.8467159271240234
+          ],
+          [
+            0.7367286086082458,
+            0.6598217487335205,
+            0.14787249267101288,
+            2.1743690967559814
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 31,
+      "start_frame": 72,
+      "end_frame_exclusive": 74,
+      "camera_id": "test_IMG_2894",
+      "camera_SHA256": "771a5f0a57b02532dd5261f21023cb7505c3c4ac1c7792f95d77906a64b335bb",
+      "camera": {
+        "image_name": "test_IMG_2894",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.5426542162895203,
+            0.5401427745819092,
+            -0.6432512998580933,
+            -0.3561606705188751
+          ],
+          [
+            -0.5070858597755432,
+            0.3998451828956604,
+            0.7635363340377808,
+            -1.8612827062606812
+          ],
+          [
+            0.6696195602416992,
+            0.7405198216438293,
+            0.0569210909307003,
+            2.040891170501709
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 32,
+      "start_frame": 74,
+      "end_frame_exclusive": 77,
+      "camera_id": "test_IMG_2895",
+      "camera_SHA256": "82958071122a88912bee639684ebc2d96258395ea72dfcfae97647447ded3e99",
+      "camera": {
+        "image_name": "test_IMG_2895",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.999835193157196,
+            0.009560038335621357,
+            -0.015432419255375862,
+            0.07791432738304138
+          ],
+          [
+            -0.011673304252326488,
+            0.3124678432941437,
+            0.9498565793037415,
+            -2.0270073413848877
+          ],
+          [
+            0.013902801088988781,
+            0.9498802423477173,
+            -0.3123047649860382,
+            3.7213287353515625
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 33,
+      "start_frame": 77,
+      "end_frame_exclusive": 79,
+      "camera_id": "test_IMG_2896",
+      "camera_SHA256": "5da784cb7aaed0b213cb8fccfd65d426b391f53fc9bb2752ee5e0d1a164e095b",
+      "camera": {
+        "image_name": "test_IMG_2896",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9896950721740723,
+            -0.08891462534666061,
+            0.11223993450403214,
+            0.15714585781097412
+          ],
+          [
+            0.0848381444811821,
+            0.2673427164554596,
+            0.9598595499992371,
+            -2.1409733295440674
+          ],
+          [
+            -0.1153520792722702,
+            0.9594905376434326,
+            -0.2570444345474243,
+            3.5100607872009277
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 34,
+      "start_frame": 79,
+      "end_frame_exclusive": 81,
+      "camera_id": "test_IMG_2897",
+      "camera_SHA256": "760b160b081220a36b7e71bda0e54ceda8d0d7d3326edb317fb74b8ca6d2fa98",
+      "camera": {
+        "image_name": "test_IMG_2897",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9460852146148682,
+            -0.1958642452955246,
+            0.2579922676086426,
+            0.16608421504497528
+          ],
+          [
+            0.2017972618341446,
+            0.2666322588920593,
+            0.9424357414245605,
+            -2.1243338584899902
+          ],
+          [
+            -0.2533785104751587,
+            0.9436866044998169,
+            -0.2127319574356079,
+            3.3676578998565674
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 35,
+      "start_frame": 81,
+      "end_frame_exclusive": 84,
+      "camera_id": "test_IMG_2898",
+      "camera_SHA256": "40897a1ed3fc565665245c6fa14fedec15923b82f1f0a3a0beb148cb9332fd2b",
+      "camera": {
+        "image_name": "test_IMG_2898",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.8238155841827393,
+            -0.3517749309539795,
+            0.4445022642612457,
+            0.0937359556555748
+          ],
+          [
+            0.3452412784099579,
+            0.31057435274124146,
+            0.8856365084648132,
+            -2.219207525253296
+          ],
+          [
+            -0.44959571957588196,
+            0.8830617070198059,
+            -0.13440877199172974,
+            3.445117473602295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 36,
+      "start_frame": 84,
+      "end_frame_exclusive": 86,
+      "camera_id": "test_IMG_2899",
+      "camera_SHA256": "8b1b9d9f0e6cb8f9090c533d8f0114a2f0e1e4ec28daddb4e853ff47113f0b80",
+      "camera": {
+        "image_name": "test_IMG_2899",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.6981021165847778,
+            -0.4640020430088043,
+            0.5453031659126282,
+            0.07587825506925583
+          ],
+          [
+            0.42271965742111206,
+            0.3476027846336365,
+            0.8369470834732056,
+            -2.1984145641326904
+          ],
+          [
+            -0.5778940320014954,
+            0.8147848844528198,
+            -0.04651946574449539,
+            3.2628910541534424
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 37,
+      "start_frame": 86,
+      "end_frame_exclusive": 88,
+      "camera_id": "test_IMG_2900",
+      "camera_SHA256": "fefa5b1980f7680d52296b678cec25459c3d71a233ba6b9f08346c72c4354f6a",
+      "camera": {
+        "image_name": "test_IMG_2900",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.5891415476799011,
+            -0.525791585445404,
+            0.6135596632957458,
+            0.29727888107299805
+          ],
+          [
+            0.4995892345905304,
+            0.3597758710384369,
+            0.788017749786377,
+            -2.1901519298553467
+          ],
+          [
+            -0.6350769996643066,
+            0.7707818150520325,
+            0.05072089284658432,
+            3.034071445465088
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 38,
+      "start_frame": 88,
+      "end_frame_exclusive": 91,
+      "camera_id": "test_IMG_2901",
+      "camera_SHA256": "f953b04470f155f7279ea7f76c4edf3f6ad6f8c37c4af788511e3cdb987f7caf",
+      "camera": {
+        "image_name": "test_IMG_2901",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.34763771295547485,
+            -0.5897667407989502,
+            0.7289192080497742,
+            0.28312167525291443
+          ],
+          [
+            0.5889789462089539,
+            0.46753424406051636,
+            0.6591778993606567,
+            -2.32531476020813
+          ],
+          [
+            -0.7295559048652649,
+            0.6584731340408325,
+            0.18482764065265656,
+            3.2318241596221924
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 39,
+      "start_frame": 91,
+      "end_frame_exclusive": 93,
+      "camera_id": "test_IMG_2902",
+      "camera_SHA256": "6ca1232816ed5d0ed7892a991b10f93bc2378af91ebf1d913cd61594353ccc46",
+      "camera": {
+        "image_name": "test_IMG_2902",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.15292832255363464,
+            -0.6459534168243408,
+            0.7479017972946167,
+            0.30803418159484863
+          ],
+          [
+            0.6011222004890442,
+            0.5398902893066406,
+            0.5892118215560913,
+            -2.314544677734375
+          ],
+          [
+            -0.7843883037567139,
+            0.5396875739097595,
+            0.3057324290275574,
+            3.1702277660369873
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 40,
+      "start_frame": 93,
+      "end_frame_exclusive": 96,
+      "camera_id": "test_IMG_2903",
+      "camera_SHA256": "3a56a3dc139f16151f874634907e97224505a650c634791cba5489704457b637",
+      "camera": {
+        "image_name": "test_IMG_2903",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.08862925320863724,
+            -0.6303867101669312,
+            0.7712052464485168,
+            0.2757525146007538
+          ],
+          [
+            0.6123309135437012,
+            0.6451518535614014,
+            0.4569791257381439,
+            -2.2374963760375977
+          ],
+          [
+            -0.785618007183075,
+            0.43173110485076904,
+            0.44318458437919617,
+            3.1582138538360596
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "evaluation_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 41,
+      "start_frame": 96,
+      "end_frame_exclusive": 98,
+      "camera_id": "test_IMG_2904",
+      "camera_SHA256": "fb82f36e580017262b5221be8ae110b363eb92161f33bdef765bd344953abd98",
+      "camera": {
+        "image_name": "test_IMG_2904",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.3093213438987732,
+            -0.5875059366226196,
+            0.7477680444717407,
+            0.10135132819414139
+          ],
+          [
+            0.5865940451622009,
+            0.7367885112762451,
+            0.3362292945384979,
+            -2.231024742126465
+          ],
+          [
+            -0.7484835982322693,
+            0.33463340997695923,
+            0.5725318789482117,
+            3.1945738792419434
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 42,
+      "start_frame": 98,
+      "end_frame_exclusive": 100,
+      "camera_id": "test_IMG_2905",
+      "camera_SHA256": "3dda793f3596a20fb7549e2777e3e9dfd7791fa1296909e30461c70622d2b69a",
+      "camera": {
+        "image_name": "test_IMG_2905",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.4208652079105377,
+            -0.5418403148651123,
+            0.7275173664093018,
+            0.2648097276687622
+          ],
+          [
+            0.5940616726875305,
+            0.7707295417785645,
+            0.23036211729049683,
+            -2.337143659591675
+          ],
+          [
+            -0.6855385899543762,
+            0.33523881435394287,
+            0.6462598443031311,
+            2.8276922702789307
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 43,
+      "start_frame": 100,
+      "end_frame_exclusive": 103,
+      "camera_id": "test_IMG_2906",
+      "camera_SHA256": "7053ed50fbe0a4f0b92ddd5d2e2a998a2d0b6fc9d0ad418e9a3d2bb5bef9a55b",
+      "camera": {
+        "image_name": "test_IMG_2906",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.5673156976699829,
+            -0.5014694929122925,
+            0.6532084345817566,
+            0.3463767468929291
+          ],
+          [
+            0.547280490398407,
+            0.822290301322937,
+            0.1559573858976364,
+            -2.4243581295013428
+          ],
+          [
+            -0.6153348088264465,
+            0.26901116967201233,
+            0.740942656993866,
+            2.858762741088867
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 44,
+      "start_frame": 103,
+      "end_frame_exclusive": 105,
+      "camera_id": "test_IMG_2907",
+      "camera_SHA256": "7f19c70bcfae87cefe9d6f26360ac91129d92c63f4d36251c33e517057d029be",
+      "camera": {
+        "image_name": "test_IMG_2907",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.7653921842575073,
+            -0.38698112964630127,
+            0.5142182111740112,
+            0.11528965830802917
+          ],
+          [
+            0.40280991792678833,
+            0.911217212677002,
+            0.08618191629648209,
+            -2.43400239944458
+          ],
+          [
+            -0.5019152760505676,
+            0.1411692202091217,
+            0.8533183932304382,
+            3.0886011123657227
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 45,
+      "start_frame": 105,
+      "end_frame_exclusive": 107,
+      "camera_id": "test_IMG_2908",
+      "camera_SHA256": "51f4d3481ecdf7751a60678be074e6c5861444e972a610ab15841555367c524c",
+      "camera": {
+        "image_name": "test_IMG_2908",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.8478715419769287,
+            -0.29650455713272095,
+            0.4395439326763153,
+            0.10971717536449432
+          ],
+          [
+            0.31887906789779663,
+            0.9474904537200928,
+            0.024040261283516884,
+            -2.422137498855591
+          ],
+          [
+            -0.4235917627811432,
+            0.11977831274271011,
+            0.897899329662323,
+            2.9077329635620117
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 46,
+      "start_frame": 107,
+      "end_frame_exclusive": 110,
+      "camera_id": "test_IMG_2909",
+      "camera_SHA256": "f210fad393c251a51089fb54d5283da38c30ebbc70c2f7a8632577173cb56d3f",
+      "camera": {
+        "image_name": "test_IMG_2909",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9270702004432678,
+            -0.23345623910427094,
+            0.29332417249679565,
+            0.0886019915342331
+          ],
+          [
+            0.2387218177318573,
+            0.9709163904190063,
+            0.01825491338968277,
+            -2.3862855434417725
+          ],
+          [
+            -0.2890549898147583,
+            0.05309929698705673,
+            0.9558387398719788,
+            2.9929444789886475
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 47,
+      "start_frame": 110,
+      "end_frame_exclusive": 112,
+      "camera_id": "test_IMG_2910",
+      "camera_SHA256": "013083f7477f18716860049dc6dc004215b6a7afab1f0716c8733c06e659d9b2",
+      "camera": {
+        "image_name": "test_IMG_2910",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9864166378974915,
+            -0.06709300726652145,
+            0.1499357372522354,
+            -0.0021289540454745293
+          ],
+          [
+            0.06724926084280014,
+            0.9977280497550964,
+            0.004033596254885197,
+            -2.4341940879821777
+          ],
+          [
+            -0.14986571669578552,
+            0.00610426114872098,
+            0.9886875152587891,
+            3.1126081943511963
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 48,
+      "start_frame": 112,
+      "end_frame_exclusive": 114,
+      "camera_id": "test_IMG_2911",
+      "camera_SHA256": "4cbb315e6d91b31ea190e435ec9fa115909e4d9129661a755c6321b1b0e6fa90",
+      "camera": {
+        "image_name": "test_IMG_2911",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9993700385093689,
+            0.010093442164361477,
+            0.034024886786937714,
+            -0.005507480353116989
+          ],
+          [
+            -0.010063800029456615,
+            0.9999487996101379,
+            -0.0010423456551507115,
+            -2.398059129714966
+          ],
+          [
+            -0.03403366729617119,
+            0.0006992692942731082,
+            0.9994204640388489,
+            2.9980764389038086
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 49,
+      "start_frame": 114,
+      "end_frame_exclusive": 117,
+      "camera_id": "test_IMG_2912",
+      "camera_SHA256": "d261f017f807e53df93cc3f040f06fe18c5500cfba4b2d03c5d5016a688d9f30",
+      "camera": {
+        "image_name": "test_IMG_2912",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.971440851688385,
+            0.15807588398456573,
+            -0.17695948481559753,
+            -0.21235117316246033
+          ],
+          [
+            -0.16342079639434814,
+            0.9864274263381958,
+            -0.01595420204102993,
+            -2.384767532348633
+          ],
+          [
+            0.17203572392463684,
+            0.04441742226481438,
+            0.9840888381004333,
+            2.853353977203369
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 50,
+      "start_frame": 117,
+      "end_frame_exclusive": 119,
+      "camera_id": "test_IMG_2913",
+      "camera_SHA256": "d08c9460c72cfc02d4a356f5adc3c4608e1ab6e0d9b7c6234d9fdcbe073359ce",
+      "camera": {
+        "image_name": "test_IMG_2913",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.8992474675178528,
+            0.2750982940196991,
+            -0.3401101231575012,
+            -0.19135895371437073
+          ],
+          [
+            -0.2900277376174927,
+            0.9569908976554871,
+            0.007232545409351587,
+            -2.4165596961975098
+          ],
+          [
+            0.3274719715118408,
+            0.09213752299547195,
+            0.9403578042984009,
+            2.797853469848633
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 51,
+      "start_frame": 119,
+      "end_frame_exclusive": 121,
+      "camera_id": "test_IMG_2914",
+      "camera_SHA256": "b18ce5f609eb6c4a0993d1f600e34633c06dfe8a3a9f1758b05a7961728eaffd",
+      "camera": {
+        "image_name": "test_IMG_2914",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.8183611035346985,
+            0.3735329508781433,
+            -0.43675878643989563,
+            -0.1534900814294815
+          ],
+          [
+            -0.4024170935153961,
+            0.915011465549469,
+            0.02853851392865181,
+            -2.3155298233032227
+          ],
+          [
+            0.4102993905544281,
+            0.15240438282489777,
+            0.899125874042511,
+            2.4716384410858154
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 52,
+      "start_frame": 121,
+      "end_frame_exclusive": 124,
+      "camera_id": "test_IMG_2915",
+      "camera_SHA256": "3302da4cc3cd3f2635e31f2b203f3c6b5ac22a9a226ec92ff2eeeac4a219e3de",
+      "camera": {
+        "image_name": "test_IMG_2915",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.6740104556083679,
+            0.4704180061817169,
+            -0.5695759654045105,
+            -0.29526421427726746
+          ],
+          [
+            -0.5066652297973633,
+            0.8554793000221252,
+            0.10698344558477402,
+            -2.267571210861206
+          ],
+          [
+            0.5375874042510986,
+            0.2164764106273651,
+            0.8149464726448059,
+            2.5160248279571533
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 53,
+      "start_frame": 124,
+      "end_frame_exclusive": 126,
+      "camera_id": "test_IMG_2916",
+      "camera_SHA256": "ab25ff206dcb54ee7482d393be3202384f4767239bbf1d59509ce3ee4ec33ecb",
+      "camera": {
+        "image_name": "test_IMG_2916",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.5022398233413696,
+            0.55226731300354,
+            -0.6653991341590881,
+            -0.25467172265052795
+          ],
+          [
+            -0.5909718871116638,
+            0.7809610962867737,
+            0.20211875438690186,
+            -2.3727221488952637
+          ],
+          [
+            0.631274402141571,
+            0.29172009229660034,
+            0.7186042070388794,
+            2.623643159866333
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 54,
+      "start_frame": 126,
+      "end_frame_exclusive": 128,
+      "camera_id": "test_IMG_2917",
+      "camera_SHA256": "d1101c3797e32640b9e29098205b3dc4b5e953859733335b26b3301977de8f24",
+      "camera": {
+        "image_name": "test_IMG_2917",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.3069383203983307,
+            0.6172789931297302,
+            -0.7244001030921936,
+            -0.36815157532691956
+          ],
+          [
+            -0.6581048369407654,
+            0.6875002384185791,
+            0.3069876730442047,
+            -2.296863555908203
+          ],
+          [
+            0.687522292137146,
+            0.3825049102306366,
+            0.6172544360160828,
+            2.4530582427978516
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 55,
+      "start_frame": 128,
+      "end_frame_exclusive": 131,
+      "camera_id": "test_IMG_2918",
+      "camera_SHA256": "670ab4f6b5ce207d738cb60b25590419cdf3ecc6bb1cb78e9832702d8896df5e",
+      "camera": {
+        "image_name": "test_IMG_2918",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.1322573572397232,
+            0.6328727602958679,
+            -0.7628762125968933,
+            -0.3053331673145294
+          ],
+          [
+            -0.6745906472206116,
+            0.6213705539703369,
+            0.3985298275947571,
+            -2.2813897132873535
+          ],
+          [
+            0.7262474894523621,
+            0.4619206488132477,
+            0.5091108679771423,
+            2.617403030395508
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 56,
+      "start_frame": 131,
+      "end_frame_exclusive": 133,
+      "camera_id": "test_IMG_2919",
+      "camera_SHA256": "af281696ffc4cad61746c171eba5cabba05b5463977e27cf2c7db244b0584b10",
+      "camera": {
+        "image_name": "test_IMG_2919",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.09482487291097641,
+            0.6465893387794495,
+            -0.7569217085838318,
+            -0.30705055594444275
+          ],
+          [
+            -0.6600037813186646,
+            0.5283832550048828,
+            0.5340469479560852,
+            -2.293102264404297
+          ],
+          [
+            0.7452538013458252,
+            0.5502121448516846,
+            0.3766475319862366,
+            2.8126060962677
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 57,
+      "start_frame": 133,
+      "end_frame_exclusive": 135,
+      "camera_id": "test_IMG_2920",
+      "camera_SHA256": "c6ce0b3d5c69335c92d1738fbddf86f0c9bc6eba4cc124f0c84eb414f82d9abb",
+      "camera": {
+        "image_name": "test_IMG_2920",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.28924494981765747,
+            0.6070342659950256,
+            -0.7401667237281799,
+            -0.13580936193466187
+          ],
+          [
+            -0.6409918665885925,
+            0.4514537453651428,
+            0.6207406520843506,
+            -2.190652370452881
+          ],
+          [
+            0.7109618782997131,
+            0.653986930847168,
+            0.2585233449935913,
+            2.565558433532715
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 58,
+      "start_frame": 135,
+      "end_frame_exclusive": 138,
+      "camera_id": "test_IMG_2921",
+      "camera_SHA256": "ff22d5f1d2547958288cd1f4d6cb8ec5472f0c603a35cfbd18a2022f9e73b733",
+      "camera": {
+        "image_name": "test_IMG_2921",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.5011513829231262,
+            0.5437344908714294,
+            -0.673201322555542,
+            -0.22882460057735443
+          ],
+          [
+            -0.5755007863044739,
+            0.37155765295028687,
+            0.7285216450691223,
+            -2.1326112747192383
+          ],
+          [
+            0.6462554931640625,
+            0.7525275349617004,
+            0.12671299278736115,
+            2.5837502479553223
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 59,
+      "start_frame": 138,
+      "end_frame_exclusive": 140,
+      "camera_id": "test_IMG_2922",
+      "camera_SHA256": "9ff56e384fd4973109d4378874b627c550a6499a53303c74c31a4866af8b0422",
+      "camera": {
+        "image_name": "test_IMG_2922",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.6570273637771606,
+            0.4645584523677826,
+            -0.5937175154685974,
+            -0.2199154496192932
+          ],
+          [
+            -0.5108051896095276,
+            0.3048717975616455,
+            0.8038228750228882,
+            -2.1964669227600098
+          ],
+          [
+            0.5544304251670837,
+            0.8314076066017151,
+            0.036989763379096985,
+            2.5311288833618164
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 60,
+      "start_frame": 140,
+      "end_frame_exclusive": 142,
+      "camera_id": "test_IMG_2923",
+      "camera_SHA256": "2f838778db6de9ae1b26e282447cca9e0dcd9ec4520d032c83cfa1c2b8ebdb26",
+      "camera": {
+        "image_name": "test_IMG_2923",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.7333298921585083,
+            0.39771097898483276,
+            -0.5514101982116699,
+            0.049403902143239975
+          ],
+          [
+            -0.4726507067680359,
+            0.2847614586353302,
+            0.83397376537323,
+            -2.1430816650390625
+          ],
+          [
+            0.48870089650154114,
+            0.8722023367881775,
+            -0.020845714956521988,
+            2.5753886699676514
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 61,
+      "start_frame": 142,
+      "end_frame_exclusive": 145,
+      "camera_id": "test_IMG_2924",
+      "camera_SHA256": "fa7f7abea684ea521d6990d55d71c78c130c57898394d90382fe329a56a317c4",
+      "camera": {
+        "image_name": "test_IMG_2924",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.8986230492591858,
+            0.2676367163658142,
+            -0.3476308286190033,
+            0.0344841405749321
+          ],
+          [
+            -0.29689714312553406,
+            0.21238677203655243,
+            0.9309908151626587,
+            -2.183163642883301
+          ],
+          [
+            0.322999507188797,
+            0.939820408821106,
+            -0.11139507591724396,
+            2.764493227005005
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 62,
+      "start_frame": 145,
+      "end_frame_exclusive": 147,
+      "camera_id": "test_IMG_2925",
+      "camera_SHA256": "ea04ac4240104a8d43a2289f2be420a2688ca7487bf45a079696f383831853e6",
+      "camera": {
+        "image_name": "test_IMG_2925",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9582527279853821,
+            0.17205357551574707,
+            -0.22836226224899292,
+            0.0890418067574501
+          ],
+          [
+            -0.18970735371112823,
+            0.21497571468353271,
+            0.9580169916152954,
+            -2.1988842487335205
+          ],
+          [
+            0.21392259001731873,
+            0.9613443613052368,
+            -0.17336124181747437,
+            2.8137168884277344
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 63,
+      "start_frame": 147,
+      "end_frame_exclusive": 149,
+      "camera_id": "test_IMG_2926",
+      "camera_SHA256": "c38e25bbe8dcfd8964295b33ed06c5d7d2ca6ce2c310579e63c26c1cebfadce5",
+      "camera": {
+        "image_name": "test_IMG_2926",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9937443137168884,
+            0.06509228050708771,
+            -0.09074840694665909,
+            0.0004406666848808527
+          ],
+          [
+            -0.07536400109529495,
+            0.20880520343780518,
+            0.9750490784645081,
+            -2.0510921478271484
+          ],
+          [
+            0.08241690695285797,
+            0.9757885932922363,
+            -0.2025933563709259,
+            2.7234854698181152
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 64,
+      "start_frame": 149,
+      "end_frame_exclusive": 152,
+      "camera_id": "test_IMG_2927",
+      "camera_SHA256": "a960d85a8b05b107bb75704d44ad479547cdb0b11548f6234946513856931bc4",
+      "camera": {
+        "image_name": "test_IMG_2927",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9868061542510986,
+            -0.12378452718257904,
+            0.10436014831066132,
+            0.1695726066827774
+          ],
+          [
+            0.07787158340215683,
+            0.20225170254707336,
+            0.9762327075004578,
+            -2.116133451461792
+          ],
+          [
+            -0.14194951951503754,
+            0.9714791178703308,
+            -0.18994392454624176,
+            2.7220540046691895
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 65,
+      "start_frame": 152,
+      "end_frame_exclusive": 154,
+      "camera_id": "test_IMG_2928",
+      "camera_SHA256": "7de37708af2fdab41eee53086c69669a439019834c33b61039d75bd2772d64f8",
+      "camera": {
+        "image_name": "test_IMG_2928",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9380829930305481,
+            -0.22620049118995667,
+            0.2623615562915802,
+            0.3292423188686371
+          ],
+          [
+            0.21204863488674164,
+            0.22393378615379333,
+            0.9512565732002258,
+            -2.2782371044158936
+          ],
+          [
+            -0.273926317691803,
+            0.9479910135269165,
+            -0.16210296750068665,
+            2.595409870147705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 66,
+      "start_frame": 154,
+      "end_frame_exclusive": 156,
+      "camera_id": "test_IMG_2929",
+      "camera_SHA256": "3b87516e83c76eb3a0db8019a919133aa4c526b7e0dbb1f7d47b39e4f8ef718d",
+      "camera": {
+        "image_name": "test_IMG_2929",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.6359140276908875,
+            -0.47550755739212036,
+            0.6078699231147766,
+            0.2868579626083374
+          ],
+          [
+            0.6337397694587708,
+            0.1277652382850647,
+            0.7629219889640808,
+            -1.4385136365890503
+          ],
+          [
+            -0.4404398202896118,
+            0.870384156703949,
+            0.22010034322738647,
+            2.1374967098236084
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 67,
+      "start_frame": 156,
+      "end_frame_exclusive": 159,
+      "camera_id": "test_IMG_2930",
+      "camera_SHA256": "7cc9bee1c7ea8a28c0b455dc9b8cfc6393efdfe9869ee402e618dc360cba6b1d",
+      "camera": {
+        "image_name": "test_IMG_2930",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.18156056106090546,
+            -0.5963442325592041,
+            0.781926691532135,
+            0.3334692716598511
+          ],
+          [
+            0.7772872447967529,
+            0.40004438161849976,
+            0.4855811595916748,
+            -1.523868203163147
+          ],
+          [
+            -0.6023789048194885,
+            0.6959440112113953,
+            0.3908984661102295,
+            2.4668188095092773
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 68,
+      "start_frame": 159,
+      "end_frame_exclusive": 161,
+      "camera_id": "test_IMG_2931",
+      "camera_SHA256": "125539588b93222a87f0a713d2bda948887ccb2188c4e882e7098cff88d2135a",
+      "camera": {
+        "image_name": "test_IMG_2931",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.12340055406093597,
+            -0.6038714051246643,
+            0.7874716520309448,
+            0.31929829716682434
+          ],
+          [
+            0.7849058508872986,
+            0.5449427962303162,
+            0.29489004611968994,
+            -1.5619794130325317
+          ],
+          [
+            -0.6072027087211609,
+            0.5817015171051025,
+            0.5412284135818481,
+            2.468238115310669
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 69,
+      "start_frame": 161,
+      "end_frame_exclusive": 163,
+      "camera_id": "test_IMG_2932",
+      "camera_SHA256": "27aac722f64e49b14c8a1abb206d3b4eec4d7b0841c073ef102537379053fe9c",
+      "camera": {
+        "image_name": "test_IMG_2932",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.46485742926597595,
+            -0.5285912156105042,
+            0.7102808952331543,
+            0.20431043207645416
+          ],
+          [
+            0.6937485933303833,
+            0.7159005403518677,
+            0.07873581349849701,
+            -1.5733338594436646
+          ],
+          [
+            -0.5501095056533813,
+            0.4561554193496704,
+            0.699501097202301,
+            2.6512696743011475
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 70,
+      "start_frame": 163,
+      "end_frame_exclusive": 166,
+      "camera_id": "test_IMG_2933",
+      "camera_SHA256": "099a7a777336442ef843fc574ea690a3d152aa91ae09aaebf6a0026f87fd8c07",
+      "camera": {
+        "image_name": "test_IMG_2933",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.7826752662658691,
+            -0.35681450366973877,
+            0.5100027322769165,
+            -0.0017486389260739088
+          ],
+          [
+            0.45478636026382446,
+            0.887249231338501,
+            -0.07718910276889801,
+            -1.763413429260254
+          ],
+          [
+            -0.42495736479759216,
+            0.2923562824726105,
+            0.856702446937561,
+            3.066561698913574
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 71,
+      "start_frame": 166,
+      "end_frame_exclusive": 168,
+      "camera_id": "test_IMG_2934",
+      "camera_SHA256": "8b736b90d155ac8d5ae5558ff9af519c746a50677eff6010d424d415bc81471f",
+      "camera": {
+        "image_name": "test_IMG_2934",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9015125036239624,
+            -0.19503217935562134,
+            0.386312872171402,
+            0.11138851195573807
+          ],
+          [
+            0.26867419481277466,
+            0.9520499110221863,
+            -0.14633935689926147,
+            -1.8480274677276611
+          ],
+          [
+            -0.3392482399940491,
+            0.23571905493736267,
+            0.9106850028038025,
+            3.068727731704712
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 72,
+      "start_frame": 168,
+      "end_frame_exclusive": 170,
+      "camera_id": "test_IMG_2935",
+      "camera_SHA256": "299b861abb431c5f09be9191424834dd212d9010f5a61078e2c6cad0866a7178",
+      "camera": {
+        "image_name": "test_IMG_2935",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9926871061325073,
+            -0.00899528805166483,
+            0.12038038671016693,
+            0.10538966208696365
+          ],
+          [
+            0.030243292450904846,
+            0.983948826789856,
+            -0.17586936056613922,
+            -1.8273231983184814
+          ],
+          [
+            -0.11686614900827408,
+            0.17822395265102386,
+            0.9770253300666809,
+            3.1307532787323
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 73,
+      "start_frame": 170,
+      "end_frame_exclusive": 173,
+      "camera_id": "test_IMG_2936",
+      "camera_SHA256": "155fb63712bc2d6e578225cee28ea27ec91de7e96157aed5d4f0e5fe7ed29881",
+      "camera": {
+        "image_name": "test_IMG_2936",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.9736405611038208,
+            0.19299595057964325,
+            -0.12155893445014954,
+            0.18779341876506805
+          ],
+          [
+            -0.2113792598247528,
+            0.9637168645858765,
+            -0.16299894452095032,
+            -1.9667142629623413
+          ],
+          [
+            0.08569025993347168,
+            0.18439742922782898,
+            0.9791091680526733,
+            3.0422556400299072
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 74,
+      "start_frame": 173,
+      "end_frame_exclusive": 175,
+      "camera_id": "test_IMG_2937",
+      "camera_SHA256": "dc9473a171d0c1c370b2f8669899c57c89df7cbac837fd057c8dcfcac5d2aa5d",
+      "camera": {
+        "image_name": "test_IMG_2937",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.8824254274368286,
+            0.34507837891578674,
+            -0.3197597563266754,
+            0.03910466283559799
+          ],
+          [
+            -0.4104241132736206,
+            0.8968949913978577,
+            -0.16471613943576813,
+            -1.8960767984390259
+          ],
+          [
+            0.22995096445083618,
+            0.2765868306159973,
+            0.9330714344978333,
+            2.8367626667022705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 75,
+      "start_frame": 175,
+      "end_frame_exclusive": 177,
+      "camera_id": "test_IMG_2938",
+      "camera_SHA256": "9517e3a0615ce5f6c339d0a5437f9e4a36808201e6715c0a425fa8107ff87e47",
+      "camera": {
+        "image_name": "test_IMG_2938",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.5932682156562805,
+            0.5560401678085327,
+            -0.5821101069450378,
+            -0.26284366846084595
+          ],
+          [
+            -0.6469714045524597,
+            0.7596318125724792,
+            0.06623879075050354,
+            -1.8615021705627441
+          ],
+          [
+            0.47902077436447144,
+            0.3373112082481384,
+            0.8104074597358704,
+            3.0687832832336426
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 76,
+      "start_frame": 177,
+      "end_frame_exclusive": 180,
+      "camera_id": "test_IMG_2939",
+      "camera_SHA256": "4487b47a8079f9dbb0b1e74ea651faf52686d6d219224daa156cbb55430b70e7",
+      "camera": {
+        "image_name": "test_IMG_2939",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            0.2999706268310547,
+            0.6266790628433228,
+            -0.7192294001579285,
+            -0.13939033448696136
+          ],
+          [
+            -0.7594124674797058,
+            0.6131654381752014,
+            0.21753355860710144,
+            -1.5912766456604004
+          ],
+          [
+            0.5773303508758545,
+            0.4809381067752838,
+            0.6598395109176636,
+            2.6882729530334473
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 77,
+      "start_frame": 180,
+      "end_frame_exclusive": 182,
+      "camera_id": "test_IMG_2940",
+      "camera_SHA256": "27d1ad9f8114f9c477758b1cb85c458c0aa83c4a771947f337ace7d1ebd7174b",
+      "camera": {
+        "image_name": "test_IMG_2940",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.07026570290327072,
+            0.6803491115570068,
+            -0.7295120358467102,
+            -0.0429491251707077
+          ],
+          [
+            -0.7907485961914062,
+            0.40782415866851807,
+            0.456504225730896,
+            -1.6704819202423096
+          ],
+          [
+            0.6080948710441589,
+            0.6089372038841248,
+            0.509329080581665,
+            2.746469736099243
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 78,
+      "start_frame": 182,
+      "end_frame_exclusive": 184,
+      "camera_id": "test_IMG_2941",
+      "camera_SHA256": "8d6afa0a9bd967cb0bdb1a271f2bf63c5b0506d45347e74e186df0f28273560a",
+      "camera": {
+        "image_name": "test_IMG_2941",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.2889009714126587,
+            0.6275950074195862,
+            -0.7229527831077576,
+            -0.2102404087781906
+          ],
+          [
+            -0.759535551071167,
+            0.3094419240951538,
+            0.5721463561058044,
+            -1.591008186340332
+          ],
+          [
+            0.5827881097793579,
+            0.7144019603729248,
+            0.38728266954421997,
+            2.5704588890075684
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 79,
+      "start_frame": 184,
+      "end_frame_exclusive": 187,
+      "camera_id": "test_IMG_2942",
+      "camera_SHA256": "d4c488f8d33beb52cac4855823c433bdc73033f70a64897154d37714ab39a001",
+      "camera": {
+        "image_name": "test_IMG_2942",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.5463370680809021,
+            0.5652117133140564,
+            -0.6181031465530396,
+            -0.46522295475006104
+          ],
+          [
+            -0.6708292365074158,
+            0.14658303558826447,
+            0.7269811034202576,
+            -1.3534448146820068
+          ],
+          [
+            0.5015016794204712,
+            0.8118184208869934,
+            0.29907676577568054,
+            2.402458429336548
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 80,
+      "start_frame": 187,
+      "end_frame_exclusive": 189,
+      "camera_id": "test_IMG_2943",
+      "camera_SHA256": "c2e4516c0b8c0290e064f050781ff1e78ad48d6bafe6dbbcf726e14ec931501d",
+      "camera": {
+        "image_name": "test_IMG_2943",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.8430840373039246,
+            0.3678053915500641,
+            -0.39233723282814026,
+            -0.2610686719417572
+          ],
+          [
+            -0.40034738183021545,
+            0.05785592272877693,
+            0.9145352244377136,
+            -1.4940710067749023
+          ],
+          [
+            0.3590700030326843,
+            0.9281012415885925,
+            0.09847252070903778,
+            2.6632659435272217
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    },
+    {
+      "view_index": 81,
+      "start_frame": 189,
+      "end_frame_exclusive": 192,
+      "camera_id": "test_IMG_2944",
+      "camera_SHA256": "019ee8536e264bdd8c22926d040c5f1eb022251e64cb01d343332fa7908229df",
+      "camera": {
+        "image_name": "test_IMG_2944",
+        "width": 1481,
+        "height": 956,
+        "FoVx": 1.3516905740013225,
+        "FoVy": 0.9589790832209093,
+        "world_to_camera": [
+          [
+            -0.9443455934524536,
+            0.21498693525791168,
+            -0.24898196756839752,
+            -0.1350127011537552
+          ],
+          [
+            -0.24854375422000885,
+            0.029517509043216705,
+            0.9681708216667175,
+            -1.4929569959640503
+          ],
+          [
+            0.21549339592456818,
+            0.9761707782745361,
+            0.02555892802774906,
+            2.8120923042297363
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "original_camera_model": "PINHOLE",
+        "original_width": 2962,
+        "original_height": 1912,
+        "original_params": [
+          1847.064718340326,
+          1838.5951700363516,
+          1481.0,
+          956.0
+        ],
+        "znear": 0.01,
+        "zfar": 100.0,
+        "role": "display_test_pose",
+        "heldout_RGB_loaded": true
+      }
+    }
+  ],
+  "camera_transitions": [
+    {
+      "from_view_index": 0,
+      "to_view_index": 1,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8008813747803705,
+      "rotation_angle_degrees": 16.409148760315528
+    },
+    {
+      "from_view_index": 1,
+      "to_view_index": 2,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8158237840830511,
+      "rotation_angle_degrees": 16.420579148428626
+    },
+    {
+      "from_view_index": 2,
+      "to_view_index": 3,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8682658589830853,
+      "rotation_angle_degrees": 18.9241375397979
+    },
+    {
+      "from_view_index": 3,
+      "to_view_index": 4,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6247411224758057,
+      "rotation_angle_degrees": 13.042148170044788
+    },
+    {
+      "from_view_index": 4,
+      "to_view_index": 5,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.3252936404808184,
+      "rotation_angle_degrees": 24.171709223332993
+    },
+    {
+      "from_view_index": 5,
+      "to_view_index": 6,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7669187167756452,
+      "rotation_angle_degrees": 12.101447415011688
+    },
+    {
+      "from_view_index": 6,
+      "to_view_index": 7,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7130324297636976,
+      "rotation_angle_degrees": 9.202647539021807
+    },
+    {
+      "from_view_index": 7,
+      "to_view_index": 8,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6291867095296187,
+      "rotation_angle_degrees": 10.113488653875947
+    },
+    {
+      "from_view_index": 8,
+      "to_view_index": 9,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7411909314652796,
+      "rotation_angle_degrees": 13.984345000127169
+    },
+    {
+      "from_view_index": 9,
+      "to_view_index": 10,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7406002783891188,
+      "rotation_angle_degrees": 13.466685828971857
+    },
+    {
+      "from_view_index": 10,
+      "to_view_index": 11,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.480493419163737,
+      "rotation_angle_degrees": 7.969477546372718
+    },
+    {
+      "from_view_index": 11,
+      "to_view_index": 12,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6615033232937473,
+      "rotation_angle_degrees": 13.110991000705111
+    },
+    {
+      "from_view_index": 12,
+      "to_view_index": 13,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7793959693690509,
+      "rotation_angle_degrees": 15.30086642904333
+    },
+    {
+      "from_view_index": 13,
+      "to_view_index": 14,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.4277927117753774,
+      "rotation_angle_degrees": 4.942999648673
+    },
+    {
+      "from_view_index": 14,
+      "to_view_index": 15,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.805643939963456,
+      "rotation_angle_degrees": 12.074903951912916
+    },
+    {
+      "from_view_index": 15,
+      "to_view_index": 16,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7465057563682141,
+      "rotation_angle_degrees": 11.497522184869126
+    },
+    {
+      "from_view_index": 16,
+      "to_view_index": 17,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6399206818687736,
+      "rotation_angle_degrees": 14.29035109630484
+    },
+    {
+      "from_view_index": 17,
+      "to_view_index": 18,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.44324964360389063,
+      "rotation_angle_degrees": 13.010154558019114
+    },
+    {
+      "from_view_index": 18,
+      "to_view_index": 19,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5599068517167252,
+      "rotation_angle_degrees": 12.017945036029676
+    },
+    {
+      "from_view_index": 19,
+      "to_view_index": 20,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.1709832035286363,
+      "rotation_angle_degrees": 17.07546703927202
+    },
+    {
+      "from_view_index": 20,
+      "to_view_index": 21,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.4109316257653694,
+      "rotation_angle_degrees": 7.743985305986156
+    },
+    {
+      "from_view_index": 21,
+      "to_view_index": 22,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6893971362617265,
+      "rotation_angle_degrees": 8.699009259927497
+    },
+    {
+      "from_view_index": 22,
+      "to_view_index": 23,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7882868468315324,
+      "rotation_angle_degrees": 15.216944355669686
+    },
+    {
+      "from_view_index": 23,
+      "to_view_index": 24,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.2268445836572612,
+      "rotation_angle_degrees": 26.734793941433697
+    },
+    {
+      "from_view_index": 24,
+      "to_view_index": 25,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5721698149653178,
+      "rotation_angle_degrees": 11.38506738435697
+    },
+    {
+      "from_view_index": 25,
+      "to_view_index": 26,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5918532571811721,
+      "rotation_angle_degrees": 9.33984254790597
+    },
+    {
+      "from_view_index": 26,
+      "to_view_index": 27,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6120827326501155,
+      "rotation_angle_degrees": 12.605009646991466
+    },
+    {
+      "from_view_index": 27,
+      "to_view_index": 28,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5937875576368524,
+      "rotation_angle_degrees": 11.116411539605426
+    },
+    {
+      "from_view_index": 28,
+      "to_view_index": 29,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.41822748801888115,
+      "rotation_angle_degrees": 10.147573446470451
+    },
+    {
+      "from_view_index": 29,
+      "to_view_index": 30,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7118888531053622,
+      "rotation_angle_degrees": 11.124986842818538
+    },
+    {
+      "from_view_index": 30,
+      "to_view_index": 31,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6070881053221523,
+      "rotation_angle_degrees": 10.405074531878366
+    },
+    {
+      "from_view_index": 31,
+      "to_view_index": 32,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 3.9686178386894957,
+      "rotation_angle_degrees": 56.33398749956514
+    },
+    {
+      "from_view_index": 32,
+      "to_view_index": 33,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7640253526649259,
+      "rotation_angle_degrees": 9.718511633692163
+    },
+    {
+      "from_view_index": 33,
+      "to_view_index": 34,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7723860079070067,
+      "rotation_angle_degrees": 10.721822140517318
+    },
+    {
+      "from_view_index": 34,
+      "to_view_index": 35,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.0291094651918096,
+      "rotation_angle_degrees": 15.639291726622544
+    },
+    {
+      "from_view_index": 35,
+      "to_view_index": 36,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7931400552132731,
+      "rotation_angle_degrees": 11.271428411347244
+    },
+    {
+      "from_view_index": 36,
+      "to_view_index": 37,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7989507586553787,
+      "rotation_angle_degrees": 8.453913426226405
+    },
+    {
+      "from_view_index": 37,
+      "to_view_index": 38,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.0504624321954577,
+      "rotation_angle_degrees": 15.81698033482051
+    },
+    {
+      "from_view_index": 38,
+      "to_view_index": 39,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8384900461961834,
+      "rotation_angle_degrees": 11.723501407861267
+    },
+    {
+      "from_view_index": 39,
+      "to_view_index": 40,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.91903759747255,
+      "rotation_angle_degrees": 13.973843357343327
+    },
+    {
+      "from_view_index": 40,
+      "to_view_index": 41,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6991682432796356,
+      "rotation_angle_degrees": 12.984145202986243
+    },
+    {
+      "from_view_index": 41,
+      "to_view_index": 42,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6660118478605357,
+      "rotation_angle_degrees": 7.7728037350985675
+    },
+    {
+      "from_view_index": 42,
+      "to_view_index": 43,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7087152330875307,
+      "rotation_angle_degrees": 9.70644837998215
+    },
+    {
+      "from_view_index": 43,
+      "to_view_index": 44,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8076751256090106,
+      "rotation_angle_degrees": 15.589066528122276
+    },
+    {
+      "from_view_index": 44,
+      "to_view_index": 45,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5648750079328569,
+      "rotation_angle_degrees": 8.247216620480096
+    },
+    {
+      "from_view_index": 45,
+      "to_view_index": 46,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.64055679800946,
+      "rotation_angle_degrees": 10.306288512320506
+    },
+    {
+      "from_view_index": 46,
+      "to_view_index": 47,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7889503329783181,
+      "rotation_angle_degrees": 13.140889433383732
+    },
+    {
+      "from_view_index": 47,
+      "to_view_index": 48,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.553304281641377,
+      "rotation_angle_degrees": 8.020824011682377
+    },
+    {
+      "from_view_index": 48,
+      "to_view_index": 49,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7784967225619998,
+      "rotation_angle_degrees": 14.968477932036441
+    },
+    {
+      "from_view_index": 49,
+      "to_view_index": 50,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8118008984407685,
+      "rotation_angle_degrees": 12.265668262651884
+    },
+    {
+      "from_view_index": 50,
+      "to_view_index": 51,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6656508293506982,
+      "rotation_angle_degrees": 9.303191475930285
+    },
+    {
+      "from_view_index": 51,
+      "to_view_index": 52,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6033187562991036,
+      "rotation_angle_degrees": 12.566492557515042
+    },
+    {
+      "from_view_index": 52,
+      "to_view_index": 53,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.805362501642356,
+      "rotation_angle_degrees": 12.23263924822108
+    },
+    {
+      "from_view_index": 53,
+      "to_view_index": 54,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6349571841091305,
+      "rotation_angle_degrees": 12.296597137042562
+    },
+    {
+      "from_view_index": 54,
+      "to_view_index": 55,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.701555210734245,
+      "rotation_angle_degrees": 10.3243003502496
+    },
+    {
+      "from_view_index": 55,
+      "to_view_index": 56,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8336419200472321,
+      "rotation_angle_degrees": 13.139208466411846
+    },
+    {
+      "from_view_index": 56,
+      "to_view_index": 57,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8931054066318239,
+      "rotation_angle_degrees": 11.430614757789014
+    },
+    {
+      "from_view_index": 57,
+      "to_view_index": 58,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6851760757036804,
+      "rotation_angle_degrees": 13.27952149132758
+    },
+    {
+      "from_view_index": 58,
+      "to_view_index": 59,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6558327178534059,
+      "rotation_angle_degrees": 11.029959810591482
+    },
+    {
+      "from_view_index": 59,
+      "to_view_index": 60,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6324248112239881,
+      "rotation_angle_degrees": 6.303035158559601
+    },
+    {
+      "from_view_index": 60,
+      "to_view_index": 61,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.9992779732083635,
+      "rotation_angle_degrees": 16.840260364749586
+    },
+    {
+      "from_view_index": 61,
+      "to_view_index": 62,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.6416997147299555,
+      "rotation_angle_degrees": 9.542168657881339
+    },
+    {
+      "from_view_index": 62,
+      "to_view_index": 63,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.558994992717212,
+      "rotation_angle_degrees": 10.21452870891782
+    },
+    {
+      "from_view_index": 63,
+      "to_view_index": 64,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.097722958703399,
+      "rotation_angle_degrees": 15.625779512501213
+    },
+    {
+      "from_view_index": 64,
+      "to_view_index": 65,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8494111180231927,
+      "rotation_angle_degrees": 11.162332946594743
+    },
+    {
+      "from_view_index": 65,
+      "to_view_index": 66,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 2.143408585697719,
+      "rotation_angle_degrees": 33.77797332350286
+    },
+    {
+      "from_view_index": 66,
+      "to_view_index": 67,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.3275378048557567,
+      "rotation_angle_degrees": 29.214912163636107
+    },
+    {
+      "from_view_index": 67,
+      "to_view_index": 68,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8249741256344572,
+      "rotation_angle_degrees": 17.549798397718476
+    },
+    {
+      "from_view_index": 68,
+      "to_view_index": 69,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8876135213718374,
+      "rotation_angle_degrees": 20.632014940632335
+    },
+    {
+      "from_view_index": 69,
+      "to_view_index": 70,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.1490023572688122,
+      "rotation_angle_degrees": 24.098062679082513
+    },
+    {
+      "from_view_index": 70,
+      "to_view_index": 71,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8484927846025971,
+      "rotation_angle_degrees": 13.63197602611678
+    },
+    {
+      "from_view_index": 71,
+      "to_view_index": 72,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.1706719111229522,
+      "rotation_angle_degrees": 19.5046298448671
+    },
+    {
+      "from_view_index": 72,
+      "to_view_index": 73,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.1829152656387125,
+      "rotation_angle_degrees": 18.18229287506146
+    },
+    {
+      "from_view_index": 73,
+      "to_view_index": 74,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.7951165278893042,
+      "rotation_angle_degrees": 15.541276996249467
+    },
+    {
+      "from_view_index": 74,
+      "to_view_index": 75,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.1987546743553812,
+      "rotation_angle_degrees": 26.033511056124887
+    },
+    {
+      "from_view_index": 75,
+      "to_view_index": 76,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.2599866617984266,
+      "rotation_angle_degrees": 19.080743703159737
+    },
+    {
+      "from_view_index": 76,
+      "to_view_index": 77,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.1627578677345054,
+      "rotation_angle_degrees": 21.576826880079828
+    },
+    {
+      "from_view_index": 77,
+      "to_view_index": 78,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5470665207178178,
+      "rotation_angle_degrees": 12.922896417659716
+    },
+    {
+      "from_view_index": 78,
+      "to_view_index": 79,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.5321259228254869,
+      "rotation_angle_degrees": 16.433337483399857
+    },
+    {
+      "from_view_index": 79,
+      "to_view_index": 80,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 1.4281636499085324,
+      "rotation_angle_degrees": 24.77841667495007
+    },
+    {
+      "from_view_index": 80,
+      "to_view_index": 81,
+      "wrap_transition": false,
+      "camera_center_distance_scene_units": 0.8424661078936443,
+      "rotation_angle_degrees": 13.41402444267734
+    },
+    {
+      "from_view_index": 81,
+      "to_view_index": 0,
+      "wrap_transition": true,
+      "camera_center_distance_scene_units": 3.9789912536021665,
+      "rotation_angle_degrees": 78.3082238908816
+    }
+  ],
+  "shared_by_all_four_panes": true,
+  "no_interpolation": true
+}
