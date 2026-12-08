@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "scene": "cube",
+  "dataset": "Inpaint360",
+  "before_type": "post_removal_pre_inpaint",
+  "before": {
+    "version": "S21_valid_20261022_v1 / cube / deletion iteration_300",
+    "checkpoint_id": "cube_S21_deletion300",
+    "model_file_SHA256": "abfa30a08f7583a4117faa2bbd5f4b6b59be2ca1345a10495b0ca68db77928d6",
+    "point_count": 745997,
+    "inference_fields_SHA256": {
+      "_xyz": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38",
+      "_features_dc": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234",
+      "_features_rest": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1",
+      "_opacity": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2",
+      "_scaling": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4",
+      "_rotation": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405",
+      "filter_3D": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+    },
+    "source_kind": "Actual retained post-removal/pre-inpaint checkpoint from a separate historical run.",
+    "opacity_encoding": "The retained PLY has three +Inf raw opacity logits. Native sigmoid maps them to 1.0; raw fields were preserved and activated rendering parameters checked finite.",
+    "deletion_verification": {
+      "original_point_count": 921817,
+      "removed_point_count": 175820,
+      "retained_point_count": 745997,
+      "original_PLY_SHA256": "7dd137a3c69ea731ff015b092509de1a6952b4239e4c2dafaafb41b683f65072",
+      "obj_idx_SHA256": "92606b06e1e56bf6695679cfc181ff86180f8449f6c55d847af6ec74efff14b9",
+      "fields_equal_to_original_retained_subset": {
+        "_xyz": true,
+        "_features_dc": true,
+        "_features_rest": true,
+        "_opacity": true,
+        "_scaling": true,
+        "_rotation": true,
+        "filter_3D": true
+      }
+    },
+    "visible_limitations": "Real retained splats produce bright stretched fragments in the deleted region; this is not a clean uniformly black aperture. No pixels or additional points were removed for display."
+  },
+  "after": {
+    "version": "PracticalSurface + 500",
+    "visual_mainline": "Ours-Visual-v1-20261130",
+    "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+    "state_fingerprint": "f5096ed3867b9d3a68e116713f9b63ff263dfa112fd39a90f480c187e92da33f",
+    "point_count": 973970,
+    "inference_fields_SHA256": {
+      "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+      "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+      "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+      "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+      "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+      "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+      "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+    },
+    "reconstruction": {
+      "entry": "mainline_model.load_model(i360_cube, mainline_manifest)",
+      "base_PLY_SHA256": "da981df1af0c33f815961e46ba01a28f45c8eb47d0a8a9c124354079e97918c0",
+      "operations": [
+        {
+          "type": "DC_overlay",
+          "artifact_SHA256": "6a920a1f1804dc9b6dd500051215e3abacaafbf441b715be0b7d38be6023ddce"
+        },
+        {
+          "type": "append_patch",
+          "artifact_SHA256": "f1ee2ae874453981083a7adc3bc4e8fcebb56812727e667b6ced6faf7ed5ff7d"
+        }
+      ]
+    },
+    "historical_PP_teacher_fitting": true,
+    "new_image_postprocessing": false,
+    "selection_note": "Use the registered current display terminal for every frame; later experimental arms were not promoted and no view-wise selection is performed."
+  },
+  "lineage": {
+    "same_scene_target_and_coordinate_system": true,
+    "verified_historical_training_target_masks": 80,
+    "camera_binaries_byte_identical": true,
+    "before_is_direct_after_ancestor": false,
+    "limitation": "Before is a genuine matching deleted model from S21, not the direct ancestor of this After checkpoint. This is a visual before/after display, not a common-initialization controlled comparison."
+  },
+  "output_kind": "native_model_render",
+  "render_settings": {
+    "SH_degree": 3,
+    "kernel_size": 0,
+    "filter_3D": "Preserved from each checkpoint; same native compensation implementation.",
+    "background_RGB": [
+      0,
+      0,
+      0
+    ],
+    "RGB8_conversion": "clamp to [0,1], floor(255*x+0.5)",
+    "source_resolution": "resolution2",
+    "native_width": 1475,
+    "native_height": 954,
+    "image_PP": false
+  },
+  "camera_trajectory": "camera_trajectory.json",
+  "frame_index_mapping": "frame_records.json",
+  "shared_camera_per_frame": true,
+  "coordinate_convention": "Original COLMAP world; row-major world_to_camera, +z forward, +x right, +y down. Native CUDA renderer transposes matrices. Centered principal point; znear=0.01,zfar=100.",
+  "pair_width": 1280,
+  "pair_height": 828,
+  "video_width": 2560,
+  "video_height": 828,
+  "fps": 24,
+  "frame_count": 192,
+  "duration_seconds": 8,
+  "left": "Before",
+  "right": "After",
+  "audio": false,
+  "codec": "H.264",
+  "pixel_format": "yuv420p",
+  "faststart": true,
+  "seamless_loop": false,
+  "still_camera_id": "test_IMG_0726",
+  "still_frame_index": 0,
+  "still_width": 1475,
+  "still_height": 954,
+  "still_images_are_native_resolution": true,
+  "video_scaling": "Both sides same PIL Lanczos resize to width 1280; height rounded to even 828 from original aspect ratio. No crop, independent registration, exposure, sharpening or inpaint image processing.",
+  "trajectory_anchors": [
+    {
+      "frame_index": 0,
+      "camera_id": "test_IMG_0726"
+    },
+    {
+      "frame_index": 96,
+      "camera_id": "test_IMG_0739"
+    },
+    {
+      "frame_index": 191,
+      "camera_id": "test_IMG_0752"
+    }
+  ],
+  "reuse": {
+    "after_png_reused_from_registered_native_output": true,
+    "new_default_after_decoded_RGB_matches_prior_exactly": true,
+    "default_max_RGB8_difference": 0
+  },
+  "integrity": {
+    "new_training_updates": 0,
+    "model_files_and_mtimes_unchanged": true,
+    "all_seven_fields_unchanged": true,
+    "test_GT_RGB_read": false,
+    "native_render_count": 384
+  },
+  "files": {
+    "after.png": {
+      "SHA256": "562723adb906e2653cb4c58c808a59ca864a348bf36a8f719a7d6079c61b81ce",
+      "bytes": 1347694
+    },
+    "before.png": {
+      "SHA256": "ce834bc37730332ae7610a24c18201d2566794d7f96aa8ea45d65ee07aa6cc07",
+      "bytes": 1323206
+    },
+    "camera_trajectory.json": {
+      "SHA256": "03c45898e4ee091aab5cbe3e43845d2b83435272f5b828581e606b6e437c17f7",
+      "bytes": 286651
+    },
+    "comparison.mp4": {
+      "SHA256": "5478d02018ff8a2a8572005ce31f608d60406e4065706615e65adfdca9c45461",
+      "bytes": 7266108
+    },
+    "frame_records.json": {
+      "SHA256": "a0c3255a306f8416049d4d08a3fa9c8b95ee8da3dd5c15a4f0d1adb7db7ccd1f",
+      "bytes": 109482
+    }
+  },
+  "web_display": {
+    "images": "Both sides resized identically with PIL Lanczos to 1280x828 and WebP quality 88. No crop, exposure change, retouching, or model change.",
+    "native_images": "before.png and after.png are byte-identical to the delivered native PNG files.",
+    "video": "comparison.mp4 is byte-identical to the delivered packed video; left Before, right After.",
+    "derivatives": {
+      "before.webp": {
+        "bytes": 97630,
+        "SHA256": "f6027e901c4a83b796c50ca20e79e6769b9ced4248e1efced0dfcfaf436125b5"
+      },
+      "after.webp": {
+        "bytes": 94698,
+        "SHA256": "1023f6033dcda122a4435f4228dd0dea389f7038bcee8ff8692c3316bd9c6f45"
+      }
+    }
+  }
+}

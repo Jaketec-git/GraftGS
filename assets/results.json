@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "datasets": [
+    {
+      "id": "inpaint360",
+      "label": "Inpaint360",
+      "scenes": [
+        {
+          "id": "cube",
+          "label": "Cube",
+          "status": "ready",
+          "input": "./assets/results/inpaint360/cube/before.webp",
+          "output": "./assets/results/inpaint360/cube/after.webp",
+          "width": 1280,
+          "height": 828,
+          "camera": "test_IMG_0726",
+          "inputLabel": "Before completion",
+          "outputLabel": "After completion",
+          "caption": "The object has been removed on the left. Drag the divider to reveal the completed scene on the right.",
+          "inputOriginal": "./assets/results/inpaint360/cube/before.png",
+          "outputOriginal": "./assets/results/inpaint360/cube/after.png",
+          "provenanceURL": "./assets/results/inpaint360/cube/metadata.json",
+          "provenance": {
+            "summary": "Matched views from separate checkpoints; Before is not the direct ancestor of After.",
+            "details": "Before: S21 deletion iteration 300. After: PracticalSurface + 500, from the registered Ours-Visual-v1-20261130 mainline. Both use the same camera path and one fixed model per side. This is a qualitative display, not a common-initialization controlled comparison. The After model includes historical fitting to post-processed teacher images. These outputs are native renders; only resizing and encoding are applied for the web. Bright removal fragments and completion seams are preserved."
+          },
+          "comparisonVideo": {
+            "src": "./assets/results/inpaint360/cube/comparison.mp4",
+            "packing": "before-left-after-right",
+            "pairWidth": 1280,
+            "pairHeight": 828,
+            "fps": 24,
+            "frames": 192,
+            "duration": 8,
+            "bytes": 7266108,
+            "seamlessLoop": false,
+            "cameraPath": "test_IMG_0726 \u2192 test_IMG_0739 \u2192 test_IMG_0752"
+          }
+        },
+        {
+          "id": "bag",
+          "label": "Bag",
+          "status": "pending"
+        },
+        {
+          "id": "car",
+          "label": "Car",
+          "status": "pending"
+        },
+        {
+          "id": "cone_red",
+          "label": "Red cone",
+          "status": "pending"
+        },
+        {
+          "id": "cone_yellow",
+          "label": "Yellow cone",
+          "status": "pending"
+        },
+        {
+          "id": "doppelherz",
+          "label": "Doppelherz",
+          "status": "pending"
+        },
+        {
+          "id": "fruits",
+          "label": "Fruits",
+          "status": "pending"
+        },
+        {
+          "id": "garden_toys",
+          "label": "Garden toys",
+          "status": "pending"
+        },
+        {
+          "id": "redbull",
+          "label": "Red Bull",
+          "status": "pending"
+        },
+        {
+          "id": "toys",
+          "label": "Toys",
+          "status": "pending"
+        },
+        {
+          "id": "truck",
+          "label": "Truck",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "360-usid",
+      "label": "360-USID",
+      "scenes": [
+        {
+          "id": "carton",
+          "label": "Carton",
+          "status": "pending"
+        },
+        {
+          "id": "cone",
+          "label": "Cone",
+          "status": "pending"
+        },
+        {
+          "id": "cookie",
+          "label": "Cookie",
+          "status": "pending"
+        },
+        {
+          "id": "newcone",
+          "label": "New cone",
+          "status": "pending"
+        },
+        {
+          "id": "plant",
+          "label": "Plant",
+          "status": "pending"
+        },
+        {
+          "id": "skateboard",
+          "label": "Skateboard",
+          "status": "pending"
+        },
+        {
+          "id": "sunflower",
+          "label": "Sunflower",
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}
