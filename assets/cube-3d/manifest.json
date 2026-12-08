@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "scene": "cube",
+  "renderer": "PlayCanvas 2.24.3 / GraftGS native-kernel adapter v1",
+  "format": "GRAFTGS1: gzip; block-quantized geometry and degree-3 SH",
+  "nativeWidth": 1475,
+  "nativeHeight": 954,
+  "models": [
+    {
+      "id": "original",
+      "url": "./assets/cube-3d/original.gsc.gz",
+      "points": 921817,
+      "bytes": 43267158,
+      "SHA256": "889ad36d3e19c855e9b800ef8d5e520a6b6c31ee44c6ca3655c298444221a832",
+      "sourceSHA256": "7dd137a3c69ea731ff015b092509de1a6952b4239e4c2dafaafb41b683f65072",
+      "sourceBytes": 232299440,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.012070387849355768,
+      "logScaleQuantizationMax": 0.003284768974326724,
+      "dcRGBQuantizationMax": 0.004864276156705927,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004069120157510042
+    },
+    {
+      "id": "removed",
+      "url": "./assets/cube-3d/removed.gsc.gz",
+      "points": 745997,
+      "bytes": 34673485,
+      "SHA256": "69f2e592370e96f94e32a8e7dd6e4eba7e8fa076f7eb7a2a762c44bbcc7479a6",
+      "sourceSHA256": "abfa30a08f7583a4117faa2bbd5f4b6b59be2ca1345a10495b0ca68db77928d6",
+      "sourceBytes": 187992800,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.012070387849355768,
+      "logScaleQuantizationMax": 0.0033065293890990333,
+      "dcRGBQuantizationMax": 0.004865882677190458,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004069120157510042
+    },
+    {
+      "id": "graftgs",
+      "url": "./assets/cube-3d/graftgs.gsc.gz",
+      "points": 973970,
+      "bytes": 36839495,
+      "SHA256": "1275f2e9e14c166ecdb8d7ed3fb26b48718149239ae7072f66cc0c36af2669e8",
+      "sourceSHA256": "32cafdb5b61daa2a8b0983cc03fe239cc22566235c9362b23c58d615ea7439c7",
+      "sourceBytes": 245441996,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.011355062617118605,
+      "logScaleQuantizationMax": 0.003179622885069122,
+      "dcRGBQuantizationMax": 0.005645946194143936,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.005354457069188356
+    }
+  ],
+  "cameras": [
+    {
+      "id": "test_IMG_0726",
+      "label": "View 1",
+      "fov": 54.135946493323345,
+      "cameraToWorld": [
+        [
+          -0.7851860880755492,
+          -0.34627829084200584,
+          0.5133947043152245,
+          2.448766470270635
+        ],
+        [
+          -0.29604515143274385,
+          -0.518273245545936,
+          -0.8023404101156018,
+          -2.327768705531674
+        ],
+        [
+          0.5439118030339102,
+          -0.7819745339380799,
+          0.3044269250141494,
+          3.47431544243091
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "gt": "./assets/cube-3d/references/test_IMG_0726/gt.png"
+    },
+    {
+      "id": "test_IMG_0739",
+      "label": "View 2",
+      "fov": 54.135946493323345,
+      "cameraToWorld": [
+        [
+          0.8593931530794371,
+          -0.2448983315144221,
+          0.44885212842226513,
+          2.2563174713011858
+        ],
+        [
+          -0.2099039027526605,
+          -0.9694333039431664,
+          -0.12704101149164146,
+          1.9112360761954197
+        ],
+        [
+          0.46624435186418856,
+          0.014962356194142696,
+          -0.8845294170756033,
+          -3.028617162702144
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "gt": "./assets/cube-3d/references/test_IMG_0739/gt.png"
+    },
+    {
+      "id": "test_IMG_0752",
+      "label": "View 3",
+      "fov": 54.135946493323345,
+      "cameraToWorld": [
+        [
+          -0.16726405850674242,
+          0.5915075413262455,
+          -0.7887594821948402,
+          -4.1832151888550335
+        ],
+        [
+          0.6002957035608291,
+          -0.5735364469944685,
+          -0.5574056624016361,
+          0.027527036202419787
+        ],
+        [
+          -0.7820919395724012,
+          -0.5667228398569752,
+          -0.25914739834729805,
+          -0.11394520585954643
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "gt": "./assets/cube-3d/references/test_IMG_0752/gt.png"
+    }
+  ],
+  "orbitTarget": [
+    -0.360251617198422,
+    2.6022324431479653,
+    1.46450732298414
+  ],
+  "sourceManifestSHA256": "5fbec96d20a4bc485acd49cb0a0315a6f107c536928c71e6b002e733a05c5211",
+  "semantics": {
+    "filter3D": "Baked into scale and opacity, using supplied native equations",
+    "kernelSize": 0,
+    "shDegree": 3,
+    "background": "black",
+    "color": "Existing RGB coding; no gamma or tone mapping",
+    "gt": "Fixed photo. Only the three provided cameras have matching GT.",
+    "lineage": "Removed is not the direct ancestor of GraftGS.",
+    "equivalence": "Quantized browser preview; not a pixel-exact CUDA/native render."
+  }
+}
