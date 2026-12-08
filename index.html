@@ -8,7 +8,7 @@
   <title>GraftGS — Inpaint360 Results</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/style.css?v=20261208-multiview1">
-  <script src="./assets/app.js?v=20261208-multiview1" defer></script>
+  <script src="./assets/app.js?v=20261209-nine1" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -19,12 +19,12 @@
     <section id="results" aria-labelledby="results-title">
       <div class="section-heading">
         <div><p class="eyebrow">VIDEO COMPARISONS</p><h1 id="results-title">Inpaint360</h1></div>
-        <p class="collection-note">11 scenes <span>/</span> 414 real views</p>
+        <p class="collection-note">11 scenes <span>/</span> 9 views each</p>
       </div>
       <div class="player" id="player" aria-label="Four-panel video carousel" aria-roledescription="carousel">
         <div class="player-heading">
           <div class="scene-heading"><span class="scene-counter" id="scene-counter">01 / 11</span><h2 id="scene-title">Cube</h2></div>
-          <div class="playback-status"><span id="video-view" data-view="1">View 1 / 53</span><span class="player-state" id="player-state">Loading video…</span></div>
+          <div class="playback-status"><span id="video-view" data-view="1">View 1 / 9</span><span class="player-state" id="player-state">Loading video…</span></div>
         </div>
         <div class="image-stage" id="image-stage" style="--image-ratio:1920 / 1240">
           <div class="image-frame" id="image-frame">
@@ -51,17 +51,17 @@
           <button type="button" class="icon-button" id="fullscreen" aria-label="Full screen video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
         </div>
       </div>
-      <div class="gallery-heading"><h2>Explore the scenes</h2><p>414 real camera views. All 11 scenes play automatically.</p></div>
+      <div class="gallery-heading"><h2>Explore the scenes</h2><p>9 views · 1 second each · All scenes play automatically.</p></div>
       <nav id="scene-gallery" class="scene-gallery" aria-label="Choose an Inpaint360 scene"></nav>
       <p id="page-error" class="page-error" role="alert" hidden></p>
       <details class="result-details">
         <summary>About these videos</summary>
         <div class="detail-content">
           <p><strong id="result-version">Cube · PracticalSurface + 500</strong></p>
-          <p>All four panels share the same real camera at every frame. Each 8-second clip shows every frozen test view for its scene, in the original camera order, then the tour advances automatically. There are 414 real views across 11 scenes, including 53 for Cube. View changes are discrete cuts; gaps between captures remain visible and the sequence is not a seamless orbit. The panels show the original reconstruction, real object-free GT, the removed scene, and GraftGS completion. Original is a render, not an object-present photograph at that camera.</p>
+          <p>All four panels share the same real camera at every frame. Each 9-second clip shows nine real test views, selected at evenly spaced positions along the original camera list, including its first and last views. Each position is held for one second before all four panels switch together, then the tour advances automatically. Toys uses all nine of its real test views. View changes are discrete cuts; gaps between captures remain visible and the sequence is not a seamless orbit. The panels show the original reconstruction, real object-free GT, the removed scene, and GraftGS completion. Original is a render, not an object-present photograph at that camera.</p>
           <p id="lineage-note"></p><p id="teacher-note"></p>
-          <p>The synchronized web video preserves the delivered framing and visible artifacts. There is no synthetic intermediate GT, frame interpolation, alignment, or color matching. Original source clips are linked below.</p>
-          <p class="source-links"><a id="source-original" href="./assets/results/inpaint360-multiview/cube/original.mp4" target="_blank" rel="noopener">Original clip</a><a id="source-gt" href="./assets/results/inpaint360-multiview/cube/gt.mp4" target="_blank" rel="noopener">GT clip</a><a id="source-comparison" href="./assets/results/inpaint360-multiview/cube/comparison.mp4" target="_blank" rel="noopener">Removed / GraftGS clip</a><a id="source-metadata" href="./assets/results/inpaint360-multiview/cube/metadata.json" target="_blank" rel="noopener">Scene metadata</a></p>
+          <p>The synchronized web video preserves the delivered framing and visible artifacts. There is no synthetic intermediate GT, frame interpolation, alignment, or color matching. The full source clips below retain all delivered camera views and their original 8-second timing.</p>
+          <p class="source-links"><a id="source-original" href="./assets/results/inpaint360-multiview/cube/original.mp4" target="_blank" rel="noopener">Full original clip</a><a id="source-gt" href="./assets/results/inpaint360-multiview/cube/gt.mp4" target="_blank" rel="noopener">Full GT clip</a><a id="source-comparison" href="./assets/results/inpaint360-multiview/cube/comparison.mp4" target="_blank" rel="noopener">Full Removed / GraftGS clip</a><a id="source-metadata" href="./assets/results/inpaint360-multiview/cube/metadata.json" target="_blank" rel="noopener">Source metadata</a><a id="source-sequence" href="./assets/results/inpaint360-nine-views/cube/camera_sequence.json" target="_blank" rel="noopener">Nine-view selection</a></p>
         </div>
       </details>
     </section>
@@ -98,7 +98,7 @@
         <summary>About this 3D comparison</summary>
         <div class="detail-content">
           <p>Removed is the genuine historical deletion model; After is the current complete GraftGS PracticalSurface + 500 model. Removed is not After's direct ancestor, so this is a visual comparison rather than a common-initialization controlled experiment. Historical teacher fitting and residual artifacts remain part of the result.</p>
-          <p>Both models use the same camera and field of view. The three view buttons return to the supplied reference cameras. Real GT is shown at all 53 captured Cube viewpoints in the video above; it is not reconstructed for arbitrary viewpoints here.</p>
+          <p>Both models use the same camera and field of view. The three view buttons return to the supplied reference cameras. Real GT is shown at the nine selected captured Cube viewpoints in the video above; it is not reconstructed for arbitrary viewpoints here.</p>
           <p>The complete Gaussian models retain degree-3 SH and the native 3D filter baked into scale and opacity. Web quantization, rasterization and sorting differ from the native CUDA renders; this interactive preview is not pixel-exact. There is no additional covariance blur, retouching or tone mapping.</p>
           <p class="source-links"><a href="./assets/cube-3d/manifest.json" target="_blank" rel="noopener">3D model details</a><a href="./assets/vendor/PLAYCANVAS-LICENSE.txt" target="_blank" rel="noopener">PlayCanvas license</a></p>
         </div>

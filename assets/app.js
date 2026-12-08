@@ -94,6 +94,7 @@
     $('source-gt').href = scene.sourceVideos.gt;
     $('source-comparison').href = scene.sourceVideos.comparison;
     $('source-metadata').href = scene.metadata;
+    $('source-sequence').href = scene.trajectory;
     for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
     $('page-error').hidden = true;
     // Only the selected packed video is requested; its four panes share every frame.
@@ -224,13 +225,13 @@
     syncTour(); cubeViewer?.setActive(cubeInView && !document.hidden);
   });
 
-  fetch('./assets/results.json?v=20261208-multiview1').then(response => {
+  fetch('./assets/results.json?v=20261209-nine1').then(response => {
     if (!response.ok) throw new Error('Scene manifest unavailable');
     return response.json();
   }).then(manifest => {
-    if (manifest.schemaVersion !== 4 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
+    if (manifest.schemaVersion !== 5 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
     for (const scene of manifest.scenes) {
-      if (!Number.isInteger(scene.uniqueViewCount) || scene.uniqueViewCount < 1 || scene.uniqueViewCount > scene.frames ||
+      if (scene.uniqueViewCount !== 9 || scene.frames !== 216 || scene.fps !== 24 || scene.duration !== 9 ||
           scene.cameraIds.length !== scene.uniqueViewCount || new Set(scene.cameraIds).size !== scene.uniqueViewCount ||
           scene.cutFrames.length !== scene.uniqueViewCount - 1 || scene.frames / scene.fps !== scene.duration ||
           scene.cutFrames.some((frame, i) => frame !== Math.floor((i + 1) * scene.frames / scene.uniqueViewCount))) throw new Error('Unexpected camera sequence');

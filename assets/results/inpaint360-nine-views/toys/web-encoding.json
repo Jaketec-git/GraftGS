@@ -1,0 +1,60 @@
+{
+  "scene": "toys",
+  "sourceManifestSHA256": "734acb703f9e5d83bb06dbc95ef8d4f6213098720a2ed7306e17065c2faa90eb",
+  "sourceSHA256": {
+    "original": "c6943d222f7dee75437aa63e50b0b4eb624fe3c01ebfc03c1c3959feaf8ba76e",
+    "gt": "3c9b1e802e059ae9a28d2339eb784657ee2386bae5efb467f88eda99b959052d",
+    "comparison": "7827a678aa03a4e54b6c1b61bb13cef0816d6ef954a939ad767788433c265e5d"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "f0da145ed4f0d8a0ef5ed641bdc57a7cdf0bc0cb12f16849483acea177e427e8",
+  "bytes": 6444900,
+  "width": 1920,
+  "height": 1240,
+  "fps": 24,
+  "frames": 216,
+  "duration": 9,
+  "uniqueViewCount": 9,
+  "sourceViewCount": 9,
+  "sourceViewIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sourceFrames": [
+    0,
+    21,
+    42,
+    64,
+    85,
+    106,
+    128,
+    149,
+    170
+  ],
+  "cutFrames": [
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168,
+    192
+  ],
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / 24-frame holds / no audio",
+  "note": "Nine authentic shared camera positions selected by fixed list-index spacing, held one second each. Web delivery derivative from original public source videos, not the older compressed four-grid. No new rendering, synthetic camera, image interpolation, retouching or model changes."
+}
