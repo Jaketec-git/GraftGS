@@ -4,31 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9f6">
-  <meta name="description" content="Explore GraftGS scene completion: four-panel image comparisons across Inpaint360 and an interactive 3D before-and-after view of Cube.">
+  <meta name="description" content="Explore GraftGS scene completion: four-panel videos across Inpaint360 and an independent interactive 3D before-and-after view of Cube.">
   <title>GraftGS — Inpaint360 Results</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/style.css?v=20261208-sections1">
-  <script src="./assets/app.js?v=20261208-sections1" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=20261208-video2">
+  <script src="./assets/app.js?v=20261208-video2" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="wordmark" href="#results" aria-label="GraftGS results">Graft<span>GS</span><i aria-hidden="true"></i></a>
-    <nav class="section-nav" aria-label="Page sections"><a href="#results">Images</a><a href="#interactive">Interactive 3D</a></nav>
+    <nav class="section-nav" aria-label="Page sections"><a href="#results">Video tour</a><a href="#interactive">Interactive 3D</a></nav>
   </header>
   <main>
     <section id="results" aria-labelledby="results-title">
       <div class="section-heading">
-        <div><p class="eyebrow">IMAGE COMPARISONS</p><h1 id="results-title">Inpaint360</h1></div>
+        <div><p class="eyebrow">VIDEO COMPARISONS</p><h1 id="results-title">Inpaint360</h1></div>
         <p class="collection-note">11 scenes <span>/</span> 4 panels</p>
       </div>
-      <div class="player" id="player" aria-label="Four-panel image carousel" aria-roledescription="carousel">
+      <div class="player" id="player" aria-label="Four-panel video carousel" aria-roledescription="carousel">
         <div class="player-heading">
           <div class="scene-heading"><span class="scene-counter" id="scene-counter">01 / 11</span><h2 id="scene-title">Cube</h2></div>
-          <span class="player-state" id="player-state">Auto tour · 6 s per scene</span>
+          <div class="playback-status"><span id="video-view" data-view="1">View 1 / 3</span><span class="player-state" id="player-state">Loading video…</span></div>
         </div>
         <div class="image-stage" id="image-stage" style="--image-ratio:1920 / 1240">
           <div class="image-frame" id="image-frame">
-            <picture>
+            <video id="scene-video" autoplay muted playsinline preload="metadata" aria-label="Cube: synchronized original, ground truth, removed and GraftGS video"></video>
+            <picture id="video-poster">
               <source id="mobile-poster" media="(max-width: 640px)" srcset="./assets/results/inpaint360-fourgrid/cube/poster-mobile.webp">
               <img id="scene-image" src="./assets/results/inpaint360-fourgrid/cube/poster.webp" alt="Cube: original render, real ground truth, removed scene, and GraftGS" width="1920" height="1240" fetchpriority="high">
             </picture>
@@ -37,28 +38,29 @@
             <div class="pane-label removed-label" data-pane="bottom-left">Removed <small>Before</small></div>
             <div class="pane-label graftgs-label" data-pane="bottom-right">GraftGS <small>Ours</small></div>
             <span class="split-line" aria-hidden="true"></span><span class="split-line-horizontal" aria-hidden="true"></span>
+            <button id="video-retry" class="video-retry" type="button" hidden>Play video</button>
           </div>
         </div>
         <div class="carousel-controls">
           <div class="transport">
             <button type="button" class="icon-button" id="previous" aria-label="Previous scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-            <button type="button" class="text-button" id="play-pause" aria-label="Pause image tour">Pause</button>
+            <button type="button" class="text-button" id="play-pause" aria-label="Pause video tour">Pause</button>
             <button type="button" class="icon-button" id="next" aria-label="Next scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
           </div>
-          <progress id="scene-progress" max="1" value="0" aria-label="Time until next scene"></progress>
-          <button type="button" class="icon-button" id="fullscreen" aria-label="Full screen images"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
+          <progress id="scene-progress" max="1" value="0" aria-label="Video playback progress"></progress>
+          <button type="button" class="icon-button" id="fullscreen" aria-label="Full screen video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
         </div>
       </div>
-      <div class="gallery-heading"><h2>Explore the scenes</h2><p>Choose a scene, or let the images play.</p></div>
+      <div class="gallery-heading"><h2>Explore the scenes</h2><p>Three views per scene. All 11 scenes play automatically.</p></div>
       <nav id="scene-gallery" class="scene-gallery" aria-label="Choose an Inpaint360 scene"></nav>
       <p id="page-error" class="page-error" role="alert" hidden></p>
       <details class="result-details">
-        <summary>About these images</summary>
+        <summary>About these videos</summary>
         <div class="detail-content">
           <p><strong id="result-version">Cube · PracticalSurface + 500</strong></p>
-          <p>Each image comparison uses the first shared real camera of the delivered scene. The panels show the original reconstruction, an object-free ground-truth photograph, the removed scene, and GraftGS completion. Original is a 3DGS render, not an object-present photograph at that camera.</p>
+          <p>All four panels share three real camera views, held for 64 frames each at 24 fps. Every 8-second clip switches views together at 2.67 and 5.33 seconds, then the tour advances to the next scene. These are discrete reference views, not a continuous orbit. The panels show the original reconstruction, real object-free GT, the removed scene, and GraftGS completion. Original is a render, not an object-present photograph at that camera.</p>
           <p id="lineage-note"></p><p id="teacher-note"></p>
-          <p>WebP display copies retain the delivered framing and visible reconstruction artifacts. The original clips with all three reference views remain available below; no synthetic GT views are introduced.</p>
+          <p>The synchronized web video preserves the delivered framing and visible artifacts. There is no synthetic intermediate GT, frame interpolation, alignment, or color matching. Original source clips are linked below.</p>
           <p class="source-links"><a id="source-original" href="./assets/results/inpaint360-fourgrid/cube/original.mp4" target="_blank" rel="noopener">Original clip</a><a id="source-gt" href="./assets/results/inpaint360-fourgrid/cube/gt.mp4" target="_blank" rel="noopener">GT clip</a><a id="source-comparison" href="./assets/results/inpaint360-fourgrid/cube/comparison.mp4" target="_blank" rel="noopener">Removed / GraftGS clip</a><a id="source-metadata" href="./assets/results/inpaint360-fourgrid/cube/metadata.json" target="_blank" rel="noopener">Scene metadata</a></p>
         </div>
       </details>
@@ -96,13 +98,13 @@
         <summary>About this 3D comparison</summary>
         <div class="detail-content">
           <p>Removed is the genuine historical deletion model; After is the current complete GraftGS PracticalSurface + 500 model. Removed is not After's direct ancestor, so this is a visual comparison rather than a common-initialization controlled experiment. Historical teacher fitting and residual artifacts remain part of the result.</p>
-          <p>Both models use the same camera and field of view. The three view buttons return to the supplied reference cameras. Real GT is shown in the image gallery above, not reconstructed for arbitrary viewpoints here.</p>
+          <p>Both models use the same camera and field of view. The three view buttons return to the supplied reference cameras. Real GT is shown at the three reference viewpoints in the video above, not reconstructed for arbitrary viewpoints here.</p>
           <p>The complete Gaussian models retain degree-3 SH and the native 3D filter baked into scale and opacity. Web quantization, rasterization and sorting differ from the native CUDA renders; this interactive preview is not pixel-exact. There is no additional covariance blur, retouching or tone mapping.</p>
           <p class="source-links"><a href="./assets/cube-3d/manifest.json" target="_blank" rel="noopener">3D model details</a><a href="./assets/vendor/PLAYCANVAS-LICENSE.txt" target="_blank" rel="noopener">PlayCanvas license</a></p>
         </div>
       </details>
     </section>
-    <noscript><p>Enable JavaScript for the image tour and interactive 3D comparison.</p></noscript>
+    <noscript><p>Enable JavaScript for the video tour and interactive 3D comparison.</p></noscript>
   </main>
 </body>
 </html>

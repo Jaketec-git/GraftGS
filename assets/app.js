@@ -1,77 +1,99 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const duration = 6000;
-  let scenes = [], selected = 0, requested = 0, selectionToken = 0;
-  let playing = true, loading = true, imageFailed = false, elapsed = 0, lastTick = performance.now();
+  const video = $('scene-video');
+  let scenes = [], selected = 0, selectionToken = 0;
+  let playing = true, failed = false, blocked = false, frameCallback = null;
   let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
+  video.muted = true; video.defaultMuted = true; video.playsInline = true;
 
-  function updateTourStatus() {
-    $('play-pause').textContent = imageFailed ? 'Retry' : playing ? 'Pause' : 'Play';
-    $('play-pause').setAttribute('aria-label', imageFailed ? 'Retry image' : playing ? 'Pause image tour' : 'Play image tour');
-    $('player-state').textContent = imageFailed ? 'Image unavailable' : loading ? 'Loading image…' : playing ? 'Auto tour · 6 s per scene' : 'Paused';
+  function updateTourStatus(message) {
+    const stopped = !playing || blocked || failed;
+    $('play-pause').textContent = failed ? 'Retry' : stopped ? 'Play' : 'Pause';
+    $('play-pause').setAttribute('aria-label', failed ? 'Retry video' : stopped ? 'Play video tour' : 'Pause video tour');
+    $('video-retry').hidden = !blocked && !failed;
+    $('video-retry').textContent = failed ? 'Retry video' : 'Play video';
+    $('player-state').textContent = message || (failed ? 'Video unavailable' : blocked ? 'Tap to play' : !playing ? 'Paused' : document.hidden ? 'Paused while away' : video.readyState < 2 ? 'Loading video…' : 'Auto tour · muted');
   }
-
+  function updateTimeline() {
+    const scene = scenes[selected], time = video.currentTime || 0;
+    const view = Math.min(3, 1 + Math.floor((time + .0001) * 24 / 64));
+    $('scene-progress').value = Math.min(1, time / (scene?.duration || 8));
+    $('video-view').textContent = `View ${view} / 3`;
+    $('video-view').dataset.view = view;
+    $('video-view').title = scene?.cameraIds[view - 1] || '';
+  }
+  function stopFrames() {
+    if (frameCallback !== null && video.cancelVideoFrameCallback) video.cancelVideoFrameCallback(frameCallback);
+    frameCallback = null;
+  }
+  function showFrame() {
+    if (video.readyState >= 2 && video.videoWidth && !failed) $('image-frame').classList.add('has-frame');
+    updateTimeline();
+  }
+  function startFrames() {
+    stopFrames();
+    const next = () => {
+      showFrame();
+      if (!video.paused && !video.ended && video.requestVideoFrameCallback) frameCallback = video.requestVideoFrameCallback(next);
+      else frameCallback = null;
+    };
+    next();
+  }
   function fitImage() {
-    const scene = scenes[selected];
-    if (!scene) return;
+    const scene = scenes[selected]; if (!scene) return;
     const stage = $('image-stage'), ratio = scene.width / scene.height;
     const width = Math.min(stage.clientWidth, stage.clientHeight * ratio);
     $('image-frame').style.width = `${width}px`;
     $('image-frame').style.height = `${width / ratio}px`;
   }
-
-  const imageURL = scene => matchMedia('(max-width: 640px)').matches ? scene.mobilePoster : scene.poster;
-  function preloadNext() {
-    if (scenes.length < 2) return;
-    const image = new Image();
-    image.decoding = 'async'; image.fetchPriority = 'low';
-    image.src = imageURL(scenes[(selected + 1) % scenes.length]);
-  }
-
-  async function selectScene(index) {
-    if (!scenes.length) return;
-    const token = ++selectionToken;
-    requested = (index + scenes.length) % scenes.length;
-    const next = requested, scene = scenes[next];
-    loading = true; imageFailed = false; updateTourStatus();
+  async function syncTour() {
+    if (!scenes.length || !playing || failed || document.hidden) { video.pause(); updateTourStatus(); return; }
+    if (video.ended) { selectScene(selected + 1); return; }
+    const token = selectionToken;
     try {
-      const image = new Image(); image.decoding = 'async'; image.src = imageURL(scene);
-      await image.decode();
+      await video.play();
       if (token !== selectionToken) return;
-      selected = next;
-      $('mobile-poster').srcset = scene.mobilePoster;
-      $('scene-image').src = scene.poster;
-      $('scene-image').alt = `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`;
-      $('scene-image').width = scene.width; $('scene-image').height = scene.height;
-      $('image-stage').style.setProperty('--image-ratio', `${scene.width} / ${scene.height}`);
-      $('scene-title').textContent = scene.label;
-      $('scene-counter').textContent = `${String(selected + 1).padStart(2, '0')} / ${scenes.length}`;
-      $('player').dataset.scene = scene.id;
-      $('result-version').textContent = `${scene.label} · ${scene.version}`;
-      $('lineage-note').textContent = scene.directAncestor
-        ? 'Before is the corrected object-removal model directly upstream of the After base model.'
-        : 'Before is a genuine matching deletion model from an independent historical run, not the direct ancestor of After. This is not a common-initialization controlled comparison.';
-      $('teacher-note').textContent = scene.historicalTeacherFitting
-        ? 'The After model includes historical post-processed teacher fitting. The native renders have no new retouching; residual artifacts remain visible.'
-        : 'The native renders have no new retouching; residual artifacts remain visible.';
-      $('source-original').href = scene.sourceVideos.original;
-      $('source-gt').href = scene.sourceVideos.gt;
-      $('source-comparison').href = scene.sourceVideos.comparison;
-      $('source-metadata').href = scene.metadata;
-      for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
-      elapsed = 0; lastTick = performance.now(); loading = false;
-      $('scene-progress').value = 0; $('page-error').hidden = true;
-      fitImage(); updateTourStatus(); preloadNext();
-    } catch {
-      if (token !== selectionToken) return;
-      loading = false; imageFailed = true;
-      $('page-error').hidden = false;
-      $('page-error').textContent = 'This scene image could not be loaded. Retry or choose another scene.';
+      if (!playing || document.hidden) { video.pause(); return; }
+      blocked = false; updateTourStatus();
+    } catch (error) {
+      if (token !== selectionToken || error.name === 'AbortError') return;
+      if (error.name === 'NotAllowedError') blocked = true;
+      else failed = true;
       updateTourStatus();
     }
   }
-
+  function selectScene(index) {
+    if (!scenes.length) return;
+    ++selectionToken; stopFrames(); video.pause();
+    selected = (index + scenes.length) % scenes.length;
+    const scene = scenes[selected];
+    failed = blocked = false; $('image-frame').classList.remove('has-frame');
+    $('mobile-poster').srcset = scene.mobilePoster;
+    $('scene-image').src = scene.poster;
+    $('scene-image').alt = `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`;
+    $('scene-image').width = scene.width; $('scene-image').height = scene.height;
+    $('scene-title').textContent = scene.label;
+    $('scene-counter').textContent = `${String(selected + 1).padStart(2, '0')} / ${scenes.length}`;
+    $('player').dataset.scene = scene.id;
+    video.setAttribute('aria-label', `${scene.label}: synchronized original, ground truth, removed and GraftGS video`);
+    $('result-version').textContent = `${scene.label} · ${scene.version}`;
+    $('lineage-note').textContent = scene.directAncestor
+      ? 'Before is the corrected object-removal model directly upstream of the After base model.'
+      : 'Before is a genuine matching deletion model from an independent historical run, not the direct ancestor of After. This is not a common-initialization controlled comparison.';
+    $('teacher-note').textContent = scene.historicalTeacherFitting
+      ? 'The After model includes historical post-processed teacher fitting. The native renders have no new retouching; residual artifacts remain visible.'
+      : 'The native renders have no new retouching; residual artifacts remain visible.';
+    $('source-original').href = scene.sourceVideos.original;
+    $('source-gt').href = scene.sourceVideos.gt;
+    $('source-comparison').href = scene.sourceVideos.comparison;
+    $('source-metadata').href = scene.metadata;
+    for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
+    $('page-error').hidden = true;
+    // Only the selected packed video is requested; its four panes share every frame.
+    video.src = scene.video; video.load();
+    fitImage(); updateTimeline(); updateTourStatus(); syncTour();
+  }
   function makeGallery() {
     const fragment = document.createDocumentFragment();
     scenes.forEach((scene, index) => {
@@ -88,21 +110,32 @@
     });
     $('scene-gallery').replaceChildren(fragment);
   }
-
-  // The image tour never changes, unloads, or resets the independent 3D comparison.
-  setInterval(() => {
-    const now = performance.now(), delta = now - lastTick; lastTick = now;
-    if (document.hidden || !playing || loading || imageFailed || !scenes.length) return;
-    elapsed += delta;
-    $('scene-progress').value = Math.min(1, elapsed / duration);
-    if (elapsed >= duration) selectScene(selected + 1);
-  }, 100);
-  $('previous').addEventListener('click', () => selectScene(requested - 1));
-  $('next').addEventListener('click', () => selectScene(requested + 1));
-  $('play-pause').addEventListener('click', () => {
-    if (imageFailed) { selectScene(requested); return; }
-    playing = !playing; lastTick = performance.now(); updateTourStatus();
+  function toggleTour() {
+    if (failed) { playing = true; selectScene(selected); return; }
+    if (blocked) { blocked = false; playing = true; }
+    else playing = !playing;
+    syncTour();
+  }
+  // Video playback and scene selection never change the lower 3D camera or models.
+  $('previous').addEventListener('click', () => selectScene(selected - 1));
+  $('next').addEventListener('click', () => selectScene(selected + 1));
+  $('play-pause').addEventListener('click', toggleTour);
+  $('video-retry').addEventListener('click', toggleTour);
+  video.addEventListener('loadedmetadata', () => {
+    const scene = scenes[selected];
+    if (!scene) return;
+    if (video.videoWidth !== scene.width || video.videoHeight !== scene.height || Math.abs(video.duration - scene.duration) > .1) {
+      failed = true; video.pause(); updateTourStatus('Video dimensions do not match'); return;
+    }
+    fitImage(); updateTimeline();
   });
+  video.addEventListener('loadeddata', showFrame);
+  video.addEventListener('playing', () => { blocked = false; startFrames(); updateTourStatus(); });
+  video.addEventListener('pause', () => { stopFrames(); updateTourStatus(); });
+  video.addEventListener('timeupdate', showFrame);
+  video.addEventListener('waiting', () => { if (playing) updateTourStatus('Buffering…'); });
+  video.addEventListener('ended', () => { if (playing && !document.hidden) selectScene(selected + 1); });
+  video.addEventListener('error', () => { failed = true; updateTourStatus(); });
   new ResizeObserver(fitImage).observe($('image-stage'));
 
   async function fullscreen(target, status) {
@@ -180,7 +213,7 @@
     cubeViewer?.setActive(cubeInView && !document.hidden);
   }, {threshold: 0}).observe($('cube-stage'));
   document.addEventListener('visibilitychange', () => {
-    lastTick = performance.now(); cubeViewer?.setActive(cubeInView && !document.hidden);
+    syncTour(); cubeViewer?.setActive(cubeInView && !document.hidden);
   });
 
   fetch('./assets/results.json?v=20261208-fourgrid1').then(response => {
@@ -193,9 +226,9 @@
     const index = scenes.findIndex(scene => scene.id === id);
     selectScene(index < 0 ? 0 : index);
   }).catch(() => {
-    playing = false; loading = false;
+    playing = false; failed = true;
     $('page-error').hidden = false; $('page-error').textContent = 'The scene list could not be loaded. Refresh to try again.';
-    $('player-state').textContent = 'Images unavailable';
+    $('player-state').textContent = 'Videos unavailable';
     for (const id of ['play-pause', 'previous', 'next']) $(id).disabled = true;
   });
 })();
