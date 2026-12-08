@@ -1,0 +1,17 @@
+{
+  "scene": "doppelherz",
+  "source": "comparison.mp4",
+  "sourceBytes": 8700256,
+  "sourceSHA256": "bc69f548b5eb6d5dc6bc9e3e35fc358dc71d5eaec2f73c6ea0916ee11dc49ff3",
+  "web": "comparison-web.mp4",
+  "webBytes": 5179898,
+  "webSHA256": "57b5e1f47af505b5ed6c99055d747cbd591f4c2ebf4846fcd678ee8c7cc87db9",
+  "encoding": "H.264 / libx264 medium CRF 24 / yuv420p / faststart / no audio",
+  "width": 2560,
+  "height": 828,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "seamlessLoop": false,
+  "note": "Lossy web delivery copy. Source size, frame rate, paired packing and camera path retained; no crop, alignment, retouching or scientific re-rendering. Original MP4 and native PNGs retained."
+}

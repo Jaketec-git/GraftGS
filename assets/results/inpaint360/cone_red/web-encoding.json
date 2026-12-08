@@ -1,0 +1,17 @@
+{
+  "scene": "cone_red",
+  "source": "comparison.mp4",
+  "sourceBytes": 23163165,
+  "sourceSHA256": "517bd7e9c94817ea68fe60a3f85a39f35a82070d0807b529fffa85ecbde3f605",
+  "web": "comparison-web.mp4",
+  "webBytes": 12244836,
+  "webSHA256": "e1021874030909300f3e35b7a1bd180617334322054cceb887c7399d01f0334c",
+  "encoding": "H.264 / libx264 medium CRF 24 / yuv420p / faststart / no audio",
+  "width": 2560,
+  "height": 832,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "seamlessLoop": false,
+  "note": "Lossy web delivery copy. Source size, frame rate, paired packing and camera path retained; no crop, alignment, retouching or scientific re-rendering. Original MP4 and native PNGs retained."
+}

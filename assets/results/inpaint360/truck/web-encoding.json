@@ -1,0 +1,17 @@
+{
+  "scene": "truck",
+  "source": "comparison.mp4",
+  "sourceBytes": 7734581,
+  "sourceSHA256": "21d9aefab412e091f59ac406fb8c70a0ea042f70db2be06c469edf4a32b50f25",
+  "web": "comparison-web.mp4",
+  "webBytes": 4797703,
+  "webSHA256": "9d72840be167ea2563f3ca79404bb6152760053c6f270e600d09f09a35075afd",
+  "encoding": "H.264 / libx264 medium CRF 24 / yuv420p / faststart / no audio",
+  "width": 2560,
+  "height": 830,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "seamlessLoop": false,
+  "note": "Lossy web delivery copy. Source size, frame rate, paired packing and camera path retained; no crop, alignment, retouching or scientific re-rendering. Original MP4 and native PNGs retained."
+}

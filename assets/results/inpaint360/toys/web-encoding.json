@@ -1,0 +1,17 @@
+{
+  "scene": "toys",
+  "source": "comparison.mp4",
+  "sourceBytes": 9308992,
+  "sourceSHA256": "ad1c7efac5ffd7f0c1ca25dddeadfef0a1238d4a9358609fc8350e292782a385",
+  "web": "comparison-web.mp4",
+  "webBytes": 5423968,
+  "webSHA256": "35c2e3e9a04837247b5703263a66f15b4675399475925ad92b60068d2c9af4a9",
+  "encoding": "H.264 / libx264 medium CRF 24 / yuv420p / faststart / no audio",
+  "width": 2560,
+  "height": 828,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "seamlessLoop": false,
+  "note": "Lossy web delivery copy. Source size, frame rate, paired packing and camera path retained; no crop, alignment, retouching or scientific re-rendering. Original MP4 and native PNGs retained."
+}

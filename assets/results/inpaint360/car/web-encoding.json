@@ -1,0 +1,17 @@
+{
+  "scene": "car",
+  "source": "comparison.mp4",
+  "sourceBytes": 15786371,
+  "sourceSHA256": "b3e6341dee8541205f9f5f11cd49ab39ccc84df272cfb9a656732f3b83c9250f",
+  "web": "comparison-web.mp4",
+  "webBytes": 8545295,
+  "webSHA256": "e2d74910b856d06afce2507962e8afb4a9166b3ef1f65c2fe94e0922ec57a8d1",
+  "encoding": "H.264 / libx264 medium CRF 24 / yuv420p / faststart / no audio",
+  "width": 2560,
+  "height": 720,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "seamlessLoop": false,
+  "note": "Lossy web delivery copy. Source size, frame rate, paired packing and camera path retained; no crop, alignment, retouching or scientific re-rendering. Original MP4 and native PNGs retained."
+}

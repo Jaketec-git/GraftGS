@@ -3,91 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fcfcfd">
-  <meta name="description" content="GraftGS — 3D Gaussian scene inpainting with shape inheritance, surface constraints, selective updates, and color harmonization. Project page in preparation.">
-  <meta property="og:title" content="GraftGS | 3D Gaussian Scene Inpainting">
-  <meta property="og:description" content="Geometry-aware completion, selective adaptation, and color harmonization. Explore the method and forthcoming results.">
-  <meta property="og:type" content="website">
-  <title>GraftGS | 3D Gaussian Scene Inpainting</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
-  <link rel="stylesheet" href="./assets/style.css">
-  <script src="./assets/app.js" defer></script>
+  <meta name="theme-color" content="#f8f9f6">
+  <meta name="description" content="GraftGS scene completion results: before and after videos across all 11 Inpaint360 scenes.">
+  <title>GraftGS — Inpaint360 Results</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css?v=20261208-video1">
+  <script src="./assets/app.js?v=20261208-video1" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="nav-wrap">
-      <a class="wordmark" href="#" aria-label="GraftGS home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>GraftGS</a>
-      <nav aria-label="Main navigation"><a href="#overview">Overview</a><a href="#method">Method</a><a href="#results">Results</a><a href="#resources">Resources</a></nav>
-      <a class="repo-link" href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 4v-3.4c0-1 .1-1.4-.5-2 3-.3 6-1.5 6-6.5A5 5 0 0 0 19 5.6 4.6 4.6 0 0 0 18.9 2S17.7 1.6 15 3.4a13 13 0 0 0-6 0C6.3 1.6 5.1 2 5.1 2A4.6 4.6 0 0 0 5 5.6a5 5 0 0 0-1.5 3.5c0 5 3 6.2 6 6.5-.6.6-.6 1.2-.5 2V21"/></svg></a>
-    </div>
+  <header class="site-header">
+    <a class="wordmark" href="#results" aria-label="GraftGS results">Graft<span>GS</span><i aria-hidden="true"></i></a>
+    <span class="header-label">SCENE COMPLETION</span>
   </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="title">
-      <p class="eyebrow">3D VISION <span aria-hidden="true">/</span> SCENE INPAINTING</p>
-      <h1 id="title"><span>Graft</span>GS</h1>
-      <p class="hero-title">3D Gaussian Scene Inpainting</p>
-      <p class="hero-line">Complete the missing region.<br class="mobile-break"> Preserve the scene around it.</p>
-      <p class="publication">Project page in preparation <span>·</span> Authors and publication details coming soon</p>
-      <div class="hero-actions"><a class="button primary" href="#results">Explore results</a><a class="button" href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener noreferrer">Repository</a><span class="button pending">Paper <span>Coming soon</span></span></div>
-      <figure class="teaser">
-        <div class="teaser-top"><span class="small-label">THE IDEA</span><span class="teaser-note">Method illustration</span></div>
-        <div class="concept-grid">
-          <div class="concept"><svg class="splat-scene" data-stage="input" viewBox="0 0 340 210" role="img" aria-label="Schematic of a target object on an observed Gaussian surface"></svg><div class="concept-copy"><strong>Identify the target</strong><span>Start from a masked 3D scene</span></div></div>
-          <div class="concept"><svg class="splat-scene" data-stage="hole" viewBox="0 0 340 210" role="img" aria-label="Schematic of missing geometry after object removal"></svg><div class="concept-copy"><strong>Complete the geometry</strong><span>Adapt Gaussians to local surfaces</span></div></div>
-          <div class="concept"><svg class="splat-scene" data-stage="graft" viewBox="0 0 340 210" role="img" aria-label="Schematic of newly introduced Gaussians completing the surface"></svg><div class="concept-copy"><strong>Harmonize the appearance</strong><span>Refine color in the completed region</span></div></div>
-        </div>
-        <figcaption><span class="legend"><i class="observed"></i> Retained scene <i class="new"></i> Completion region</span><span>Illustrative geometry · experimental teaser coming soon</span></figcaption>
-      </figure>
-    </section>
+  <main id="results">
+    <div class="section-heading">
+      <div><p class="eyebrow">VISUAL RESULTS</p><h1>Inpaint360</h1></div>
+      <p class="collection-note"><span class="live-dot" aria-hidden="true"></span>11 scenes <span class="note-divider">/</span> Before &amp; after</p>
+    </div>
 
-    <section class="wrap section abstract-section" id="overview" aria-labelledby="overview-title">
-      <div class="section-side"><p class="eyebrow">OVERVIEW</p><h2 id="overview-title">From a hole<br>to a 3D scene.</h2></div>
-      <div class="abstract-copy"><p>Removing an object from a reconstructed scene leaves more than an empty image region: it exposes missing geometry and appearance that must be completed across views.</p><p><strong>GraftGS</strong> studies reference-guided scene inpainting in a 3D Gaussian representation. Building on geometry completion, the method initializes new Gaussians from local shape information, constrains them with reliable support surfaces, and controls how retained and newly introduced Gaussians can change. A subsequent color stage refines the new region using observation, graph, and reference-detail terms.</p><p class="abstract-foot">The result is a Gaussian scene that can be rendered from novel viewpoints. Visual comparisons and quantitative results are being prepared for this page.</p></div>
-    </section>
-
-    <section class="method-section" id="method" aria-labelledby="method-title">
-      <div class="wrap section">
-        <div class="section-heading"><p class="eyebrow">METHOD</p><h2 id="method-title">A careful graft into the scene.</h2><p>Shape, update permissions, and appearance are treated together.</p></div>
-        <div class="method-grid">
-          <article><div class="method-icon geometry" aria-hidden="true"><i></i><i></i><i></i></div><h3>Inherit local shape</h3><p>Initialize the scale and orientation of new Gaussians from eligible local donors. Reliable support planes guide position and normal alignment.</p><span class="method-tag">Shape inheritance + surface constraints</span></article>
-          <article><div class="method-icon groups" aria-hidden="true"><i>O</i><i>B</i><i>N</i></div><h3>Adapt selectively</h3><p>Protect original Gaussians, limit boundary updates, and allow new Gaussians to adapt. Use observed pixels and eligible reference projections for supervision.</p><span class="method-tag">Original · boundary · new</span></article>
-          <article><div class="method-icon harmony" aria-hidden="true"><i></i><i></i><i></i></div><h3>Harmonize color</h3><p>Optimize DC color increments on new Gaussians while freezing geometry and opacity. Combine photometric supervision, graph regularization, and reference detail.</p><span class="method-tag">D + G + H</span></article>
+    <section class="player" id="player" aria-label="Scene comparison video">
+      <div class="player-heading">
+        <div class="scene-heading"><span class="scene-counter" id="scene-counter">01 / 11</span><h2 id="scene-title">Cube</h2></div>
+        <span class="player-state" id="player-state" role="status">Loading video…</span>
+      </div>
+      <div class="stage" id="stage" style="--wide-ratio:2560 / 828;--stack-ratio:1280 / 1656">
+        <video id="scene-video" autoplay muted playsinline preload="metadata" aria-label="Cube: before and after completion video"></video>
+        <canvas id="mobile-video" aria-hidden="true"></canvas>
+        <picture class="poster" id="poster">
+          <source id="mobile-poster" media="(max-width: 640px)" srcset="./assets/results/inpaint360/cube/poster-mobile.webp">
+          <img id="wide-poster" src="./assets/results/inpaint360/cube/poster.webp" alt="Cube before and after completion" width="2560" height="828" fetchpriority="high">
+        </picture>
+        <div class="video-label before-label"><span>Before</span><small>Object removed</small></div>
+        <div class="video-label after-label"><span>After</span><small>GraftGS</small></div>
+        <span class="split-line" aria-hidden="true"></span>
+        <button id="play-overlay" class="play-overlay" type="button" hidden>Play video</button>
+      </div>
+      <div class="controls">
+        <div class="transport">
+          <button type="button" class="icon-button" id="previous" aria-label="Previous scene" title="Previous scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button type="button" class="play-button" id="play-pause" aria-label="Pause video"><span class="play-symbol" id="play-symbol" aria-hidden="true">Ⅱ</span><span id="play-text">Pause</span></button>
+          <button type="button" class="icon-button" id="next" aria-label="Next scene" title="Next scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
         </div>
-        <div class="method-note"><strong>Reference-guided supervision.</strong> Unsupported reference projections are excluded from training targets. The pipeline builds on prior geometry-completion preparation; the complete method and attribution will accompany the paper.</div>
+        <div class="timeline"><input id="timeline" type="range" min="0" max="8" value="0" step="0.01" aria-label="Video position"><span id="time-label" class="time-label">0:00 / 0:08</span></div>
+        <div class="play-options">
+          <button id="auto-tour" class="tour-toggle" type="button" role="switch" aria-checked="true" title="Automatically advance through all 11 scenes"><span class="switch-track" aria-hidden="true"></span>Auto tour</button>
+          <button type="button" class="icon-button" id="fullscreen" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
+        </div>
       </div>
     </section>
 
-    <section class="wrap section results-section" id="results" aria-labelledby="results-title">
-      <div class="section-heading"><p class="eyebrow">VISUAL RESULTS</p><h2 id="results-title">Explore the completed scenes.</h2><p>Drag to compare. Play to explore the scene from changing viewpoints.</p></div>
-      <div class="results-toolbar">
-        <div class="dataset-switch" role="group" aria-label="Dataset"><button type="button" data-dataset="inpaint360" aria-pressed="true">Inpaint360</button><button type="button" data-dataset="360-usid" aria-pressed="false">360-USID</button></div>
-        <label class="scene-select">Scene <span class="select-wrap"><select id="scene-select" aria-label="Scene"><option value="cube">Cube</option></select></span></label>
+    <div class="gallery-heading"><h2>Explore the scenes</h2><p>Choose a scene, or let the tour play.</p></div>
+    <nav id="scene-gallery" class="scene-gallery" aria-label="Choose an Inpaint360 scene"></nav>
+    <p id="page-error" class="page-error" role="alert" hidden></p>
+    <details class="result-details">
+      <summary>About this result</summary>
+      <div class="detail-content">
+        <p><strong id="result-version">Cube · PracticalSurface + 500</strong></p>
+        <p>Matched camera paths show the scene after object removal and after completion. Each clip uses one fixed model per side. These are rendered video trajectories; the viewpoint follows the recorded camera path.</p>
+        <p id="lineage-note"></p>
+        <p id="teacher-note"></p>
+        <p>Clips use web compression and restart with a visible camera cut. <a id="source-video" href="./assets/results/inpaint360/cube/comparison.mp4" target="_blank" rel="noopener">Original video ↗</a><a id="source-metadata" href="./assets/results/inpaint360/cube/metadata.json" target="_blank" rel="noopener">Scene metadata ↗</a></p>
       </div>
-      <div class="results-frame" id="results-frame" aria-busy="false">
-        <div class="result-head"><div><span class="small-label" id="result-dataset">INPAINT360</span><h3 id="result-scene">Cube</h3></div><span class="status-chip" id="result-status">Results coming soon</span></div>
-        <div class="comparison-stage" id="comparison-stage">
-          <div class="media-panel"><span class="panel-label">Input</span><div class="placeholder-art" aria-hidden="true"><span></span><i></i><i></i></div><p>Input view <small>Preview coming soon</small></p></div>
-          <div class="media-panel after"><span class="panel-label accent">GraftGS</span><div class="placeholder-art" aria-hidden="true"><span></span><i></i><i></i></div><p>Completed scene <small>Preview coming soon</small></p></div>
-        </div>
-        <div class="playback-controls" id="playback-controls" hidden><button type="button" id="video-play">Play comparison</button><label class="video-timeline">Time <input id="video-progress" type="range" min="0" max="8" value="0" step="0.041666667" aria-label="Video time" disabled></label><output id="video-time">0:00 / 0:08</output><button type="button" id="show-still" hidden>Still image</button></div>
-        <div class="comparison-tools" id="comparison-tools" hidden><div role="group" aria-label="Comparison layout"><button type="button" data-layout="slider" aria-pressed="true">Slider</button><button type="button" data-layout="side" aria-pressed="false">Side by side</button></div><label id="slider-control">Before / After <input id="compare-range" type="range" min="0" max="100" value="50" aria-label="Amount of Before image shown" aria-valuetext="50% Before, 50% After"></label></div>
-        <p class="result-caption" id="result-caption" aria-live="polite">The updated Cube comparison will appear here. Experimental results are not yet displayed.</p>
-        <div class="result-provenance" id="result-provenance" hidden></div>
-        <div class="media-actions" id="media-actions" hidden></div>
-        <div class="optional-media" id="optional-media" hidden></div>
-      </div>
-      <noscript><p class="notice">Enable JavaScript to select other scenes. The updated experimental results are coming soon.</p></noscript>
-      <p class="results-note">Cube preview available on Inpaint360. More scenes and quantitative evaluation are being prepared.</p>
-    </section>
-
-    <section class="wrap section ablation-section" aria-labelledby="ablation-title">
-      <div class="ablation-intro"><p class="eyebrow">ABLATIONS</p><h2 id="ablation-title">What each component contributes.</h2><p>Matched views will isolate the effects of geometry adaptation and color harmonization.</p></div>
-      <div class="ablation-list"><div><span class="ablation-name">Geometry</span><p>Shape inheritance <span>·</span> Surface constraints <span>·</span> Selective updates</p><span class="quiet-status">Coming soon</span></div><div><span class="ablation-name">Appearance</span><p>Before harmonization <span>·</span> D <span>·</span> DGH-Abs <span>·</span> Full DGH</p><span class="quiet-status">Coming soon</span></div></div>
-    </section>
-
-    <section class="resource-section" id="resources" aria-labelledby="resources-title"><div class="wrap section resource-inner"><div><p class="eyebrow">RESOURCES</p><h2 id="resources-title">Follow the project.</h2><p>The paper, implementation, and citation will be linked as they become available.</p></div><div class="resource-links"><a class="resource-row" href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener noreferrer"><span>GitHub repository</span><span>Jaketec-git / GraftGS</span></a><div class="resource-row muted"><span>Paper &amp; supplementary</span><span>Coming soon</span></div><div class="resource-row muted"><span>Citation / BibTeX</span><span>Available with the paper</span></div></div></div></section>
+    </details>
+    <noscript><p>Enable JavaScript to play the complete scene tour. <a href="./assets/results/inpaint360/manifest.json">View the scene manifest</a>.</p></noscript>
   </main>
-  <footer class="wrap"><a class="wordmark" href="#">GraftGS</a><span>3D Gaussian Scene Inpainting</span><a href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener noreferrer">Project repository</a></footer>
 </body>
 </html>

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "scene": "fruits",
+  "dataset": "Inpaint360",
+  "before_type": "post_removal_pre_inpaint",
+  "before": {
+    "version": "Corrected target E1 deletion_300 / 20261025",
+    "checkpoint_id": "fruits_deletion300",
+    "model_file_SHA256": "41c9aa2d6d6a787cbd4d84f1d20101f2044370589d0b314f554067dd42800487",
+    "inference_fields_SHA256": {
+      "_xyz": "7eae30c85c141a73fb78bca56a98809a4e7e02143b6c35386048e6e03c7e2dcc",
+      "_features_dc": "afd4d0eb0259bc83cae39a08d03832b3cdd866d155e643e4c4c8137aa0c65851",
+      "_features_rest": "be88612932f732bf690b86ec7d5b287a24daed34913f987671aa5cc8f132c049",
+      "_opacity": "e2b38ddfef914c3c66f82099aa90ffec1c49fc81ad15aff48f3faad3981fa7d7",
+      "_scaling": "e07930def426b04f1f664e7622845d338f843407a2d6bb42d5baf1e7fc5d20fa",
+      "_rotation": "4ff05319161990a0e7a4cddbcc2e75f3e8df349de23a44f28d06ab9f6a007d7f",
+      "filter_3D": "748d75ed2ada99c8aa5d2b00b207b2e15363d572d02844c9e4aa4c9bafe39769"
+    },
+    "point_count": 951737,
+    "subset_verification": {
+      "original_point_count": 966919,
+      "removed_point_count": 15182,
+      "retained_point_count": 951737,
+      "fields_equal_to_original_retained_subset": {
+        "_xyz": true,
+        "_features_dc": true,
+        "_features_rest": true,
+        "_opacity": true,
+        "_scaling": true,
+        "_rotation": true,
+        "filter_3D": true
+      },
+      "original_PLY_SHA256": "9269be31fbd4c333c8171c47cc7fce8366209ead48758bef888650c865c8d554",
+      "obj_idx_SHA256": "e8a06f9531607a9afce1f2cb395e6a5f54de6ec7b25838723ede0cb2d8e8f1a6"
+    },
+    "raw_numeric_summary": {
+      "_xyz": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      },
+      "_features_dc": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      },
+      "_features_rest": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      },
+      "_opacity": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      },
+      "_scaling": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      },
+      "_rotation": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      },
+      "filter_3D": {
+        "NaN": 0,
+        "positive_inf": 0,
+        "negative_inf": 0
+      }
+    },
+    "raw_opacity_note": "Historical infinite opacity logits, where present, are kept exactly; sigmoid/filter rendering outputs checked finite. No point deletion or replacement in this export."
+  },
+  "after": {
+    "version": "Coverage + ColorPolish500",
+    "visual_mainline": "Ours-Visual-v1-20261130",
+    "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+    "state_fingerprint": "f8cb07f17711ed5ae1596f97f26df3df2c7ac6c3e38d8c7bfd36100ec28fb7fc",
+    "inference_fields_SHA256": {
+      "_xyz": "94deb39af80f801311a035cf97e3f52a3d25cc06643be177338a58df181ec85a",
+      "_features_dc": "a654c63718ceb0eb959705499aae68373f69cdf423c6ba3b1188ad90306287a6",
+      "_features_rest": "e2bdbf844adb303af9cb86a6f03f00340be40f6a4d89d3175369a1cefc7cb7cf",
+      "_opacity": "fcacccca06d6c9d7239b5550286699ca9519134d58b99757eca79f31b3c682b3",
+      "_scaling": "129483302b5fffa5e0c2c0cf3eadaaab81b77e39480eb0fe175efab87e559d48",
+      "_rotation": "06605e879a18d34e534ffb297023a9ae347a23837399474f5b0812bae257ba16",
+      "filter_3D": "fae5537cd5881e5c7ef0db89ab475349d7198d3b97fb0d6f689e5dd8c49a2330"
+    },
+    "point_count": 993310,
+    "reconstruction": {
+      "entry": "mainline_model.load_model(i360_fruits, mainline_manifest)",
+      "base_PLY_SHA256": "e785538b40a5a14b2019be8a63f3ada762b656253bc8159bde05ec6810f64ab5",
+      "operations": [
+        {
+          "type": "append_patch",
+          "artifact_SHA256": "df0f949951924420647f136b608b6293128d9c77bc868e5a54b50f4b6c573e69"
+        }
+      ]
+    },
+    "historical_PP_teacher_fitting": true,
+    "new_image_postprocessing": false,
+    "same_terminal_used_every_frame": true
+  },
+  "lineage": {
+    "same_scene_target_and_coordinate_system": true,
+    "verified_training_target_masks": 80,
+    "target_mask_basis": "corrected_target_mask_SHA256",
+    "camera_binaries_byte_identical": true,
+    "before_is_direct_after_ancestor": true,
+    "note": "Before is the registered corrected deletion input to the E1 base used by After."
+  },
+  "output_kind": "native_model_render",
+  "render_settings": {
+    "SH_degree": 3,
+    "kernel_size": 0,
+    "filter_3D": "Preserved from each model, same native compensation implementation.",
+    "background_RGB": [
+      0,
+      0,
+      0
+    ],
+    "RGB8_conversion": "clamp [0,1], floor(255*x+0.5)",
+    "source_resolution": "resolution2",
+    "native_width": 1470,
+    "native_height": 954,
+    "image_PP": false
+  },
+  "camera_trajectory": "camera_trajectory.json",
+  "frame_index_mapping": "frame_records.json",
+  "shared_camera_per_frame": true,
+  "coordinate_convention": "Original COLMAP world; row-major world_to_camera, +z forward,+x right,+y down; renderer transposes. Centered principal point; znear .01/zfar100.",
+  "pair_width": 1280,
+  "pair_height": 830,
+  "video_width": 2560,
+  "video_height": 830,
+  "fps": 24,
+  "frame_count": 192,
+  "duration_seconds": 8,
+  "left": "Before",
+  "right": "After",
+  "audio": false,
+  "codec": "H.264",
+  "pixel_format": "yuv420p",
+  "faststart": true,
+  "seamless_loop": false,
+  "still_camera_id": "test_IMG_2366",
+  "still_frame_index": 0,
+  "still_width": 1470,
+  "still_height": 954,
+  "still_images_are_native_resolution": true,
+  "video_scaling": "Identical PIL Lanczos resize to width1280; nearest even height from native aspect ratio. No crop, exposure, registration or image repair.",
+  "trajectory_anchors": [
+    {
+      "frame_index": 0,
+      "camera_id": "test_IMG_2366"
+    },
+    {
+      "frame_index": 96,
+      "camera_id": "test_IMG_2372"
+    },
+    {
+      "frame_index": 191,
+      "camera_id": "test_IMG_2379"
+    }
+  ],
+  "reuse": {
+    "after_png_reused_from_registered_native_output": true,
+    "new_default_after_decoded_RGB_matches_prior_exactly": true,
+    "default_max_RGB8_difference": 0
+  },
+  "integrity": {
+    "new_training_updates": 0,
+    "model_files_and_mtimes_unchanged": true,
+    "all_seven_fields_unchanged": true,
+    "test_GT_RGB_read": false,
+    "native_render_count": 384
+  },
+  "visual_observations": [
+    "首帧Before中央有黑白拉伸残片，After桌布色块补出；周围水果保持，红椒旁仍有细线和补片边缘。",
+    "中帧同机位全部可见水果仍在；主要残片被覆盖，桌布交界附近有轻微色差/纹理差异。",
+    "末帧菠萝遮挡一部分补全区；After可见区域较平整，但浅色桌布边界和苹果旁小痕迹仍可见。"
+  ],
+  "files": {
+    "after.png": {
+      "SHA256": "d2e87f4fb815806da78376a8387a13ee74c66763c5d43314c6901acc0a049290",
+      "bytes": 1069417
+    },
+    "before.png": {
+      "SHA256": "f3b7e3c74d6a878d897b7c36a6f04ae73e25bcac4156ee64368d404113de90fe",
+      "bytes": 1060278
+    },
+    "camera_trajectory.json": {
+      "SHA256": "8ecf32d6ad7ec60f734672a02252ef27431c79e61d2fe30e1361a8924cb5074e",
+      "bytes": 286959
+    },
+    "comparison.mp4": {
+      "SHA256": "2d219f19acaee385737ae10be05e588653e63151912b8f03d7881c13aac00f28",
+      "bytes": 7330815
+    },
+    "frame_records.json": {
+      "SHA256": "4b9b4c902680b7f1f1c1b0e106e5a9d25413401baf79bc559a0b41f1d7a00898",
+      "bytes": 109478
+    }
+  }
+}

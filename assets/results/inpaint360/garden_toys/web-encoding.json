@@ -1,0 +1,17 @@
+{
+  "scene": "garden_toys",
+  "source": "comparison.mp4",
+  "sourceBytes": 15150314,
+  "sourceSHA256": "8f79987b13afcdddf28aee3f09fe84eeb53f76421ade071a662e9ff1f4a56c9c",
+  "web": "comparison-web.mp4",
+  "webBytes": 8886452,
+  "webSHA256": "eae48e797203e0e92dfa30b049632fc6cb23c881e5c266fb72a0cbe592bf80b1",
+  "encoding": "H.264 / libx264 medium CRF 24 / yuv420p / faststart / no audio",
+  "width": 2560,
+  "height": 832,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "seamlessLoop": false,
+  "note": "Lossy web delivery copy. Source size, frame rate, paired packing and camera path retained; no crop, alignment, retouching or scientific re-rendering. Original MP4 and native PNGs retained."
+}

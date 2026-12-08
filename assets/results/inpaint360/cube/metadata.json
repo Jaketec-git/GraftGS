@@ -165,19 +165,6 @@
       "bytes": 109482
     }
   },
-  "web_display": {
-    "images": "Both sides resized identically with PIL Lanczos to 1280x828 and WebP quality 88. No crop, exposure change, retouching, or model change.",
-    "native_images": "before.png and after.png are byte-identical to the delivered native PNG files.",
-    "video": "comparison.mp4 is byte-identical to the delivered packed video; left Before, right After.",
-    "derivatives": {
-      "before.webp": {
-        "bytes": 97630,
-        "SHA256": "f6027e901c4a83b796c50ca20e79e6769b9ced4248e1efced0dfcfaf436125b5"
-      },
-      "after.webp": {
-        "bytes": 94698,
-        "SHA256": "1023f6033dcda122a4435f4228dd0dea389f7038bcee8ff8692c3316bd9c6f45"
-      }
-    }
-  }
+  "reuse_note": "Five media/trajectory/frame files reused byte-for-byte from accepted 2026-12-07 sample. Only local-only metadata pointer removed for public handoff.",
+  "original_metadata_SHA256": "4c6376fa76ebe2f9936bd28bf34b124907771ca5895a8f5a1701659cf0d11d96"
 }
