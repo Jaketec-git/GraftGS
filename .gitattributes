@@ -1,0 +1,2 @@
+# Publish the reviewed static artifact bytes without line-ending conversion.
+* -text
