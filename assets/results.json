@@ -1,25 +1,44 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "dataset": "Inpaint360",
   "defaultScene": "cube",
-  "packing": "before-left-after-right",
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "sequence": "three-real-camera-holds",
   "scenes": [
     {
       "id": "cube",
       "label": "Cube",
-      "video": "./assets/results/inpaint360/cube/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/cube/comparison.mp4",
-      "poster": "./assets/results/inpaint360/cube/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/cube/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/cube/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/cube/metadata.json",
-      "encoding": "./assets/results/inpaint360/cube/web-encoding.json",
-      "width": 2560,
-      "height": 828,
+      "video": "./assets/results/inpaint360-fourgrid/cube/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/cube/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/cube/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/cube/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/cube/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/cube/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/cube/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/cube/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/cube/web-encoding.json",
+      "width": 1920,
+      "height": 1240,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 4668831,
+      "bytes": 1278914,
+      "cameraIds": [
+        "test_IMG_0726",
+        "test_IMG_0739",
+        "test_IMG_0752"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "PracticalSurface + 500",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -27,19 +46,32 @@
     {
       "id": "bag",
       "label": "Bag",
-      "video": "./assets/results/inpaint360/bag/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/bag/comparison.mp4",
-      "poster": "./assets/results/inpaint360/bag/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/bag/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/bag/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/bag/metadata.json",
-      "encoding": "./assets/results/inpaint360/bag/web-encoding.json",
-      "width": 2560,
-      "height": 828,
+      "video": "./assets/results/inpaint360-fourgrid/bag/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/bag/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/bag/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/bag/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/bag/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/bag/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/bag/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/bag/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/bag/web-encoding.json",
+      "width": 1920,
+      "height": 1240,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 8396524,
+      "bytes": 2208361,
+      "cameraIds": [
+        "test_IMG_0186",
+        "test_IMG_0200",
+        "test_IMG_0214"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "S12 v4",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -47,19 +79,32 @@
     {
       "id": "car",
       "label": "Car",
-      "video": "./assets/results/inpaint360/car/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/car/comparison.mp4",
-      "poster": "./assets/results/inpaint360/car/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/car/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/car/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/car/metadata.json",
-      "encoding": "./assets/results/inpaint360/car/web-encoding.json",
-      "width": 2560,
-      "height": 720,
+      "video": "./assets/results/inpaint360-fourgrid/car/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/car/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/car/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/car/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/car/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/car/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/car/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/car/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/car/web-encoding.json",
+      "width": 1920,
+      "height": 1080,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 8545295,
+      "bytes": 2412652,
+      "cameraIds": [
+        "test_IMG_0103",
+        "test_IMG_0112",
+        "test_IMG_0122"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "S13 + ColorConsistency1500",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -67,19 +112,32 @@
     {
       "id": "cone_red",
       "label": "Red cone",
-      "video": "./assets/results/inpaint360/cone_red/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/cone_red/comparison.mp4",
-      "poster": "./assets/results/inpaint360/cone_red/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/cone_red/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/cone_red/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/cone_red/metadata.json",
-      "encoding": "./assets/results/inpaint360/cone_red/web-encoding.json",
-      "width": 2560,
-      "height": 832,
+      "video": "./assets/results/inpaint360-fourgrid/cone_red/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/cone_red/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/cone_red/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/cone_red/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/cone_red/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/cone_red/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/cone_red/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/cone_red/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/cone_red/web-encoding.json",
+      "width": 1920,
+      "height": 1248,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 12244836,
+      "bytes": 3448946,
+      "cameraIds": [
+        "test_IMG_3057",
+        "test_IMG_3065",
+        "test_IMG_3073"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "ConnectedSurface + 500",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -87,19 +145,32 @@
     {
       "id": "cone_yellow",
       "label": "Yellow cone",
-      "video": "./assets/results/inpaint360/cone_yellow/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/cone_yellow/comparison.mp4",
-      "poster": "./assets/results/inpaint360/cone_yellow/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/cone_yellow/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/cone_yellow/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/cone_yellow/metadata.json",
-      "encoding": "./assets/results/inpaint360/cone_yellow/web-encoding.json",
-      "width": 2560,
-      "height": 832,
+      "video": "./assets/results/inpaint360-fourgrid/cone_yellow/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/cone_yellow/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/cone_yellow/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/cone_yellow/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/cone_yellow/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/cone_yellow/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/cone_yellow/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/cone_yellow/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/cone_yellow/web-encoding.json",
+      "width": 1920,
+      "height": 1248,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 8589406,
+      "bytes": 2870235,
+      "cameraIds": [
+        "test_IMG_1135",
+        "test_IMG_1141",
+        "test_IMG_1147"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "ConnectedSurface + 500",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -107,19 +178,32 @@
     {
       "id": "doppelherz",
       "label": "Doppelherz",
-      "video": "./assets/results/inpaint360/doppelherz/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/doppelherz/comparison.mp4",
-      "poster": "./assets/results/inpaint360/doppelherz/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/doppelherz/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/doppelherz/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/doppelherz/metadata.json",
-      "encoding": "./assets/results/inpaint360/doppelherz/web-encoding.json",
-      "width": 2560,
-      "height": 828,
+      "video": "./assets/results/inpaint360-fourgrid/doppelherz/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/doppelherz/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/doppelherz/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/doppelherz/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/doppelherz/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/doppelherz/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/doppelherz/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/doppelherz/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/doppelherz/web-encoding.json",
+      "width": 1920,
+      "height": 1240,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 5179898,
+      "bytes": 1950489,
+      "cameraIds": [
+        "test_IMG_3570",
+        "test_IMG_3575",
+        "test_IMG_3581"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "PracticalSurface + 500",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -127,19 +211,32 @@
     {
       "id": "fruits",
       "label": "Fruits",
-      "video": "./assets/results/inpaint360/fruits/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/fruits/comparison.mp4",
-      "poster": "./assets/results/inpaint360/fruits/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/fruits/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/fruits/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/fruits/metadata.json",
-      "encoding": "./assets/results/inpaint360/fruits/web-encoding.json",
-      "width": 2560,
-      "height": 830,
+      "video": "./assets/results/inpaint360-fourgrid/fruits/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/fruits/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/fruits/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/fruits/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/fruits/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/fruits/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/fruits/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/fruits/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/fruits/web-encoding.json",
+      "width": 1920,
+      "height": 1244,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 4599286,
+      "bytes": 1157727,
+      "cameraIds": [
+        "test_IMG_2366",
+        "test_IMG_2372",
+        "test_IMG_2379"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "Coverage + ColorPolish500",
       "directAncestor": true,
       "historicalTeacherFitting": true
@@ -147,19 +244,32 @@
     {
       "id": "garden_toys",
       "label": "Garden toys",
-      "video": "./assets/results/inpaint360/garden_toys/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/garden_toys/comparison.mp4",
-      "poster": "./assets/results/inpaint360/garden_toys/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/garden_toys/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/garden_toys/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/garden_toys/metadata.json",
-      "encoding": "./assets/results/inpaint360/garden_toys/web-encoding.json",
-      "width": 2560,
-      "height": 832,
+      "video": "./assets/results/inpaint360-fourgrid/garden_toys/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/garden_toys/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/garden_toys/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/garden_toys/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/garden_toys/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/garden_toys/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/garden_toys/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/garden_toys/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/garden_toys/web-encoding.json",
+      "width": 1920,
+      "height": 1248,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 8886452,
+      "bytes": 3294898,
+      "cameraIds": [
+        "test_IMG_2368",
+        "test_IMG_2374",
+        "test_IMG_2380"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "Corrected E1 + DGH500",
       "directAncestor": true,
       "historicalTeacherFitting": false
@@ -167,19 +277,32 @@
     {
       "id": "redbull",
       "label": "Red Bull",
-      "video": "./assets/results/inpaint360/redbull/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/redbull/comparison.mp4",
-      "poster": "./assets/results/inpaint360/redbull/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/redbull/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/redbull/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/redbull/metadata.json",
-      "encoding": "./assets/results/inpaint360/redbull/web-encoding.json",
-      "width": 2560,
-      "height": 826,
+      "video": "./assets/results/inpaint360-fourgrid/redbull/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/redbull/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/redbull/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/redbull/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/redbull/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/redbull/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/redbull/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/redbull/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/redbull/web-encoding.json",
+      "width": 1920,
+      "height": 1240,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 6179248,
+      "bytes": 2522514,
+      "cameraIds": [
+        "test_IMG_2863",
+        "test_IMG_2883",
+        "test_IMG_2903"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "S13 + LocalColor1000",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -187,19 +310,32 @@
     {
       "id": "toys",
       "label": "Toys",
-      "video": "./assets/results/inpaint360/toys/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/toys/comparison.mp4",
-      "poster": "./assets/results/inpaint360/toys/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/toys/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/toys/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/toys/metadata.json",
-      "encoding": "./assets/results/inpaint360/toys/web-encoding.json",
-      "width": 2560,
-      "height": 828,
+      "video": "./assets/results/inpaint360-fourgrid/toys/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/toys/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/toys/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/toys/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/toys/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/toys/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/toys/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/toys/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/toys/web-encoding.json",
+      "width": 1920,
+      "height": 1240,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 5423968,
+      "bytes": 2380119,
+      "cameraIds": [
+        "test_IMG_1555",
+        "test_IMG_1557",
+        "test_IMG_1559"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "S13 + LocalColor1000",
       "directAncestor": false,
       "historicalTeacherFitting": true
@@ -207,19 +343,32 @@
     {
       "id": "truck",
       "label": "Truck",
-      "video": "./assets/results/inpaint360/truck/comparison-web.mp4",
-      "originalVideo": "./assets/results/inpaint360/truck/comparison.mp4",
-      "poster": "./assets/results/inpaint360/truck/poster.webp",
-      "mobilePoster": "./assets/results/inpaint360/truck/poster-mobile.webp",
-      "thumbnail": "./assets/results/inpaint360/truck/thumbnail.webp",
-      "metadata": "./assets/results/inpaint360/truck/metadata.json",
-      "encoding": "./assets/results/inpaint360/truck/web-encoding.json",
-      "width": 2560,
-      "height": 830,
+      "video": "./assets/results/inpaint360-fourgrid/truck/fourgrid-web.mp4",
+      "sourceVideos": {
+        "original": "./assets/results/inpaint360-fourgrid/truck/original.mp4",
+        "gt": "./assets/results/inpaint360-fourgrid/truck/gt.mp4",
+        "comparison": "./assets/results/inpaint360-fourgrid/truck/comparison.mp4"
+      },
+      "poster": "./assets/results/inpaint360-fourgrid/truck/poster.webp",
+      "mobilePoster": "./assets/results/inpaint360-fourgrid/truck/poster-mobile.webp",
+      "thumbnail": "./assets/results/inpaint360-fourgrid/truck/thumbnail.webp",
+      "metadata": "./assets/results/inpaint360-fourgrid/truck/metadata.json",
+      "encoding": "./assets/results/inpaint360-fourgrid/truck/web-encoding.json",
+      "width": 1920,
+      "height": 1244,
       "duration": 8,
       "fps": 24,
       "frames": 192,
-      "bytes": 4797703,
+      "bytes": 1531467,
+      "cameraIds": [
+        "test_IMG_0976",
+        "test_IMG_0985",
+        "test_IMG_0995"
+      ],
+      "cutFrames": [
+        64,
+        128
+      ],
       "version": "S13",
       "directAncestor": false,
       "historicalTeacherFitting": true

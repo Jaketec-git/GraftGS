@@ -1,0 +1,30 @@
+{
+  "scene": "doppelherz",
+  "sourceManifestSHA256": "3ad3457675cbdbb70615fbc75147ddb2d225344c59e28dbdd5d242a29e7b7995",
+  "sourceSHA256": {
+    "original": "58d76578f48098c7236e3256d30175459e7b42d1c40b28f3c4fc742c61287acc",
+    "gt": "3ff213cff4a2d09767b7cf044af711dbe66912c0902d13f1b1319f1def923057",
+    "comparison": "2b3205b877bc945e545c3cfd46990ee3be6f29564b14149ffec0ebc4fb1b2bf9"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "6b475797aad2703a2497456d3f5b3a3d7d8bee53a2c60544bdcffc14b74a9da5",
+  "bytes": 1950489,
+  "width": 1920,
+  "height": 1240,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "cutFrames": [
+    64,
+    128
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / keyframe every 64 frames / no audio",
+  "note": "Single packed video composed only from the three synchronized public handoff videos. Row-major panes: Original render, real GT photo, Removed, GraftGS. Lossy web delivery copy with equal pane scaling; no frame interpolation, retouching, registration, color correction or model rendering."
+}

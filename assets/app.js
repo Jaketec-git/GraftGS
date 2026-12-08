@@ -2,8 +2,7 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const video = $('scene-video'), stage = $('stage'), player = $('player');
-  const canvas = $('mobile-video'), ctx = canvas.getContext('2d', {alpha: false});
-  const mobile = matchMedia('(max-width: 640px)');
+  const frame = $('video-frame');
   const progress = $('timeline');
   let scenes = [], selected = 0, selectionToken = 0;
   let wantsPlay = true, autoTour = true, inView = true, blocked = false, failed = false;
@@ -40,26 +39,22 @@
     progress.style.setProperty('--progress', `${100 * time / duration}%`);
     progress.setAttribute('aria-valuetext', `${formatTime(time)} of ${formatTime(duration)}`);
     $('time-label').textContent = `${formatTime(time)} / ${formatTime(duration)}`;
+    const view = Math.min(2, Math.floor((time + .0001) * 24 / 64));
+    $('view-state').textContent = `View ${view + 1} / 3`;
+    $('view-state').title = scenes[selected]?.cameraIds[view] || '';
   }
 
-  function sizeCanvas() {
+  function fitFrame() {
     const scene = scenes[selected];
-    if (!scene || !mobile.matches) return;
-    const width = Math.min(scene.width / 2, Math.ceil(stage.clientWidth * Math.min(devicePixelRatio || 1, 2)));
-    const height = Math.round(width * scene.height / (scene.width / 2)) * 2;
-    if (canvas.width !== width || canvas.height !== height) {
-      canvas.width = width;
-      canvas.height = height;
-    }
+    if (!scene) return;
+    const ratio = scene.width / scene.height;
+    const width = Math.min(stage.clientWidth, stage.clientHeight * ratio);
+    frame.style.width = `${width}px`;
+    frame.style.height = `${width / ratio}px`;
   }
 
   function drawFrame() {
     if (video.readyState < 2 || !video.videoWidth) return;
-    if (mobile.matches) {
-      const half = video.videoWidth / 2, height = video.videoHeight;
-      ctx.drawImage(video, 0, 0, half, height, 0, 0, canvas.width, canvas.height / 2);
-      ctx.drawImage(video, half, 0, half, height, 0, canvas.height / 2, canvas.width, canvas.height / 2);
-    }
     stage.classList.add('has-frame');
   }
 
@@ -112,15 +107,14 @@
     if (userAction) wantsPlay = true;
     stage.classList.remove('has-frame');
     stage.style.setProperty('--wide-ratio', `${scene.width} / ${scene.height}`);
-    stage.style.setProperty('--stack-ratio', `${scene.width / 2} / ${scene.height * 2}`);
     $('mobile-poster').srcset = scene.mobilePoster;
     $('wide-poster').src = scene.poster;
-    $('wide-poster').alt = `${scene.label} before and after completion`;
+    $('wide-poster').alt = `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`;
     $('wide-poster').width = scene.width;
     $('wide-poster').height = scene.height;
     $('scene-title').textContent = scene.label;
     $('scene-counter').textContent = `${String(selected + 1).padStart(2, '0')} / ${scenes.length}`;
-    video.setAttribute('aria-label', `${scene.label}: before and after completion video`);
+    video.setAttribute('aria-label', `${scene.label}: original render, ground truth photo, removed scene, and GraftGS`);
     $('result-version').textContent = `${scene.label} · ${scene.version}`;
     $('lineage-note').textContent = scene.directAncestor
       ? 'Before is the corrected object-removal model directly upstream of the After base model.'
@@ -128,14 +122,16 @@
     $('teacher-note').textContent = scene.historicalTeacherFitting
       ? 'The After model includes historical post-processed teacher fitting. The displayed native renders have no new image retouching; residual artifacts remain visible.'
       : 'The displayed native renders have no new image retouching; residual artifacts remain visible.';
-    $('source-video').href = scene.originalVideo;
+    $('source-original').href = scene.sourceVideos.original;
+    $('source-gt').href = scene.sourceVideos.gt;
+    $('source-comparison').href = scene.sourceVideos.comparison;
     $('source-metadata').href = scene.metadata;
     for (const button of $('scene-gallery').children) {
       button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
     }
     progress.max = scene.duration;
     progress.disabled = true;
-    sizeCanvas();
+    fitFrame();
     video.src = scene.video;
     video.load();
     updateTime();
@@ -162,7 +158,7 @@
       img.src = scene.thumbnail;
       img.alt = '';
       img.width = 384;
-      img.height = Math.round(384 * scene.height / (scene.width / 2));
+      img.height = Math.round(384 * scene.height / scene.width);
       img.loading = 'lazy';
       img.decoding = 'async';
       const indicator = document.createElement('span');
@@ -223,7 +219,7 @@
       updateControls('Video dimensions do not match');
       return;
     }
-    sizeCanvas();
+    fitFrame();
     progress.disabled = false;
   });
   video.addEventListener('loadeddata', drawFrame);
@@ -244,14 +240,13 @@
     inView = entries[0].isIntersecting && entries[0].intersectionRatio > .08;
     playIfVisible();
   }, {threshold: [0, .08, .2]}).observe(stage);
-  new ResizeObserver(() => {sizeCanvas(); drawFrame();}).observe(stage);
-  mobile.addEventListener('change', () => {sizeCanvas(); drawFrame();});
+  new ResizeObserver(fitFrame).observe(stage);
 
-  fetch('./assets/results.json?v=20261208-video1').then(response => {
+  fetch('./assets/results.json?v=20261208-fourgrid1').then(response => {
     if (!response.ok) throw new Error('Scene manifest unavailable');
     return response.json();
   }).then(manifest => {
-    if (manifest.schemaVersion !== 2 || manifest.scenes.length !== 11) throw new Error('Unexpected scene manifest');
+    if (manifest.schemaVersion !== 3 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
     scenes = manifest.scenes;
     makeGallery();
     const requested = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;

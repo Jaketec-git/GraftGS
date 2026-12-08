@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9f6">
-  <meta name="description" content="GraftGS scene completion results: before and after videos across all 11 Inpaint360 scenes.">
+  <meta name="description" content="GraftGS results across all 11 Inpaint360 scenes: original reconstruction, real ground truth, removed scene, and completion in a synchronized four-panel comparison.">
   <title>GraftGS — Inpaint360 Results</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/style.css?v=20261208-video1">
-  <script src="./assets/app.js?v=20261208-video1" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=20261208-fourgrid1">
+  <script src="./assets/app.js?v=20261208-fourgrid1" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -18,25 +18,29 @@
   <main id="results">
     <div class="section-heading">
       <div><p class="eyebrow">VISUAL RESULTS</p><h1>Inpaint360</h1></div>
-      <p class="collection-note"><span class="live-dot" aria-hidden="true"></span>11 scenes <span class="note-divider">/</span> Before &amp; after</p>
+      <p class="collection-note">11 scenes <span class="note-divider">/</span> 4 panels</p>
     </div>
 
-    <section class="player" id="player" aria-label="Scene comparison video">
+    <section class="player" id="player" aria-label="Synchronized four-panel scene comparison">
       <div class="player-heading">
         <div class="scene-heading"><span class="scene-counter" id="scene-counter">01 / 11</span><h2 id="scene-title">Cube</h2></div>
-        <span class="player-state" id="player-state" role="status">Loading video…</span>
+        <div class="playback-status"><span id="view-state" class="view-state">View 1 / 3</span><span class="player-state" id="player-state" role="status">Loading video…</span></div>
       </div>
-      <div class="stage" id="stage" style="--wide-ratio:2560 / 828;--stack-ratio:1280 / 1656">
-        <video id="scene-video" autoplay muted playsinline preload="metadata" aria-label="Cube: before and after completion video"></video>
-        <canvas id="mobile-video" aria-hidden="true"></canvas>
+      <div class="stage" id="stage" style="--wide-ratio:1920 / 1240">
+        <div class="video-frame" id="video-frame">
+        <video id="scene-video" autoplay muted playsinline preload="metadata" aria-label="Cube: original render, ground truth photo, removed scene, and GraftGS"></video>
         <picture class="poster" id="poster">
-          <source id="mobile-poster" media="(max-width: 640px)" srcset="./assets/results/inpaint360/cube/poster-mobile.webp">
-          <img id="wide-poster" src="./assets/results/inpaint360/cube/poster.webp" alt="Cube before and after completion" width="2560" height="828" fetchpriority="high">
+          <source id="mobile-poster" media="(max-width: 640px)" srcset="./assets/results/inpaint360-fourgrid/cube/poster-mobile.webp">
+          <img id="wide-poster" src="./assets/results/inpaint360-fourgrid/cube/poster.webp" alt="Cube: original render, real ground truth, removed scene, and GraftGS in a two-by-two grid" width="1920" height="1240" fetchpriority="high">
         </picture>
-        <div class="video-label before-label"><span>Before</span><small>Object removed</small></div>
-        <div class="video-label after-label"><span>After</span><small>GraftGS</small></div>
+        <div class="video-label original-label" data-pane="top-left"><span>Original</span><small>Render</small></div>
+        <div class="video-label gt-label" data-pane="top-right"><span>Ground truth</span><small>Photo</small></div>
+        <div class="video-label removed-label" data-pane="bottom-left"><span>Removed</span><small>Before inpainting</small></div>
+        <div class="video-label graftgs-label" data-pane="bottom-right"><span>GraftGS</span><small>Ours</small></div>
         <span class="split-line" aria-hidden="true"></span>
+        <span class="split-line-horizontal" aria-hidden="true"></span>
         <button id="play-overlay" class="play-overlay" type="button" hidden>Play video</button>
+        </div>
       </div>
       <div class="controls">
         <div class="transport">
@@ -59,13 +63,15 @@
       <summary>About this result</summary>
       <div class="detail-content">
         <p><strong id="result-version">Cube · PracticalSurface + 500</strong></p>
-        <p>Matched camera paths show the scene after object removal and after completion. Each clip uses one fixed model per side. These are rendered video trajectories; the viewpoint follows the recorded camera path.</p>
+        <p>The four panels show the original scene reconstruction, a real object-free ground-truth photograph, the scene after target removal, and GraftGS completion. Original is a 3DGS render, not an object-present photograph at that camera.</p>
+        <p>All four panels share three real camera views. Each view is held for 64 frames at 24 fps, with simultaneous cuts at 2.67 and 5.33 seconds. There is no synthetic intermediate GT, motion interpolation, alignment, or color matching. Each model stays fixed across the three views.</p>
         <p id="lineage-note"></p>
         <p id="teacher-note"></p>
-        <p>Clips use web compression and restart with a visible camera cut. <a id="source-video" href="./assets/results/inpaint360/cube/comparison.mp4" target="_blank" rel="noopener">Original video ↗</a><a id="source-metadata" href="./assets/results/inpaint360/cube/metadata.json" target="_blank" rel="noopener">Scene metadata ↗</a></p>
+        <p>Clips use web compression and restart with a visible camera cut. Reconstruction errors and differences between the captured photographs and rendered scenes are preserved.</p>
+        <p class="source-links"><a id="source-original" href="./assets/results/inpaint360-fourgrid/cube/original.mp4" target="_blank" rel="noopener">Original render clip</a><a id="source-gt" href="./assets/results/inpaint360-fourgrid/cube/gt.mp4" target="_blank" rel="noopener">GT photo clip</a><a id="source-comparison" href="./assets/results/inpaint360-fourgrid/cube/comparison.mp4" target="_blank" rel="noopener">Removed / GraftGS clip</a><a id="source-metadata" href="./assets/results/inpaint360-fourgrid/cube/metadata.json" target="_blank" rel="noopener">Scene metadata</a></p>
       </div>
     </details>
-    <noscript><p>Enable JavaScript to play the complete scene tour. <a href="./assets/results/inpaint360/manifest.json">View the scene manifest</a>.</p></noscript>
+    <noscript><p>Enable JavaScript to play the complete scene tour. <a href="./assets/results/inpaint360-fourgrid/manifest.json">View the scene manifest</a>.</p></noscript>
   </main>
 </body>
 </html>

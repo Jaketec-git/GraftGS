@@ -1,0 +1,30 @@
+{
+  "scene": "bag",
+  "sourceManifestSHA256": "3ad3457675cbdbb70615fbc75147ddb2d225344c59e28dbdd5d242a29e7b7995",
+  "sourceSHA256": {
+    "original": "c435178a9185935dcc434e99142d892bd4c15168265e07e818b3064db99be1f6",
+    "gt": "9f2a2919c7e4c60e16cad5121202661b84a2c24dd9c46ea5967f302e4cdb7313",
+    "comparison": "88ba94239ceff600f5d09705a689b137e48cf7bbf374fd726597ad3274576103"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "45c78f6b16d497dfbf55947007903188d1ffcf36d474b1419486ec5e34b289f2",
+  "bytes": 2208361,
+  "width": 1920,
+  "height": 1240,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "cutFrames": [
+    64,
+    128
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / keyframe every 64 frames / no audio",
+  "note": "Single packed video composed only from the three synchronized public handoff videos. Row-major panes: Original render, real GT photo, Removed, GraftGS. Lossy web delivery copy with equal pane scaling; no frame interpolation, retouching, registration, color correction or model rendering."
+}

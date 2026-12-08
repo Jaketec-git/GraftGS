@@ -1,0 +1,30 @@
+{
+  "scene": "toys",
+  "sourceManifestSHA256": "3ad3457675cbdbb70615fbc75147ddb2d225344c59e28dbdd5d242a29e7b7995",
+  "sourceSHA256": {
+    "original": "78578b26a702696ed6422cee4ef7e8b887cad543fb612709ce2e71c83b92af81",
+    "gt": "27796d40443689183cec314ffe0c33d01f43ed3d7b87b89dad91867ee62f339c",
+    "comparison": "54632f6d1f9267487af04de066d9f00600f77a6a335e326b4b23ca2359d84ec5"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "19b07a9a6d639e3492e2856de4f53e9f5e8c9e2c93275bd0c434e98eb5dae1ca",
+  "bytes": 2380119,
+  "width": 1920,
+  "height": 1240,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "cutFrames": [
+    64,
+    128
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / keyframe every 64 frames / no audio",
+  "note": "Single packed video composed only from the three synchronized public handoff videos. Row-major panes: Original render, real GT photo, Removed, GraftGS. Lossy web delivery copy with equal pane scaling; no frame interpolation, retouching, registration, color correction or model rendering."
+}

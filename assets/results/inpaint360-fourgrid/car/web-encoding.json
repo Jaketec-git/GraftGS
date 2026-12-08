@@ -1,0 +1,30 @@
+{
+  "scene": "car",
+  "sourceManifestSHA256": "3ad3457675cbdbb70615fbc75147ddb2d225344c59e28dbdd5d242a29e7b7995",
+  "sourceSHA256": {
+    "original": "0df3fcd4b0bd4305f56ac2bfe3842639a5e6ac6fc7800c06229d4ec229fdeb88",
+    "gt": "53c27eee084d0faf357dc1437f2631c7c8bed118a5e8abe8a2354972aa6cd573",
+    "comparison": "1a36645a6971a52a8bf03a16e3e5545fa01745723927cac1194ec3a75e00244c"
+  },
+  "web": "fourgrid-web.mp4",
+  "webSHA256": "3b0d27c30168c0261c05dda6c5dbf9d745a2690472f5c50f8d287a9ee4dd6642",
+  "bytes": 2412652,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 192,
+  "duration": 8,
+  "packing": [
+    "Original",
+    "Ground truth",
+    "Removed",
+    "GraftGS"
+  ],
+  "cutFrames": [
+    64,
+    128
+  ],
+  "seamlessLoop": false,
+  "encoding": "H.264 / libx264 medium CRF 23 / yuv420p / faststart / keyframe every 64 frames / no audio",
+  "note": "Single packed video composed only from the three synchronized public handoff videos. Row-major panes: Original render, real GT photo, Removed, GraftGS. Lossy web delivery copy with equal pane scaling; no frame interpolation, retouching, registration, color correction or model rendering."
+}

@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "dataset": "Inpaint360",
+  "scene": "bag",
+  "four_panes": {
+    "Original": {
+      "source": "native original-scene Gaussian reconstruction render, NOT a photograph",
+      "model_stage": "initial reconstruction iteration_30000, before target deletion",
+      "PLY_SHA256": "4142ffacd63391b3eeaeb98f7056754b318b4dbf1210131be4e47c77c5cfc629",
+      "point_count": 1676126,
+      "inference_fields_SHA256": {
+        "_xyz": "cce93284eadf0fe1cf6ee07ff80d5f878d7d54e9041ea1549bb51978abbb4512",
+        "_features_dc": "2e0be5e24c783eb2045e036d9f7705e5fc4f0193f678de2a7dc47eb4dfea3371",
+        "_features_rest": "f2d73cab49f9572c5158dcfdd1507de9a994d85a15ad3f227b8bbe88fefda143",
+        "_opacity": "b6a53d2f6f2fa71aa36f2b0e9d732deda15ce32afac8536b30146943a5e1ba3b",
+        "_scaling": "81954a5af1f42526501072ef0ec939841b4ed6236250c5bcca5fc4be25176267",
+        "_rotation": "9df38d940a21f0d4f165b933f866c7b8a5e73cd42a63e2da90c601b0fbedd39b",
+        "filter_3D": "a5db79c86a022fd5fc04be4ad2e8c59b407f9e91e8d1dc9fe059b9235e18defa"
+      },
+      "video": "original.mp4",
+      "still": "original.png"
+    },
+    "Ground truth": {
+      "source": "real object-free test photographs",
+      "video": "gt.mp4",
+      "still": "gt.png",
+      "processing": "Decode original camera-named JPEG to RGB; PIL BICUBIC resize to frozen resolution2, no EXIF transform/crop/registration/color adjustment. Web video then uses the same LANCZOS pane-size resize as all other panes."
+    },
+    "Removed": {
+      "video": "comparison.mp4",
+      "half": "left",
+      "still": "before.png",
+      "model": {
+        "version": "S21_valid_20261022_v1 deletion_300",
+        "checkpoint_id": "bag_deletion300",
+        "model_file_SHA256": "0a9b305fa0408a0cb653f1af7fee68ca31ae6b523a9865589288f7b3277457bc",
+        "inference_fields_SHA256": {
+          "_xyz": "181b64d8d8da2a77b2a777305fdb63ee854aed12f946e12149a685e038df7e5f",
+          "_features_dc": "4d59a4c0e762d7cf477046f244f35addc408666f8f0f80b13cab562cf80fe6ba",
+          "_features_rest": "f48ff4daac0370cf7d98c87ffc7e144b10a605988e782b7d6cd1ee1e72fd3a19",
+          "_opacity": "d05d90d084aea5ae043e670ebaebd5d85b38f0b2bdfe5847ff3ca3bc03bbb378",
+          "_scaling": "1d8b1715e1701389d90e4368dd206c5d25c86a23805c12234615ffa5d339e18a",
+          "_rotation": "8b66ca2d55a2858cad98bbc6d860e3f01be0bf45e80cbe11d31c2f9848e2e21d",
+          "filter_3D": "0c22b5b6ce83a7667d8265c770e4c182e87a134ffd787155c7f4a10d81cc0293"
+        },
+        "point_count": 1583871,
+        "subset_verification": {
+          "original_point_count": 1676126,
+          "removed_point_count": 92255,
+          "retained_point_count": 1583871,
+          "fields_equal_to_original_retained_subset": {
+            "_xyz": true,
+            "_features_dc": true,
+            "_features_rest": true,
+            "_opacity": true,
+            "_scaling": true,
+            "_rotation": true,
+            "filter_3D": true
+          },
+          "original_PLY_SHA256": "4142ffacd63391b3eeaeb98f7056754b318b4dbf1210131be4e47c77c5cfc629",
+          "obj_idx_SHA256": "156269e10efbe55544d9f6f5b28dace83c2073da10d95e9e2b07424c858105db"
+        },
+        "raw_numeric_summary": {
+          "_xyz": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_dc": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_rest": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_opacity": {
+            "NaN": 0,
+            "positive_inf": 168,
+            "negative_inf": 0
+          },
+          "_scaling": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_rotation": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "filter_3D": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          }
+        },
+        "raw_opacity_note": "Historical infinite opacity logits, where present, are kept exactly; sigmoid/filter rendering outputs checked finite. No point deletion or replacement in this export."
+      }
+    },
+    "GraftGS": {
+      "video": "comparison.mp4",
+      "half": "right",
+      "still": "after.png",
+      "model": {
+        "version": "S12 v4",
+        "visual_mainline": "Ours-Visual-v1-20261130",
+        "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+        "state_fingerprint": "df0736384eba8217c1d55df608fca9816459555172eaf295716a2eb739f9f750",
+        "inference_fields_SHA256": {
+          "_xyz": "109e6735f01f467d544843de7b5f80d63172e5d940ec48c6e225b67399bb8d59",
+          "_features_dc": "825ca681dc41744c06c220dadfc805418a3184a3cef1348167bda2d42e6584bd",
+          "_features_rest": "7d4e4d1b32e60293ae38822596619419ce6ca0bb9acc0fed5e29d79e5fd4f55d",
+          "_opacity": "1da36df6323b74b888bed88840e0d233712d66259fcda3bfe820ba0612184847",
+          "_scaling": "5230a93b425e6505ebbb9452e8d836171f562168b12fedd944b236eb330c8f21",
+          "_rotation": "d518805e603c10499aa2b5fefd53288a85d4d551d1fb50b152db907e10e4cf0e",
+          "filter_3D": "e00a25977aec2eaa7ad5ef07be6ead2f131f353b9307e85671d6a39c11b25dcb"
+        },
+        "point_count": 1637664,
+        "reconstruction": {
+          "entry": "mainline_model.load_model(i360_bag, mainline_manifest)",
+          "base_PLY_SHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a",
+          "operations": []
+        },
+        "historical_PP_teacher_fitting": true,
+        "new_image_postprocessing": false,
+        "same_terminal_used_every_frame": true
+      }
+    }
+  },
+  "lineage": {
+    "same_scene_target_and_coordinate_system": true,
+    "verified_training_target_masks": 98,
+    "target_mask_basis": "historical_target_mask_SHA256",
+    "camera_binaries_byte_identical": true,
+    "before_is_direct_after_ancestor": false,
+    "note": "Before is a verified matching S21 deletion checkpoint from a separate historical run; it is not the direct ancestor of After. This display is not a controlled common-initialization comparison."
+  },
+  "previous_smooth_trajectory": {
+    "SHA256": "aee0f643133e718a9ba35e493a0d78fd9fb748cc1e72cbcded7d57e0fe9f0d6d",
+    "GT_covered_frames": [
+      {
+        "frame_index": 0,
+        "camera_id": "test_IMG_0186",
+        "extrinsic_max_diff": 4.350571236599876e-08
+      },
+      {
+        "frame_index": 96,
+        "camera_id": "test_IMG_0200",
+        "extrinsic_max_diff": 1.1904304253462783e-07
+      },
+      {
+        "frame_index": 191,
+        "camera_id": "test_IMG_0214",
+        "extrinsic_max_diff": 9.910497755782899e-08
+      }
+    ],
+    "missing_real_GT_frame_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
+    ],
+    "covered_count": 3,
+    "missing_count": 189,
+    "can_pair_old_smooth_video_with_this_GT": false
+  },
+  "sequence": {
+    "rule": "Use original exact real camera anchors from old frames 0/96/191, hold each for 64 frames; hard cuts at 64 and 128, no synthetic intermediate GT",
+    "camera_ids": [
+      "test_IMG_0186",
+      "test_IMG_0200",
+      "test_IMG_0214"
+    ],
+    "fps": 24,
+    "frames": 192,
+    "duration_seconds": 8,
+    "native_size": [
+      1471,
+      952
+    ],
+    "pane_size": [
+      1280,
+      828
+    ],
+    "seamless_loop": false
+  },
+  "camera_trajectory": "camera_trajectory.json",
+  "frame_records": "frame_records.json",
+  "render_settings": {
+    "SH_degree": 3,
+    "kernel_size": 0,
+    "filter_3D": "Preserved from each model, same native compensation implementation.",
+    "background_RGB": [
+      0,
+      0,
+      0
+    ],
+    "RGB8_conversion": "clamp [0,1], floor(255*x+0.5)",
+    "source_resolution": "resolution2",
+    "native_width": 1471,
+    "native_height": 952,
+    "image_PP": false
+  },
+  "source_camera_SHA256": {
+    "images.bin": "6b3fe6cea3ef060d10babdf07ea980d9b6b2a3afbeb46fc9d2d095fe7b6fb6e1",
+    "cameras.bin": "53b207a7d1d3632ad1a4fe22f71cad72744f69298d895d8988e66ddf5daad6db"
+  },
+  "old_accepted_metadata_SHA256": "64b5a094f089901e04002f1f2524a2930fc01c36d4bf4d1494a11c3f9bf73e14",
+  "GT_frozen_test_manifest_SHA256": "7ac7d772d076c10695b465e93c06650b57ce087074c8bf1e03e72429bf4595f1",
+  "all_existing_before_after_native_PNGs_reused_byte_exact": true,
+  "new_training_updates": 0,
+  "new_Original_native_renders": 3,
+  "new_Removed_GraftGS_renders": 0,
+  "no_model_or_mask_changes": true,
+  "no_new_image_PP": true,
+  "videos": {
+    "original": {
+      "SHA256": "c435178a9185935dcc434e99142d892bd4c15168265e07e818b3064db99be1f6",
+      "bytes": 1223849,
+      "width": 1280,
+      "height": 828,
+      "frames": 192,
+      "fps": 24,
+      "duration_seconds": 8,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "faststart": true,
+      "all_192_timestamps_verified": true
+    },
+    "gt": {
+      "SHA256": "9f2a2919c7e4c60e16cad5121202661b84a2c24dd9c46ea5967f302e4cdb7313",
+      "bytes": 1386142,
+      "width": 1280,
+      "height": 828,
+      "frames": 192,
+      "fps": 24,
+      "duration_seconds": 8,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "faststart": true,
+      "all_192_timestamps_verified": true
+    },
+    "comparison": {
+      "SHA256": "88ba94239ceff600f5d09705a689b137e48cf7bbf374fd726597ad3274576103",
+      "bytes": 2409385,
+      "width": 2560,
+      "height": 828,
+      "frames": 192,
+      "fps": 24,
+      "duration_seconds": 8,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "faststart": true,
+      "all_192_timestamps_verified": true
+    }
+  },
+  "visual_limitations": "Preserves real reconstruction artifacts and accepted model limitations. Original is a reconstruction at the GT camera, not an exact object-present photograph at that camera. Nine scenes use a matching historical deleted model rather than the direct ancestor of GraftGS; see lineage.",
+  "camera_payload_provenance_note": "Original camera geometry is byte-numerically unchanged. In this export heldout_RGB_loaded is true because the corresponding real photograph is read for the GT pane. source_camera_SHA256 refers to the old accepted camera payload including its then-false read flag.",
+  "guard_verified": {
+    "GPU_physical": 6,
+    "CPU_total_budget": [
+      0,
+      1
+    ],
+    "max_temperature_C": 43,
+    "paused_seconds": 0.0,
+    "all_processes_naturally_exited": true
+  },
+  "files": {
+    "after.png": {
+      "SHA256": "5b23adc2583d40eebed394364fda94dfd052d5cbf71180fa7f6e4be49005b893",
+      "bytes": 2113413
+    },
+    "original.mp4": {
+      "SHA256": "c435178a9185935dcc434e99142d892bd4c15168265e07e818b3064db99be1f6",
+      "bytes": 1223849
+    },
+    "gt.png": {
+      "SHA256": "2d9b6b095139362d81e2fb765713d226a4054829b92d345319c6b2bbb8d75c7f",
+      "bytes": 2371100
+    },
+    "before.png": {
+      "SHA256": "7699b5577b45c11bdd1e1104dd05b3ece9cf565ba13407aa1c2af3f97b150b40",
+      "bytes": 2108471
+    },
+    "original.png": {
+      "SHA256": "47972d950a43c85a017675445d16a206c4e579898fecc8b900297bbfb7f7adeb",
+      "bytes": 2128230
+    },
+    "comparison.mp4": {
+      "SHA256": "88ba94239ceff600f5d09705a689b137e48cf7bbf374fd726597ad3274576103",
+      "bytes": 2409385
+    },
+    "gt.mp4": {
+      "SHA256": "9f2a2919c7e4c60e16cad5121202661b84a2c24dd9c46ea5967f302e4cdb7313",
+      "bytes": 1386142
+    }
+  }
+}

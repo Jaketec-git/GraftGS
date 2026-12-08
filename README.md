@@ -1,14 +1,14 @@
-# GraftGS — Inpaint360 results
+# GraftGS — Inpaint360 four-panel results
 
 Live page: https://jaketec-git.github.io/GraftGS/
 
-The page contains only result videos and their scene selector. All 11 Inpaint360 scenes are available in a muted automatic tour. Clicking a thumbnail starts that scene. Disabling Auto tour repeats the selected eight-second clip; paths restart with a visible camera cut, not a seamless loop.
+The existing muted automatic scene tour and thumbnail selection now display all 11 scenes as synchronized four-panel videos. The panel order is Original (top left), Ground truth (top right), Removed (bottom left), and GraftGS (bottom right). Desktop and mobile retain this same layout. Playback, seeking, full screen, scene switching, and the Auto tour toggle remain available.
 
-One progressive MP4 is attached at a time. GitHub Pages supports HTTP byte ranges, so playback does not wait for a complete Blob download. Web copies retain the source dimensions, 24 fps, 192 frames and paired camera paths, with H.264 CRF 24 compression and faststart. Native PNGs, original MP4s, per-scene metadata and the source manifest remain unchanged. Lightweight WebP thumbnails load lazily. Offscreen or hidden-tab playback pauses; the viewer can pause at any time. Browsers that reject autoplay receive a visible Play button.
+Original is the original scene Gaussian reconstruction rendered before object removal, not an object-present photograph at the test camera. GT uses actual object-free test photographs. Each scene contains three real, shared camera views held for 64 frames each, at 24 fps (192 frames / 8 seconds). All four panels cut together at frames 64 and 128. The older interpolated camera path must not be mixed into these clips. The path is not a seamless loop, and this is not a free-view 3D viewer.
 
-On desktop, Before and After appear side by side. On mobile, a canvas stacks the two halves of the same decoded frame vertically, retaining synchronization. These are recorded camera trajectories, not a free-view 3D viewer. No scene model or WebGL renderer is included yet.
+One packed MP4 ensures synchronization and progressive byte-range loading. Web copies use 960-pixel-wide panes, equal Lanczos scaling, H.264 CRF 23, faststart, and keyframes at each view transition. WebP posters and lazy thumbnails keep initial loading small. A viewport-sized video frame preserves the full image and correct label positions, including in full screen. Only the selected scene video is requested. Original public handoff files remain unchanged under assets/results/inpaint360-fourgrid; private handoff material is excluded.
 
-Before means the actual scene after target removal and before completion. Fruits and Garden toys use the corrected deletion model upstream of the After base. The other nine scenes use matching independent historical deletion models, not the direct ancestor of After. These are visual displays, not common-initialization controlled comparisons. Historical teacher fitting and per-scene adopted versions are retained in the result details and metadata; artifacts are not retouched.
+Fruits and Garden toys use the corrected deletion model upstream of the After base. The other nine scenes use matching independent historical deletion models, not the direct ancestor of GraftGS. This is a visual comparison, not a common-initialization controlled comparison. Historical teacher fitting, reconstruction differences, and visible artifacts are disclosed in the per-scene metadata and collapsed result details. No scientific models, masks, training, or original handoff media were changed for this website update.
 
 ## Check and preview
 
@@ -20,8 +20,8 @@ node tools/preview.mjs
 node tools/build.mjs
 ```
 
-The checker verifies all 11 source/derivative hashes, required paths, paired dimensions, autoplay attributes and the core size budget. Inspect actual playback and responsive layout before publishing. `tools/preview.mjs` serves both `/` and `/GraftGS/` with HTTP Range support. `tools/build.mjs` copies only public files into `dist/`.
+The checker verifies the public handoff manifest, composed video hashes, four-panel contract, exact source sequence, paths and page targets. The local preview supports both / and /GraftGS/ and HTTP byte ranges. The build copies public assets into dist/.
 
 ## Publication
 
-The dedicated `gh-pages` branch of `Jaketec-git/GraftGS`, root folder, is the active Pages source. Copy reviewed `dist/` content into the existing publication checkout, commit, then non-force push `HEAD:refs/heads/gh-pages`. Preserve `.gitattributes` with `* -text` so source manifests remain byte-identical. Do not upload `_local_only`, experiment scripts, credentials or model files. This website deployment does not publish the scientific code release.
+The dedicated gh-pages branch of Jaketec-git/GraftGS, root folder, is the active GitHub Pages source. Publish the reviewed build with a normal non-force push of HEAD:refs/heads/gh-pages. Keep the publication checkout's .gitattributes rule '* -text' to preserve source metadata bytes. Never upload private handoff materials or credentials. Scientific code release work remains separate.
