@@ -1,0 +1,166 @@
+{
+  "source": "User-supplied GraftGS main manuscript",
+  "source_SHA256": "b3686be02ece8bc08e8d9ce866fc82a6118eee31bfde15959e04b8120e4b99a1",
+  "figures": [
+    {
+      "name": "pipeline",
+      "main_paper_page": 4,
+      "figure": 2,
+      "crop_points": [
+        58,
+        70,
+        554,
+        318
+      ],
+      "render_DPI": 300,
+      "full": {
+        "path": "./assets/paper/pipeline.webp",
+        "width": 2068,
+        "height": 1034,
+        "bytes": 969012,
+        "SHA256": "91e66201b3647a5cd8bb7cad2aa3e8db6a6c67a05b2f3eac2b0d7bda411db739"
+      },
+      "display": {
+        "path": "./assets/paper/pipeline-1100.webp",
+        "width": 1100,
+        "height": 550,
+        "bytes": 133950,
+        "SHA256": "a78b66297aecc340c540c71bf8c3bdbfdbc8dceb70826ea7451b9202e587eddd"
+      },
+      "display_large": {
+        "path": "./assets/paper/pipeline-1600.webp",
+        "width": 1600,
+        "height": 800,
+        "bytes": 232068,
+        "SHA256": "604dbe6c4c0ca98da7a12414522f04e85405e9715778fe1308669f52f89703ec"
+      }
+    },
+    {
+      "name": "surface-support",
+      "main_paper_page": 1,
+      "figure": 1,
+      "crop_points": [
+        68,
+        203,
+        545,
+        467
+      ],
+      "render_DPI": 300,
+      "full": {
+        "path": "./assets/paper/surface-support.webp",
+        "width": 1988,
+        "height": 1101,
+        "bytes": 1249852,
+        "SHA256": "5b98a40384fc2245b933b169d66d3f7751e1c89a66fc5c9ac517072fb89e68c8"
+      },
+      "display": {
+        "path": "./assets/paper/surface-support-1100.webp",
+        "width": 1100,
+        "height": 609,
+        "bytes": 140504,
+        "SHA256": "12faa52989117194c49352221014bd3df57720f957b321ed309a671618b1b0d7"
+      },
+      "display_large": {
+        "path": "./assets/paper/surface-support-1600.webp",
+        "width": 1600,
+        "height": 886,
+        "bytes": 243672,
+        "SHA256": "6b970997b44d3934f971f1c2de14731c90a579a96de6909f76432b9b79ab3dfe"
+      }
+    },
+    {
+      "name": "multiview",
+      "main_paper_page": 5,
+      "figure": 3,
+      "crop_points": [
+        317,
+        71,
+        554,
+        209
+      ],
+      "render_DPI": 300,
+      "full": {
+        "path": "./assets/paper/multiview.webp",
+        "width": 989,
+        "height": 576,
+        "bytes": 700004,
+        "SHA256": "60160a7220375174f99be12a69cb5abe76b1a28eab9e5dc772dbf9914cc51954"
+      },
+      "display": {
+        "path": "./assets/paper/multiview-1100.webp",
+        "width": 989,
+        "height": 576,
+        "bytes": 231304,
+        "SHA256": "e85a96bb4a1ffd791ecfc5f2ff40e92b2942130bd34a04efaa1c8f3f82efca27"
+      }
+    },
+    {
+      "name": "comparisons",
+      "main_paper_page": 6,
+      "figure": 4,
+      "crop_points": [
+        58,
+        71,
+        554,
+        379
+      ],
+      "render_DPI": 300,
+      "full": {
+        "path": "./assets/paper/comparisons.webp",
+        "width": 2068,
+        "height": 1285,
+        "bytes": 2889618,
+        "SHA256": "66509bbaa56c35637a56e1f696e84999be9ba7a9e186037a8a4f98ed2e77f72c"
+      },
+      "display": {
+        "path": "./assets/paper/comparisons-1100.webp",
+        "width": 1100,
+        "height": 684,
+        "bytes": 306740,
+        "SHA256": "1fc130c7aa3ed09a366a806c462f34932f2abf7e87119ba23923ca2b51b192cf"
+      },
+      "display_large": {
+        "path": "./assets/paper/comparisons-1600.webp",
+        "width": 1600,
+        "height": 994,
+        "bytes": 595232,
+        "SHA256": "1cdd4b4b2af3c54c1b82e694816d0da9a11ad7b33cad31948a3d938c50465be4"
+      }
+    },
+    {
+      "name": "ablations",
+      "main_paper_page": 8,
+      "figure": 5,
+      "crop_points": [
+        58,
+        71,
+        554,
+        235
+      ],
+      "render_DPI": 300,
+      "full": {
+        "path": "./assets/paper/ablations.webp",
+        "width": 2068,
+        "height": 685,
+        "bytes": 785700,
+        "SHA256": "4e2614e2b2ac207d9cb53efb94e928206d9d352d5b80301fdb8424818b421cdc"
+      },
+      "display": {
+        "path": "./assets/paper/ablations-1100.webp",
+        "width": 1100,
+        "height": 364,
+        "bytes": 66400,
+        "SHA256": "0af2f4d1fa5f89f32bd15315168e3d603f2e6e0b5b83f3d5d53f3bf913272f41"
+      },
+      "display_large": {
+        "path": "./assets/paper/ablations-1600.webp",
+        "width": 1600,
+        "height": 530,
+        "bytes": 104866,
+        "SHA256": "ee99ae896c4ee88ae8d5c47e302e7f7b50c83a54d721d6068a74d478b7b994f1"
+      }
+    }
+  ],
+  "processing": "Crop original figure rectangle, render at 300 DPI, lossless WebP for full resolution; Lanczos resize and WebP quality 92 for responsive display. No content changes. Responsive 1600px display variants also use Lanczos and WebP quality 92; full lossless images are only requested when enlarged.",
+  "metrics_source": "Main manuscript, page 7, Table 1. Reported values, not recomputed from interactive display assets."
+}

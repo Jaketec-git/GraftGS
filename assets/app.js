@@ -4,6 +4,7 @@
   const video = $('scene-video');
   let scenes = [], selected = 0, selectionToken = 0;
   let playing = true, failed = false, blocked = false, frameCallback = null;
+  let tourStarted = false, tourNear = false;
   let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
   video.muted = true; video.defaultMuted = true; video.playsInline = true;
 
@@ -54,7 +55,7 @@
     $('image-frame').style.height = `${width / ratio}px`;
   }
   async function syncTour() {
-    if (!scenes.length || !playing || failed || document.hidden) { video.pause(); updateTourStatus(); return; }
+    if (!scenes.length || !tourStarted || !playing || failed || document.hidden) { video.pause(); updateTourStatus(); return; }
     if (video.ended) { selectScene(selected + 1); return; }
     const token = selectionToken;
     try {
@@ -69,7 +70,7 @@
       updateTourStatus();
     }
   }
-  function selectScene(index) {
+  function selectScene(index, load = true) {
     if (!scenes.length) return;
     ++selectionToken; stopFrames(); video.pause();
     selected = (index + scenes.length) % scenes.length;
@@ -98,8 +99,15 @@
     for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
     $('page-error').hidden = true;
     // Only the selected packed video is requested; its four panes share every frame.
-    video.src = scene.video; video.load();
-    fitImage(); updateTimeline(); updateTourStatus(); syncTour();
+    fitImage(); updateTimeline();
+    if (load) {
+      tourStarted = true; $('player').dataset.started = 'true';
+      video.src = scene.video; video.load();
+      updateTourStatus(); syncTour();
+    } else {
+      $('player').dataset.started = 'false';
+      updateTourStatus('Auto tour starts here');
+    }
   }
   function makeGallery() {
     const fragment = document.createDocumentFragment();
@@ -118,6 +126,7 @@
     $('scene-gallery').replaceChildren(fragment);
   }
   function toggleTour() {
+    if (!tourStarted) { playing = true; selectScene(selected); return; }
     if (failed) { playing = true; selectScene(selected); return; }
     if (blocked) { blocked = false; playing = true; }
     else playing = !playing;
@@ -146,6 +155,14 @@
   video.addEventListener('ended', () => { if (playing && !document.hidden) selectScene(selected + 1); });
   video.addEventListener('error', () => { failed = true; updateTourStatus(); });
   new ResizeObserver(fitImage).observe($('image-stage'));
+  // Keep the paper overview light; once started, the existing tour cycles continuously.
+  const tourObserver = new IntersectionObserver(entries => {
+    tourNear = entries[0].isIntersecting;
+    if (tourNear && scenes.length && !tourStarted) {
+      selectScene(selected); tourObserver.disconnect();
+    }
+  }, {rootMargin: '250px 0px', threshold: 0});
+  tourObserver.observe($('image-stage'));
 
   async function fullscreen(target, status) {
     try {
@@ -240,7 +257,7 @@
     scenes = manifest.scenes; makeGallery();
     const id = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;
     const index = scenes.findIndex(scene => scene.id === id);
-    selectScene(index < 0 ? 0 : index);
+    selectScene(index < 0 ? 0 : index, tourNear);
   }).catch(() => {
     playing = false; failed = true;
     $('page-error').hidden = false; $('page-error').textContent = 'The scene list could not be loaded. Refresh to try again.';

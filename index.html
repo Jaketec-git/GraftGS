@@ -3,27 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f9f6">
-  <meta name="description" content="Explore GraftGS scene completion: four-panel videos across Inpaint360 and an independent interactive 3D before-and-after view of Cube.">
-  <title>GraftGS — Inpaint360 Results</title>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting. Explore the method, multi-view results, and interactive 3D comparisons.">
+  <meta property="og:title" content="GraftGS · Shape Inheritance &amp; Color Harmonization">
+  <meta property="og:description" content="Grafting new Gaussians into 3D scenes with compatible geometry and harmonized appearance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jaketec-git.github.io/GraftGS/">
+  <meta property="og:image" content="https://jaketec-git.github.io/GraftGS/assets/paper/pipeline.webp">
+  <title>GraftGS | Grafting Gaussians for 3D Scene Inpainting</title>
+  <link rel="canonical" href="https://jaketec-git.github.io/GraftGS/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/style.css?v=20261208-multiview1">
-  <script src="./assets/app.js?v=20261209-nine1" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=20261209-project1">
+  <link rel="stylesheet" href="./assets/project.css?v=20261209-project1">
+  <script src="./assets/app.js?v=20261209-project1" defer></script>
+  <script src="./assets/project.js?v=20261209-project1" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#overview">Skip to content</a>
+
   <header class="site-header">
-    <a class="wordmark" href="#results" aria-label="GraftGS results">Graft<span>GS</span><i aria-hidden="true"></i></a>
-    <nav class="section-nav" aria-label="Page sections"><a href="#results">Video tour</a><a href="#interactive">Interactive 3D</a></nav>
+    <div class="header-inner"><a class="wordmark" href="#top" aria-label="GraftGS home">Graft<span>GS</span></a>
+    <nav class="section-nav" aria-label="Page sections"><a href="#overview">Overview</a><a href="#method">Method</a><a href="#results">Results</a><a href="#evaluation">Evaluation</a></nav>
+    <a class="header-github" href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener" aria-label="GraftGS on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" class="github-icon"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.82.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.58 4.94.36.31.68.92.68 1.85v2.77c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg><span>GitHub</span></a></div>
   </header>
   <main>
-    <section id="results" aria-labelledby="results-title">
+    <section class="paper-hero" id="top" aria-labelledby="paper-title">
+      <p class="hero-category">3D SCENE INPAINTING</p>
+      <h1 id="paper-title"><span class="project-name">Graft<span>GS</span></span><span class="paper-title">Grafting Gaussians by Shape Inheritance<br class="desktop-break"> and Color Harmonization for 3D Scene Inpainting</span></h1>
+      <div class="authors" aria-label="Authors"><span>Ming Yang<sup>1</sup></span>
+          <span>Yaoxing Wang<sup>1</sup></span>
+          <span>Shuohui Shi<sup>2</sup></span>
+          <span>Jiaxu Tian<sup>1</sup></span>
+          <span>Chaowei Wang<sup>1</sup></span>
+          <span>Jingjun Sun<sup>1</sup></span>
+          <span>Shan Gao<sup>1</sup></span></div>
+      <div class="affiliations"><span><sup>1</sup> Northwestern Polytechnical University</span><span><sup>2</sup> Chang’an University</span></div>
+      <div class="resource-buttons">
+        <a class="resource-button primary" href="#abstract"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg>Paper overview</a>
+        <a class="resource-button" href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="github-icon"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.82.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.58 4.94.36.31.68.92.68 1.85v2.77c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub <span class="button-note">Code coming soon</span></a>
+        <a class="resource-button" href="#results"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 5 4-5 4Z"/></svg>Explore results</a>
+      </div>
+    </section>
+    <section id="overview" class="overview-section" aria-labelledby="overview-title">
+      <div class="overview-heading"><p class="eyebrow">THE PIPELINE</p><h2 id="overview-title">Shape from the scene. Color in harmony.</h2></div>
+      <figure class="paper-figure pipeline-figure">
+      <a class="figure-link" href="./assets/paper/pipeline.webp" data-figure data-caption="GraftGS pipeline: Shape Inheritance, Geometric Adaptation, and Color Harmonization" target="_blank" rel="noopener" aria-label="Enlarge: GraftGS pipeline: Shape Inheritance, Geometric Adaptation, and Color Harmonization">
+        <img src="./assets/paper/pipeline-1100.webp" srcset="./assets/paper/pipeline-1100.webp 1100w, ./assets/paper/pipeline-1600.webp 1600w" sizes="(max-width: 700px) calc(100vw - 40px), 1056px" width="2068" height="1034" alt="GraftGS pipeline: Shape Inheritance, Geometric Adaptation, and Color Harmonization" fetchpriority="high" decoding="async">
+        <span class="figure-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></svg>Enlarge</span>
+      </a><figcaption>GraftGS transfers compatible shapes from the retained scene, adapts the new Gaussians with surface guidance, and harmonizes their colors for native novel-view rendering.</figcaption>
+    </figure>
+    </section>
+    <section id="abstract" class="abstract-section" aria-labelledby="abstract-title">
+      <div class="abstract-inner"><p class="eyebrow">ABSTRACT</p><h2 id="abstract-title">Complete the scene.<br>Keep its character.</h2>
+      <div class="abstract-copy"><p>3D scene inpainting aims to integrate completed backgrounds with the surrounding geometry and appearance. Yet underconstrained Gaussians can produce floating artifacts, while localized dark patches disrupt appearance continuity. Direct color smoothing also risks suppressing texture contrast.</p>
+      <p>We propose <strong>GraftGS</strong>, based on the insight that <strong>Gaussians on the same local surface share their shape but not their color.</strong> Shape Inheritance transfers shape priors from compatible retained Gaussians for constrained Geometric Adaptation, while Color Harmonization coordinates additive color increments over a surface graph with geometry held fixed. Photometric and reference-detail supervision guide brightness correction and texture fitting. Regularizing increments avoids directly smoothing existing texture colors.</p>
+      <p>The optimized Gaussians support native novel-view rendering without image post-processing. Experiments on Inpaint360 and 360-USID demonstrate the effectiveness of GraftGS in producing geometrically coherent completions with harmonized colors.</p></div></div>
+    </section>
+    <section id="method" class="research-section method-section" aria-labelledby="method-title">
+      <div class="section-title"><p class="eyebrow">HOW IT WORKS</p><h2 id="method-title">Graft into the existing scene</h2><p>New Gaussians inherit local support, adapt to image evidence, and share color corrections.</p></div>
+      <div class="method-steps">
+        <article class="method-step shape-step"><span class="step-glyph" aria-hidden="true"><i></i><i></i><i></i></span><h3>Shape Inheritance</h3><p>Each new Gaussian selects a nearby retained donor with compatible orientation, plane offset, and distance. It inherits the donor’s scale and rotation as a local shape prior.</p></article>
+        <article class="method-step geometry-step"><span class="step-glyph" aria-hidden="true"><i></i><i></i><i></i></span><h3>Geometric Adaptation</h3><p>Soft surface constraints guide image fitting. New Gaussians receive full updates, compatible boundary Gaussians adapt conservatively, and the protected scene stays fixed.</p></article>
+        <article class="method-step color-step"><span class="step-glyph" aria-hidden="true"><i></i><i></i><i></i></span><h3>Color Harmonization</h3><p>With geometry fixed, optimize additive color increments over a surface graph. Coordinate brightness corrections while preserving differences in the underlying texture colors.</p></article>
+      </div>
+      <figure class="paper-figure surface-support-figure">
+      <a class="figure-link" href="./assets/paper/surface-support.webp" data-figure data-caption="Surface-supported completion compared with a 2D-based completion" target="_blank" rel="noopener" aria-label="Enlarge: Surface-supported completion compared with a 2D-based completion">
+        <img src="./assets/paper/surface-support-1100.webp" srcset="./assets/paper/surface-support-1100.webp 1100w, ./assets/paper/surface-support-1600.webp 1600w" sizes="(max-width: 700px) calc(100vw - 40px), 1056px" width="1988" height="1101" alt="Surface-supported completion compared with a 2D-based completion" loading="lazy" decoding="async">
+        <span class="figure-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></svg>Enlarge</span>
+      </a><figcaption>Matched cross-sections and distance-to-plane visualizations show how surface placement relates to texture continuity. The comparison is reproduced from the main manuscript.</figcaption>
+    </figure>
+      <div class="method-note"><span class="note-mark" aria-hidden="true">+</span><p><strong>Share the correction, preserve the texture.</strong> The graph couples color increments rather than absolute colors. Neighboring Gaussians can receive a similar brightness adjustment while retaining distinct stripes, edges, and patterns.</p></div>
+    </section>
+    <section id="results" class="research-section results-section" aria-labelledby="results-heading">
+      <div class="section-title"><p class="eyebrow">SEE IT FROM EVERY ANGLE</p><h2 id="results-heading">Results</h2><p>Explore the completed scenes through synchronized views and interactive 3D.</p></div>
       <div class="section-heading">
-        <div><p class="eyebrow">VIDEO COMPARISONS</p><h1 id="results-title">Inpaint360</h1></div>
+        <div><p class="eyebrow">VIDEO COMPARISONS</p><h3 id="results-title">Inpaint360</h3></div>
         <p class="collection-note">11 scenes <span>/</span> 9 views each</p>
       </div>
       <div class="player" id="player" aria-label="Four-panel video carousel" aria-roledescription="carousel">
         <div class="player-heading">
-          <div class="scene-heading"><span class="scene-counter" id="scene-counter">01 / 11</span><h2 id="scene-title">Cube</h2></div>
+          <div class="scene-heading"><span class="scene-counter" id="scene-counter">01 / 11</span><h4 id="scene-title">Cube</h4></div>
           <div class="playback-status"><span id="video-view" data-view="1">View 1 / 9</span><span class="player-state" id="player-state">Loading video…</span></div>
         </div>
         <div class="image-stage" id="image-stage" style="--image-ratio:1920 / 1240">
@@ -31,7 +90,7 @@
             <video id="scene-video" autoplay muted playsinline preload="metadata" aria-label="Cube: synchronized original, ground truth, removed and GraftGS video"></video>
             <picture id="video-poster">
               <source id="mobile-poster" media="(max-width: 640px)" srcset="./assets/results/inpaint360-multiview/cube/poster-mobile.webp">
-              <img id="scene-image" src="./assets/results/inpaint360-multiview/cube/poster.webp" alt="Cube: original render, real ground truth, removed scene, and GraftGS" width="1920" height="1240" fetchpriority="high">
+              <img id="scene-image" src="./assets/results/inpaint360-multiview/cube/poster.webp" alt="Cube: original render, real ground truth, removed scene, and GraftGS" width="1920" height="1240" loading="lazy" decoding="async">
             </picture>
             <div class="pane-label original-label" data-pane="top-left">Original <small>Render</small></div>
             <div class="pane-label gt-label" data-pane="top-right">Ground truth <small>Photo</small></div>
@@ -51,7 +110,7 @@
           <button type="button" class="icon-button" id="fullscreen" aria-label="Full screen video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
         </div>
       </div>
-      <div class="gallery-heading"><h2>Explore the scenes</h2><p>9 views · 1 second each · All scenes play automatically.</p></div>
+      <div class="gallery-heading"><h3>Explore the scenes</h3><p>9 views · 1 second each · All scenes play automatically.</p></div>
       <nav id="scene-gallery" class="scene-gallery" aria-label="Choose an Inpaint360 scene"></nav>
       <p id="page-error" class="page-error" role="alert" hidden></p>
       <details class="result-details">
@@ -68,12 +127,12 @@
 
     <section id="interactive" class="interactive-section" aria-labelledby="interactive-title">
       <div class="section-heading">
-        <div><p class="eyebrow">INTERACTIVE 3D</p><h2 id="interactive-title">Explore the scene in 3D</h2></div>
+        <div><p class="eyebrow">INTERACTIVE 3D</p><h3 id="interactive-title">Explore the scene in 3D</h3></div>
         <p class="collection-note">Cube <span>/</span> Linked views</p>
       </div>
       <p class="section-intro">Move around the scene and compare the completion from the same viewpoint.</p>
       <div class="player cube-player" id="cube-player">
-        <div class="player-heading"><div class="scene-heading"><h3>Cube</h3><span class="linked-badge">Before / After</span></div><span id="cube-state" class="player-state" role="status">Ready to explore</span></div>
+        <div class="player-heading"><div class="scene-heading"><h4>Cube</h4><span class="linked-badge">Before / After</span></div><span id="cube-state" class="player-state" role="status">Ready to explore</span></div>
         <div class="cube-stage" id="cube-stage">
           <div class="three-frame" id="three-frame">
             <canvas id="cube-canvas" aria-hidden="true"></canvas>
@@ -104,7 +163,64 @@
         </div>
       </details>
     </section>
-    <noscript><p>Enable JavaScript for the video tour and interactive 3D comparison.</p></noscript>
+
+    <section class="research-section paper-comparisons" aria-labelledby="paper-comparisons-title">
+      <div class="section-title"><p class="eyebrow">FROM THE MANUSCRIPT</p><h2 id="paper-comparisons-title">Geometry and appearance, together</h2><p>Qualitative comparisons across 360-USID and Inpaint360.</p></div>
+      <figure class="paper-figure comparisons-figure">
+      <a class="figure-link" href="./assets/paper/comparisons.webp" data-figure data-caption="Qualitative comparisons: Input, 3DGIC, AuraFusion360, Inpaint360GS, GraftGS, and ground truth" target="_blank" rel="noopener" aria-label="Enlarge: Qualitative comparisons: Input, 3DGIC, AuraFusion360, Inpaint360GS, GraftGS, and ground truth">
+        <img src="./assets/paper/comparisons-1100.webp" srcset="./assets/paper/comparisons-1100.webp 1100w, ./assets/paper/comparisons-1600.webp 1600w" sizes="(max-width: 700px) calc(100vw - 40px), 1056px" width="2068" height="1285" alt="Qualitative comparisons: Input, 3DGIC, AuraFusion360, Inpaint360GS, GraftGS, and ground truth" loading="lazy" decoding="async">
+        <span class="figure-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></svg>Enlarge</span>
+      </a><figcaption>The upper three rows show 360-USID and the lower three show Inpaint360. Insets highlight completion boundaries, texture continuity, and color transitions. Numbers are the manuscript’s scene-average full-image PSNR (dB).</figcaption>
+    </figure>
+      <div class="multiview-story"><div><p class="eyebrow">A SHARED 3D REPRESENTATION</p><h3>One completion.<br>Multiple viewpoints.</h3><p>Corrections live in Gaussian parameters, so the same completed scene can be rendered from new camera positions.</p><p class="muted">Eight test views of the Skateboard scene from 360-USID, as shown in the main manuscript.</p></div>
+      <figure class="paper-figure multiview-figure">
+      <a class="figure-link" href="./assets/paper/multiview.webp" data-figure data-caption="Eight test views of the completed Skateboard scene" target="_blank" rel="noopener" aria-label="Enlarge: Eight test views of the completed Skateboard scene">
+        <img src="./assets/paper/multiview-1100.webp" srcset="./assets/paper/multiview-1100.webp 989w" sizes="(max-width: 700px) calc(100vw - 40px), 1056px" width="989" height="576" alt="Eight test views of the completed Skateboard scene" loading="lazy" decoding="async">
+        <span class="figure-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></svg>Enlarge</span>
+      </a><figcaption>Camera positions are shown in the center; insets highlight local completion details.</figcaption>
+    </figure></div>
+    </section>
+    <section id="evaluation" class="research-section evaluation-section" aria-labelledby="evaluation-title">
+      <div class="section-title"><p class="eyebrow">QUANTITATIVE EVALUATION</p><h2 id="evaluation-title">Evaluated across two benchmarks</h2><p>Full-image PSNR, SSIM, and LPIPS-Alex, averaged within each scene and then equally across scenes.</p></div>
+      <div class="benchmark-stats"><div><strong>18</strong><span>scenes</span></div><div><strong>644</strong><span>test views</span></div><div><strong>2</strong><span>benchmarks</span></div></div>
+      <div class="benchmark-card"><div class="benchmark-header"><div role="tablist" aria-label="Benchmark dataset" class="dataset-tabs"><button id="tab-inpaint360" type="button" role="tab" aria-selected="true" aria-controls="scores-inpaint360">Inpaint360 <span>11 scenes</span></button><button id="tab-usid" type="button" role="tab" aria-selected="false" aria-controls="scores-usid" tabindex="-1">360-USID <span>7 scenes</span></button></div><span class="table-legend">Best results in bold</span></div>
+      <div id="scores-inpaint360" role="tabpanel" aria-labelledby="tab-inpaint360" tabindex="0" class="table-scroll" >
+      <table><caption>Full-image quantitative comparison on Inpaint360</caption><thead><tr><th scope="col">Method</th><th scope="col">PSNR ↑</th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead><tbody><tr><th scope="row">SPIn-NeRF</th><td>18.67</td><td>0.4797</td><td>0.5096</td></tr>
+<tr><th scope="row">NeRFiller</th><td>20.65</td><td>0.6880</td><td>0.1896</td></tr>
+<tr><th scope="row">GScream</th><td>19.84</td><td>0.7275</td><td>0.3025</td></tr>
+<tr><th scope="row">3DGIC</th><td>21.51</td><td>0.7617</td><td>0.2047</td></tr>
+<tr><th scope="row">AuraFusion360</th><td>21.76</td><td>0.7852</td><td>0.1835</td></tr>
+<tr><th scope="row">Inpaint360GS</th><td>23.61</td><td>0.7771</td><td>0.2017</td></tr>
+<tr><th scope="row">CoIn</th><td>20.48</td><td>0.6336</td><td>0.4604</td></tr>
+<tr><th scope="row">GPGS</th><td>22.56</td><td>0.7741</td><td>0.2177</td></tr>
+<tr class="ours-row"><th scope="row">GraftGS <span>Ours</span></th><td>24.86</td><td>0.8093</td><td>0.1338</td></tr></tbody></table>
+    </div><div id="scores-usid" role="tabpanel" aria-labelledby="tab-usid" tabindex="0" class="table-scroll" hidden>
+      <table><caption>Full-image quantitative comparison on 360-USID</caption><thead><tr><th scope="col">Method</th><th scope="col">PSNR ↑</th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead><tbody><tr><th scope="row">SPIn-NeRF</th><td>17.94</td><td>0.5059</td><td>0.4038</td></tr>
+<tr><th scope="row">NeRFiller</th><td>18.20</td><td>0.4948</td><td>0.3928</td></tr>
+<tr><th scope="row">GScream</th><td>16.35</td><td>0.5178</td><td>0.3794</td></tr>
+<tr><th scope="row">3DGIC</th><td>18.99</td><td>0.5295</td><td>0.2819</td></tr>
+<tr><th scope="row">AuraFusion360</th><td>18.42</td><td>0.5458</td><td>0.2604</td></tr>
+<tr><th scope="row">Inpaint360GS</th><td>19.33</td><td>0.5073</td><td>0.2698</td></tr>
+<tr><th scope="row">CoIn</th><td>18.52</td><td>0.4872</td><td>0.3341</td></tr>
+<tr><th scope="row">GPGS</th><td>18.49</td><td>0.4873</td><td>0.3249</td></tr>
+<tr class="ours-row"><th scope="row">GraftGS <span>Ours</span></th><td>20.09</td><td>0.5735</td><td>0.2279</td></tr></tbody></table>
+    </div></div>
+      <p class="source-note">Reported results from the main manuscript, Table 1. Scores are transcribed from the supplied manuscript and are not recomputed from the interactive display models. The videos and 3D previews retain their own source and version notes.</p>
+    </section>
+    <section id="analysis" class="research-section analysis-section" aria-labelledby="analysis-title">
+      <div class="section-title"><p class="eyebrow">COMPONENT ANALYSIS</p><h2 id="analysis-title">Each stage plays a distinct role</h2><p>Shape support, controlled adaptation, and coordinated color updates contribute to the final completion.</p></div>
+      <figure class="paper-figure ablations-figure">
+      <a class="figure-link" href="./assets/paper/ablations.webp" data-figure data-caption="Visual ablation of geometric components and Color Harmonization" target="_blank" rel="noopener" aria-label="Enlarge: Visual ablation of geometric components and Color Harmonization">
+        <img src="./assets/paper/ablations-1100.webp" srcset="./assets/paper/ablations-1100.webp 1100w, ./assets/paper/ablations-1600.webp 1600w" sizes="(max-width: 700px) calc(100vw - 40px), 1056px" width="2068" height="685" alt="Visual ablation of geometric components and Color Harmonization" loading="lazy" decoding="async">
+        <span class="figure-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></svg>Enlarge</span>
+      </a><figcaption>Top: remove Shape Inheritance, surface constraints, or selective updates. Bottom: compare the model before color refinement, photometric supervision (D), absolute-color graph coupling (DGH-Abs), and the full objective (DGH). All panels use the same scene and test view.</figcaption>
+    </figure>
+      <details class="analysis-details"><summary>What the ablations show</summary><div><p><strong>Geometry:</strong> removing any of the three geometric components lowers both reported PSNR and LPIPS performance on both datasets after the same color-refinement stage.</p><p><strong>Appearance:</strong> photometric supervision guides absolute color, graph coupling shares corrections, and reference-detail supervision preserves local edges. The full combination has the strongest reported results in the color ablation.</p><p><strong>Current limitation:</strong> shadows cast by the removed object can remain outside the edited region. Joint shadow editing is left for future work.</p></div></details>
+    </section>
+    <section id="resources" class="resources-section" aria-labelledby="resources-title"><div><p class="eyebrow">RESOURCES</p><h2 id="resources-title">Continue exploring GraftGS</h2><p>Code release is planned. The project repository will host the implementation and usage instructions.</p></div><a class="resource-button primary" href="https://github.com/Jaketec-git/GraftGS" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="github-icon"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.82.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.58 4.94.36.31.68.92.68 1.85v2.77c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>Project on GitHub</a></section>
+    <noscript><p class="no-script">Enable JavaScript for the video tour, benchmark tabs, and interactive 3D comparison. The paper overview and figures remain available.</p></noscript>
   </main>
+  <footer class="site-footer"><div><a class="wordmark" href="#top">Graft<span>GS</span></a><p>Grafting Gaussians for 3D scene inpainting.</p></div><p>Layout inspired by <a href="https://kkennethwu.github.io/aurafusion360/" target="_blank" rel="noopener">AuraFusion360</a>.<br>Figures and reported scores from the GraftGS manuscript.</p></footer>
+  <dialog id="figure-dialog" aria-labelledby="figure-dialog-title"><div class="dialog-heading"><h2 id="figure-dialog-title">Paper figure</h2><button id="figure-close" type="button" aria-label="Close enlarged figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><img id="figure-enlarged" alt=""><a id="figure-original" target="_blank" rel="noopener">Open full resolution</a></dialog>
 </body>
 </html>

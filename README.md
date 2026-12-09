@@ -1,8 +1,19 @@
-# GraftGS — Inpaint360 videos and interactive 3D
+# GraftGS project page
 
 Live page: https://jaketec-git.github.io/GraftGS/
 
-Two independent sections are visible on the same page:
+
+## Paper presentation
+
+The project page follows a centered research-page layout inspired by AuraFusion360. It includes the title, the seven authors and two affiliations supplied by the user, the main manuscript pipeline, abstract, three method stages, qualitative comparisons, two switchable benchmark tables and visual ablations. The GitHub link points to Jaketec-git/GraftGS and states that the code release is planned. No acceptance venue, author homepage, equal-contribution marker or citation identifier is invented. The Paper overview link leads to the abstract; the supplied review PDFs are not deployed.
+
+The five figures are cropped from the supplied main manuscript and rendered with Poppler at 300 DPI. Responsive WebP display derivatives are loaded lazily, with the pipeline prioritized. Full-resolution lossless WebP figures open in a keyboard-accessible dialog. The image provenance, source PDF SHA and reported Table 1 values are in assets/paper/provenance.json and benchmarks.json. The supplementary manuscript was reviewed for context; this layout uses the main manuscript figures and scores.
+
+Reported benchmark numbers are transcribed from the manuscript, not recomputed from the independently documented display models below. Existing provenance details remain visible in their expandable sections.
+
+The video tour makes its first media request when Results approaches the viewport. Once started, the existing nine-second, nine-camera tour continues normally; it retains scene selection, playback controls, full screen, retry and all 11 scenes. Cube remains a two-model synchronized interactive comparison; the other ten interactive exports are pending and no unprovided scene is represented as available.
+
+Two independent result sections are visible on the same page:
 
 - The upper video carousel displays all 11 scenes in four synchronized panels: Original / Ground truth / Removed / GraftGS. Every 9-second video includes nine real test views, held for exactly one second each. The nine source-list indices are round-half-up(i*(N-1)/8) for i=0..8, retaining the first and last camera. All 11 scenes use nine distinct cameras; Toys uses all nine available views. This is uniform spacing in the original list, not guaranteed equal physical viewing angles. A single packed MP4 keeps all four panels synchronized, and the indicator uses the presented frame timestamp and per-scene cut boundaries. The tour advances automatically on the video ended event and wraps after scene 11. Playback is muted and inline, with pause, manual selection, retry and full screen. Only the selected packed MP4 is downloaded; a WebP poster is shown until its first decoded frame.
 - The lower section shows Cube's Removed and GraftGS models as a real WebGL2 Gaussian-splat comparison. Desktop uses two columns and mobile uses two rows. Changing a video scene never changes or resets the 3D viewer.
