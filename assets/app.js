@@ -10,7 +10,7 @@
   const deliveryPromise = fetch('./assets/delivery.json?v=20261209-speed1').then(r=>r.ok?r.json():{}).catch(()=>({}));
   let scenes = [], selected = 0, selectionToken = 0;
   let playing = true, failed = false, blocked = false, frameCallback = null;
-  let tourStarted = false, tourNear = false;
+  let tourStarted = false, tourNear = false, tourVisible = false;
   let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
   let interactiveScenes = [], interactiveScene = null, cubeManifestAbort = null;
   const prepareViewer = () => viewerModule ||= import('./cube-viewer.js?v=20261209-speed1').catch(error=>{viewerModule=null;throw error;});
@@ -20,7 +20,7 @@
     spare.pause(); spare.removeAttribute('src'); spare.removeAttribute('data-scene'); spare.load();
   }
   function prefetchNext() {
-    if (!scenes.length || !playing || !tourNear || document.hidden || cubeLoading || failed || video.readyState < 3) return;
+    if (!scenes.length || !playing || !tourVisible || document.hidden || cubeLoading || failed || video.readyState < 3) return;
     if (!video.buffered.length || video.buffered.end(video.buffered.length-1) < Math.min(video.duration-.1, video.currentTime+3)) return;
     const next = scenes[(selected+1)%scenes.length], url = playbackURL(next);
     if (spare.dataset.scene === next.id && spare.getAttribute('src') === url) return;
@@ -77,13 +77,13 @@
     $('image-frame').style.height = `${width / ratio}px`;
   }
   async function syncTour() {
-    if (!scenes.length || !tourStarted || !playing || failed || document.hidden || !tourNear) { video.pause(); updateTourStatus(); return; }
+    if (!scenes.length || !tourStarted || !playing || failed || document.hidden || !tourVisible) { video.pause(); updateTourStatus(); return; }
     if (video.ended) { selectScene(selected + 1); return; }
     const token = selectionToken;
     try {
       await video.play();
       if (token !== selectionToken) return;
-      if (!playing || document.hidden || !tourNear) { video.pause(); return; }
+      if (!playing || document.hidden || !tourVisible) { video.pause(); return; }
       blocked = false; updateTourStatus();
     } catch (error) {
       if (token !== selectionToken || error.name === 'AbortError') return;
@@ -191,7 +191,7 @@
   });
   listen('progress', prefetchNext);
   listen('waiting', () => { if (playing) updateTourStatus('Buffering…'); });
-  listen('ended', () => { if (playing && !document.hidden && tourNear) selectScene(selected + 1); });
+  listen('ended', () => { if (playing && !document.hidden && tourVisible) selectScene(selected + 1); });
   listen('error', () => {
     if (av1Enabled && scenes[selected]?.fastVideo && video.getAttribute('src') === scenes[selected].fastVideo.url) {
       av1Enabled = false; clearSpare(); selectScene(selected); return;
@@ -201,7 +201,7 @@
   }
   bindVideo(video); bindVideo(spare);
   new ResizeObserver(fitImage).observe($('image-stage'));
-  // Keep the paper overview light and cycle continuously while the tour is nearby.
+  // Prepare the current clip before it enters view; play and prefetch only while visible.
   const tourObserver = new IntersectionObserver(entries => {
     tourNear = entries[0].isIntersecting;
     if (tourNear && scenes.length && !tourStarted) {
@@ -209,6 +209,11 @@
     } else if (tourStarted) { syncTour(); if (tourNear) prefetchNext(); else clearSpare(); }
   }, {rootMargin: '450px 0px', threshold: 0});
   tourObserver.observe($('image-stage'));
+  new IntersectionObserver(entries => {
+    tourVisible = entries[0].isIntersecting;
+    if (tourStarted) syncTour();
+    if (tourVisible) prefetchNext(); else clearSpare();
+  }, {threshold: 0}).observe($('image-stage'));
 
   async function fullscreen(target, status) {
     try {
