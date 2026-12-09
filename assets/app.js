@@ -6,6 +6,7 @@
   let playing = true, failed = false, blocked = false, frameCallback = null;
   let tourStarted = false, tourNear = false;
   let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
+  let interactiveScenes = [], interactiveScene = null, cubeManifestAbort = null;
   video.muted = true; video.defaultMuted = true; video.playsInline = true;
 
   function updateTourStatus(message) {
@@ -186,6 +187,7 @@
     $('cube-size-note').hidden = true;
   }
   function cancelCube() {
+    cubeManifestAbort?.abort(); cubeManifestAbort = null;
     ++cubeEpoch; cubeViewer?.destroy(); cubeViewer = null; cubeLoading = false;
     enableCubeControls(false);
     $('cube-canvas').removeAttribute('data-diagnostics');
@@ -196,8 +198,31 @@
     $('cube-size-note').hidden = false; $('cube-load-text').textContent = 'Two linked 3D scenes · drag, zoom and explore';
     $('cube-state').textContent = 'Ready to explore';
   }
+  function selectInteractiveScene(scene) {
+    const resume = cubeLoading || cubeViewer?.ready;
+    cancelCube(); interactiveScene = scene;
+    $('cube-scene').value = scene.id;
+    $('cube-scene-name').textContent = scene.label;
+    $('three-frame').style.setProperty('--scene-aspect', scene.nativeWidth / scene.nativeHeight);
+    $('cube-size-note').textContent = `About ${Math.ceil(scene.bytes / 1000000)} MB · loads only this scene. Desktop recommended for 3D.`;
+    $('cube-model-details').href = scene.manifest;
+    $('cube-lineage').textContent = `After: ${scene.version}. ` + (scene.directAncestor
+      ? 'Removed is a direct upstream deletion model for this scene. '
+      : 'Removed is a historical deletion model and is not After’s direct ancestor; this is a visual comparison, not a common-initialization controlled experiment. ')
+      + (scene.historicalTeacherFitting ? 'Historical teacher fitting and residual artifacts are retained.' : 'Residual artifacts are retained.');
+    for (const id of ['removed', 'graftgs']) {
+      const poster = $(`cube-${id}-poster`);
+      poster.src = scene.posters[id]; poster.alt = `${scene.label}: ${id === 'removed' ? 'before inpainting' : 'GraftGS'} preview; load 3D to interact`;
+    }
+    for (const button of $('cube-controls').querySelectorAll('[data-camera]')) {
+      const index = Number(button.dataset.camera);
+      button.title = scene.cameraIds[index];
+      button.setAttribute('aria-pressed', String(index === 0));
+    }
+    if (resume) startCube();
+  }
   async function startCube() {
-    if (cubeLoading || cubeViewer?.ready) return;
+    if (!interactiveScene || cubeLoading || cubeViewer?.ready) return;
     cubeViewer?.destroy(); cubeViewer = null;
     const epoch = ++cubeEpoch; cubeLoading = true; enableCubeControls(false);
     $('cube-loading').hidden = false; $('cube-start').hidden = true; $('cube-retry').hidden = true;
@@ -206,9 +231,16 @@
     $('cube-state').textContent = 'Preparing 3D…';
     for (const id of ['removed', 'graftgs']) $(`cube-${id}-poster`).hidden = false;
     try {
-      const {createCubeViewer} = await import('./cube-viewer.js?v=20261208-sections1');
+      cubeManifestAbort = new AbortController();
+      const [{createCubeViewer}, response] = await Promise.all([
+        import('./cube-viewer.js?v=20261209-all11'),
+        fetch(interactiveScene.manifest, {signal: cubeManifestAbort.signal})
+      ]);
+      if (!response.ok) throw new Error('The 3D scene details could not be loaded.');
+      const manifest = await response.json();
       if (epoch !== cubeEpoch) return;
-      const viewer = await createCubeViewer({canvas: $('cube-canvas'), frame: $('three-frame'),
+      if (manifest.scene !== interactiveScene.id) throw new Error('The 3D scene details do not match.');
+      const viewer = await createCubeViewer({canvas: $('cube-canvas'), frame: $('three-frame'), manifest,
         onStatus(text, error = false, progress) {
           if (epoch !== cubeEpoch) return;
           if (error) { cubeError(text); return; }
@@ -233,6 +265,10 @@
   $('cube-retry').addEventListener('click', startCube);
   $('cube-cancel').addEventListener('click', cancelCube);
   $('cube-reset').addEventListener('click', () => cubeViewer?.reset());
+  $('cube-scene').addEventListener('change', event => {
+    const scene = interactiveScenes.find(scene => scene.id === event.target.value);
+    if (scene) selectInteractiveScene(scene);
+  });
   for (const button of $('cube-controls').querySelectorAll('[data-camera]')) button.addEventListener('click', () => cubeViewer?.preset(Number(button.dataset.camera)));
   new IntersectionObserver(entries => {
     cubeInView = entries[0].isIntersecting;
@@ -240,6 +276,20 @@
   }, {threshold: 0}).observe($('cube-stage'));
   document.addEventListener('visibilitychange', () => {
     syncTour(); cubeViewer?.setActive(cubeInView && !document.hidden);
+  });
+
+  fetch('./assets/interactive/scenes.json?v=20261209-all11').then(response => {
+    if (!response.ok) throw new Error('The interactive scene list could not be loaded.');
+    return response.json();
+  }).then(catalog => {
+    if (catalog.scenes.length !== 11 || catalog.scenes.some(scene => scene.cameraIds.length !== 9)) throw new Error('The interactive scene list is incomplete.');
+    interactiveScenes = catalog.scenes;
+    const requested = new URLSearchParams(location.search).get('scene3d');
+    selectInteractiveScene(interactiveScenes.find(scene => scene.id === requested) || interactiveScenes[0]);
+    $('cube-scene').disabled = false; $('cube-start').disabled = false;
+  }).catch(error => {
+    $('cube-load-text').textContent = `${error.message} Refresh the page to try again.`;
+    $('cube-state').textContent = '3D list unavailable';
   });
 
   fetch('./assets/results.json?v=20261209-nine1').then(response => {

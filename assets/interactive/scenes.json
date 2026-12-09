@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "defaultScene": "cube",
+  "scenes": [
+    {
+      "id": "cube",
+      "label": "Cube",
+      "manifest": "./assets/interactive/cube.json",
+      "bytes": 71512980,
+      "points": 1719967,
+      "nativeWidth": 1475,
+      "nativeHeight": 954,
+      "posters": {
+        "removed": "./assets/cube-3d/references/test_IMG_0726/removed.png",
+        "graftgs": "./assets/cube-3d/references/test_IMG_0726/graftgs.png"
+      },
+      "cameraIds": [
+        "test_IMG_0726",
+        "test_IMG_0733",
+        "test_IMG_0739",
+        "test_IMG_0746",
+        "test_IMG_0752",
+        "test_IMG_0759",
+        "test_IMG_0765",
+        "test_IMG_0772",
+        "test_IMG_0778"
+      ],
+      "version": "PracticalSurface + 500",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "bag",
+      "label": "Bag",
+      "manifest": "./assets/interactive/bag.json",
+      "bytes": 159528055,
+      "points": 3221535,
+      "nativeWidth": 1471,
+      "nativeHeight": 952,
+      "posters": {
+        "removed": "./assets/interactive/posters/bag-removed.webp",
+        "graftgs": "./assets/interactive/posters/bag-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_0186",
+        "test_IMG_0193",
+        "test_IMG_0200",
+        "test_IMG_0207",
+        "test_IMG_0214",
+        "test_IMG_0221",
+        "test_IMG_0228",
+        "test_IMG_0235",
+        "test_IMG_0242"
+      ],
+      "version": "S12 v4",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "car",
+      "label": "Car",
+      "manifest": "./assets/interactive/car.json",
+      "bytes": 315596548,
+      "points": 6676317,
+      "nativeWidth": 1920,
+      "nativeHeight": 1079,
+      "posters": {
+        "removed": "./assets/interactive/posters/car-removed.webp",
+        "graftgs": "./assets/interactive/posters/car-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_0103",
+        "test_IMG_0108",
+        "test_IMG_0113",
+        "test_IMG_0117",
+        "test_IMG_0122",
+        "test_IMG_0127",
+        "test_IMG_0132",
+        "test_IMG_0136",
+        "test_IMG_0141"
+      ],
+      "version": "S13 + ColorConsistency1500",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "cone_red",
+      "label": "Red cone",
+      "manifest": "./assets/interactive/cone_red.json",
+      "bytes": 397070072,
+      "points": 8466084,
+      "nativeWidth": 1466,
+      "nativeHeight": 952,
+      "posters": {
+        "removed": "./assets/interactive/posters/cone_red-removed.webp",
+        "graftgs": "./assets/interactive/posters/cone_red-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_3057",
+        "test_IMG_3061",
+        "test_IMG_3065",
+        "test_IMG_3069",
+        "test_IMG_3074",
+        "test_IMG_3078",
+        "test_IMG_3082",
+        "test_IMG_3086",
+        "test_IMG_3090"
+      ],
+      "version": "ConnectedSurface + 500",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "cone_yellow",
+      "label": "Yellow cone",
+      "manifest": "./assets/interactive/cone_yellow.json",
+      "bytes": 254755627,
+      "points": 5292771,
+      "nativeWidth": 1466,
+      "nativeHeight": 952,
+      "posters": {
+        "removed": "./assets/interactive/posters/cone_yellow-removed.webp",
+        "graftgs": "./assets/interactive/posters/cone_yellow-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_1135",
+        "test_IMG_1138",
+        "test_IMG_1141",
+        "test_IMG_1144",
+        "test_IMG_1148",
+        "test_IMG_1151",
+        "test_IMG_1154",
+        "test_IMG_1157",
+        "test_IMG_1160"
+      ],
+      "version": "ConnectedSurface + 500",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "doppelherz",
+      "label": "Doppelherz",
+      "manifest": "./assets/interactive/doppelherz.json",
+      "bytes": 151723715,
+      "points": 3614577,
+      "nativeWidth": 1472,
+      "nativeHeight": 952,
+      "posters": {
+        "removed": "./assets/interactive/posters/doppelherz-removed.webp",
+        "graftgs": "./assets/interactive/posters/doppelherz-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_3570",
+        "test_IMG_3573",
+        "test_IMG_3576",
+        "test_IMG_3578",
+        "test_IMG_3581",
+        "test_IMG_3584",
+        "test_IMG_3587",
+        "test_IMG_3589",
+        "test_IMG_3592"
+      ],
+      "version": "PracticalSurface + 500",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "fruits",
+      "label": "Fruits",
+      "manifest": "./assets/interactive/fruits.json",
+      "bytes": 90576040,
+      "points": 1945047,
+      "nativeWidth": 1470,
+      "nativeHeight": 954,
+      "posters": {
+        "removed": "./assets/interactive/posters/fruits-removed.webp",
+        "graftgs": "./assets/interactive/posters/fruits-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_2366",
+        "test_IMG_2369",
+        "test_IMG_2373",
+        "test_IMG_2376",
+        "test_IMG_2379",
+        "test_IMG_2382",
+        "test_IMG_2386",
+        "test_IMG_2389",
+        "test_test_IMG_2365"
+      ],
+      "version": "Coverage + ColorPolish500",
+      "directAncestor": true,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "garden_toys",
+      "label": "Garden toys",
+      "manifest": "./assets/interactive/garden_toys.json",
+      "bytes": 253871582,
+      "points": 5194121,
+      "nativeWidth": 1466,
+      "nativeHeight": 952,
+      "posters": {
+        "removed": "./assets/interactive/posters/garden_toys-removed.webp",
+        "graftgs": "./assets/interactive/posters/garden_toys-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_2368",
+        "test_IMG_2371",
+        "test_IMG_2374",
+        "test_IMG_2377",
+        "test_IMG_2380",
+        "test_IMG_2383",
+        "test_IMG_2386",
+        "test_IMG_2389",
+        "test_IMG_2392"
+      ],
+      "version": "Corrected E1 + DGH500",
+      "directAncestor": true,
+      "historicalTeacherFitting": false
+    },
+    {
+      "id": "redbull",
+      "label": "Red Bull",
+      "manifest": "./assets/interactive/redbull.json",
+      "bytes": 185769161,
+      "points": 3997461,
+      "nativeWidth": 1481,
+      "nativeHeight": 956,
+      "posters": {
+        "removed": "./assets/interactive/posters/redbull-removed.webp",
+        "graftgs": "./assets/interactive/posters/redbull-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_2863",
+        "test_IMG_2873",
+        "test_IMG_2883",
+        "test_IMG_2893",
+        "test_IMG_2904",
+        "test_IMG_2914",
+        "test_IMG_2924",
+        "test_IMG_2934",
+        "test_IMG_2944"
+      ],
+      "version": "S13 + LocalColor1000",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "toys",
+      "label": "Toys",
+      "manifest": "./assets/interactive/toys.json",
+      "bytes": 123393603,
+      "points": 2565028,
+      "nativeWidth": 1470,
+      "nativeHeight": 952,
+      "posters": {
+        "removed": "./assets/interactive/posters/toys-removed.webp",
+        "graftgs": "./assets/interactive/posters/toys-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_1555",
+        "test_IMG_1556",
+        "test_IMG_1557",
+        "test_IMG_1558",
+        "test_IMG_1559",
+        "test_IMG_1560",
+        "test_IMG_1561",
+        "test_IMG_1562",
+        "test_IMG_1563"
+      ],
+      "version": "S13 + LocalColor1000",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    },
+    {
+      "id": "truck",
+      "label": "Truck",
+      "manifest": "./assets/interactive/truck.json",
+      "bytes": 103306152,
+      "points": 2250201,
+      "nativeWidth": 1473,
+      "nativeHeight": 954,
+      "posters": {
+        "removed": "./assets/interactive/posters/truck-removed.webp",
+        "graftgs": "./assets/interactive/posters/truck-graftgs.webp"
+      },
+      "cameraIds": [
+        "test_IMG_0976",
+        "test_IMG_0981",
+        "test_IMG_0986",
+        "test_IMG_0990",
+        "test_IMG_0995",
+        "test_IMG_1000",
+        "test_IMG_1005",
+        "test_IMG_1009",
+        "test_IMG_1014"
+      ],
+      "version": "S13",
+      "directAncestor": false,
+      "historicalTeacherFitting": true
+    }
+  ]
+}

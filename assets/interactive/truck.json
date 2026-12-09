@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "scene": "truck",
+  "label": "Truck",
+  "nativeWidth": 1473,
+  "nativeHeight": 954,
+  "renderer": "PlayCanvas 2.24.3 / GraftGS native-kernel adapter v1",
+  "format": "GRAFTGS1: gzip; block-quantized geometry and degree-3 SH",
+  "models": [
+    {
+      "id": "removed",
+      "scene": "truck",
+      "parts": [
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/truck/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "80de06e34774d8497b3a57f6578755833e19682fd7f4c570662a5b4ce63255e7"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/truck/removed.gsc.gz.part01",
+          "bytes": 573326,
+          "SHA256": "af8aed28e288240b87fb09d189d432385a2119d2ba75aebc223ae9fedbb660ee"
+        }
+      ],
+      "points": 1069411,
+      "bytes": 50904974,
+      "SHA256": "7a5d6e917305c0facba9947396576fe004a7da220c3e5208020d31da820d1827",
+      "sourceSHA256": "bf386f47b6ea43eccdcea58a50cef67bcd647b57f0e790e64bd74db453fc36e7",
+      "sourceBytes": 269493129,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.009795771549407917,
+      "logScaleQuantizationMax": 0.003326271519516588,
+      "dcRGBQuantizationMax": 0.0043580710887908825,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004261234775185585,
+      "decodedBytes": 68743316,
+      "posterSourceSHA256": "abb41d2735c1412ae4c0c22b19bf8b95f333d1752e0f2e663d54f8c7a7aaff13",
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "inferenceFieldsSHA256": {
+        "_xyz": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb",
+        "_features_dc": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a",
+        "_features_rest": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb",
+        "_opacity": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4",
+        "_scaling": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a",
+        "_rotation": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742",
+        "filter_3D": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+      }
+    },
+    {
+      "id": "graftgs",
+      "scene": "truck",
+      "parts": [
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/truck/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "19eb8f53b01d7307f280b0fc271248a25af111291118f73c7f8fda41d3592a0b"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/truck/graftgs.gsc.gz.part01",
+          "bytes": 2069530,
+          "SHA256": "e7f20c102c7190562d5d0de2243d3cf571523b004820cb30e6363f7417990dd9"
+        }
+      ],
+      "points": 1180790,
+      "bytes": 52401178,
+      "SHA256": "cecfafd34e2f0a2824a9e8ae2e1895249d576634a8cdd2c485cc9c701021a384",
+      "sourceSHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+      "sourceBytes": 297560637,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.011395233001412208,
+      "logScaleQuantizationMax": 0.003271055827509528,
+      "dcRGBQuantizationMax": 0.004692537644330308,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004226675257086754,
+      "decodedBytes": 75902892,
+      "posterSourceSHA256": "e8a788dc3a6984689120dbfa7fb0c3b768b10d3f623281a2f850139f7d15f2ab",
+      "version": "S13",
+      "inferenceFieldsSHA256": {
+        "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+        "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+        "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+        "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+        "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+        "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+        "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "id": "test_IMG_0976",
+      "label": "View 1",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          -0.24712909514157597,
+          -0.6125544665642265,
+          0.750802419835475,
+          3.8301928030331216
+        ],
+        [
+          -0.6276943568124205,
+          -0.48908555659866026,
+          -0.6056361382775852,
+          -1.4353639595327445
+        ],
+        [
+          0.7381916910218563,
+          -0.6209447590272933,
+          -0.26362970826888066,
+          1.9494395389440666
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "d7b89bb1287f775ea417964314be3aa4122234ded38861be0fdb3e4215b2c419"
+    },
+    {
+      "id": "test_IMG_0981",
+      "label": "View 2",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          0.8295648862833576,
+          -0.36323790475060325,
+          0.42412301466243635,
+          1.8526417672370425
+        ],
+        [
+          -0.3578196495787039,
+          -0.9288785028245569,
+          -0.09565451582867879,
+          1.5030881797933537
+        ],
+        [
+          0.4287041048053566,
+          -0.07240791882016824,
+          -0.9005386391699763,
+          -2.211987006327898
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "86e3bafec5b380f4377908cf6b9e49e98d9c9bc19f899dee17c564a2abce3df9"
+    },
+    {
+      "id": "test_IMG_0986",
+      "label": "View 3",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          0.8926370470805118,
+          0.2786953186424165,
+          -0.3542993058964164,
+          -2.067501912765486
+        ],
+        [
+          0.2606714813539836,
+          -0.9603701060317762,
+          -0.09868949858915295,
+          1.7150050940050972
+        ],
+        [
+          -0.3677627604592079,
+          -0.004261820308901558,
+          -0.9299098739007107,
+          -2.5517759946733745
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "e693e57cdfaabf7c96843e79c7d4843559320be0ee6153847457736f6e641cbb"
+    },
+    {
+      "id": "test_IMG_0990",
+      "label": "View 4",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          0.22606737031509164,
+          0.6478162916297977,
+          -0.7274803148169734,
+          -3.691920430934107
+        ],
+        [
+          0.6210246793465187,
+          -0.671212662704494,
+          -0.40472449173525493,
+          0.06305181321449492
+        ],
+        [
+          -0.7504810960313681,
+          -0.36028820616063384,
+          -0.5540491753776685,
+          -0.24775035245132643
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "23704cea13a6d6df7046eb8c1cd078ba0d3f94f441996c1b92b5d84518aabbd6"
+    },
+    {
+      "id": "test_IMG_0995",
+      "label": "View 5",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          -0.9767517846514336,
+          -0.10556677995102262,
+          0.18657863519378115,
+          0.8031308735944889
+        ],
+        [
+          -0.15767950071874218,
+          -0.23585531098231308,
+          -0.9589105801503987,
+          -3.4933709525444656
+        ],
+        [
+          0.14523466704436563,
+          -0.9660372430506079,
+          0.21372639033267624,
+          3.61255601811787
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "6b882971795140906ad0b839a2a61cd1d08b447217ea3f1242b52ad25445b333"
+    },
+    {
+      "id": "test_IMG_1000",
+      "label": "View 6",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          -0.13303273884409064,
+          -0.4529548177081636,
+          0.8815521864770987,
+          3.5591307813326853
+        ],
+        [
+          -0.6369055984273726,
+          -0.642421348082525,
+          -0.4261995336732248,
+          -0.3824653609712653
+        ],
+        [
+          0.7593770893434632,
+          -0.6181640157401791,
+          -0.20302639218310306,
+          1.247370904637618
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "12de3dc7224d42a847a93b3991d80ac9e708539aa845eba955674cd5d53b8ea4"
+    },
+    {
+      "id": "test_IMG_1005",
+      "label": "View 7",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          0.8450356345131688,
+          -0.2839679301921423,
+          0.4530750087627041,
+          1.5358710942589489
+        ],
+        [
+          -0.3449836436591582,
+          -0.9369241246840424,
+          0.05620939178619968,
+          2.5209003760464888
+        ],
+        [
+          0.40853521352670197,
+          -0.20380239718050697,
+          -0.8896985785104553,
+          -1.7915908033373125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "17dd6f1eecbf055b69f98d89e6ffc72b517fa884a31879abfff1c5f77b7a26a5"
+    },
+    {
+      "id": "test_IMG_1009",
+      "label": "View 8",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          0.9431851343803913,
+          0.185349888475679,
+          -0.275766694703291,
+          -1.3679031341480776
+        ],
+        [
+          0.20361551982376533,
+          -0.9782784095106303,
+          0.0388855373560482,
+          2.4519574863895564
+        ],
+        [
+          -0.26256916140846365,
+          -0.0928266373504108,
+          -0.9604377641883763,
+          -1.5145568768832856
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "a6bff6d9ffdda1b876e9d77e11f94463b72d6f36f1c349cfec6d368d79153318"
+    },
+    {
+      "id": "test_IMG_1014",
+      "label": "View 9",
+      "fov": 53.9004136302556,
+      "cameraToWorld": [
+        [
+          -0.4204256009075561,
+          0.5709031791023835,
+          -0.7052034429216048,
+          -2.8963086446158797
+        ],
+        [
+          0.5606636344422282,
+          -0.4476204578756937,
+          -0.6966291930494579,
+          -1.4273376507796456
+        ],
+        [
+          -0.7133713105590842,
+          -0.6882626754267624,
+          -0.1318935682276411,
+          1.7247722389137483
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "6cecfadc1291b517486f8822c3b16d49178c207093ddc5886d72fb3caa92704f"
+    }
+  ],
+  "orbitTarget": [
+    -0.24649240926368346,
+    1.9605768309272187,
+    2.475305863969418
+  ],
+  "worldUp": [
+    -0.612554451267312,
+    -0.4890855443850526,
+    -0.6209447435208536
+  ],
+  "minDistance": 0.7997730991949913,
+  "maxDistance": 21.32728264519977,
+  "clipNear": 0.01,
+  "clipFar": 100.0,
+  "posters": {
+    "removed": "./assets/interactive/posters/truck-removed.webp",
+    "graftgs": "./assets/interactive/posters/truck-graftgs.webp"
+  },
+  "sourceManifestSHA256": "a52a5ecf09b697f5f8970ad1ad3f126680d03a4fd4dfb1db331d2ad4dc113cfd",
+  "sourceCamerasSHA256": "49b68bf7729f76f633af91133f5629eca6f9c791e27a7f1706d0fd8f87a20ea6",
+  "directAncestor": false,
+  "historicalTeacherFitting": true,
+  "semantics": {
+    "filter3D": "Native filter baked into scale and opacity using the supplied activation equations.",
+    "kernelSize": 0,
+    "shDegree": 3,
+    "background": "black",
+    "color": "Existing RGB coding; no gamma or tone mapping.",
+    "points": "All source points retained. Quantization can round very small opacity values to zero.",
+    "coordinates": "Identity transforms; both models share the same native scene coordinates.",
+    "navigation": "Optical-axis least-squares orbit target and visual camera up; not measured hole center or gravity.",
+    "gt": "Real held-out photographs appear in the video gallery only; no arbitrary-view GT model.",
+    "lineage": "Removed is not the direct ancestor of After. Not a common-start controlled comparison.",
+    "equivalence": "Quantized browser preview; not pixel-exact native CUDA rendering. Original artifacts remain."
+  }
+}

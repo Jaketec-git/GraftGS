@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 2,
+  "scene": "car",
+  "label": "Car",
+  "nativeWidth": 1920,
+  "nativeHeight": 1079,
+  "renderer": "PlayCanvas 2.24.3 / GraftGS native-kernel adapter v1",
+  "format": "GRAFTGS1: gzip; block-quantized geometry and degree-3 SH",
+  "models": [
+    {
+      "id": "removed",
+      "scene": "car",
+      "parts": [
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "54eea4ce72f99db362544c3249045aa400931496f191261d26db597f4e75757c"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/removed.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "0293772513a93af5fb7f42687be2c82b6042bb8022fd2b20c2ca47e5af997fb3"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/removed.gsc.gz.part02",
+          "bytes": 50331648,
+          "SHA256": "82ff15b94086d3df8128fef419ebf68224e5891494a413232576938d1bfecddf"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/removed.gsc.gz.part03",
+          "bytes": 2204487,
+          "SHA256": "3dc372ab34a5b756f7fc58a810e71818b9696f0f8cf5fec3aad6ac56e44ae347"
+        }
+      ],
+      "points": 3095318,
+      "bytes": 153199431,
+      "SHA256": "186a332023c53aeeb752ab2b96792c40b81776ad41c51a3b56e9d34f352335c8",
+      "sourceSHA256": "2285e25756a642c50a02b6b274fcab0d8b42a0ddb7f8c541b27066edd8be04e9",
+      "sourceBytes": 780021693,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.030013095127060296,
+      "logScaleQuantizationMax": 0.004046208464622225,
+      "dcRGBQuantizationMax": 0.005202140527613031,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004231317434459925,
+      "decodedBytes": 198971172,
+      "posterSourceSHA256": "7f02b8d479a1467740b917acce4c66e8899da53396c2bbb9e9dea930199b1580",
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "inferenceFieldsSHA256": {
+        "_xyz": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c",
+        "_features_dc": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6",
+        "_features_rest": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30",
+        "_opacity": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef",
+        "_scaling": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8",
+        "_rotation": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5",
+        "filter_3D": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+      }
+    },
+    {
+      "id": "graftgs",
+      "scene": "car",
+      "parts": [
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "1f168dee9c78321a704388c75bcdd0091555fa2d443282ff2861bd422caefb9f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/graftgs.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "ce50a47f6a40bf0063fd9b27338d44f4c0f5389e36a7a36a2ae9dccaccec971f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/graftgs.gsc.gz.part02",
+          "bytes": 50331648,
+          "SHA256": "a07023cd3c01f8546293acfb49905a1d6e8751d5478bc238c7c66f28ae3ed149"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaketec-git/GraftGS/2bcb2e3ff6dc2fa65e821906f32cd7e6da9f8193/models/car/graftgs.gsc.gz.part03",
+          "bytes": 11402173,
+          "SHA256": "a2faccf144b77f60aaa4cbb5244de9af0864052249a9a1dc839061f5443e42b8"
+        }
+      ],
+      "points": 3580999,
+      "bytes": 162397117,
+      "SHA256": "b8a52f2aab61c9a44c618b10e8a981e2281e5bcd8ff7de5845a210ff14ee1002",
+      "sourceSHA256": "0bc9b6a6032b35cd2d7981e374ec450bd110049826bdeb797ccfffed415c79ee",
+      "sourceBytes": 902413305,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.030547029749612875,
+      "logScaleQuantizationMax": 0.003940284893077184,
+      "dcRGBQuantizationMax": 0.005790496573728765,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003688748460263014,
+      "decodedBytes": 230191340,
+      "posterSourceSHA256": "b1cdc0a8e0a8ee8798fc0593b8a742d885f0ff56554a1372c48dadb99c232217",
+      "version": "S13 + ColorConsistency1500",
+      "inferenceFieldsSHA256": {
+        "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+        "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+        "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+        "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+        "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+        "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+        "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "id": "test_IMG_0103",
+      "label": "View 1",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          -0.3189171824131957,
+          0.5567108101556546,
+          -0.7670494894222532,
+          -2.9133973946780665
+        ],
+        [
+          0.5030475704502267,
+          -0.5864806317042207,
+          -0.6348098920797463,
+          -1.5272673110702404
+        ],
+        [
+          -0.8032651644761329,
+          -0.5883141731636574,
+          -0.09301326408845094,
+          2.700725765519653
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "3476a42b79e6a1a7047cbf3f07c64a86ed770808c64f36abb43b276dd5561056"
+    },
+    {
+      "id": "test_IMG_0108",
+      "label": "View 2",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          -0.78510127695022,
+          -0.36142570904067456,
+          0.5029785357239451,
+          1.9307808922936551
+        ],
+        [
+          -0.3306083713220644,
+          -0.4421687351223399,
+          -0.8337775160052241,
+          -2.3194891078828284
+        ],
+        [
+          0.5237500394889173,
+          -0.8208887004384713,
+          0.22765689538283182,
+          3.880179762708788
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "75e82a7dbe373395b59891dc83a4bcffdbff7b80b0de62a6c305eff26b8b015c"
+    },
+    {
+      "id": "test_IMG_0113",
+      "label": "View 3",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          0.8404810242917531,
+          -0.31548995003865576,
+          0.440519883005658,
+          1.6666436300053962
+        ],
+        [
+          -0.28782149225011394,
+          -0.9487723426390798,
+          -0.13034518112309315,
+          0.33795777567772506
+        ],
+        [
+          0.4590756936095393,
+          -0.017238440718738264,
+          -0.8882298981040001,
+          -0.43610241154777163
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "191e76f04c535b1c0bc3ebac2960900b34aace43a1fc586222c931edd8f5d616"
+    },
+    {
+      "id": "test_IMG_0117",
+      "label": "View 4",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          0.9988130111479983,
+          -0.019945794411367946,
+          0.044438403365041595,
+          0.11755491589859181
+        ],
+        [
+          -0.02382216291159673,
+          -0.9957928388387164,
+          0.0884822003005304,
+          1.4321127949223535
+        ],
+        [
+          0.042486596329374224,
+          -0.08943578765588545,
+          -0.9950859667172384,
+          -2.126536650372704
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "21ee48bf5778d66ea806eb26882bb65185ee143c1db617c501782583c2b76fc5"
+    },
+    {
+      "id": "test_IMG_0122",
+      "label": "View 5",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          0.8483075104347565,
+          0.23080966971920183,
+          -0.47655144771161906,
+          -2.1644734246672757
+        ],
+        [
+          0.2820684599663781,
+          -0.9586491764645051,
+          0.03780343979983395,
+          1.1042110507066463
+        ],
+        [
+          -0.4481202558238243,
+          -0.1664890699580107,
+          -0.8783334167792626,
+          -1.6389420089156836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "aad6910f1eee7421c1b138d206a727ebc67620a66f3e7072afb9245b450db916"
+    },
+    {
+      "id": "test_IMG_0127",
+      "label": "View 6",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          -0.3921070986169253,
+          0.40936309246932334,
+          -0.8238166683588211,
+          -3.8753130529792705
+        ],
+        [
+          0.48595433527361415,
+          -0.6682072986110471,
+          -0.5633359455812452,
+          -1.9694016686521494
+        ],
+        [
+          -0.7810892509414746,
+          -0.6212253010734118,
+          0.0630770297044532,
+          3.1412501706635783
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "b28c62f2ed87f9e9bce9e720faa5a5582242d51c5458e9b66474f03064ea8611"
+    },
+    {
+      "id": "test_IMG_0132",
+      "label": "View 7",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          -0.8377717052671989,
+          -0.23749211208578405,
+          0.49166661219413876,
+          2.532965871350827
+        ],
+        [
+          -0.292713161729083,
+          -0.5647878974728078,
+          -0.7715786825020992,
+          -2.9844638099236946
+        ],
+        [
+          0.4609311786085426,
+          -0.7903240606593168,
+          0.40364622125079014,
+          4.615232217541125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "118fb649bde2c523cfb0e9cc531e0a72dd8546d2b467c4133a465b30688a30f0"
+    },
+    {
+      "id": "test_IMG_0136",
+      "label": "View 8",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          0.32727421170471677,
+          -0.41160439690904665,
+          0.8505723845830754,
+          4.394682368185079
+        ],
+        [
+          -0.5040407566992402,
+          -0.8374321489535506,
+          -0.21130618311211868,
+          -0.23729442016090382
+        ],
+        [
+          0.7992712206254416,
+          -0.3595681027316217,
+          -0.4815353602658299,
+          0.1319566536856283
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "773e22d90f93c41bc2f027202a49c7fc4191330f8217648ceac464815dd0d170"
+    },
+    {
+      "id": "test_IMG_0141",
+      "label": "View 9",
+      "fov": 39.23090782283738,
+      "cameraToWorld": [
+        [
+          0.9922180453639765,
+          -0.05454170360267326,
+          0.11193087918108452,
+          0.6970425613910773
+        ],
+        [
+          -0.06715186395804114,
+          -0.991416985890397,
+          0.11217389312988482,
+          1.3064300363938233
+        ],
+        [
+          0.10485201694548443,
+          -0.11881733007764009,
+          -0.9873644270412056,
+          -2.473444996765663
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cameraSHA256": "07c47f684f366a1ad524c7dd7d735c0fc1e8694b31b931900de53224576cbace"
+    }
+  ],
+  "orbitTarget": [
+    0.04923554201141498,
+    0.8440269142889791,
+    2.8195469346728324
+  ],
+  "worldUp": [
+    0.5567108035158804,
+    -0.586480624709388,
+    -0.5883141661469564
+  ],
+  "minDistance": 0.5694934991269966,
+  "maxDistance": 15.186493310053246,
+  "clipNear": 0.01,
+  "clipFar": 100.0,
+  "posters": {
+    "removed": "./assets/interactive/posters/car-removed.webp",
+    "graftgs": "./assets/interactive/posters/car-graftgs.webp"
+  },
+  "sourceManifestSHA256": "a52a5ecf09b697f5f8970ad1ad3f126680d03a4fd4dfb1db331d2ad4dc113cfd",
+  "sourceCamerasSHA256": "a9d08f9ef60ca2334f3e872dad9ad049a7fbf3e578ee35df0c78f7a738bab38b",
+  "directAncestor": false,
+  "historicalTeacherFitting": true,
+  "semantics": {
+    "filter3D": "Native filter baked into scale and opacity using the supplied activation equations.",
+    "kernelSize": 0,
+    "shDegree": 3,
+    "background": "black",
+    "color": "Existing RGB coding; no gamma or tone mapping.",
+    "points": "All source points retained. Quantization can round very small opacity values to zero.",
+    "coordinates": "Identity transforms; both models share the same native scene coordinates.",
+    "navigation": "Optical-axis least-squares orbit target and visual camera up; not measured hole center or gravity.",
+    "gt": "Real held-out photographs appear in the video gallery only; no arbitrary-view GT model.",
+    "lineage": "Removed is not the direct ancestor of After. Not a common-start controlled comparison.",
+    "equivalence": "Quantized browser preview; not pixel-exact native CUDA rendering. Original artifacts remain."
+  }
+}

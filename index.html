@@ -14,8 +14,8 @@
   <link rel="canonical" href="https://jaketec-git.github.io/GraftGS/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/style.css?v=20261209-project1">
-  <link rel="stylesheet" href="./assets/project.css?v=20261209-project1">
-  <script src="./assets/app.js?v=20261209-project1" defer></script>
+  <link rel="stylesheet" href="./assets/project.css?v=20261209-all11">
+  <script src="./assets/app.js?v=20261209-all11" defer></script>
   <script src="./assets/project.js?v=20261209-project1" defer></script>
 </head>
 <body>
@@ -128,11 +128,11 @@
     <section id="interactive" class="interactive-section" aria-labelledby="interactive-title">
       <div class="section-heading">
         <div><p class="eyebrow">INTERACTIVE 3D</p><h3 id="interactive-title">Explore the scene in 3D</h3></div>
-        <p class="collection-note">Cube <span>/</span> Linked views</p>
+        <p class="collection-note">11 scenes <span>/</span> Linked views</p>
       </div>
-      <p class="section-intro">Move around the scene and compare the completion from the same viewpoint.</p>
+      <p class="section-intro">Choose a scene, then move freely through the before and after views. Both cameras stay linked.</p>
       <div class="player cube-player" id="cube-player">
-        <div class="player-heading"><div class="scene-heading"><h4>Cube</h4><span class="linked-badge">Before / After</span></div><span id="cube-state" class="player-state" role="status">Ready to explore</span></div>
+        <div class="player-heading"><div class="scene-heading"><label class="scene-select-label" for="cube-scene">Scene</label><select id="cube-scene" aria-label="Interactive 3D scene" disabled><option value="cube">Cube</option><option value="bag">Bag</option><option value="car">Car</option><option value="cone_red">Red cone</option><option value="cone_yellow">Yellow cone</option><option value="doppelherz">Doppelherz</option><option value="fruits">Fruits</option><option value="garden_toys">Garden toys</option><option value="redbull">Red Bull</option><option value="toys">Toys</option><option value="truck">Truck</option></select><h4 id="cube-scene-name" class="visually-hidden">Cube</h4><span class="linked-badge">Before / After</span></div><span id="cube-state" class="player-state" role="status">Ready to explore</span></div>
         <div class="cube-stage" id="cube-stage">
           <div class="three-frame" id="three-frame">
             <canvas id="cube-canvas" aria-hidden="true"></canvas>
@@ -142,13 +142,13 @@
           <div id="cube-loading" class="cube-loading">
             <span id="cube-load-text">Two linked 3D scenes · drag, zoom and explore</span>
             <progress id="cube-load-progress" max="1" value="0" aria-label="3D model download progress" hidden></progress>
-            <button id="cube-start" class="primary-button" type="button">Load interactive comparison</button>
+            <button id="cube-start" class="primary-button" type="button" disabled>Load interactive comparison</button>
             <button id="cube-retry" type="button" hidden>Retry 3D</button><button id="cube-cancel" type="button" hidden>Cancel download</button>
             <small id="cube-size-note">About 72 MB, loaded only when you open 3D.</small>
           </div>
         </div>
         <div class="cube-controls" id="cube-controls">
-          <div class="camera-presets" role="group" aria-label="Reference camera views"><span>Views</span><button type="button" data-camera="0" aria-pressed="true" disabled>1</button><button type="button" data-camera="1" aria-pressed="false" disabled>2</button><button type="button" data-camera="2" aria-pressed="false" disabled>3</button></div>
+          <div class="camera-presets" role="group" aria-label="Reference camera views"><span>Views</span><button type="button" data-camera="0" aria-pressed="true" disabled>1</button><button type="button" data-camera="1" aria-pressed="false" disabled>2</button><button type="button" data-camera="2" aria-pressed="false" disabled>3</button><button type="button" data-camera="3" aria-pressed="false" disabled>4</button><button type="button" data-camera="4" aria-pressed="false" disabled>5</button><button type="button" data-camera="5" aria-pressed="false" disabled>6</button><button type="button" data-camera="6" aria-pressed="false" disabled>7</button><button type="button" data-camera="7" aria-pressed="false" disabled>8</button><button type="button" data-camera="8" aria-pressed="false" disabled>9</button></div>
           <div class="cube-actions"><button id="cube-reset" type="button" disabled>Reset view</button><button id="cube-fullscreen" type="button">Full screen</button></div>
           <p>Drag to orbit · Scroll or pinch to zoom · Shift-drag or right-drag to move. Both views stay in sync.</p>
         </div>
@@ -156,10 +156,10 @@
       <details class="result-details">
         <summary>About this 3D comparison</summary>
         <div class="detail-content">
-          <p>Removed is the genuine historical deletion model; After is the current complete GraftGS PracticalSurface + 500 model. Removed is not After's direct ancestor, so this is a visual comparison rather than a common-initialization controlled experiment. Historical teacher fitting and residual artifacts remain part of the result.</p>
-          <p>Both models use the same camera and field of view. The three view buttons return to the supplied reference cameras. Real GT is shown at the nine selected captured Cube viewpoints in the video above; it is not reconstructed for arbitrary viewpoints here.</p>
+          <p id="cube-lineage">Removed is the genuine deletion model; After is the current complete GraftGS result. Nine historical Removed models are not direct ancestors of the corresponding After models; this is a visual comparison rather than a common-initialization controlled experiment. Historical teacher fitting and residual artifacts remain part of the result.</p>
+          <p>Both models use the same camera and field of view. The nine view buttons return to the same captured viewpoints used in the video gallery, while dragging allows continuous free navigation. Real GT is shown in the four-view videos above; it is not reconstructed for arbitrary viewpoints here.</p>
           <p>The complete Gaussian models retain degree-3 SH and the native 3D filter baked into scale and opacity. Web quantization, rasterization and sorting differ from the native CUDA renders; this interactive preview is not pixel-exact. There is no additional covariance blur, retouching or tone mapping.</p>
-          <p class="source-links"><a href="./assets/cube-3d/manifest.json" target="_blank" rel="noopener">3D model details</a><a href="./assets/vendor/PLAYCANVAS-LICENSE.txt" target="_blank" rel="noopener">PlayCanvas license</a></p>
+          <p class="source-links"><a id="cube-model-details" href="./assets/interactive/cube.json" target="_blank" rel="noopener">3D model details</a><a href="./assets/vendor/PLAYCANVAS-LICENSE.txt" target="_blank" rel="noopener">PlayCanvas license</a></p>
         </div>
       </details>
     </section>
