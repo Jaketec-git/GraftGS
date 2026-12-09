@@ -51,7 +51,8 @@ export async function createCubeViewer({canvas, frame, manifest, onStatus, onPos
   app.scene.gammaCorrection=pc.GAMMA_NONE;
   app.scene.toneMapping=pc.TONEMAP_NONE;
   const cameras=[], instances=[], resources=[], layers=[];
-  const state={scene:manifest.scene,ready:false,active:true,failed:false,loaded:0,pose:0,preset:0,renderedFrames:0,sorts:0,models:models.map(m=>m.id),points:models.map(m=>m.points),layout:'side-by-side'};
+  const state={scene:manifest.scene,ready:false,active:true,failed:false,loaded:0,pose:0,preset:0,renderedFrames:0,sorts:0,models:models.map(m=>m.id),points:models.map(m=>m.points),layout:'side-by-side',download:{}};
+  const loadStarted=performance.now();
   let worker=null, pendingReject=null, disposed=false, renderUntil=0;
   let position=new pc.Vec3(), rotation=new pc.Quat();
   let target=new pc.Vec3(...manifest.orbitTarget), worldUp=new pc.Vec3();
@@ -173,27 +174,36 @@ export async function createCubeViewer({canvas, frame, manifest, onStatus, onPos
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)requestRender();},{signal:abort.signal});
   setPreset(0);resize();app.start();
 
-  function loadModel(spec, base) {
-    return new Promise((resolve,reject)=>{
-      pendingReject=reject;
-      worker=new Worker(new URL('./cube-worker.js?v=20261209-all11',import.meta.url));
-      const downloading=received=>onStatus(`Loading 3D · ${Math.min(100,Math.floor(100*(base+received)/total))}%`,false,(base+received)/total);
-      worker.onmessage=({data})=>{
-        if(data.error) {worker?.terminate();worker=null;pendingReject=null;reject(new Error(data.error));}
-        else if(data.ready) {worker?.terminate();worker=null;pendingReject=null;resolve(data.buffer);}
-        else if(data.progress) downloading(data.progress);
-      };
-      worker.onerror=()=>{worker?.terminate();worker=null;pendingReject=null;reject(new Error('The 3D download could not be decoded.'));};
-      downloading(0);
-      const parts=spec.parts || [{url:spec.url,bytes:spec.bytes,SHA256:spec.SHA256}];
-      worker.postMessage({parts:parts.map(part=>({...part,url:new URL(part.url,document.baseURI).href})),points:spec.points});
+  function loadModels() {
+    const slots=models.map(()=>({}));
+    const promises=slots.map(slot=>{
+      const promise=new Promise((resolve,reject)=>Object.assign(slot,{resolve,reject}));
+      promise.catch(()=>{});return promise;
     });
+    pendingReject=error=>slots.forEach(slot=>slot.reject(error));
+    worker=new Worker(new URL('./cube-worker.js?v=20261209-speed1',import.meta.url));
+    worker.onmessage=({data})=>{
+      if(data.stats)state.download=data.stats;
+      if(data.error){pendingReject?.(new Error(data.error));worker?.terminate();worker=null;}
+      else if(data.ready){slots[data.modelIndex].resolve(data.buffer);}
+      else if(data.complete){worker?.terminate();worker=null;pendingReject=null;requestRender();}
+      else if(data.progress!==undefined&&!state.ready){
+        const fraction=Math.min(1,data.progress/total);
+        const label=fraction>=1?'Preparing 3D…':data.stats?.networkBytes===0&&data.stats?.cachedBytes>0?'Opening cached 3D':'Loading 3D';
+        onStatus(fraction>=1?label:`${label} · ${Math.floor(100*fraction)}%`,false,fraction);
+      }
+    };
+    worker.onerror=()=>{pendingReject?.(new Error('The 3D download could not be decoded.'));worker?.terminate();worker=null;};
+    onStatus('Loading 3D · 0%',false,0);
+    worker.postMessage({models:models.map(spec=>({id:spec.id,points:spec.points,bytes:spec.bytes,
+      parts:(spec.parts||[{url:spec.url,bytes:spec.bytes,SHA256:spec.SHA256}]).map(part=>({...part,url:new URL(part.url,document.baseURI).href}))}))});
+    return promises;
   }
   async function load() {
     try {
-      let base=0;
+      const downloads=loadModels();
       for(let i=0;i<models.length;i++) {
-        const spec=models[i], buffer=await loadModel(spec,base);
+        const spec=models[i], buffer=await downloads[i];
         if(disposed) return;
         const data=new WebSplatData(buffer);
         const resource=new pc.GSplatCompressedResource(app.graphicsDevice,data);
@@ -210,12 +220,14 @@ export async function createCubeViewer({canvas, frame, manifest, onStatus, onPos
         instance.sorter.on('updated',()=>{state.sorts++;requestRender();});
         instances.push(instance);resources.push(resource);
         resource.gsplatData={numSplats:spec.points}; // GPU textures + CPU centers own the needed data now.
-        base+=spec.bytes;state.loaded=i+1;
+        state.loaded=i+1;
         document.getElementById(`cube-${spec.id}-poster`).hidden=true;
         requestRender();
+        worker?.postMessage({consume:true});
       }
-      state.ready=true;onReady(manifest);onStatus('3D ready · linked views');requestRender();
+      state.ready=true;state.loadMs=Math.round(performance.now()-loadStarted);onReady(manifest);onStatus('3D ready · linked views');requestRender();
     } catch(error) {
+      worker?.terminate();worker=null;pendingReject?.(error);
       if(!disposed) {state.failed=true;onStatus(`${error.message} Retry 3D; the image gallery is still available.`,true);}
     }
   }

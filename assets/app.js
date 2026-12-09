@@ -1,13 +1,31 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const video = $('scene-video');
+  let video = $('scene-video'), spare = document.createElement('video');
+  spare.id = 'scene-preload'; spare.hidden = true; spare.setAttribute('aria-hidden', 'true');
+  $('image-frame').append(spare);
+  for (const player of [video, spare]) { player.muted = true; player.defaultMuted = true; player.playsInline = true; player.preload = 'auto'; player.autoplay = false; }
+  let av1Enabled = !!video.canPlayType('video/mp4; codecs="av01.0.08M.08"'), viewerModule = null;
+  let selectedAt = 0, firstFrameShown = false;
+  const deliveryPromise = fetch('./assets/delivery.json?v=20261209-speed1').then(r=>r.ok?r.json():{}).catch(()=>({}));
   let scenes = [], selected = 0, selectionToken = 0;
   let playing = true, failed = false, blocked = false, frameCallback = null;
   let tourStarted = false, tourNear = false;
   let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
   let interactiveScenes = [], interactiveScene = null, cubeManifestAbort = null;
-  video.muted = true; video.defaultMuted = true; video.playsInline = true;
+  const prepareViewer = () => viewerModule ||= import('./cube-viewer.js?v=20261209-speed1').catch(error=>{viewerModule=null;throw error;});
+  const playbackURL = scene => av1Enabled && scene.fastVideo ? scene.fastVideo.url : scene.video;
+  function clearSpare() {
+    if (!spare.hasAttribute('src')) return;
+    spare.pause(); spare.removeAttribute('src'); spare.removeAttribute('data-scene'); spare.load();
+  }
+  function prefetchNext() {
+    if (!scenes.length || !playing || !tourNear || document.hidden || cubeLoading || failed || video.readyState < 3) return;
+    if (!video.buffered.length || video.buffered.end(video.buffered.length-1) < Math.min(video.duration-.1, video.currentTime+3)) return;
+    const next = scenes[(selected+1)%scenes.length], url = playbackURL(next);
+    if (spare.dataset.scene === next.id && spare.getAttribute('src') === url) return;
+    clearSpare(); spare.dataset.scene = next.id; spare.src = url; spare.load();
+  }
 
   function updateTourStatus(message) {
     const stopped = !playing || blocked || failed;
@@ -35,6 +53,9 @@
   }
   function showFrame(mediaTime) {
     if (video.readyState >= 2 && video.videoWidth && !failed) $('image-frame').classList.add('has-frame');
+    if (!firstFrameShown && video.readyState >= 2 && video.videoWidth) {
+      firstFrameShown = true; $('player').dataset.firstFrameMs = String(Math.round(performance.now()-selectedAt));
+    }
     updateTimeline(mediaTime);
   }
   function startFrames() {
@@ -56,13 +77,13 @@
     $('image-frame').style.height = `${width / ratio}px`;
   }
   async function syncTour() {
-    if (!scenes.length || !tourStarted || !playing || failed || document.hidden) { video.pause(); updateTourStatus(); return; }
+    if (!scenes.length || !tourStarted || !playing || failed || document.hidden || !tourNear) { video.pause(); updateTourStatus(); return; }
     if (video.ended) { selectScene(selected + 1); return; }
     const token = selectionToken;
     try {
       await video.play();
       if (token !== selectionToken) return;
-      if (!playing || document.hidden) { video.pause(); return; }
+      if (!playing || document.hidden || !tourNear) { video.pause(); return; }
       blocked = false; updateTourStatus();
     } catch (error) {
       if (token !== selectionToken || error.name === 'AbortError') return;
@@ -76,6 +97,7 @@
     ++selectionToken; stopFrames(); video.pause();
     selected = (index + scenes.length) % scenes.length;
     const scene = scenes[selected];
+    selectedAt = performance.now(); firstFrameShown = false;
     failed = blocked = false; $('image-frame').classList.remove('has-frame');
     $('mobile-poster').srcset = scene.mobilePoster;
     $('scene-image').src = scene.poster;
@@ -99,11 +121,22 @@
     $('source-sequence').href = scene.trajectory;
     for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
     $('page-error').hidden = true;
-    // Only the selected packed video is requested; its four panes share every frame.
+    // Reuse the next scene's actual media buffer; all four panes still share every frame.
     fitImage(); updateTimeline();
     if (load) {
       tourStarted = true; $('player').dataset.started = 'true';
-      video.src = scene.video; video.load();
+      const url = playbackURL(scene);
+      const warm = spare.dataset.scene === scene.id && spare.getAttribute('src') === url && spare.readyState >= 2 &&
+        spare.videoWidth === scene.width && spare.videoHeight === scene.height && Math.abs(spare.duration-scene.duration)<.1;
+      if (warm) {
+        const previous = video; video = spare; spare = previous;
+        video.id = 'scene-video'; video.hidden = false; video.removeAttribute('aria-hidden');
+        spare.id = 'scene-preload'; spare.hidden = true; spare.setAttribute('aria-hidden','true'); spare.autoplay = false;
+        clearSpare(); showFrame(0);
+      } else { clearSpare(); video.src = url; video.load(); }
+      video.setAttribute('aria-label', `${scene.label}: synchronized original, ground truth, removed and GraftGS video`);
+      $('player').dataset.prebuffered = String(warm);
+      $('player').dataset.format = av1Enabled && scene.fastVideo ? 'av1' : 'h264';
       updateTourStatus(); syncTour();
     } else {
       $('player').dataset.started = 'false';
@@ -138,7 +171,9 @@
   $('next').addEventListener('click', () => selectScene(selected + 1));
   $('play-pause').addEventListener('click', toggleTour);
   $('video-retry').addEventListener('click', toggleTour);
-  video.addEventListener('loadedmetadata', () => {
+  function bindVideo(player) {
+  const listen = (type, callback) => player.addEventListener(type, event => { if (player === video) callback(event); });
+  listen('loadedmetadata', () => {
     const scene = scenes[selected];
     if (!scene) return;
     if (video.videoWidth !== scene.width || video.videoHeight !== scene.height || Math.abs(video.duration - scene.duration) > .1) {
@@ -146,23 +181,33 @@
     }
     fitImage(); updateTimeline();
   });
-  video.addEventListener('loadeddata', showFrame);
-  video.addEventListener('playing', () => { blocked = false; startFrames(); updateTourStatus(); });
-  video.addEventListener('pause', () => { stopFrames(); updateTourStatus(); });
-  video.addEventListener('timeupdate', () => {
+  listen('loadeddata', () => showFrame());
+  listen('playing', () => { blocked = false; startFrames(); updateTourStatus(); prefetchNext(); });
+  listen('pause', () => { stopFrames(); updateTourStatus(); });
+  listen('timeupdate', () => {
     if (!video.requestVideoFrameCallback || video.paused || video.ended) showFrame();
+    else $('scene-progress').value = Math.min(1, video.currentTime / scenes[selected].duration);
+    prefetchNext();
   });
-  video.addEventListener('waiting', () => { if (playing) updateTourStatus('Buffering…'); });
-  video.addEventListener('ended', () => { if (playing && !document.hidden) selectScene(selected + 1); });
-  video.addEventListener('error', () => { failed = true; updateTourStatus(); });
+  listen('progress', prefetchNext);
+  listen('waiting', () => { if (playing) updateTourStatus('Buffering…'); });
+  listen('ended', () => { if (playing && !document.hidden && tourNear) selectScene(selected + 1); });
+  listen('error', () => {
+    if (av1Enabled && scenes[selected]?.fastVideo && video.getAttribute('src') === scenes[selected].fastVideo.url) {
+      av1Enabled = false; clearSpare(); selectScene(selected); return;
+    }
+    failed = true; updateTourStatus();
+  });
+  }
+  bindVideo(video); bindVideo(spare);
   new ResizeObserver(fitImage).observe($('image-stage'));
-  // Keep the paper overview light; once started, the existing tour cycles continuously.
+  // Keep the paper overview light and cycle continuously while the tour is nearby.
   const tourObserver = new IntersectionObserver(entries => {
     tourNear = entries[0].isIntersecting;
     if (tourNear && scenes.length && !tourStarted) {
-      selectScene(selected); tourObserver.disconnect();
-    }
-  }, {rootMargin: '250px 0px', threshold: 0});
+      selectScene(selected);
+    } else if (tourStarted) { syncTour(); if (tourNear) prefetchNext(); else clearSpare(); }
+  }, {rootMargin: '450px 0px', threshold: 0});
   tourObserver.observe($('image-stage'));
 
   async function fullscreen(target, status) {
@@ -225,6 +270,7 @@
     if (!interactiveScene || cubeLoading || cubeViewer?.ready) return;
     cubeViewer?.destroy(); cubeViewer = null;
     const epoch = ++cubeEpoch; cubeLoading = true; enableCubeControls(false);
+    clearSpare();
     $('cube-loading').hidden = false; $('cube-start').hidden = true; $('cube-retry').hidden = true;
     $('cube-cancel').hidden = false; $('cube-load-progress').hidden = false; $('cube-load-progress').value = 0;
     $('cube-size-note').hidden = true; $('cube-load-text').textContent = 'Loading the before and after models…';
@@ -233,7 +279,7 @@
     try {
       cubeManifestAbort = new AbortController();
       const [{createCubeViewer}, response] = await Promise.all([
-        import('./cube-viewer.js?v=20261209-all11'),
+        prepareViewer(),
         fetch(interactiveScene.manifest, {signal: cubeManifestAbort.signal})
       ]);
       if (!response.ok) throw new Error('The 3D scene details could not be loaded.');
@@ -255,6 +301,7 @@
         onReady() {
           if (epoch !== cubeEpoch) return;
           cubeLoading = false; $('cube-loading').hidden = true; enableCubeControls(true);
+          prefetchNext();
         }
       });
       if (epoch !== cubeEpoch) { viewer.destroy(); return; }
@@ -262,6 +309,7 @@
     } catch (error) { if (epoch === cubeEpoch) cubeError(error.message); }
   }
   $('cube-start').addEventListener('click', startCube);
+  $('cube-start').addEventListener('pointerenter', () => { prepareViewer().catch(()=>{}); }, {once:true});
   $('cube-retry').addEventListener('click', startCube);
   $('cube-cancel').addEventListener('click', cancelCube);
   $('cube-reset').addEventListener('click', () => cubeViewer?.reset());
@@ -276,7 +324,12 @@
   }, {threshold: 0}).observe($('cube-stage'));
   document.addEventListener('visibilitychange', () => {
     syncTour(); cubeViewer?.setActive(cubeInView && !document.hidden);
+    if(document.hidden)clearSpare();else prefetchNext();
   });
+  const engineObserver = new IntersectionObserver(entries => {
+    if(entries[0].isIntersecting){prepareViewer().catch(()=>{});engineObserver.disconnect();}
+  }, {rootMargin:'300px 0px'});
+  engineObserver.observe($('cube-stage'));
 
   fetch('./assets/interactive/scenes.json?v=20261209-all11').then(response => {
     if (!response.ok) throw new Error('The interactive scene list could not be loaded.');
@@ -295,7 +348,7 @@
   fetch('./assets/results.json?v=20261209-nine1').then(response => {
     if (!response.ok) throw new Error('Scene manifest unavailable');
     return response.json();
-  }).then(manifest => {
+  }).then(async manifest => {
     if (manifest.schemaVersion !== 5 || manifest.scenes.length !== 11 || manifest.packing.join('|') !== 'Original|Ground truth|Removed|GraftGS') throw new Error('Unexpected scene manifest');
     for (const scene of manifest.scenes) {
       if (scene.uniqueViewCount !== 9 || scene.frames !== 216 || scene.fps !== 24 || scene.duration !== 9 ||
@@ -304,7 +357,8 @@
           scene.cutFrames.some((frame, i) => frame !== Math.floor((i + 1) * scene.frames / scene.uniqueViewCount))) throw new Error('Unexpected camera sequence');
     }
     if (manifest.scenes.reduce((sum, scene) => sum + scene.uniqueViewCount, 0) !== manifest.uniqueViewCount) throw new Error('Unexpected view count');
-    scenes = manifest.scenes; makeGallery();
+    const delivery = await deliveryPromise;
+    scenes = manifest.scenes.map(scene => ({...scene, fastVideo:delivery.videos?.[scene.id]})); makeGallery();
     const id = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;
     const index = scenes.findIndex(scene => scene.id === id);
     selectScene(index < 0 ? 0 : index, tourNear);
