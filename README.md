@@ -11,7 +11,7 @@ The five figures are cropped from the supplied main manuscript and rendered with
 
 Reported benchmark numbers are transcribed from the manuscript, not recomputed from the independently documented display models below. Existing provenance details remain visible in their expandable sections.
 
-The video tour makes its first media request when Results approaches the viewport. Once started, the existing nine-second, nine-camera tour continues normally; it retains scene selection, playback controls, full screen, retry and all 11 scenes. All 11 scenes also have a two-model synchronized interactive comparison, with nine real camera presets and continuous free navigation.
+The video tour makes its first media request when Results approaches the viewport. Once started, the existing nine-second, nine-camera tour continues normally; it retains scene selection, playback controls, full screen, retry and all 11 scenes. All 11 scenes also have a two-model synchronized interactive comparison, opening from one initial view with continuous free navigation.
 
 Two independent result sections are visible on the same page:
 
@@ -26,7 +26,7 @@ Choose a scene and click **Load interactive comparison**. Only that scene's Remo
 
 The complete collection contains 44,943,109 points across 22 web models. Cube reuses its two previously reviewed derivatives byte for byte. The other twenty derivatives come from the locked 2026-12-09 native delivery, retaining all 43,223,142 source points. No raw PLY is requested by the browser. The historical Original Cube model remains in its prior asset package and is not requested.
 
-Drag either panel to orbit, scroll or pinch to zoom, and Shift-drag/right-drag to pan. Arrow keys rotate; Shift-arrow keys pan; +/− zoom; R resets. Both camera transforms and fields of view remain identical. View buttons 1–9 restore the same real camera poses selected for that scene's video, including Cube's expanded nine-preset set. Camera targets are estimated optical-axis intersections, not measured hole centers; model coordinates are never independently centered or scaled. There is no arbitrary-view GT panel. Real GT remains in the four-panel video gallery.
+Drag either panel to orbit, scroll or pinch to zoom, and Shift-drag/right-drag to pan. Arrow keys rotate; Shift-arrow keys pan; +/− zoom. Each scene opens from its first real reference camera. Reset view or R returns to that initial pose after free navigation; there is no numbered viewpoint selector. Both camera transforms and fields of view remain identical. The complete camera records remain in the source metadata. Camera targets are estimated optical-axis intersections, not measured hole centers; model coordinates are never independently centered or scaled. There is no arbitrary-view GT panel. Real GT remains in the four-panel video gallery.
 
 Model download, SHA-256 integrity checks and decompression run in a worker after the user opens 3D, with progress, cancellation and retry. Rendering is on demand and inactive when the 3D section is off screen. Large scene pairs use a lower display resolution while retaining every point. The video tour advances when playback ends, pauses in a hidden browser tab, and keeps its own selected scene. Neither section switches the other section's mode.
 

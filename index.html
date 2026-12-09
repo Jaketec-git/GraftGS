@@ -15,7 +15,7 @@
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/style.css?v=20261209-project1">
   <link rel="stylesheet" href="./assets/project.css?v=20261209-all11">
-  <script src="./assets/app.js?v=20261209-buffer1" defer></script>
+  <script src="./assets/app.js?v=20261209-initial1" defer></script>
   <script src="./assets/project.js?v=20261209-project1" defer></script>
 </head>
 <body>
@@ -130,7 +130,7 @@
         <div><p class="eyebrow">INTERACTIVE 3D</p><h3 id="interactive-title">Explore the scene in 3D</h3></div>
         <p class="collection-note">11 scenes <span>/</span> Linked views</p>
       </div>
-      <p class="section-intro">Choose a scene, then move freely through the before and after views. Both cameras stay linked.</p>
+      <p class="section-intro">Choose a scene, then explore freely from its initial view. Both cameras stay linked.</p>
       <div class="player cube-player" id="cube-player">
         <div class="player-heading"><div class="scene-heading"><label class="scene-select-label" for="cube-scene">Scene</label><select id="cube-scene" aria-label="Interactive 3D scene" disabled><option value="cube">Cube</option><option value="bag">Bag</option><option value="car">Car</option><option value="cone_red">Red cone</option><option value="cone_yellow">Yellow cone</option><option value="doppelherz">Doppelherz</option><option value="fruits">Fruits</option><option value="garden_toys">Garden toys</option><option value="redbull">Red Bull</option><option value="toys">Toys</option><option value="truck">Truck</option></select><h4 id="cube-scene-name" class="visually-hidden">Cube</h4><span class="linked-badge">Before / After</span></div><span id="cube-state" class="player-state" role="status">Ready to explore</span></div>
         <div class="cube-stage" id="cube-stage">
@@ -148,8 +148,7 @@
           </div>
         </div>
         <div class="cube-controls" id="cube-controls">
-          <div class="camera-presets" role="group" aria-label="Reference camera views"><span>Views</span><button type="button" data-camera="0" aria-pressed="true" disabled>1</button><button type="button" data-camera="1" aria-pressed="false" disabled>2</button><button type="button" data-camera="2" aria-pressed="false" disabled>3</button><button type="button" data-camera="3" aria-pressed="false" disabled>4</button><button type="button" data-camera="4" aria-pressed="false" disabled>5</button><button type="button" data-camera="5" aria-pressed="false" disabled>6</button><button type="button" data-camera="6" aria-pressed="false" disabled>7</button><button type="button" data-camera="7" aria-pressed="false" disabled>8</button><button type="button" data-camera="8" aria-pressed="false" disabled>9</button></div>
-          <div class="cube-actions"><button id="cube-reset" type="button" disabled>Reset view</button><button id="cube-fullscreen" type="button">Full screen</button></div>
+          <div class="cube-actions"><button id="cube-reset" type="button" title="Return to the initial view" disabled>Reset view</button><button id="cube-fullscreen" type="button">Full screen</button></div>
           <p>Drag to orbit · Scroll or pinch to zoom · Shift-drag or right-drag to move. Both views stay in sync.</p>
         </div>
       </div>

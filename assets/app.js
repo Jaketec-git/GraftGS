@@ -272,7 +272,7 @@
 
   function enableCubeControls(enabled) {
     $('three-frame').dataset.ready = String(enabled);
-    for (const button of $('cube-controls').querySelectorAll('[data-camera],#cube-reset')) button.disabled = !enabled;
+    $('cube-reset').disabled = !enabled;
   }
   function cubeError(message) {
     cubeLoading = false; enableCubeControls(false);
@@ -310,11 +310,6 @@
       const poster = $(`cube-${id}-poster`);
       poster.src = scene.posters[id]; poster.alt = `${scene.label}: ${id === 'removed' ? 'before inpainting' : 'GraftGS'} preview; load 3D to interact`;
     }
-    for (const button of $('cube-controls').querySelectorAll('[data-camera]')) {
-      const index = Number(button.dataset.camera);
-      button.title = scene.cameraIds[index];
-      button.setAttribute('aria-pressed', String(index === 0));
-    }
     if (resume) startCube();
   }
   async function startCube() {
@@ -346,8 +341,7 @@
         },
         onPose({preset}) {
           if (epoch !== cubeEpoch) return;
-          for (const button of $('cube-controls').querySelectorAll('[data-camera]')) button.setAttribute('aria-pressed', String(Number(button.dataset.camera) === preset));
-          if (!cubeLoading) $('cube-state').textContent = preset < 0 ? 'Free view · cameras linked' : `View ${preset + 1} · cameras linked`;
+          if (!cubeLoading) $('cube-state').textContent = preset < 0 ? 'Free view · cameras linked' : 'Initial view · cameras linked';
         },
         onReady() {
           if (epoch !== cubeEpoch) return;
@@ -368,7 +362,6 @@
     const scene = interactiveScenes.find(scene => scene.id === event.target.value);
     if (scene) selectInteractiveScene(scene);
   });
-  for (const button of $('cube-controls').querySelectorAll('[data-camera]')) button.addEventListener('click', () => cubeViewer?.preset(Number(button.dataset.camera)));
   new IntersectionObserver(entries => {
     cubeInView = entries[0].isIntersecting;
     cubeViewer?.setActive(cubeInView && !document.hidden);
