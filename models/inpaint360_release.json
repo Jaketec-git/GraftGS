@@ -1,0 +1,1439 @@
+{
+  "schema": "graftgs_native_release_v1",
+  "tag": "inpaint360-native-v1",
+  "scene_order": [
+    "cube",
+    "bag",
+    "car",
+    "cone_red",
+    "cone_yellow",
+    "doppelherz",
+    "fruits",
+    "garden_toys",
+    "redbull",
+    "toys",
+    "truck"
+  ],
+  "dataset": "Inpaint360",
+  "release_url": "https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1",
+  "models": [
+    {
+      "scene": "cube",
+      "variant": "removed",
+      "bytes": 187992800,
+      "SHA256": "abfa30a08f7583a4117faa2bbd5f4b6b59be2ca1345a10495b0ca68db77928d6",
+      "points": 745997,
+      "version": "S21_valid_20261022_v1 / cube / deletion iteration_300",
+      "fields_SHA256": {
+        "_xyz": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38",
+        "_features_dc": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234",
+        "_features_rest": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1",
+        "_opacity": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2",
+        "_scaling": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4",
+        "_rotation": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405",
+        "filter_3D": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+      },
+      "destination": "scenes/cube/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-cube-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-cube-removed.ply.gz",
+        "bytes": 166942798,
+        "SHA256": "3fb6fd61af1bf4984744aee7e28873ccee6a2e028352baca6559f24c1b2558c0",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "cube",
+      "variant": "graftgs",
+      "bytes": 245441996,
+      "SHA256": "32cafdb5b61daa2a8b0983cc03fe239cc22566235c9362b23c58d615ea7439c7",
+      "points": 973970,
+      "version": "PracticalSurface + 500",
+      "fields_SHA256": {
+        "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+        "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+        "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+        "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+        "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+        "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+        "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+      },
+      "destination": "scenes/cube/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-cube-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-cube-graftgs.ply.gz",
+        "bytes": 182864211,
+        "SHA256": "9fdefa9bc2716fe44b61b14a6d18f5d80220d23d58a27ff9f9e121d029c34ae9",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "bag",
+      "variant": "removed",
+      "bytes": 399137049,
+      "SHA256": "0a9b305fa0408a0cb653f1af7fee68ca31ae6b523a9865589288f7b3277457bc",
+      "points": 1583871,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "181b64d8d8da2a77b2a777305fdb63ee854aed12f946e12149a685e038df7e5f",
+        "_features_dc": "4d59a4c0e762d7cf477046f244f35addc408666f8f0f80b13cab562cf80fe6ba",
+        "_features_rest": "f48ff4daac0370cf7d98c87ffc7e144b10a605988e782b7d6cd1ee1e72fd3a19",
+        "_opacity": "d05d90d084aea5ae043e670ebaebd5d85b38f0b2bdfe5847ff3ca3bc03bbb378",
+        "_scaling": "1d8b1715e1701389d90e4368dd206c5d25c86a23805c12234615ffa5d339e18a",
+        "_rotation": "8b66ca2d55a2858cad98bbc6d860e3f01be0bf45e80cbe11d31c2f9848e2e21d",
+        "filter_3D": "0c22b5b6ce83a7667d8265c770e4c182e87a134ffd787155c7f4a10d81cc0293"
+      },
+      "destination": "scenes/bag/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-bag-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-bag-removed.ply.gz",
+        "bytes": 362448863,
+        "SHA256": "61ff182525fb316cb2bf7e5189b1cdaae4a6d169d883e120a60609ce25a2c464",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "bag",
+      "variant": "graftgs",
+      "bytes": 412692885,
+      "SHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a",
+      "points": 1637664,
+      "version": "S12 v4",
+      "fields_SHA256": {
+        "_xyz": "109e6735f01f467d544843de7b5f80d63172e5d940ec48c6e225b67399bb8d59",
+        "_features_dc": "825ca681dc41744c06c220dadfc805418a3184a3cef1348167bda2d42e6584bd",
+        "_features_rest": "7d4e4d1b32e60293ae38822596619419ce6ca0bb9acc0fed5e29d79e5fd4f55d",
+        "_opacity": "1da36df6323b74b888bed88840e0d233712d66259fcda3bfe820ba0612184847",
+        "_scaling": "5230a93b425e6505ebbb9452e8d836171f562168b12fedd944b236eb330c8f21",
+        "_rotation": "d518805e603c10499aa2b5fefd53288a85d4d551d1fb50b152db907e10e4cf0e",
+        "filter_3D": "e00a25977aec2eaa7ad5ef07be6ead2f131f353b9307e85671d6a39c11b25dcb"
+      },
+      "destination": "scenes/bag/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-bag-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-bag-graftgs.ply.gz",
+        "bytes": 368243195,
+        "SHA256": "f65eda9a63a6f2d6f49d5efb3ebcc82b90e9cf877b94b4f10fd076e4e8b4f46e",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "car",
+      "variant": "removed",
+      "bytes": 780021693,
+      "SHA256": "2285e25756a642c50a02b6b274fcab0d8b42a0ddb7f8c541b27066edd8be04e9",
+      "points": 3095318,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c",
+        "_features_dc": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6",
+        "_features_rest": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30",
+        "_opacity": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef",
+        "_scaling": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8",
+        "_rotation": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5",
+        "filter_3D": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+      },
+      "destination": "scenes/car/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-car-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-car-removed.ply.gz",
+        "bytes": 705260690,
+        "SHA256": "6ec348c58ba54c8053fee5937c0968c0757a73994ae3dd902088e73a27b821ed",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "car",
+      "variant": "graftgs",
+      "bytes": 902413305,
+      "SHA256": "0bc9b6a6032b35cd2d7981e374ec450bd110049826bdeb797ccfffed415c79ee",
+      "points": 3580999,
+      "version": "S13 + ColorConsistency1500",
+      "fields_SHA256": {
+        "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+        "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+        "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+        "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+        "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+        "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+        "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+      },
+      "destination": "scenes/car/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-car-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-car-graftgs.ply.gz",
+        "bytes": 750834455,
+        "SHA256": "7d275891a045cebd10bf0a7249adc83f0ce8c1915d4a940f4300bf8a027a0377",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "cone_red",
+      "variant": "removed",
+      "bytes": 1053112077,
+      "SHA256": "fbe194a84d72a7ebe8be4073405577a16d15fc13ad40af9d6b14ec59a5cb4e23",
+      "points": 4179010,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4",
+        "_features_dc": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f",
+        "_features_rest": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c",
+        "_opacity": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110",
+        "_scaling": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0",
+        "_rotation": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b",
+        "filter_3D": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+      },
+      "destination": "scenes/cone_red/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-cone_red-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-cone_red-removed.ply.gz",
+        "bytes": 953529370,
+        "SHA256": "cfc97ea04d45405b8350be94041544b55bc43a4aa11051f3220126bd36ec2ee2",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "cone_red",
+      "variant": "graftgs",
+      "bytes": 1080344205,
+      "SHA256": "80b4b23b447adbe8842dace4a87b829d0d3de20c91baa996948c4494c920cc30",
+      "points": 4287074,
+      "version": "ConnectedSurface + 500",
+      "fields_SHA256": {
+        "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+        "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+        "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+        "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+        "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+        "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+        "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+      },
+      "destination": "scenes/cone_red/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-cone_red-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-cone_red-graftgs.ply.gz",
+        "bytes": 962017753,
+        "SHA256": "556c09aa428b08f154f7abb8065803555d668ec48c30b34cf07690d7216c96b4",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "cone_yellow",
+      "variant": "removed",
+      "bytes": 651731517,
+      "SHA256": "be8a88db053eab7ca525c4f86479acc75a8cd473a551a29c5763aca7594306cb",
+      "points": 2586230,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "babf6a205db75f2273b45455cce630e43863c75fd7ec209a7437d4ccc5c4986b",
+        "_features_dc": "4932d7a6e3bf75a2674396e3db84756e73438a26c2f544295b294ffad0d6e1d5",
+        "_features_rest": "a5bd3058d22d9017a14172f13109a1f182e5cb7f2669f65e7126761999f46a09",
+        "_opacity": "d6f51752356955bfff6aa61b2307e9c939be80b04ffdeb54535ff13fbd54dc3a",
+        "_scaling": "a4bb9f6aa51ede8f62a0ae3ea4c962fce6ac04810181f9304c830a3bf2f1668f",
+        "_rotation": "e6709c8815d2a8668c8b906d881b45477f62bd6544d95497ce0e9f3027abd71b",
+        "filter_3D": "7e57186f424572781b82e325ea81bd9d1dea0e1f8ef59b800c01ea01981e7aec"
+      },
+      "destination": "scenes/cone_yellow/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-cone_yellow-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-cone_yellow-removed.ply.gz",
+        "bytes": 593621019,
+        "SHA256": "97e7a7af659a9096e531c891f53a5da531225cec2954427ff9fe407ae07b183f",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "cone_yellow",
+      "variant": "graftgs",
+      "bytes": 682049889,
+      "SHA256": "b4707ab305e19073c6b1edd02a65f2615e09e8808e7a3fd5965cf30aaa30bb90",
+      "points": 2706541,
+      "version": "ConnectedSurface + 500",
+      "fields_SHA256": {
+        "_xyz": "d8c8d8abbb9ffbb82f972dda9560890ee9c8c6c6d5766d108b3ed390ccc5fa58",
+        "_features_dc": "67026dc0eb39ecb57d2d573e9be98637996a17667011c7429895479cca34b607",
+        "_features_rest": "8c250f7f6d478cd3bd3ee8dd66cd79ceaf685e2d2f954e94a443d5f47c1aa8c1",
+        "_opacity": "ba57734131dd3ff208e29e1586446c7f59c45dfaf3c9978fa650ca992c88a743",
+        "_scaling": "4bd32670178be17d5912dca32bcb8275c3fff88c3a6ed91725ceef6bc8a7215f",
+        "_rotation": "8591c9d8114800a972e9d5a59bafb6ab71125707b63c8c17d3ccb30394f55cc7",
+        "filter_3D": "625e3c858118283de0fbc296b616fe5fb3843ee8990d559e8b2dd4bc6b6f2b36"
+      },
+      "destination": "scenes/cone_yellow/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-cone_yellow-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-cone_yellow-graftgs.ply.gz",
+        "bytes": 596767342,
+        "SHA256": "9790cb4e42445d4759573fd4efe6d570b4ff504f0f2df751dc4a373b1f6b5e51",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "doppelherz",
+      "variant": "removed",
+      "bytes": 442946997,
+      "SHA256": "96f3dc741e1e5f79aef86d1ca84d02615f15a886889a67ca6e8e12be1cf467b2",
+      "points": 1757720,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "6d1265d1ec12d0154e8feabe6448043270f957f65caceeb8a708d04536776ad9",
+        "_features_dc": "808fd699f584ce3c30021be3ee17a817a8d828fe464b62d023ab20d093d0e0e3",
+        "_features_rest": "ffa5c655905154857a82b5a861de71b2039dca4edcd9c43a96a0eb8411cb752f",
+        "_opacity": "cf6ed47ece5ae94c0e034581efa50337b421d4cc5993ac2c23acf41e67a9e5c8",
+        "_scaling": "853339b8211e166ebafbb5ba5043c0a03e62011d4dd10c379cfd60ecb93256d6",
+        "_rotation": "1930acf5e78f4dde9ad6b60ad5dca29e866ba51c6303eae1e77d3ae11f51de6d",
+        "filter_3D": "9c8998445079c28ef4536cbef0176a6669d71c989d6a643508a436b6cc6938b0"
+      },
+      "destination": "scenes/doppelherz/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-doppelherz-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-doppelherz-removed.ply.gz",
+        "bytes": 400915820,
+        "SHA256": "b1b8ad6635eefa1cacb5b06f0ab9eb88bafba642faf96b842272f7080baf1f63",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "doppelherz",
+      "variant": "graftgs",
+      "bytes": 467929521,
+      "SHA256": "384931d2d43cea771cf8528332b0a3aaff31d3ddaf4fdeb518069bb6cebd3bd6",
+      "points": 1856857,
+      "version": "PracticalSurface + 500",
+      "fields_SHA256": {
+        "_xyz": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e",
+        "_features_dc": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824",
+        "_features_rest": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a",
+        "_opacity": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e",
+        "_scaling": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30",
+        "_rotation": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704",
+        "filter_3D": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+      },
+      "destination": "scenes/doppelherz/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-doppelherz-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-doppelherz-graftgs.ply.gz",
+        "bytes": 408220425,
+        "SHA256": "f6dd2fdd672d37c4d8347030f56618b9c2bfaa1fd5273cffbf8b77dc5aec91ce",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "fruits",
+      "variant": "removed",
+      "bytes": 239839280,
+      "SHA256": "41c9aa2d6d6a787cbd4d84f1d20101f2044370589d0b314f554067dd42800487",
+      "points": 951737,
+      "version": "Corrected target E1 deletion_300 / 20261025",
+      "fields_SHA256": {
+        "_xyz": "7eae30c85c141a73fb78bca56a98809a4e7e02143b6c35386048e6e03c7e2dcc",
+        "_features_dc": "afd4d0eb0259bc83cae39a08d03832b3cdd866d155e643e4c4c8137aa0c65851",
+        "_features_rest": "be88612932f732bf690b86ec7d5b287a24daed34913f987671aa5cc8f132c049",
+        "_opacity": "e2b38ddfef914c3c66f82099aa90ffec1c49fc81ad15aff48f3faad3981fa7d7",
+        "_scaling": "e07930def426b04f1f664e7622845d338f843407a2d6bb42d5baf1e7fc5d20fa",
+        "_rotation": "4ff05319161990a0e7a4cddbcc2e75f3e8df349de23a44f28d06ab9f6a007d7f",
+        "filter_3D": "748d75ed2ada99c8aa5d2b00b207b2e15363d572d02844c9e4aa4c9bafe39769"
+      },
+      "destination": "scenes/fruits/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-fruits-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-fruits-removed.ply.gz",
+        "bytes": 210801216,
+        "SHA256": "dc36ed7068635ed51ff7d7c49d347f193d1f791ba30b6e7a685dee36ac28c5b9",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "fruits",
+      "variant": "graftgs",
+      "bytes": 250315676,
+      "SHA256": "35aba4eefbd89045495f2cbcfa938d901c74518889f6e5a20bc52300efc80252",
+      "points": 993310,
+      "version": "Coverage + ColorPolish500",
+      "fields_SHA256": {
+        "_xyz": "94deb39af80f801311a035cf97e3f52a3d25cc06643be177338a58df181ec85a",
+        "_features_dc": "a654c63718ceb0eb959705499aae68373f69cdf423c6ba3b1188ad90306287a6",
+        "_features_rest": "e2bdbf844adb303af9cb86a6f03f00340be40f6a4d89d3175369a1cefc7cb7cf",
+        "_opacity": "fcacccca06d6c9d7239b5550286699ca9519134d58b99757eca79f31b3c682b3",
+        "_scaling": "129483302b5fffa5e0c2c0cf3eadaaab81b77e39480eb0fe175efab87e559d48",
+        "_rotation": "06605e879a18d34e534ffb297023a9ae347a23837399474f5b0812bae257ba16",
+        "filter_3D": "fae5537cd5881e5c7ef0db89ab475349d7198d3b97fb0d6f689e5dd8c49a2330"
+      },
+      "destination": "scenes/fruits/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-fruits-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-fruits-graftgs.ply.gz",
+        "bytes": 213872600,
+        "SHA256": "00140f51fca7020a268851c4f01a03b9cc0c9559b81d5296b4b088af6fd1604f",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "garden_toys",
+      "variant": "removed",
+      "bytes": 653452677,
+      "SHA256": "2f3aa7d56cb94f640fcacaaedb074c4cd02ea59ef0315faaf42fdaa1dc16bfef",
+      "points": 2593060,
+      "version": "Corrected target E1 deletion_300 / 20261024",
+      "fields_SHA256": {
+        "_xyz": "dcaf2efed64297cd445ecddae6f90a5b59eaf4ab3ffeff55fdde7f27731e006e",
+        "_features_dc": "75773f9389bd93141a15f9a34c37c7c5e3b8d4efe5df21de9b71429deab6e768",
+        "_features_rest": "6f1913c170abd5ddecdad656854b020f96b0f61963b82d59e127984816c5e22a",
+        "_opacity": "52423f01bfbcdafd190b9192480709a8897c20231f0bfd6bb3f8ba5a2ea9968f",
+        "_scaling": "fdec37b7d6163e2a7316f3dd9b6e8f79bb52412d325ed0249d342d4cd4fadb22",
+        "_rotation": "65f7dab00bb560ed113a6668d1efa4c5b3bdcfba6c7134ec1459283a639fb671",
+        "filter_3D": "9b1bab1ab23f755015ef29d9f73d84f3ce8be5780439ded5095134613cdf6621"
+      },
+      "destination": "scenes/garden_toys/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-garden_toys-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-garden_toys-removed.ply.gz",
+        "bytes": 579360253,
+        "SHA256": "2f8fb691c7d6e47746d9de309b33cba676e4c6d76c9bd9ee01f73898fa757c7e",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "garden_toys",
+      "variant": "graftgs",
+      "bytes": 655468929,
+      "SHA256": "b7e2973b0969d4928079bbfcca5c1f4e9ea18221a5184cf4c68445d9d035a06e",
+      "points": 2601061,
+      "version": "Corrected E1 + DGH500",
+      "fields_SHA256": {
+        "_xyz": "d3327212415b1e20980c15ea6691c401452b671cd32f9ac128c6c445ce9e1b08",
+        "_features_dc": "e4ab6a766de12c08efb69814f83678fff68259d2b136a8b4d3431a762de1ff3e",
+        "_features_rest": "83310702f87e9fcd112405426cb70c3b49014fdbde01cead32eb054cfcdb5227",
+        "_opacity": "b9a681d15739f1f41f22eff2100461275b52ed49315a0d91c1c286c3cad0c061",
+        "_scaling": "331a843b85c5c6f2c1d63def838f173f7f3fb4135809ec10431bb9f09ddbf913",
+        "_rotation": "8b11df44babd4b39e0de15aa83e0fe0b718f73445eb804b3b2e75f59c4a8a801",
+        "filter_3D": "aa47a1915c4642857a872bef917158defeaae97d3a7a9bc1d295f5051b9886d9"
+      },
+      "destination": "scenes/garden_toys/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-garden_toys-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-garden_toys-graftgs.ply.gz",
+        "bytes": 581171002,
+        "SHA256": "83814773f16037c855f0a8d846c5bfd2ecce918973d280b23376f89bc986393f",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "redbull",
+      "variant": "removed",
+      "bytes": 497435193,
+      "SHA256": "62e34871f9e931112b495ebb7d17c230d2f16ec1b9c4d3d05814dbdb7dcb405e",
+      "points": 1973943,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "272120d57e5389483d442e97a3e397f8444e2284b98226e813ba192b835c293c",
+        "_features_dc": "57076e7abe8780e86e2fa77cd76a7ed6e8d2de35f0985c44fd2264a25af94073",
+        "_features_rest": "575925c5d2cedb750da52deda2095da717b2b92f5843c6880aebcef47742b1d3",
+        "_opacity": "f2d2ca0dfb6e56af928db57a6741145904abf8580dcec084d2de0f517aa80857",
+        "_scaling": "28294c071348fdaa003da42bf27c8250f2a37fb5b700937ac51dfb03afd2b1a2",
+        "_rotation": "9462bbf8c0a3a509d1b8070edeb294d2823d5ac09e2390ae8b721db3958d374c",
+        "filter_3D": "4b65a4c37fa9b22feb2b5d15502e98d3cbf11082a2e8de7f47e3f75e7e133b3b"
+      },
+      "destination": "scenes/redbull/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-redbull-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-redbull-removed.ply.gz",
+        "bytes": 446246717,
+        "SHA256": "0ef1cd8d4a824783c3ed02f03ca8b3295bb6ded20854cedae97faa20f1599d16",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "redbull",
+      "variant": "graftgs",
+      "bytes": 509928093,
+      "SHA256": "490e426c12b23c87e013bf1bfcaffccf584e068c925b38cf9e50f1e3b1dbcaac",
+      "points": 2023518,
+      "version": "S13 + LocalColor1000",
+      "fields_SHA256": {
+        "_xyz": "0b682b81f31618370bd090ef3b98835b76476da37364bc26e68abd5229538fa6",
+        "_features_dc": "1311693f1d8ccc65b0ebd4131847cb9644e6612b80938cbbc54c9b33eea7adeb",
+        "_features_rest": "ec4936362068db88c11ad081c9a5fe98a623e31e229661670f279175fbaa733c",
+        "_opacity": "0ef0a4b83a1d3c122695daefddc80c84d577215338481d1839811b3f5639abeb",
+        "_scaling": "232fdffca4bded9b465ed3ff0d7db1ccdc92f69c30a475601b6ed7b01773f362",
+        "_rotation": "5ed651178d44e37dcbcfc88cd9b580f7e7aefb3181cebd5638f0ccb23c51c7fe",
+        "filter_3D": "ec1bdcd0af905dab45ce77d960c6684a4b951feb49da8f9ecd73045e4841850b"
+      },
+      "destination": "scenes/redbull/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-redbull-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-redbull-graftgs.ply.gz",
+        "bytes": 448412681,
+        "SHA256": "30f2dbf8af29bca8927f3c7f20e36ccde9fd51ca19cdf7e21e0c7932fff54fe9",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "toys",
+      "variant": "removed",
+      "bytes": 307264401,
+      "SHA256": "dd9aa1a24687b72fb3389265cbd9fdf3a791e08e0f29fbc510531135bfd4eb3b",
+      "points": 1219297,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "22331cb41b1e7b27a6433292df44310af2f70bb5e988e56cfa7aaf9776f3cfa2",
+        "_features_dc": "63d54fe688021213361ce93e94a682c827c40bdad25c7bb683ef1f482febc177",
+        "_features_rest": "6aa4c23cdc0aeddfd690cdd04de1f39bd5c8d1d91f876472be31d36a7d4d76f1",
+        "_opacity": "e3ed7e1a098c94b59742516eaba3b03447d71d118cdf9d77aaf3542f2053d050",
+        "_scaling": "fa835ad5685eb87deb4a3968fe7afe18840674f8e16d3088ac35dff81c9fbf41",
+        "_rotation": "efd1387fc8d5afd4a393e185aaec22a795c6225c054cde9fded10436081334a2",
+        "filter_3D": "5d3cf3655de8a45329cfe537ba1abefdd168d379a94a05ca7148dcb7f4d4e75f"
+      },
+      "destination": "scenes/toys/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-toys-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-toys-removed.ply.gz",
+        "bytes": 278819320,
+        "SHA256": "4589c6556c549fdfd497e4c6d2b15cc174d370ccdc57c3624adaa61628fbd54c",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "toys",
+      "variant": "graftgs",
+      "bytes": 339125769,
+      "SHA256": "2a3c8c93e69767a599bccf422e87f5eb7577baef37c065adfa90f7e9e87b9cb8",
+      "points": 1345731,
+      "version": "S13 + LocalColor1000",
+      "fields_SHA256": {
+        "_xyz": "afacf07f9a92bfec0919a5880201b3529058031f6c453476c46d82a6cad6a518",
+        "_features_dc": "eabcaa834685f679b469f7a711c31e55d5c86bab3e063bbc3a1c5e061d89b163",
+        "_features_rest": "d9cc5f45425df801dbbe0b8b7ea657119b4243c2fb097ed3719053b537775799",
+        "_opacity": "3bc189f483ce8e5ae66b93235644947635c3bab88efe35ffeafe7e2c06b98b8e",
+        "_scaling": "803c0c39545664b3155ad806ebd930000eca7d9606427b3095ad8579d11dde9c",
+        "_rotation": "61c5ec1a7fa528c66dae4d4155a45d384b120799e90001564191dc06e2b360fb",
+        "filter_3D": "fe5e9243a0ab871fbe47161e7dc6386d1ecf94af52c64423c89d2e3a65c529a1"
+      },
+      "destination": "scenes/toys/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-toys-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-toys-graftgs.ply.gz",
+        "bytes": 289792366,
+        "SHA256": "3f771b13d56df5104c20a2067ccad6dab8c738eb44d8e3ecec506346d0843277",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "truck",
+      "variant": "removed",
+      "bytes": 269493129,
+      "SHA256": "bf386f47b6ea43eccdcea58a50cef67bcd647b57f0e790e64bd74db453fc36e7",
+      "points": 1069411,
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "fields_SHA256": {
+        "_xyz": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb",
+        "_features_dc": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a",
+        "_features_rest": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb",
+        "_opacity": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4",
+        "_scaling": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a",
+        "_rotation": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742",
+        "filter_3D": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+      },
+      "destination": "scenes/truck/models/removed.ply",
+      "archive": {
+        "name": "inpaint360-truck-removed.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-truck-removed.ply.gz",
+        "bytes": 239756177,
+        "SHA256": "146f2a6b94ab0acc8afc347bd65b3aac935f92bbabe3161190c37f39b5d2b4bd",
+        "compression": "gzip-lossless"
+      }
+    },
+    {
+      "scene": "truck",
+      "variant": "graftgs",
+      "bytes": 297560637,
+      "SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+      "points": 1180790,
+      "version": "S13",
+      "fields_SHA256": {
+        "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+        "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+        "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+        "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+        "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+        "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+        "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+      },
+      "destination": "scenes/truck/models/graftgs.ply",
+      "archive": {
+        "name": "inpaint360-truck-graftgs.ply.gz",
+        "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-truck-graftgs.ply.gz",
+        "bytes": 247788687,
+        "SHA256": "69b41e10ca4bd8e1c2dbd1e7b35bf4bc96e91255f4fcc2dec418758fdf181297",
+        "compression": "gzip-lossless"
+      }
+    }
+  ],
+  "references": [
+    {
+      "scene": "cube",
+      "model": "removed",
+      "camera_id": "test_IMG_0726",
+      "path": "scenes/cube/references/test_IMG_0726/removed.png",
+      "bytes": 1323206,
+      "SHA256": "ce834bc37730332ae7610a24c18201d2566794d7f96aa8ea45d65ee07aa6cc07",
+      "RGB8_SHA256": "8beb2393cee31f35de585799eedbc32a796250e9b23dc8e42e9dd15416ae3a90",
+      "native_size": [
+        1475,
+        954
+      ]
+    },
+    {
+      "scene": "cube",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0726",
+      "path": "scenes/cube/references/test_IMG_0726/graftgs.png",
+      "bytes": 1347694,
+      "SHA256": "562723adb906e2653cb4c58c808a59ca864a348bf36a8f719a7d6079c61b81ce",
+      "RGB8_SHA256": "c38297e85b551d97ec1e92a04d22f458af7bd532531441412a62644a721dbc1b",
+      "native_size": [
+        1475,
+        954
+      ]
+    },
+    {
+      "scene": "cube",
+      "model": "removed",
+      "camera_id": "test_IMG_0739",
+      "path": "scenes/cube/references/test_IMG_0739/removed.png",
+      "bytes": 1225464,
+      "SHA256": "88e1dab642e6ad5e0d14c44da8485a8eae1fe5fef7f2bb0bacfe9ee1db348305",
+      "RGB8_SHA256": "07c4b1d384aaf63ea89c5392cf5424bec1b4fe7d082e1c8194b99ac2dd415bcb",
+      "native_size": [
+        1475,
+        954
+      ]
+    },
+    {
+      "scene": "cube",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0739",
+      "path": "scenes/cube/references/test_IMG_0739/graftgs.png",
+      "bytes": 1274244,
+      "SHA256": "b3b9590dabda709d396be9e4a394b2c4cee5bf0584d6ac970d6dbca1544a6da6",
+      "RGB8_SHA256": "b14dfb4e14f94036e277862846c5987af5df0d93b1af7dc26dba6bcdbd829aaa",
+      "native_size": [
+        1475,
+        954
+      ]
+    },
+    {
+      "scene": "cube",
+      "model": "removed",
+      "camera_id": "test_IMG_0752",
+      "path": "scenes/cube/references/test_IMG_0752/removed.png",
+      "bytes": 1352963,
+      "SHA256": "3bb92f421a89f15c68d2cce592a68baa64a29f91597a093716f6cd9c6df8a822",
+      "RGB8_SHA256": "c2148207a9433e47bd8da2c7f2d0acce5cbfbe84d83622f6d943d059e909795b",
+      "native_size": [
+        1475,
+        954
+      ]
+    },
+    {
+      "scene": "cube",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0752",
+      "path": "scenes/cube/references/test_IMG_0752/graftgs.png",
+      "bytes": 1349376,
+      "SHA256": "70a4bbc0b76fa3b7e13cf32b816c5e8a9003f1d9078ba60da0a5b33bedff2806",
+      "RGB8_SHA256": "fbbb97c1eacb2308e70657cc7150f7b92e523e17b18adc0fb576510b0c025f80",
+      "native_size": [
+        1475,
+        954
+      ]
+    },
+    {
+      "scene": "bag",
+      "model": "removed",
+      "camera_id": "test_IMG_0186",
+      "path": "scenes/bag/references/test_IMG_0186/removed.png",
+      "bytes": 2108471,
+      "SHA256": "7699b5577b45c11bdd1e1104dd05b3ece9cf565ba13407aa1c2af3f97b150b40",
+      "RGB8_SHA256": "a299ad8da7b6d04ce9717d9df9c2a3c5e7bb8679ed5da8e1f479a0baf7f12756",
+      "native_size": [
+        1471,
+        952
+      ]
+    },
+    {
+      "scene": "bag",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0186",
+      "path": "scenes/bag/references/test_IMG_0186/graftgs.png",
+      "bytes": 2113413,
+      "SHA256": "5b23adc2583d40eebed394364fda94dfd052d5cbf71180fa7f6e4be49005b893",
+      "RGB8_SHA256": "1db46fb7e3a4426d7717cf2050a09d37a0c858c353b342cbac7eb50a32241983",
+      "native_size": [
+        1471,
+        952
+      ]
+    },
+    {
+      "scene": "bag",
+      "model": "removed",
+      "camera_id": "test_IMG_0214",
+      "path": "scenes/bag/references/test_IMG_0214/removed.png",
+      "bytes": 2186767,
+      "SHA256": "07c26a959a55f7794231a2841afb06b4097c84d0624581375694940ea5afe10f",
+      "RGB8_SHA256": "9b25051945f7451952bd751f50b27a80dfc87c5ec145d4cf5ecca50a36a0a4ad",
+      "native_size": [
+        1471,
+        952
+      ]
+    },
+    {
+      "scene": "bag",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0214",
+      "path": "scenes/bag/references/test_IMG_0214/graftgs.png",
+      "bytes": 2189528,
+      "SHA256": "9913aef6152172c71e891fd7553590be2cbcd5cd1b825e310edb6338db72b7fe",
+      "RGB8_SHA256": "9df50b30bf6a9eaea861c76b4968179fcfb03324a7a58f2d3f5c4d09c29b86d0",
+      "native_size": [
+        1471,
+        952
+      ]
+    },
+    {
+      "scene": "bag",
+      "model": "removed",
+      "camera_id": "test_IMG_0242",
+      "path": "scenes/bag/references/test_IMG_0242/removed.png",
+      "bytes": 2589685,
+      "SHA256": "84a7b327113c798016529155f4d520f1dd7a8596abd76e4c867a08dc47473ac6",
+      "RGB8_SHA256": "02873788ae5287284fe83c26a3ca1a323d7fcc2fe696a4201932d19f2378bfb7",
+      "native_size": [
+        1471,
+        952
+      ]
+    },
+    {
+      "scene": "bag",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0242",
+      "path": "scenes/bag/references/test_IMG_0242/graftgs.png",
+      "bytes": 2589105,
+      "SHA256": "a4e0d69af08de4f77b339260c3f4e63e3a2b28a0f66947d7c39aad8b7f6c1456",
+      "RGB8_SHA256": "60a08f28faed796434f7cabe17a13dec60e39dd245eed076ec5a6c1f7846ab61",
+      "native_size": [
+        1471,
+        952
+      ]
+    },
+    {
+      "scene": "car",
+      "model": "removed",
+      "camera_id": "test_IMG_0103",
+      "path": "scenes/car/references/test_IMG_0103/removed.png",
+      "bytes": 3366822,
+      "SHA256": "7f02b8d479a1467740b917acce4c66e8899da53396c2bbb9e9dea930199b1580",
+      "RGB8_SHA256": "909e193e500f48da853290c22a5b086fd90434e477a80de4415a00d2a799b3cc",
+      "native_size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "scene": "car",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0103",
+      "path": "scenes/car/references/test_IMG_0103/graftgs.png",
+      "bytes": 3664279,
+      "SHA256": "b1cdc0a8e0a8ee8798fc0593b8a742d885f0ff56554a1372c48dadb99c232217",
+      "RGB8_SHA256": "077cea1a692bdde2f07b74390adb4ecb25e12f283b79bc9d5faa62cb739e1772",
+      "native_size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "scene": "car",
+      "model": "removed",
+      "camera_id": "test_IMG_0122",
+      "path": "scenes/car/references/test_IMG_0122/removed.png",
+      "bytes": 3418404,
+      "SHA256": "148bb30031a5df898d62e1528de28e8371a5ad02b2564cfb1d2a46d8683d58cf",
+      "RGB8_SHA256": "09a759a8f99bf958cbcf998719c7c0dc2d6c71dd76ce2c5e336cb7bbb9e2785d",
+      "native_size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "scene": "car",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0122",
+      "path": "scenes/car/references/test_IMG_0122/graftgs.png",
+      "bytes": 3512442,
+      "SHA256": "9c4dc9115873917a1f0537d0426bd18aa6ff3161f1e71da11abc3a756ed919de",
+      "RGB8_SHA256": "e7ee23aa46d0ff8e9c7f6878d6b7ce1cde3313faf5d082f699ecefa24956939f",
+      "native_size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "scene": "car",
+      "model": "removed",
+      "camera_id": "test_IMG_0141",
+      "path": "scenes/car/references/test_IMG_0141/removed.png",
+      "bytes": 3365693,
+      "SHA256": "91ce54b538f652119aeaed0fe198359906bdfb2a4b70e498f927a5211f577e33",
+      "RGB8_SHA256": "68ee18a4e5d26d4ed0b60fadd6205f329c1f7c0da1f028e72a00f2bab176dabf",
+      "native_size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "scene": "car",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0141",
+      "path": "scenes/car/references/test_IMG_0141/graftgs.png",
+      "bytes": 3424207,
+      "SHA256": "3550a61a3d9b726ccd3aa83f5cdb76d4577fe2911030e61e0ae1e3603c3b3c3e",
+      "RGB8_SHA256": "403d1aba853d658fc999c840885db0facbfcc74577471b7a93b2736c7dfe65c6",
+      "native_size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "scene": "cone_red",
+      "model": "removed",
+      "camera_id": "test_IMG_3057",
+      "path": "scenes/cone_red/references/test_IMG_3057/removed.png",
+      "bytes": 2952663,
+      "SHA256": "416cd4a07dabf32e1f3eec761ef4d4d8bcee4704719c8b04544c11c087f1a3af",
+      "RGB8_SHA256": "75a826575b87717b9ae70acf18194d9070be6255b39daf70b22ceabd28c9faba",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_red",
+      "model": "graftgs",
+      "camera_id": "test_IMG_3057",
+      "path": "scenes/cone_red/references/test_IMG_3057/graftgs.png",
+      "bytes": 2957310,
+      "SHA256": "16f132c60763664f8de45788d011db15e00352db86f9e8cb8e19a9dc5b329934",
+      "RGB8_SHA256": "2d3076ae4d93943248c96b3976073c23d717f5fe090656593b7ebf4541c09749",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_red",
+      "model": "removed",
+      "camera_id": "test_IMG_3074",
+      "path": "scenes/cone_red/references/test_IMG_3074/removed.png",
+      "bytes": 2908710,
+      "SHA256": "359efd1f303a0a828568cba7744531be7d830a97370076ace595eaa5965f96cc",
+      "RGB8_SHA256": "6319ff52d5e497e2bd0bae37b2ea584e6cec5a0a4af94ae6d933788f281d1ca0",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_red",
+      "model": "graftgs",
+      "camera_id": "test_IMG_3074",
+      "path": "scenes/cone_red/references/test_IMG_3074/graftgs.png",
+      "bytes": 2916192,
+      "SHA256": "6a0d0f2eea4d377b04160cf8db310b4c9228cace7fd93f5d916364f2e2ff989c",
+      "RGB8_SHA256": "0dd7afb2e70c781a2033c1382a5b5bfb50ba6074fbbad72a72591dc8a75ec9e0",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_red",
+      "model": "removed",
+      "camera_id": "test_IMG_3090",
+      "path": "scenes/cone_red/references/test_IMG_3090/removed.png",
+      "bytes": 2925116,
+      "SHA256": "2fc318d25f66e6f4119de8b581b8940b0cd6c2c58d83e0bc9750caef564e80d5",
+      "RGB8_SHA256": "19bbe9d36202724f825b90e89bf5cc81668195c8361f72d853faa604637fecdb",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_red",
+      "model": "graftgs",
+      "camera_id": "test_IMG_3090",
+      "path": "scenes/cone_red/references/test_IMG_3090/graftgs.png",
+      "bytes": 2931526,
+      "SHA256": "48cdca92ad5bb6a34c2ea8fbae212d7798b7cbb2f55063aa0034b5c59a404b09",
+      "RGB8_SHA256": "b23fe698853d8ba2ff4283494e4ea2589e4616c9601e4c4983f0e236d8438a91",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_yellow",
+      "model": "removed",
+      "camera_id": "test_IMG_1135",
+      "path": "scenes/cone_yellow/references/test_IMG_1135/removed.png",
+      "bytes": 2490268,
+      "SHA256": "5aa8c5d509235ff9c54172b8cd7228915b97b5ea9b262a1844015bcd162315ce",
+      "RGB8_SHA256": "553558297d1c2aa270d07306cdd932b080e2c1eb1d1628029eb34a4929c68bde",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_yellow",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1135",
+      "path": "scenes/cone_yellow/references/test_IMG_1135/graftgs.png",
+      "bytes": 2518552,
+      "SHA256": "74ca2b293d37d98a1fea93218a2c07278e7e7bbe6a036221543187c6ded05979",
+      "RGB8_SHA256": "48004334210f534c86115965bfb880c1c1d6b7671a2b7b988ac67d599a86020f",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_yellow",
+      "model": "removed",
+      "camera_id": "test_IMG_1148",
+      "path": "scenes/cone_yellow/references/test_IMG_1148/removed.png",
+      "bytes": 2526259,
+      "SHA256": "cd1dd9c5b0bda9ef764c2f3c26a282235e3a0df8ac168c1804a9b7f7c18416f3",
+      "RGB8_SHA256": "5a5b1b5ff62ee43863a58bd8a4cfd1d2e3659d16a687a144802bbb4fef490212",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_yellow",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1148",
+      "path": "scenes/cone_yellow/references/test_IMG_1148/graftgs.png",
+      "bytes": 2557679,
+      "SHA256": "a14baedeae801426ee18394de3ff17ddb3fcea8d0fb4c398d8d57d7376049a16",
+      "RGB8_SHA256": "779a80abe4a409dbe2fff221b9364e6b871148893a74ca9766ef19b2bb173fd7",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_yellow",
+      "model": "removed",
+      "camera_id": "test_IMG_1160",
+      "path": "scenes/cone_yellow/references/test_IMG_1160/removed.png",
+      "bytes": 2843923,
+      "SHA256": "995b9f33b44309e95f996797fefb19bf2ef240d7110f4442cfa1470777c525b6",
+      "RGB8_SHA256": "623cb3f1aaa89f9decec4039a11835eb31bbd46db54e5d2a6efd92ccfb1dfb41",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "cone_yellow",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1160",
+      "path": "scenes/cone_yellow/references/test_IMG_1160/graftgs.png",
+      "bytes": 2838591,
+      "SHA256": "68a9a3486cf9a04b185982bf975384e442403fe910a8093945117945073db2cc",
+      "RGB8_SHA256": "ba93b3bc34c889ad5b3c8396ea7e185a43c0e1541ce7cc7c359153514db20a82",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "doppelherz",
+      "model": "removed",
+      "camera_id": "test_IMG_3570",
+      "path": "scenes/doppelherz/references/test_IMG_3570/removed.png",
+      "bytes": 1812588,
+      "SHA256": "83c515d973c630553b5d0b44a0b6624ae69d636c43aa16cbcd80ae23b2a6574f",
+      "RGB8_SHA256": "4701f6da88c4f0d9b675c9f1a9d228149c9422a9dce4a6704043219608a7483d",
+      "native_size": [
+        1472,
+        952
+      ]
+    },
+    {
+      "scene": "doppelherz",
+      "model": "graftgs",
+      "camera_id": "test_IMG_3570",
+      "path": "scenes/doppelherz/references/test_IMG_3570/graftgs.png",
+      "bytes": 1843612,
+      "SHA256": "4dd8f7b8992420a00b9b4937472487726452d601f9eac31b295bdf5f7d5f2fc0",
+      "RGB8_SHA256": "7f6363e7167f59ef4f7162dcbf4f00b9c961a15ade5dca44ff2f55885606a0e2",
+      "native_size": [
+        1472,
+        952
+      ]
+    },
+    {
+      "scene": "doppelherz",
+      "model": "removed",
+      "camera_id": "test_IMG_3581",
+      "path": "scenes/doppelherz/references/test_IMG_3581/removed.png",
+      "bytes": 1836680,
+      "SHA256": "649049bf29382b18a7ae7f4dfbe80fc05b900bbbf0c44e0cc5011c172a8d29a9",
+      "RGB8_SHA256": "723cefa7854e9e205a58825a42f3a3891c89290fbcf409036590aafba2f63886",
+      "native_size": [
+        1472,
+        952
+      ]
+    },
+    {
+      "scene": "doppelherz",
+      "model": "graftgs",
+      "camera_id": "test_IMG_3581",
+      "path": "scenes/doppelherz/references/test_IMG_3581/graftgs.png",
+      "bytes": 1848534,
+      "SHA256": "dfc6a0deda76eb8a3fac0986c35abe9a4ccd31d89d5980cb1351448038a7d96a",
+      "RGB8_SHA256": "640af06f4db4779d61bfe1dfaa2094f37de50fef447368816b5dafe4e22149a5",
+      "native_size": [
+        1472,
+        952
+      ]
+    },
+    {
+      "scene": "doppelherz",
+      "model": "removed",
+      "camera_id": "test_IMG_3592",
+      "path": "scenes/doppelherz/references/test_IMG_3592/removed.png",
+      "bytes": 1999922,
+      "SHA256": "234b21b56394fcbce5ad8fbe3eae864ebf8ee884fa5f251f6b6d615797217497",
+      "RGB8_SHA256": "90f0166619911575345e85db543383d07c84800c7af45cc45060cb1799ca6e39",
+      "native_size": [
+        1472,
+        952
+      ]
+    },
+    {
+      "scene": "doppelherz",
+      "model": "graftgs",
+      "camera_id": "test_IMG_3592",
+      "path": "scenes/doppelherz/references/test_IMG_3592/graftgs.png",
+      "bytes": 2027664,
+      "SHA256": "cf892ecf98043372c1296d96027fe533f9cae3ddc5960f7af7b354c0afeb1015",
+      "RGB8_SHA256": "822632110405a9d6604a790ab9cceaeb24d4fec578335faf2d967918e31755c1",
+      "native_size": [
+        1472,
+        952
+      ]
+    },
+    {
+      "scene": "fruits",
+      "model": "removed",
+      "camera_id": "test_IMG_2366",
+      "path": "scenes/fruits/references/test_IMG_2366/removed.png",
+      "bytes": 1060278,
+      "SHA256": "f3b7e3c74d6a878d897b7c36a6f04ae73e25bcac4156ee64368d404113de90fe",
+      "RGB8_SHA256": "edbc2e8d26949f3ffea0e16521a3864685ca422d48c5081cd7e3f3771c6644e9",
+      "native_size": [
+        1470,
+        954
+      ]
+    },
+    {
+      "scene": "fruits",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2366",
+      "path": "scenes/fruits/references/test_IMG_2366/graftgs.png",
+      "bytes": 1069417,
+      "SHA256": "d2e87f4fb815806da78376a8387a13ee74c66763c5d43314c6901acc0a049290",
+      "RGB8_SHA256": "d9463116f1c5000c926529c5cfe76c19116894e0cffd4cfa6b61bbf3ae6650d8",
+      "native_size": [
+        1470,
+        954
+      ]
+    },
+    {
+      "scene": "fruits",
+      "model": "removed",
+      "camera_id": "test_IMG_2379",
+      "path": "scenes/fruits/references/test_IMG_2379/removed.png",
+      "bytes": 1274413,
+      "SHA256": "92abae8debfbec0c089c7c02a89c8bf010488ad42437e201e3a75567a7b3e536",
+      "RGB8_SHA256": "aeda67d8fe95c24addf5d1e5bef9b45746bbf9aaadd29ce10332616ebc2ca747",
+      "native_size": [
+        1470,
+        954
+      ]
+    },
+    {
+      "scene": "fruits",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2379",
+      "path": "scenes/fruits/references/test_IMG_2379/graftgs.png",
+      "bytes": 1277541,
+      "SHA256": "7fdfdae1465ede560f710f9450de7a601356cc50ba5012f0bcec4b333ecd9074",
+      "RGB8_SHA256": "227a397716c0eff3ae4bad4e3918609f1b3d84442b46dba077bdb427319f0024",
+      "native_size": [
+        1470,
+        954
+      ]
+    },
+    {
+      "scene": "fruits",
+      "model": "removed",
+      "camera_id": "test_test_IMG_2365",
+      "path": "scenes/fruits/references/test_test_IMG_2365/removed.png",
+      "bytes": 1282842,
+      "SHA256": "e5c48ceca3c1fe732b72403dc82fc0de416b7e93981eb79d438d761f7af2f536",
+      "RGB8_SHA256": "5ed732899a7e499190c619e5f3f7aa01c6d0d12d21d3f13188c989dc834450da",
+      "native_size": [
+        1470,
+        954
+      ]
+    },
+    {
+      "scene": "fruits",
+      "model": "graftgs",
+      "camera_id": "test_test_IMG_2365",
+      "path": "scenes/fruits/references/test_test_IMG_2365/graftgs.png",
+      "bytes": 1291502,
+      "SHA256": "d096c1165f2fe9ae6ef27d4849f13fe38a1b121308e55fc594eacee24e0dc7fb",
+      "RGB8_SHA256": "8daf8f4c2aef6b066f30f3e987a946ef2254f0b96bb76f787d8cc03f16a2e9e4",
+      "native_size": [
+        1470,
+        954
+      ]
+    },
+    {
+      "scene": "garden_toys",
+      "model": "removed",
+      "camera_id": "test_IMG_2368",
+      "path": "scenes/garden_toys/references/test_IMG_2368/removed.png",
+      "bytes": 2671739,
+      "SHA256": "22e077991ef1e91bb72e104df2ef094232139817ee444aab9de25c6e5f107da8",
+      "RGB8_SHA256": "2f8d23a56949378f6e707b75020997d01aa7051c77fd73afa01ce40cdce4d94b",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "garden_toys",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2368",
+      "path": "scenes/garden_toys/references/test_IMG_2368/graftgs.png",
+      "bytes": 2644754,
+      "SHA256": "dc7ec56c35748e325bfe064fee183abada8f181e81af61f4a0539de4381284b5",
+      "RGB8_SHA256": "7a3dd6357b686c744f9ef35c96960b454e1c685f40d106fe8f987311662b7a77",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "garden_toys",
+      "model": "removed",
+      "camera_id": "test_IMG_2380",
+      "path": "scenes/garden_toys/references/test_IMG_2380/removed.png",
+      "bytes": 2553023,
+      "SHA256": "42ec7bd24b03de53c493cbde9c95c3fb4cf42f17c6a905d4f024ba5ded7606f2",
+      "RGB8_SHA256": "f4be9df1d48a6cb687b8a5a551e6a5acee0169af95235711cdc64746f6f48831",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "garden_toys",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2380",
+      "path": "scenes/garden_toys/references/test_IMG_2380/graftgs.png",
+      "bytes": 2525107,
+      "SHA256": "5f7cd1b52f1d60f22fca7bcc363563e559603a382a59c229a56d16c155b9e318",
+      "RGB8_SHA256": "7b27df6890d750310c202a22316e2f79b3d8b7bc86c1107cb49fb2a73cd8aa4d",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "garden_toys",
+      "model": "removed",
+      "camera_id": "test_IMG_2392",
+      "path": "scenes/garden_toys/references/test_IMG_2392/removed.png",
+      "bytes": 2737584,
+      "SHA256": "4662a32370339f977473d5cec932a807a88bcb13f324247acf11b26657102f32",
+      "RGB8_SHA256": "3eee21b9dce46d5e041476a2fdbf3de6bd1c26be7f995fdca79dc1167a7e8de5",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "garden_toys",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2392",
+      "path": "scenes/garden_toys/references/test_IMG_2392/graftgs.png",
+      "bytes": 2712495,
+      "SHA256": "02b52fda61d938c1f33c9635069470c7c041253d03420570dfa564505e7db06e",
+      "RGB8_SHA256": "e04102706c3498bd0180978665080bbc35fe76e8495622b879b6ebf6e882393f",
+      "native_size": [
+        1466,
+        952
+      ]
+    },
+    {
+      "scene": "redbull",
+      "model": "removed",
+      "camera_id": "test_IMG_2863",
+      "path": "scenes/redbull/references/test_IMG_2863/removed.png",
+      "bytes": 2172966,
+      "SHA256": "48fdb32532c2a256a558d7202bb2c670ec3a4b82b6dc86b432b76148fb93f603",
+      "RGB8_SHA256": "e07313d52cbe0afabf4105d974665aac59dfce39d337169926a5cec03d612202",
+      "native_size": [
+        1481,
+        956
+      ]
+    },
+    {
+      "scene": "redbull",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2863",
+      "path": "scenes/redbull/references/test_IMG_2863/graftgs.png",
+      "bytes": 2168180,
+      "SHA256": "a5c2ea7d2e9c722bf4adc1260f823a1437d3059c009923287b4362e5a79eaf92",
+      "RGB8_SHA256": "4522fdd8d7f24d7be4b23af437237d3b63e440b939276c32363f1ac1c6004b40",
+      "native_size": [
+        1481,
+        956
+      ]
+    },
+    {
+      "scene": "redbull",
+      "model": "removed",
+      "camera_id": "test_IMG_2904",
+      "path": "scenes/redbull/references/test_IMG_2904/removed.png",
+      "bytes": 2426479,
+      "SHA256": "392be6d243b6266d793226e17ac5643f294280bdfd17c45ce518bf2682700753",
+      "RGB8_SHA256": "61d7529540aba3b9719ef4ae3450be642d778952c72152d72e4081738272c05a",
+      "native_size": [
+        1481,
+        956
+      ]
+    },
+    {
+      "scene": "redbull",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2904",
+      "path": "scenes/redbull/references/test_IMG_2904/graftgs.png",
+      "bytes": 2433220,
+      "SHA256": "4483a287b5bb254f5886c3a90807e2e94d58a98d349027f2bff19571f557a62d",
+      "RGB8_SHA256": "259c9c6116e647100b29d84e56c2692b248c23484833d559c0a7d7e2ac1645f0",
+      "native_size": [
+        1481,
+        956
+      ]
+    },
+    {
+      "scene": "redbull",
+      "model": "removed",
+      "camera_id": "test_IMG_2944",
+      "path": "scenes/redbull/references/test_IMG_2944/removed.png",
+      "bytes": 2572029,
+      "SHA256": "4ec47fa4a3bcc2ee73211b9e331b1ed53c02e5cfc70b4634a26ad4f56ed10a4e",
+      "RGB8_SHA256": "ca7f00cdd7f9309f7d35e84e1afd8472b0d3a5958331cd377eec85be0a887f97",
+      "native_size": [
+        1481,
+        956
+      ]
+    },
+    {
+      "scene": "redbull",
+      "model": "graftgs",
+      "camera_id": "test_IMG_2944",
+      "path": "scenes/redbull/references/test_IMG_2944/graftgs.png",
+      "bytes": 2564377,
+      "SHA256": "0fd839290cc1b10be7a72a72add24b7fb43e31799918f31920616d0323b844dd",
+      "RGB8_SHA256": "e39ae4c090775bb0b6472355285c452e76bb2d2edb4a88395e8d28314efad4b4",
+      "native_size": [
+        1481,
+        956
+      ]
+    },
+    {
+      "scene": "toys",
+      "model": "removed",
+      "camera_id": "test_IMG_1555",
+      "path": "scenes/toys/references/test_IMG_1555/removed.png",
+      "bytes": 2201553,
+      "SHA256": "9c5a8acc6613236d6ee7092929227ad0dd9686509718342d07c3af04b16eb78f",
+      "RGB8_SHA256": "10ad03bb3b1bd09336440e9d84c7e7d0bfad8317e4f349c75b33c4363149c74d",
+      "native_size": [
+        1470,
+        952
+      ]
+    },
+    {
+      "scene": "toys",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1555",
+      "path": "scenes/toys/references/test_IMG_1555/graftgs.png",
+      "bytes": 2236113,
+      "SHA256": "c06ea1d9a363d110ff9930c5f219a14fc9a5816a6797700d84999570c32342be",
+      "RGB8_SHA256": "7ef28f80fb0c23ed9be893a4193b6fada65b572ab1ae436f2bb2032c388151c9",
+      "native_size": [
+        1470,
+        952
+      ]
+    },
+    {
+      "scene": "toys",
+      "model": "removed",
+      "camera_id": "test_IMG_1559",
+      "path": "scenes/toys/references/test_IMG_1559/removed.png",
+      "bytes": 2114191,
+      "SHA256": "f5d1f2421c2ce4791643b94f3d91e345bd45ce9b7f07411c1fad69e4cbc817eb",
+      "RGB8_SHA256": "b0ee48b8eacd19bb4ddb95f09bc4ded6cd47b0b7c07a15edcafe626228fd305b",
+      "native_size": [
+        1470,
+        952
+      ]
+    },
+    {
+      "scene": "toys",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1559",
+      "path": "scenes/toys/references/test_IMG_1559/graftgs.png",
+      "bytes": 2133458,
+      "SHA256": "037cda5c0f49a74ffa1e56261c65104afe798ce9bdd0d54af14f6c0a4f4c2ba0",
+      "RGB8_SHA256": "43ddba853770bdd4ba81704e3ad77d29bdbcee4655e6fb5fec774bd0a7c9d1fd",
+      "native_size": [
+        1470,
+        952
+      ]
+    },
+    {
+      "scene": "toys",
+      "model": "removed",
+      "camera_id": "test_IMG_1563",
+      "path": "scenes/toys/references/test_IMG_1563/removed.png",
+      "bytes": 2196632,
+      "SHA256": "b94047cc40b0460ce05ebe9bb2adfd0abcb51662c473e3c07c9b60a7829c1788",
+      "RGB8_SHA256": "5a17529bead0d9b59fecbd4635f289aacf56ed50d49c647ddb361ad2ee32ce15",
+      "native_size": [
+        1470,
+        952
+      ]
+    },
+    {
+      "scene": "toys",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1563",
+      "path": "scenes/toys/references/test_IMG_1563/graftgs.png",
+      "bytes": 2220635,
+      "SHA256": "35f0925da68402ad29fbe4eb6fb950feeeeff21a3c198b48b1a2b7bb42028110",
+      "RGB8_SHA256": "5c6c95021bc7cd247865e186dbb26869ff0d8d71ddbcab2c9583e719405fda37",
+      "native_size": [
+        1470,
+        952
+      ]
+    },
+    {
+      "scene": "truck",
+      "model": "removed",
+      "camera_id": "test_IMG_0976",
+      "path": "scenes/truck/references/test_IMG_0976/removed.png",
+      "bytes": 1502485,
+      "SHA256": "abb41d2735c1412ae4c0c22b19bf8b95f333d1752e0f2e663d54f8c7a7aaff13",
+      "RGB8_SHA256": "b99133cc5cf25daea39b9e79c47ad45a50a13e8533520d309ad3fe31983764cf",
+      "native_size": [
+        1473,
+        954
+      ]
+    },
+    {
+      "scene": "truck",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0976",
+      "path": "scenes/truck/references/test_IMG_0976/graftgs.png",
+      "bytes": 1499059,
+      "SHA256": "e8a788dc3a6984689120dbfa7fb0c3b768b10d3f623281a2f850139f7d15f2ab",
+      "RGB8_SHA256": "ad1df9fe99624d1298e72bb114c558d028a26df5d023ebc1aeeeaf21ab97b3cc",
+      "native_size": [
+        1473,
+        954
+      ]
+    },
+    {
+      "scene": "truck",
+      "model": "removed",
+      "camera_id": "test_IMG_0995",
+      "path": "scenes/truck/references/test_IMG_0995/removed.png",
+      "bytes": 1569081,
+      "SHA256": "8aa079d62fcd56683ed4c8985275ff87ad9a4b1850158ada6f0c57c91d4722eb",
+      "RGB8_SHA256": "166a956562c83c977754d8b9d60ab63482a42727b21ce11ba206710066b7d1f3",
+      "native_size": [
+        1473,
+        954
+      ]
+    },
+    {
+      "scene": "truck",
+      "model": "graftgs",
+      "camera_id": "test_IMG_0995",
+      "path": "scenes/truck/references/test_IMG_0995/graftgs.png",
+      "bytes": 1581187,
+      "SHA256": "8bdb125449b260bdee659755d2e69e933f1714be0da5101cbaa16f41522e29dc",
+      "RGB8_SHA256": "21f5ae9bcf31ce7961127261b4ba96248e31c37ed32a194ec9fd480ceb74dca7",
+      "native_size": [
+        1473,
+        954
+      ]
+    },
+    {
+      "scene": "truck",
+      "model": "removed",
+      "camera_id": "test_IMG_1014",
+      "path": "scenes/truck/references/test_IMG_1014/removed.png",
+      "bytes": 1589880,
+      "SHA256": "96c8ca45a3ad9c6b8a8fff3297814c78fe2a14b293c72f30425922682cd95f58",
+      "RGB8_SHA256": "f02aa775d6c8b320edd532cdf9601b912241252b549bd5e05d1b4df1c4558926",
+      "native_size": [
+        1473,
+        954
+      ]
+    },
+    {
+      "scene": "truck",
+      "model": "graftgs",
+      "camera_id": "test_IMG_1014",
+      "path": "scenes/truck/references/test_IMG_1014/graftgs.png",
+      "bytes": 1592175,
+      "SHA256": "d79fc4f175e5ff6751fd1220fc59e8612d68786e9106f0617b6e691cded90515",
+      "RGB8_SHA256": "aa30afe5e9fcf04541fdf59b5091aa5e3578ae40b240e1e67669011925222a9d",
+      "native_size": [
+        1473,
+        954
+      ]
+    }
+  ],
+  "metadata_root": "models/inpaint360_native",
+  "native_model_bytes": 11325697718,
+  "reference_archive": {
+    "name": "inpaint360-native-references.zip",
+    "url": "https://github.com/Jaketec-git/GraftGS/releases/download/inpaint360-native-v1/inpaint360-native-references.zip",
+    "bytes": 147023677,
+    "SHA256": "f547db3cff74a4c064c71c13ddafc9f69fad3fd48911474bededbdd56d9313d2"
+  }
+}

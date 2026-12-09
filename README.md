@@ -1,156 +1,63 @@
 # GraftGS
 
-**Version 0.3.0 — raw-input reproduction release.** Start with the installation and input configuration below. License terms and attribution are in [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).
+## Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting
 
-Gaussian inpainting from **training images, binary target masks, and one externally supplied clean reference image**. The reference is registered to one declared training camera. This repository does not generate it.
+**Ming Yang¹ · Yaoxing Wang¹ · Shuohui Shi² · Jiaxu Tian¹ · Chaowei Wang¹ · Jingjun Sun¹ · Shan Gao¹**  
+¹ Northwestern Polytechnical University · ² Chang’an University
 
-The raw-input profile `E1_DGH_Visual-v1` estimates cameras and an initial point cloud from the images, trains the initial scene, deletes the masked object, completes depth, runs E1 and DGH500, and runs the three fixed visual-refinement arms. **It does not take an old scene PLY, a historical terminal checkpoint, or old Gaussian point indices as input.** Generic Point-MAE and VGG19 pretrained weights are required.
+[Project page](https://jaketec-git.github.io/GraftGS/) · [Native models](https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1) · [Training guide](FRESH_REPRODUCTION.md) · [中文复现步骤](REPRODUCE_ZH.md)
 
-**One complete raw-input validation has passed:** Inpaint360 `garden_toys`, 116 newly calibrated training views, all training stages, four independent terminal reconstructions and 12 exact native-render reload checks. The executed path used CPU COLMAP calibration followed by GPU training. See [VALIDATION.md](VALIDATION.md) for measured timings, provenance and visual limitations.
+![GraftGS pipeline](https://jaketec-git.github.io/GraftGS/assets/paper/pipeline-1100.webp)
 
-This profile reruns the E1+DGH branch. The separately recorded `GraftGS-Visual-20261130-v4` snapshot has heterogeneous historical S12/S13 and adopted per-scene parents. Their reconstruction interface is documented in [SNAPSHOT_REPRODUCTION.md](SNAPSHOT_REPRODUCTION.md); those assets are **not required** by the raw-input workflow below. A fresh reconstruction is not claimed to be bitwise identical to a historical snapshot made with different cameras or parent stages.
+GraftGS completes 3D scenes by transferring compatible Gaussian shapes from the retained scene, adapting the completion with surface guidance, and coordinating color increments over a surface graph. The native Gaussian models support novel-view rendering.
 
-## 1. Install in a new environment
+## What is available
 
-The supported validation target is Linux x86-64, Python 3.9, CUDA toolkit 11.8, an RTX 4090 (24 GB), and COLMAP 3.6. The optional GPU-matching backend has a separate Python 3.10 environment and a narrower validation scope described below. GPU rasterization and sparse neighborhood operations reuse the included native implementations. The CPU COLMAP executable, `strace`, `taskset`, a C++ compiler, and CUDA `nvcc` must already be installed. Do not change a shared machine's drivers to run this project.
+| Goal | Entry point | Scope |
+| --- | --- | --- |
+| Download the project-page models | [Native model guide](NATIVE_MODELS.md) | 11 Inpaint360 scenes; 11 completed + 11 Removed complete FP32 PLYs |
+| Render the released state | [Renderer instructions](NATIVE_MODELS.md#2-install-the-native-renderer) | 9 inspection poses per scene; 3 native reference poses per model |
+| Train from images, masks and a clean reference | [Full reproduction guide](FRESH_REPRODUCTION.md) | Existing `E1_DGH_Visual-v1` source; one complete garden_toys run validated |
+| Prepare your dataset | [Data preparation](DATA_PREPARATION.md) | Explicit image/mask pairing, training split and reference identity |
+| Inspect validation/evaluation | [Validation](VALIDATION.md), [evaluation](EVALUATION.md) | Measured execution evidence and a separate fixed-pair evaluation protocol |
+
+The public native collection contains the models currently shown on the project page. Their scene-specific historical versions are listed in [NATIVE_MODELS.md](NATIVE_MODELS.md#4-model-identities-and-reproducibility-scope). The fresh training profile is a separate pipeline; it is not claimed to retrain every historical gallery model identically.
+
+## Quick start: download a model
 
 ```bash
-git clone https://github.com/Jaketec-git/GraftGS.git
+# Clone only the source branch; website/media branches are large.
+git clone --depth 1 --single-branch --branch main https://github.com/Jaketec-git/GraftGS.git
 cd GraftGS
-colmap -h
-nvcc --version
-command -v strace
 
-export CUDA_HOME=/usr/local/cuda-11.8
-export TORCH_CUDA_ARCH_LIST=8.9
-taskset -c 0,1 bash tools/install_fresh_env_checked.sh /path/to/python3.9 /path/to/new/graftgs-env
-source /path/to/new/graftgs-env/bin/activate
-export PYTHONPATH="$PWD"
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 MAX_JOBS=1
-python -m pip check
-python -m unittest discover -s tests -p 'test_*.py'
-
-# KNN compiles a CUDA extension during this import check; no training occurs.
-taskset -c 0,1 python tools/run_guarded.py \
-  --gpu 0 --log-dir /path/to/new/install_guard -- \
-  python tools/check_fresh_install.py --gpu-imports --output /path/to/new/install_check
+# Python 3.9+, standard library only; no GPU required to download.
+python tools/download_models.py --scene cube --variant graftgs
+python tools/download_models.py --scene cube --variant graftgs --verify-only
 ```
 
-Run from the cloned repository. The installer refuses an existing environment, pins Torch/torchvision and scientific dependencies (including tested transitive versions in `requirements-fresh-lock.txt`), compiles the vendored extensions, and writes `requirements.installed.txt`. The included unmodified KNN_CUDA 0.2 source wheel is SHA-checked before the environment is created; `KNN_CUDA_WHEEL` may point to an identical copy. The original upstream download currently returns 404. Missing/corrupt files fail early; no community replacement is silently installed. The original authorship and applicable terms are retained in `third_party/knn-cuda`. It does not modify another environment. Change the CPU affinity and compute capability only to hardware allocated to you. The demonstrated run uses two CPU cores in total and DataLoader workers 0. `pip install graftgs-visual` alone is not the complete source/runtime installation.
+Use `--scene all` for eleven scenes, `--variant both` to include Removed comparisons, and `--references` for the 66 native reference PNGs. Transfers are resumable; both gzip and decompressed PLY checksums are verified. Large models are GitHub Release assets, outside the source history. See [NATIVE_MODELS.md](NATIVE_MODELS.md) for storage requirements, rendering and provenance.
 
-## 2. Provide raw inputs and generic weights
+## Train from raw inputs
 
-```text
-my_scene/
-  images/                # rectified RGB training images at a common size
-  masks/                 # one binary <image_stem>.png for each training image
-  reference/clean.png    # supplied clean image, aligned to one training camera
-  train.txt              # one training filename per line, including the reference camera
-weights/
-  pretrain.pth
-  vgg19-dcbb9e9d.pth
-```
+Follow [FRESH_REPRODUCTION.md](FRESH_REPRODUCTION.md) in order:
 
-Use the dataset's legitimate training reference and split. `train.txt` is explicit: filenames containing `test` are not automatically assigned a training or test role. Do not include held-out GT in this list. The reference can live outside the scene directory and does not have to overwrite the original training RGB. Its pixels must already be aligned to `--reference-camera` at the raw input size. No automatic registration, inpainting, or reference substitution is performed.
+1. Install the pinned Linux/Python 3.9/CUDA 11.8 environment and native dependencies.
+2. Provide training RGB images, binary target masks, one supplied clean reference aligned to its declared training camera, and generic Point-MAE/VGG weights.
+3. Generate and validate a scene configuration; register a new run directory.
+4. Estimate new cameras with COLMAP and train the initial 30,000-iteration Gaussian scene.
+5. Remove the target, complete depth, refine projected supervision, run E1 geometric adaptation and DGH color harmonization.
+6. Run three independent visual refinement arms, reconstruct their saved state, and inspect native renders and provenance receipts.
 
-Masks must be binary, with an explicit polarity and declared resolution. `white_remove` means 255 identifies the target object. Raw-resolution masks use `--mask-resolution 1`; existing masks at the training resolution use that value instead. The only supported mask conversion is the declared nearest-neighbor downsampling and, for `white_keep`, inversion into the run's private copy. Original masks remain unchanged. Nonbinary masks, EXIF rotations, inconsistent sizes, missing images and ambiguous camera IDs fail before training.
+Commands, input layouts, budgets, outputs and resume behavior are documented there. The measured garden_toys run used CPU COLMAP (about 23 h 29 min) followed by about 62 min for the guarded GPU pipeline and checks. The optional GPU-calibration backend has only an isolated compatibility check; see [GPU_CALIBRATION.md](GPU_CALIBRATION.md). Dataset photographs, masks and the clean reference remain external inputs; [DATA_PREPARATION.md](DATA_PREPARATION.md) records what is distributed.
 
-The provided calibration profile assumes rectified PINHOLE images from one shared camera. Nonrectified/distorted input requires a separately documented preprocessing/calibration profile; it must not be silently treated as rectified.
+## Reproducibility and provenance
 
-Download the generic weights from their original publishers, or point to existing copies:
+The native release preserves all seven FP32 inference fields, degree-3 SH and `filter_3D`; it is distinct from the quantized browser representation. Historical teacher use and scene-specific parents remain disclosed. Nine Removed comparison models are not direct ancestors of the completed models. No model parameters, benchmark scores or training results were changed for packaging.
 
-```bash
-mkdir -p /path/to/weights
-curl -L --fail https://github.com/Pang-Yatian/Point-MAE/releases/download/main/pretrain.pth \
-  -o /path/to/weights/pretrain.pth
-curl -L --fail https://download.pytorch.org/models/vgg19-dcbb9e9d.pth \
-  -o /path/to/weights/vgg19-dcbb9e9d.pth
-```
+The optional 18-scene/54-terminal historical visual-refinement catalog is documented in [SNAPSHOT_REPRODUCTION.md](SNAPSHOT_REPRODUCTION.md); its external assets are not part of this 22-model release. No all-scene fresh-training or benchmark equivalence is claimed. See [RELEASE_STATUS.md](RELEASE_STATUS.md).
 
-`configs/fresh_dependencies.json` pins both SHA256 values; `prepare` checks them before accepting the run. Point-MAE is a generic pretrained point-cloud model, not a scene reconstruction. No historical GraftGS/GPGS terminal model is downloaded by this workflow.
+## Acknowledgements and terms
 
-## 3. Register the scene
+The implementation retains components and notices from [GPGS](https://github.com/yongjoon99/GPGS), [RaDe-GS](https://github.com/HKUST-SAIL/RaDe-GS), [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting), and [Point-MAE](https://github.com/Pang-Yatian/Point-MAE); see [THIRD_PARTY.md](THIRD_PARTY.md). Documentation follows the installation/data/staged-running organization of [AuraFusion360](https://github.com/kkennethwu/AuraFusion360_official); its training commands are not substituted for this implementation.
 
-For masks already at resolution 2:
-
-```bash
-python tools/make_fresh_config.py \
-  --dataset Inpaint360 --scene garden_toys \
-  --images /path/to/my_scene/images \
-  --masks /path/to/my_scene/masks \
-  --train-list /path/to/my_scene/train.txt \
-  --reference /path/to/my_scene/reference/clean.png \
-  --reference-camera test_IMG_2367 \
-  --resolution 2 --mask-resolution 2 --mask-convention white_remove \
-  --pointmae /path/to/weights/pretrain.pth \
-  --vgg19 /path/to/weights/vgg19-dcbb9e9d.pth \
-  --output garden_toys.private.json
-
-mkdir -p /path/to/runs
-python -m graftgs.fresh prepare \
-  --config garden_toys.private.json --output /path/to/runs/garden_toys
-```
-
-Replace all paths and the scene/camera identifiers with your inputs. To reproduce the fixed validation inspection cameras exactly, use `validation/fresh_garden_toys/scene.template.json` and replace its input/weight paths; its `display_cameras` are `IMG_2252`, `IMG_2309`, `IMG_2366`. The config-maker command is the general-scene route and may choose a different final inspection camera, without changing training. An absolute path is a configuration value, not an assumed server location. Private configs are ignored by Git. `prepare` uses a new run directory, hashes the inputs/reference/generic weights, creates isolated working copies, and records the exact ordered training-camera list and protocol. No test images are read by this pipeline.
-
-## 4. Estimate cameras, then run the complete pipeline
-
-```bash
-# This is the calibration backend used in the completed end-to-end validation.
-CUDA_VISIBLE_DEVICES= taskset -c 0,1 python -m graftgs.fresh calibrate \
-  --run /path/to/runs/garden_toys
-
-taskset -c 0,1 python tools/run_guarded.py \
-  --gpu 0 --log-dir /path/to/runs/garden_toys_gpu_guard -- \
-  python -m graftgs.fresh run --run /path/to/runs/garden_toys
-```
-
-Replace `--gpu 0` with your allocated physical GPU or its UUID. One GPU is sufficient. The guard waits for 60 seconds of exclusive idle access, limits the child to one of the two assigned CPU cores, checks a 5 GiB disk floor and current-boot Xid logs, pauses at 80°C/resumes at 70°C, and exits after 85°C persists for 10 seconds. It has a 24-hour GPU-command wall-clock limit. It sends signals only to its verified child process group. Kernel-log read access is required; unavailable protection is an error, not a reason to silently bypass checks.
-
-Calibration is newly computed from declared training images. The completed validation used COLMAP 3.6 without CUDA: calibration took 84,551.63 s (23 h 29 min), followed by 3,722.71 s (62 min) for the guarded GPU pipeline, verification and audit. CPU exhaustive matching is the major bottleneck. It is documented here because it is the fully measured route, not because the method requires CPU matching. An optional pinned GPU-matching route is documented in [GPU_CALIBRATION.md](GPU_CALIBRATION.md); only its isolated one-pair compatibility check has passed, so it is not labeled as an end-to-end validated backend. Every declared view must be registered in a single reconstruction. The commands stop on missing views instead of importing an old camera solution. Keep enough free disk space for necessary intermediate depth, projection and checkpoint files; 5 GiB is an emergency floor, not a size estimate for a new run.
-
-| Stage | Fixed budget / output |
-| --- | --- |
-| Initial Gaussian reconstruction | 30,000 loss evaluations, 29,999 Adam updates; final save |
-| Mask-based deletion | 300 mask-fitting updates, then deletion and depth export |
-| Point-MAE | Last epoch 50; at most 200 inference rounds, retaining the upstream projection-coverage early exit |
-| Projection refinement | 201 epochs; fixed epoch-200 checkpoint |
-| E1 | 3,000 loss evaluations, 2,999 Adam updates; O/B/N and surface metadata |
-| DGH | 500 updates of N's DC increment; all other fields fixed |
-| Visual refinement | ColorFit, MaterialFit, SurfaceCapacity: independent 1,000-update arms |
-| Verification | Independent process reconstructs and renders all four compact terminals |
-
-These counts retain the original save/update order. Point-MAE inference retains its original internal seed 14356; the outer stage entry and the other registered optimizations use seed 0. A seed does not guarantee bitwise equality across CUDA/compiler/hardware versions. E1 surface loss is active at every E1 iteration in the retained successful implementation; its depth/normal regularization starts after iteration 500. See the explicit configuration rather than inferring behavior from a paper label.
-
-All three visual arms start from the same **newly generated** DGH parent. They are not chained, and no automatic best arm is selected. No image PP is applied to exported RGB. Projected-target refinement is an upstream supervision stage and is disclosed separately from output-image postprocessing.
-
-## 5. Inspect outputs and provenance
-
-Within the run directory:
-
-```text
-run.json                    # input/reference identities, paths, camera list and budgets
-science_lock.json           # scientific source/config fingerprints frozen before training
-receipts/                   # stage completion and output SHA256 records
-stages/                     # exact commands, stdout, resource and openat evidence
-calibration/camera_check.json
-e1/point_cloud/iteration_3000/point_cloud.ply
-e1/surface_groups_3000.pt
-dgh/color_delta.npz          # lossless DC delta plus fresh N identities
-dgh/complete.json
-graphs/                     # actual new model's sparse surface graph
-visual/                     # compact terminals, scalar logs and native inspection PNGs
-verify/complete.json        # independent field and native-render reconstruction checks
-audit/complete.json         # successful-stage input/source and model-read audit
-audit/model_reads.json      # resolved native model-array opens by stage
-```
-
-The compact terminals require this run's E1 PLY and metadata; preserve that dependency chain. The pipeline never uses the old snapshot catalog to fill missing files. The source lock and stage receipts refuse changed successful results. A failed stage retains its logs and partial outputs; inspect the cause before an explicitly versioned repair. Do not delete markers or rerun a successful stage to get a more favorable result.
-
-Fixed native inspection images are for checking the pipeline. They are not new benchmark metrics. Evaluation is separate, with paired camera identities and a fixed GT preprocessing contract; see [EVALUATION.md](EVALUATION.md). The training workflow does not choose checkpoints or settings using test scores.
-
-## Reproduction scope and notices
-
-The release validation documents the scene, exact installation, all stage receipts, actual external model-file reads, terminal reconstruction and native RGB checks. Completing one scene validates that execution path; it does not establish that every possible dataset or historical customized parent has been rerun from raw images.
-
-The repository retains third-party attribution and source fingerprints. The inherited research/non-commercial Gaussian-Splatting terms and other upstream notices are listed in [THIRD_PARTY.md](THIRD_PARTY.md). Dataset inputs, supplied references and large weights/models are not embedded in Git. Do not apply a blanket MIT license to inherited code.
+Project-owned contributions use the research/non-commercial terms in [LICENSE](LICENSE). Upstream components retain their licenses. Dataset images and generic pretrained weights remain subject to their original providers’ terms.

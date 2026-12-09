@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "scene": "cone_red",
+  "models": {
+    "removed": {
+      "complete": true,
+      "accepted_field_SHA256_match": true,
+      "independent_legacy_and_portable_reloads_match": true,
+      "seven_fields_reloaded": {
+        "_xyz": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4",
+        "_features_dc": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f",
+        "_features_rest": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c",
+        "_opacity": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110",
+        "_scaling": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0",
+        "_rotation": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b",
+        "filter_3D": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+      },
+      "state_fingerprint": "6f6c6abc0c5cb738fff1fae1734b138665cd154208c1fc9ae2f859ccaf62ace6",
+      "raw_Inf_logits_preserved": true,
+      "native_activation_CPU_finite": true,
+      "seconds": 30.827733084966894,
+      "new_renders": 0
+    },
+    "graftgs": {
+      "complete": true,
+      "accepted_field_SHA256_match": true,
+      "independent_legacy_and_portable_reloads_match": true,
+      "seven_fields_reloaded": {
+        "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+        "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+        "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+        "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+        "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+        "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+        "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+      },
+      "state_fingerprint": "3a86549ac08c0fcc33cf3783a0a04344e5d3f0a3d2ca255071a2481c0126dfee",
+      "raw_Inf_logits_preserved": true,
+      "native_activation_CPU_finite": true,
+      "seconds": 40.60465199401369,
+      "new_renders": 0
+    }
+  },
+  "reference_count": 6,
+  "camera_count": 9,
+  "model_coordinates_unchanged": true,
+  "new_updates": 0,
+  "new_renders": 0,
+  "GT_RGB_reads": 0,
+  "seconds": 73.89344491699012
+}

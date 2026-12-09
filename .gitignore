@@ -12,6 +12,7 @@ build/
 dist/
 *.egg-info/
 assets/
+data/
 outputs/
 *.private.json
 *.ply
@@ -23,3 +24,4 @@ outputs/
 *.o
 *.a
 *.log
+*.part

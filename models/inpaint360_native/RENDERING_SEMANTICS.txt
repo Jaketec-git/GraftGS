@@ -1,0 +1,16 @@
+原生渲染与序列化语义（2026-12-09）
+
+本包新增20份完整原生PLY，Cube两份引用既有样包。均保留全部七字段、原点顺序、原始坐标和degree-3 SH；不是patch/delta、中心点云或浏览器量化结果。Removed直接复制登记文件；GraftGS实体化完整终态，包括已有DC、opacity修改与追加点。
+字段格式见field_schema.json：binary_little_endian，63个float32属性。f_rest_0..44依次为R的15项、G的15项、B的15项；恢复为N×15×3。尺度为自然对数，opacity为raw logit，四元数为w,x,y,z，nx/ny/nz是序列化占位而非真实表面法向。filter_3D必须保留。
+
+实际原生滤波：s=exp(log_scale)，f=filter_3D，s_filtered=sqrt(s*s+f*f)；alpha=sigmoid(opacity)，alpha_filtered=alpha*sqrt(prod(s*s)/prod(s*s+f*f))。四元数在渲染时归一化；保存字段不改。历史+Inf opacity保持，sigmoid激活为1，各场数值计数和CPU激活核验见models.json。
+实际SH方向为normalize(center-camera_center)，按所附CUDA源的符号、顺序及常数求完整degree3，颜色加0.5并按原生规则下限截零。最终RGB8为floor(255*clamp(image,0,1)+0.5)。不新增sRGB转换、gamma、曝光、锐化、融合或图像PP。黑背景，kernel_size=0，scaling_modifier=1，全部参考图为已有原生PNG。
+原生屏幕协方差加入kernel_size；det0/det1按CUDA源下限1e-6处理，coef2D=sqrt(det0/(det1+1e-6)+1e-6)，退化行按实现归零。每采样alpha上限0.99、低于1/255跳过、透射率约1e-4提前退出。不能把kernel_size=0误解释为所有数值补偿都不存在。
+
+各场实际尺寸、FOV、相机内外参见scenes/<scene>/cameras.json，不能套用Cube尺寸。矩阵按行存储，作用于列向量。原生相机+x右、+y下、+z前；原世界坐标不改。ndc2Pix(v,S)=((v+1)*S-1)/2，因此整数像素索引光轴中心为(S-1)/2，同时另列几何画幅中心S/2，避免半像素偏移。
+只有查看器明确使用OpenGL相机约定时，V_gl=diag(1,-1,-1,1)@V_native；不要同时翻模型轴或重复应用。native near/far为0.01/100，默认相机为请求九机位中的第一项。
+viewer.json中的联合bounds包含全部中心，不代表高斯的有限支撑。orbit target由9个原相机光轴的最小二乘交汇估计，经过正深度、条件数与残差检查；不是GT表面、不是精确洞区域中心，也不使用受远处离群点影响的全局bounds中心。不能可靠估计则为null。world_up为默认原生相机的视觉向上方向；浏览器仍应实测导航和裁剪。
+
+逐场后端与原适配器身份已确认相同，见models.json和renderer_identity.json。所附portable adapter仅保留许可头，执行AST与已验收适配器相同。所附CUDA参考文件、接口与原许可沿用已核Cube资料，并记录SHA；不是完整编译分发或浏览器等价证明。
+这些是本地原生交接模型，不是可以直接上传GitHub Pages的轻量网页资产。网页侧另存量化/压缩副本并记录转换器、SH、filter、轴变换、量化及丢点情况，只加载当前所选场景两模型。不得以能打开PLY推断逐像素等于CUDA原生渲染。
+本轮不读取GT RGB、不渲染、不训练、不修改模型mask；历史PP教师拟合身份和9场Removed非After直接祖先的限制逐场保留。

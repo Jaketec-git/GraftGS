@@ -1,0 +1,573 @@
+{
+  "scene": "truck",
+  "dataset": "Inpaint360",
+  "models": {
+    "removed": {
+      "file": "scenes/truck/models/removed.ply",
+      "path_base": "asset_root",
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "point_count": 1069411,
+      "PLY_SHA256": "bf386f47b6ea43eccdcea58a50cef67bcd647b57f0e790e64bd74db453fc36e7",
+      "bytes": 269493129,
+      "inference_fields_SHA256": {
+        "_xyz": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb",
+        "_features_dc": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a",
+        "_features_rest": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb",
+        "_opacity": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4",
+        "_scaling": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a",
+        "_rotation": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742",
+        "filter_3D": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            1069411,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb"
+        },
+        "_features_dc": {
+          "shape": [
+            1069411,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a"
+        },
+        "_features_rest": {
+          "shape": [
+            1069411,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb"
+        },
+        "_opacity": {
+          "shape": [
+            1069411,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4"
+        },
+        "_scaling": {
+          "shape": [
+            1069411,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a"
+        },
+        "_rotation": {
+          "shape": [
+            1069411,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742"
+        },
+        "filter_3D": {
+          "shape": [
+            1069411,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+        }
+      },
+      "state_fingerprint": "e7de7289da9e1de5303e79f27856fbdf273720b629a8be5e3e34e2e1f5105b79",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": true,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            1069411,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            1069411,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            1069411,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            1069411,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 6,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            1069411,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            1069411,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            1069411,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.0006372231291607022,
+          "scale_max": 4.126015663146973,
+          "opacity_min": 0.0007024208316579461,
+          "opacity_max": 0.999927282333374,
+          "quaternion_norm_min": 0.4937003552913666,
+          "quaternion_norm_max": 3.2075788974761963,
+          "nonzero_filter_points": 1069411
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -29.46742820739746,
+          -12.043046951293945,
+          -10.455881118774414
+        ],
+        "center_max": [
+          26.64797592163086,
+          15.557541847229004,
+          22.77569007873535
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "S21_valid_20261022_v1 deletion_300",
+        "checkpoint_id": "truck_deletion300",
+        "model_file_SHA256": "bf386f47b6ea43eccdcea58a50cef67bcd647b57f0e790e64bd74db453fc36e7",
+        "inference_fields_SHA256": {
+          "_xyz": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb",
+          "_features_dc": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a",
+          "_features_rest": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb",
+          "_opacity": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4",
+          "_scaling": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a",
+          "_rotation": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742",
+          "filter_3D": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+        },
+        "point_count": 1069411,
+        "subset_verification": {
+          "original_point_count": 1152654,
+          "removed_point_count": 83243,
+          "retained_point_count": 1069411,
+          "fields_equal_to_original_retained_subset": {
+            "_xyz": true,
+            "_features_dc": true,
+            "_features_rest": true,
+            "_opacity": true,
+            "_scaling": true,
+            "_rotation": true,
+            "filter_3D": true
+          },
+          "original_PLY_SHA256": "77264df30b0c26fcf0b0f7f03aba6c643a540053b4ba61981ebad23eb5acc787",
+          "obj_idx_SHA256": "22d6579e68544c33de39f61d029be4968fdfc3cce22ac171b7de139726a375c9"
+        },
+        "raw_numeric_summary": {
+          "_xyz": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_dc": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_rest": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_opacity": {
+            "NaN": 0,
+            "positive_inf": 6,
+            "negative_inf": 0
+          },
+          "_scaling": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_rotation": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "filter_3D": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          }
+        },
+        "raw_opacity_note": "Historical infinite opacity logits, where present, are kept exactly; sigmoid/filter rendering outputs checked finite. No point deletion or replacement in this export."
+      }
+    },
+    "graftgs": {
+      "file": "scenes/truck/models/graftgs.ply",
+      "path_base": "asset_root",
+      "version": "S13",
+      "point_count": 1180790,
+      "PLY_SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+      "bytes": 297560637,
+      "inference_fields_SHA256": {
+        "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+        "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+        "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+        "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+        "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+        "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+        "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            1180790,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f"
+        },
+        "_features_dc": {
+          "shape": [
+            1180790,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a"
+        },
+        "_features_rest": {
+          "shape": [
+            1180790,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417"
+        },
+        "_opacity": {
+          "shape": [
+            1180790,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1"
+        },
+        "_scaling": {
+          "shape": [
+            1180790,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c"
+        },
+        "_rotation": {
+          "shape": [
+            1180790,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723"
+        },
+        "filter_3D": {
+          "shape": [
+            1180790,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+        }
+      },
+      "state_fingerprint": "b6f7b0c27201de17a0d52e867406ed84daf619d6da85d3c37630dcbe55e64ff1",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": false,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            1180790,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            1180790,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            1180790,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            1180790,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            1180790,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            1180790,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            1180790,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.00019459966279100627,
+          "scale_max": 5.891247272491455,
+          "opacity_min": 3.061819597860449e-08,
+          "opacity_max": 0.9999100565910339,
+          "quaternion_norm_min": 0.4811217486858368,
+          "quaternion_norm_max": 3.219813108444214,
+          "nonzero_filter_points": 1083214
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -30.325353622436523,
+          -13.074941635131836,
+          -14.227209091186523
+        ],
+        "center_max": [
+          26.596778869628906,
+          17.12126350402832,
+          23.88736343383789
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "S13",
+        "visual_mainline": "Ours-Visual-v1-20261130",
+        "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+        "state_fingerprint": "b6f7b0c27201de17a0d52e867406ed84daf619d6da85d3c37630dcbe55e64ff1",
+        "inference_fields_SHA256": {
+          "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+          "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+          "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+          "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+          "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+          "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+          "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+        },
+        "point_count": 1180790,
+        "reconstruction": {
+          "entry": "mainline_model.load_model(i360_truck, mainline_manifest)",
+          "base_PLY_SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+          "operations": []
+        },
+        "historical_PP_teacher_fitting": true,
+        "new_image_postprocessing": false,
+        "same_terminal_used_every_frame": true
+      }
+    }
+  },
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "before_is_direct_after_ancestor": false,
+  "historical_PP_teacher_fitting": true,
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "model_coordinates_unchanged": true,
+  "renderer_identity": {
+    "native_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+    "backend_files_SHA256": {
+      "__init__.py": "c1d57f2c1f3c64a31d8d9f289c7e6e965cb4639dfec370474a7fb18d1996c8ec",
+      "_C.cpython-39-x86_64-linux-gnu.so": "6d9f5f9d9dc934b56259c1abfd2b6f075709ab847bb4c5b089a655690acf2e9e"
+    },
+    "settings": {
+      "active_SH_degree": 3,
+      "filter_3D": "native scale and opacity compensation preserved",
+      "kernel_size": 0.0,
+      "scaling_modifier": 1.0,
+      "background_RGB": [
+        0,
+        0,
+        0
+      ],
+      "RGB8": "floor(255*clamp(rgb,0,1)+0.5)"
+    },
+    "same_as_accepted_cube_backend": true,
+    "new_browser_equivalence_check": false
+  },
+  "references": [
+    {
+      "file": "scenes/truck/references/test_IMG_0976/removed.png",
+      "camera_id": "test_IMG_0976",
+      "camera_SHA256": "d7b89bb1287f775ea417964314be3aa4122234ded38861be0fdb3e4215b2c419",
+      "model": "removed",
+      "PNG_SHA256": "abb41d2735c1412ae4c0c22b19bf8b95f333d1752e0f2e663d54f8c7a7aaff13",
+      "RGB8_SHA256": "b99133cc5cf25daea39b9e79c47ad45a50a13e8533520d309ad3fe31983764cf",
+      "native_size": [
+        1473,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/truck/references/test_IMG_0976/graftgs.png",
+      "camera_id": "test_IMG_0976",
+      "camera_SHA256": "d7b89bb1287f775ea417964314be3aa4122234ded38861be0fdb3e4215b2c419",
+      "model": "graftgs",
+      "PNG_SHA256": "e8a788dc3a6984689120dbfa7fb0c3b768b10d3f623281a2f850139f7d15f2ab",
+      "RGB8_SHA256": "ad1df9fe99624d1298e72bb114c558d028a26df5d023ebc1aeeeaf21ab97b3cc",
+      "native_size": [
+        1473,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/truck/references/test_IMG_0995/removed.png",
+      "camera_id": "test_IMG_0995",
+      "camera_SHA256": "6b882971795140906ad0b839a2a61cd1d08b447217ea3f1242b52ad25445b333",
+      "model": "removed",
+      "PNG_SHA256": "8aa079d62fcd56683ed4c8985275ff87ad9a4b1850158ada6f0c57c91d4722eb",
+      "RGB8_SHA256": "166a956562c83c977754d8b9d60ab63482a42727b21ce11ba206710066b7d1f3",
+      "native_size": [
+        1473,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/truck/references/test_IMG_0995/graftgs.png",
+      "camera_id": "test_IMG_0995",
+      "camera_SHA256": "6b882971795140906ad0b839a2a61cd1d08b447217ea3f1242b52ad25445b333",
+      "model": "graftgs",
+      "PNG_SHA256": "8bdb125449b260bdee659755d2e69e933f1714be0da5101cbaa16f41522e29dc",
+      "RGB8_SHA256": "21f5ae9bcf31ce7961127261b4ba96248e31c37ed32a194ec9fd480ceb74dca7",
+      "native_size": [
+        1473,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/truck/references/test_IMG_1014/removed.png",
+      "camera_id": "test_IMG_1014",
+      "camera_SHA256": "6cecfadc1291b517486f8822c3b16d49178c207093ddc5886d72fb3caa92704f",
+      "model": "removed",
+      "PNG_SHA256": "96c8ca45a3ad9c6b8a8fff3297814c78fe2a14b293c72f30425922682cd95f58",
+      "RGB8_SHA256": "f02aa775d6c8b320edd532cdf9601b912241252b549bd5e05d1b4df1c4558926",
+      "native_size": [
+        1473,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/truck/references/test_IMG_1014/graftgs.png",
+      "camera_id": "test_IMG_1014",
+      "camera_SHA256": "6cecfadc1291b517486f8822c3b16d49178c207093ddc5886d72fb3caa92704f",
+      "model": "graftgs",
+      "PNG_SHA256": "d79fc4f175e5ff6751fd1220fc59e8612d68786e9106f0617b6e691cded90515",
+      "RGB8_SHA256": "aa30afe5e9fcf04541fdf59b5091aa5e3578ae40b240e1e67669011925222a9d",
+      "native_size": [
+        1473,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    }
+  ]
+}

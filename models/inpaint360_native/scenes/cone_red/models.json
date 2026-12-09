@@ -1,0 +1,582 @@
+{
+  "scene": "cone_red",
+  "dataset": "Inpaint360",
+  "models": {
+    "removed": {
+      "file": "scenes/cone_red/models/removed.ply",
+      "path_base": "asset_root",
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "point_count": 4179010,
+      "PLY_SHA256": "fbe194a84d72a7ebe8be4073405577a16d15fc13ad40af9d6b14ec59a5cb4e23",
+      "bytes": 1053112077,
+      "inference_fields_SHA256": {
+        "_xyz": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4",
+        "_features_dc": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f",
+        "_features_rest": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c",
+        "_opacity": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110",
+        "_scaling": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0",
+        "_rotation": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b",
+        "filter_3D": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            4179010,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4"
+        },
+        "_features_dc": {
+          "shape": [
+            4179010,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f"
+        },
+        "_features_rest": {
+          "shape": [
+            4179010,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c"
+        },
+        "_opacity": {
+          "shape": [
+            4179010,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110"
+        },
+        "_scaling": {
+          "shape": [
+            4179010,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0"
+        },
+        "_rotation": {
+          "shape": [
+            4179010,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b"
+        },
+        "filter_3D": {
+          "shape": [
+            4179010,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+        }
+      },
+      "state_fingerprint": "6f6c6abc0c5cb738fff1fae1734b138665cd154208c1fc9ae2f859ccaf62ace6",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": true,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            4179010,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            4179010,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            4179010,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            4179010,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 74,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            4179010,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            4179010,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            4179010,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.0009115816210396588,
+          "scale_max": 12.915281295776367,
+          "opacity_min": 0.0007203142740763724,
+          "opacity_max": 0.9996646642684937,
+          "quaternion_norm_min": 0.46503111720085144,
+          "quaternion_norm_max": 3.6985857486724854,
+          "nonzero_filter_points": 4179010
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -205.1616973876953,
+          -110.84750366210938,
+          -114.72064208984375
+        ],
+        "center_max": [
+          64.64476776123047,
+          98.75580596923828,
+          97.47966766357422
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "S21_valid_20261022_v1 deletion_300",
+        "checkpoint_id": "cone_red_deletion300",
+        "model_file_SHA256": "fbe194a84d72a7ebe8be4073405577a16d15fc13ad40af9d6b14ec59a5cb4e23",
+        "inference_fields_SHA256": {
+          "_xyz": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4",
+          "_features_dc": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f",
+          "_features_rest": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c",
+          "_opacity": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110",
+          "_scaling": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0",
+          "_rotation": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b",
+          "filter_3D": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+        },
+        "point_count": 4179010,
+        "subset_verification": {
+          "original_point_count": 4207425,
+          "removed_point_count": 28415,
+          "retained_point_count": 4179010,
+          "fields_equal_to_original_retained_subset": {
+            "_xyz": true,
+            "_features_dc": true,
+            "_features_rest": true,
+            "_opacity": true,
+            "_scaling": true,
+            "_rotation": true,
+            "filter_3D": true
+          },
+          "original_PLY_SHA256": "cb2af60b434070d3a14d343e4c8c2ce1eea3de31a3356e5bb5a843a8ca200156",
+          "obj_idx_SHA256": "41bc95a896e8791844ad32060a5daab99cd1cd24458b6a1c27dda04c4dc2ab3d"
+        },
+        "raw_numeric_summary": {
+          "_xyz": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_dc": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_rest": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_opacity": {
+            "NaN": 0,
+            "positive_inf": 74,
+            "negative_inf": 0
+          },
+          "_scaling": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_rotation": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "filter_3D": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          }
+        },
+        "raw_opacity_note": "Historical infinite opacity logits, where present, are kept exactly; sigmoid/filter rendering outputs checked finite. No point deletion or replacement in this export."
+      }
+    },
+    "graftgs": {
+      "file": "scenes/cone_red/models/graftgs.ply",
+      "path_base": "asset_root",
+      "version": "ConnectedSurface + 500",
+      "point_count": 4287074,
+      "PLY_SHA256": "80b4b23b447adbe8842dace4a87b829d0d3de20c91baa996948c4494c920cc30",
+      "bytes": 1080344205,
+      "inference_fields_SHA256": {
+        "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+        "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+        "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+        "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+        "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+        "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+        "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            4287074,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24"
+        },
+        "_features_dc": {
+          "shape": [
+            4287074,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8"
+        },
+        "_features_rest": {
+          "shape": [
+            4287074,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968"
+        },
+        "_opacity": {
+          "shape": [
+            4287074,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513"
+        },
+        "_scaling": {
+          "shape": [
+            4287074,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06"
+        },
+        "_rotation": {
+          "shape": [
+            4287074,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77"
+        },
+        "filter_3D": {
+          "shape": [
+            4287074,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+        }
+      },
+      "state_fingerprint": "3a86549ac08c0fcc33cf3783a0a04344e5d3f0a3d2ca255071a2481c0126dfee",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": false,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            4287074,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            4287074,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            4287074,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            4287074,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            4287074,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            4287074,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            4287074,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.00020830181892961264,
+          "scale_max": 7.43319034576416,
+          "opacity_min": 2.816645583436639e-08,
+          "opacity_max": 0.9997581243515015,
+          "quaternion_norm_min": 0.4633074104785919,
+          "quaternion_norm_max": 3.7928991317749023,
+          "nonzero_filter_points": 4199931
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -161.5544891357422,
+          -139.97608947753906,
+          -158.4327850341797
+        ],
+        "center_max": [
+          65.2022933959961,
+          110.37815856933594,
+          105.06981658935547
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "ConnectedSurface + 500",
+        "visual_mainline": "Ours-Visual-v1-20261130",
+        "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+        "state_fingerprint": "3a86549ac08c0fcc33cf3783a0a04344e5d3f0a3d2ca255071a2481c0126dfee",
+        "inference_fields_SHA256": {
+          "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+          "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+          "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+          "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+          "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+          "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+          "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+        },
+        "point_count": 4287074,
+        "reconstruction": {
+          "entry": "mainline_model.load_model(i360_cone_red, mainline_manifest)",
+          "base_PLY_SHA256": "a0c38979414d2c74d30bcb455f13101deacc10d09fa98a597e566a0dd37d7219",
+          "operations": [
+            {
+              "type": "DC_overlay",
+              "artifact_SHA256": "96b506ba8313d3698e9835b56d531a248bc7ba5ef557376e0f093f095e0bff65"
+            },
+            {
+              "type": "append_patch",
+              "artifact_SHA256": "7108d0fa2d59d9060211f6ffbfd18aa51cdf1af80695ee998bb7856bda92f01e"
+            }
+          ]
+        },
+        "historical_PP_teacher_fitting": true,
+        "new_image_postprocessing": false,
+        "same_terminal_used_every_frame": true
+      }
+    }
+  },
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "before_is_direct_after_ancestor": false,
+  "historical_PP_teacher_fitting": true,
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "model_coordinates_unchanged": true,
+  "renderer_identity": {
+    "native_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+    "backend_files_SHA256": {
+      "__init__.py": "c1d57f2c1f3c64a31d8d9f289c7e6e965cb4639dfec370474a7fb18d1996c8ec",
+      "_C.cpython-39-x86_64-linux-gnu.so": "6d9f5f9d9dc934b56259c1abfd2b6f075709ab847bb4c5b089a655690acf2e9e"
+    },
+    "settings": {
+      "active_SH_degree": 3,
+      "filter_3D": "native scale and opacity compensation preserved",
+      "kernel_size": 0.0,
+      "scaling_modifier": 1.0,
+      "background_RGB": [
+        0,
+        0,
+        0
+      ],
+      "RGB8": "floor(255*clamp(rgb,0,1)+0.5)"
+    },
+    "same_as_accepted_cube_backend": true,
+    "new_browser_equivalence_check": false
+  },
+  "references": [
+    {
+      "file": "scenes/cone_red/references/test_IMG_3057/removed.png",
+      "camera_id": "test_IMG_3057",
+      "camera_SHA256": "491dee905aeb46bc76db2325fb7baca5e13cfdf6a1eea5ff94c7038fcfb18caf",
+      "model": "removed",
+      "PNG_SHA256": "416cd4a07dabf32e1f3eec761ef4d4d8bcee4704719c8b04544c11c087f1a3af",
+      "RGB8_SHA256": "75a826575b87717b9ae70acf18194d9070be6255b39daf70b22ceabd28c9faba",
+      "native_size": [
+        1466,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/cone_red/references/test_IMG_3057/graftgs.png",
+      "camera_id": "test_IMG_3057",
+      "camera_SHA256": "491dee905aeb46bc76db2325fb7baca5e13cfdf6a1eea5ff94c7038fcfb18caf",
+      "model": "graftgs",
+      "PNG_SHA256": "16f132c60763664f8de45788d011db15e00352db86f9e8cb8e19a9dc5b329934",
+      "RGB8_SHA256": "2d3076ae4d93943248c96b3976073c23d717f5fe090656593b7ebf4541c09749",
+      "native_size": [
+        1466,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/cone_red/references/test_IMG_3074/removed.png",
+      "camera_id": "test_IMG_3074",
+      "camera_SHA256": "16553ccb7aacbd4e94486b82f3413f1b4a6a1e848a8680cd41dfacdd6d7cda42",
+      "model": "removed",
+      "PNG_SHA256": "359efd1f303a0a828568cba7744531be7d830a97370076ace595eaa5965f96cc",
+      "RGB8_SHA256": "6319ff52d5e497e2bd0bae37b2ea584e6cec5a0a4af94ae6d933788f281d1ca0",
+      "native_size": [
+        1466,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/cone_red/references/test_IMG_3074/graftgs.png",
+      "camera_id": "test_IMG_3074",
+      "camera_SHA256": "16553ccb7aacbd4e94486b82f3413f1b4a6a1e848a8680cd41dfacdd6d7cda42",
+      "model": "graftgs",
+      "PNG_SHA256": "6a0d0f2eea4d377b04160cf8db310b4c9228cace7fd93f5d916364f2e2ff989c",
+      "RGB8_SHA256": "0dd7afb2e70c781a2033c1382a5b5bfb50ba6074fbbad72a72591dc8a75ec9e0",
+      "native_size": [
+        1466,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/cone_red/references/test_IMG_3090/removed.png",
+      "camera_id": "test_IMG_3090",
+      "camera_SHA256": "b2127126771044253892a134ba4317ea9ccad94ec34b7d2db6ea87eaa9023cb9",
+      "model": "removed",
+      "PNG_SHA256": "2fc318d25f66e6f4119de8b581b8940b0cd6c2c58d83e0bc9750caef564e80d5",
+      "RGB8_SHA256": "19bbe9d36202724f825b90e89bf5cc81668195c8361f72d853faa604637fecdb",
+      "native_size": [
+        1466,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/cone_red/references/test_IMG_3090/graftgs.png",
+      "camera_id": "test_IMG_3090",
+      "camera_SHA256": "b2127126771044253892a134ba4317ea9ccad94ec34b7d2db6ea87eaa9023cb9",
+      "model": "graftgs",
+      "PNG_SHA256": "48cdca92ad5bb6a34c2ea8fbae212d7798b7cbb2f55063aa0034b5c59a404b09",
+      "RGB8_SHA256": "b23fe698853d8ba2ff4283494e4ea2589e4616c9601e4c4983f0e236d8438a91",
+      "native_size": [
+        1466,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    }
+  ]
+}

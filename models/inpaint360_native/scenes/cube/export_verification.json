@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "status": "reused_existing_accepted_export",
+  "models": {
+    "removed": {
+      "complete": true,
+      "accepted_field_SHA256_match": true,
+      "independent_legacy_plyfile_and_portable_decoders_match": true,
+      "seven_fields_reloaded": {
+        "_xyz": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38",
+        "_features_dc": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234",
+        "_features_rest": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1",
+        "_opacity": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2",
+        "_scaling": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4",
+        "_rotation": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405",
+        "filter_3D": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+      },
+      "state_fingerprint": "1e0038ef8663af3612ab027fb59aa114f23bc3f06c1b36acd8470178944b9a6f",
+      "seconds": 4.859064360993216,
+      "native_images_reused_from_prior_verified_exports": true,
+      "new_native_renders": 0
+    },
+    "graftgs": {
+      "complete": true,
+      "accepted_field_SHA256_match": true,
+      "independent_legacy_plyfile_and_portable_decoders_match": true,
+      "seven_fields_reloaded": {
+        "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+        "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+        "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+        "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+        "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+        "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+        "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+      },
+      "state_fingerprint": "f5096ed3867b9d3a68e116713f9b63ff263dfa112fd39a90f480c187e92da33f",
+      "seconds": 8.327280960016651,
+      "native_images_reused_from_prior_verified_exports": true,
+      "new_native_renders": 0
+    }
+  },
+  "original_export_receipt_SHA256": "e63873088f8c4b1759f6b8cd44925db5c760c58687f0b8765f2aa28d85ea3540",
+  "existing_native_references": 6,
+  "new_model_exports": 0,
+  "new_renders": 0,
+  "new_updates": 0,
+  "GPU_used": false
+}

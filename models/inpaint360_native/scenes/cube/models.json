@@ -1,0 +1,522 @@
+{
+  "scene": "cube",
+  "dataset": "Inpaint360",
+  "models": {
+    "removed": {
+      "version": "S21_valid_20261022_v1 / cube / deletion iteration_300",
+      "point_count": 745997,
+      "PLY_SHA256": "abfa30a08f7583a4117faa2bbd5f4b6b59be2ca1345a10495b0ca68db77928d6",
+      "bytes": 187992800,
+      "inference_fields_SHA256": {
+        "_xyz": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38",
+        "_features_dc": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234",
+        "_features_rest": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1",
+        "_opacity": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2",
+        "_scaling": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4",
+        "_rotation": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405",
+        "filter_3D": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+      },
+      "state_fingerprint": "1e0038ef8663af3612ab027fb59aa114f23bc3f06c1b36acd8470178944b9a6f",
+      "format": "binary_little_endian PLY, 63 scalar float32 vertex properties",
+      "SH_degree": 3,
+      "custom_filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": true,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            745997,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            745997,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            745997,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            745997,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 3,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            745997,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            745997,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            745997,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.0007237649406306446,
+          "scale_max": 9.50163459777832,
+          "opacity_min": 0.0011732967104762793,
+          "opacity_max": 0.9999105930328369,
+          "quaternion_norm_min": 0.4611237347126007,
+          "quaternion_norm_max": 2.6527979373931885,
+          "nonzero_filter_points": 745997
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -48.04789352416992,
+          -8.706883430480957,
+          -29.96729278564453
+        ],
+        "center_max": [
+          18.10500717163086,
+          30.885223388671875,
+          17.60649299621582
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "new_training_updates": 0,
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "models/removed.ply"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            745997,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38"
+        },
+        "_features_dc": {
+          "shape": [
+            745997,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234"
+        },
+        "_features_rest": {
+          "shape": [
+            745997,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1"
+        },
+        "_opacity": {
+          "shape": [
+            745997,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2"
+        },
+        "_scaling": {
+          "shape": [
+            745997,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4"
+        },
+        "_rotation": {
+          "shape": [
+            745997,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405"
+        },
+        "filter_3D": {
+          "shape": [
+            745997,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+        }
+      }
+    },
+    "graftgs": {
+      "version": "PracticalSurface + 500",
+      "point_count": 973970,
+      "PLY_SHA256": "32cafdb5b61daa2a8b0983cc03fe239cc22566235c9362b23c58d615ea7439c7",
+      "bytes": 245441996,
+      "inference_fields_SHA256": {
+        "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+        "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+        "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+        "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+        "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+        "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+        "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+      },
+      "state_fingerprint": "f5096ed3867b9d3a68e116713f9b63ff263dfa112fd39a90f480c187e92da33f",
+      "format": "binary_little_endian PLY, 63 scalar float32 vertex properties",
+      "SH_degree": 3,
+      "custom_filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": false,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            973970,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            973970,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            973970,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            973970,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            973970,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            973970,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            973970,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.0001531375601189211,
+          "scale_max": 3.27243971824646,
+          "opacity_min": 5.755264709250696e-08,
+          "opacity_max": 0.999916136264801,
+          "quaternion_norm_min": 0.3336155414581299,
+          "quaternion_norm_max": 3.157142400741577,
+          "nonzero_filter_points": 775377
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -46.04795837402344,
+          -14.208285331726074,
+          -41.97135543823242
+        ],
+        "center_max": [
+          18.35391616821289,
+          32.350433349609375,
+          29.503040313720703
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "new_training_updates": 0,
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "models/graftgs.ply"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            973970,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164"
+        },
+        "_features_dc": {
+          "shape": [
+            973970,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50"
+        },
+        "_features_rest": {
+          "shape": [
+            973970,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851"
+        },
+        "_opacity": {
+          "shape": [
+            973970,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540"
+        },
+        "_scaling": {
+          "shape": [
+            973970,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c"
+        },
+        "_rotation": {
+          "shape": [
+            973970,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d"
+        },
+        "filter_3D": {
+          "shape": [
+            973970,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+        }
+      }
+    }
+  },
+  "external_asset": {
+    "id": "cube_existing",
+    "package_relative_root": "../../GraftGS_Cube_三维交互样包_20261208/Cube_3DAssets",
+    "manifest_SHA256": "5fbec96d20a4bc485acd49cb0a0315a6f107c536928c71e6b002e733a05c5211",
+    "large_files_copied": false,
+    "relative_root_base": "Inpaint360_3DAssets",
+    "purpose": "Reuse the accepted existing Cube native PLYs and their original native-reference checks."
+  },
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "before_is_direct_after_ancestor": false,
+  "historical_PP_teacher_fitting": true,
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "model_coordinates_unchanged": true,
+  "renderer_identity": {
+    "native_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+    "backend_files_SHA256": {
+      "__init__.py": "c1d57f2c1f3c64a31d8d9f289c7e6e965cb4639dfec370474a7fb18d1996c8ec",
+      "_C.cpython-39-x86_64-linux-gnu.so": "6d9f5f9d9dc934b56259c1abfd2b6f075709ab847bb4c5b089a655690acf2e9e"
+    },
+    "settings": {
+      "active_SH_degree": 3,
+      "filter_3D": "native scale and opacity compensation preserved",
+      "kernel_size": 0.0,
+      "scaling_modifier": 1.0,
+      "background_RGB": [
+        0,
+        0,
+        0
+      ],
+      "RGB8": "floor(255*clamp(rgb,0,1)+0.5)"
+    },
+    "same_as_accepted_cube_backend": true,
+    "new_browser_equivalence_check": false,
+    "portable_adapter_note": "The supplied adapter retains existing licence headers. Its executable AST equals the adapter used by the accepted multi-view renders."
+  },
+  "references": [
+    {
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "references/test_IMG_0726/removed.png"
+      },
+      "model": "removed",
+      "camera_id": "test_IMG_0726",
+      "camera_SHA256": "beb2b14aabe7631d92b4bd8096942a27d43d0a15261b59ec45d66062a329c679",
+      "PNG_SHA256": "ce834bc37730332ae7610a24c18201d2566794d7f96aa8ea45d65ee07aa6cc07",
+      "RGB8_SHA256": "8beb2393cee31f35de585799eedbc32a796250e9b23dc8e42e9dd15416ae3a90",
+      "native_size": [
+        1475,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "references/test_IMG_0726/graftgs.png"
+      },
+      "model": "graftgs",
+      "camera_id": "test_IMG_0726",
+      "camera_SHA256": "beb2b14aabe7631d92b4bd8096942a27d43d0a15261b59ec45d66062a329c679",
+      "PNG_SHA256": "562723adb906e2653cb4c58c808a59ca864a348bf36a8f719a7d6079c61b81ce",
+      "RGB8_SHA256": "c38297e85b551d97ec1e92a04d22f458af7bd532531441412a62644a721dbc1b",
+      "native_size": [
+        1475,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "references/test_IMG_0739/removed.png"
+      },
+      "model": "removed",
+      "camera_id": "test_IMG_0739",
+      "camera_SHA256": "23d5a743e53ae2deb7016714864b0c62932bfbec7c4366688c5826352b90438b",
+      "PNG_SHA256": "88e1dab642e6ad5e0d14c44da8485a8eae1fe5fef7f2bb0bacfe9ee1db348305",
+      "RGB8_SHA256": "07c4b1d384aaf63ea89c5392cf5424bec1b4fe7d082e1c8194b99ac2dd415bcb",
+      "native_size": [
+        1475,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "references/test_IMG_0739/graftgs.png"
+      },
+      "model": "graftgs",
+      "camera_id": "test_IMG_0739",
+      "camera_SHA256": "23d5a743e53ae2deb7016714864b0c62932bfbec7c4366688c5826352b90438b",
+      "PNG_SHA256": "b3b9590dabda709d396be9e4a394b2c4cee5bf0584d6ac970d6dbca1544a6da6",
+      "RGB8_SHA256": "b14dfb4e14f94036e277862846c5987af5df0d93b1af7dc26dba6bcdbd829aaa",
+      "native_size": [
+        1475,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "references/test_IMG_0752/removed.png"
+      },
+      "model": "removed",
+      "camera_id": "test_IMG_0752",
+      "camera_SHA256": "51102ba92501a31ca719bb2ed36711e770896cab8f8b56735ceee364f69952a1",
+      "PNG_SHA256": "3bb92f421a89f15c68d2cce592a68baa64a29f91597a093716f6cd9c6df8a822",
+      "RGB8_SHA256": "c2148207a9433e47bd8da2c7f2d0acce5cbfbe84d83622f6d943d059e909795b",
+      "native_size": [
+        1475,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "storage": {
+        "kind": "external_reuse",
+        "asset_id": "cube_existing",
+        "path": "references/test_IMG_0752/graftgs.png"
+      },
+      "model": "graftgs",
+      "camera_id": "test_IMG_0752",
+      "camera_SHA256": "51102ba92501a31ca719bb2ed36711e770896cab8f8b56735ceee364f69952a1",
+      "PNG_SHA256": "70a4bbc0b76fa3b7e13cf32b816c5e8a9003f1d9078ba60da0a5b33bedff2806",
+      "RGB8_SHA256": "fbbb97c1eacb2308e70657cc7150f7b92e523e17b18adc0fb576510b0c025f80",
+      "native_size": [
+        1475,
+        954
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    }
+  ],
+  "reference_note": "Existing accepted Cube cameras 0726/0739/0752 are reused. No additional Cube model or reference PNG export."
+}

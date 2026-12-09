@@ -1,0 +1,62 @@
+{
+  "PLY_format": "binary_little_endian 1.0",
+  "vertex_properties": 63,
+  "each_property": "IEEE754 float32 little-endian",
+  "model_arrays": {
+    "_xyz": {
+      "shape": "N x 3",
+      "properties": [
+        "x",
+        "y",
+        "z"
+      ],
+      "meaning": "Unmodified world-space Gaussian centers"
+    },
+    "_features_dc": {
+      "shape": "N x 1 x 3",
+      "properties": [
+        "f_dc_0",
+        "f_dc_1",
+        "f_dc_2"
+      ],
+      "meaning": "SH degree-0 coefficients in RGB order, not RGB bytes; c_DC=0.5+Y00*f_dc, Y00=0.28209479177387814"
+    },
+    "_features_rest": {
+      "shape": "N x 15 x 3",
+      "properties": "f_rest_0 .. f_rest_44",
+      "meaning": "PLY channel-major: 0..14 red coefficients k=1..15, 15..29 green, 30..44 blue. Reconstruct reshape(N,3,15).transpose(0,2,1). Keep all degree-3 coefficients."
+    },
+    "_opacity": {
+      "shape": "N x 1",
+      "property": "opacity",
+      "meaning": "Raw logit, alpha=sigmoid(logit). Positive infinity is retained in historical models; sigmoid(+Inf)=1. See per-model numeric counts."
+    },
+    "_scaling": {
+      "shape": "N x 3",
+      "properties": [
+        "scale_0",
+        "scale_1",
+        "scale_2"
+      ],
+      "meaning": "Natural logarithm of three unfiltered standard deviations; physical scale=exp(value), not linear scale or log2."
+    },
+    "_rotation": {
+      "shape": "N x 4",
+      "properties": [
+        "rot_0",
+        "rot_1",
+        "rot_2",
+        "rot_3"
+      ],
+      "meaning": "Quaternion (w,x,y,z). Normalize for native rendering; saved values are not rewritten."
+    },
+    "filter_3D": {
+      "shape": "N x 1",
+      "property": "filter_3D",
+      "meaning": "Native isotropic world-space standard deviation; custom field required for native scale/opacity compensation, not a screen-space radius."
+    }
+  },
+  "nx_ny_nz": "Dummy normal properties from native 3DGS PLY serialization; not estimated surface normals. Never use them as actual geometry evidence.",
+  "standard_3DGS_viewer_exact_compatibility_confirmed": false,
+  "native_field_fidelity_verified": true
+}

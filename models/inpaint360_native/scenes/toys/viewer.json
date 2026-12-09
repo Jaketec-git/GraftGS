@@ -1,0 +1,52 @@
+{
+  "scene": "toys",
+  "default_camera_id": "test_IMG_1555",
+  "synchronized_navigation": true,
+  "independent_model_centering": false,
+  "model_transforms": "identity for both models",
+  "orbit_target_world": [
+    0.38729707867587293,
+    1.6982467776518964,
+    2.4810285402782397
+  ],
+  "world_up_world": [
+    -0.6887282942121071,
+    0.17033682110878073,
+    -0.7047259780412785
+  ],
+  "world_up_convention": "Default native camera visual up = -camera_to_world[:3,1], normalized. This is a navigation convention, not a measured gravity or surface normal.",
+  "default_camera_to_target_distance": 4.779204718821261,
+  "suggested_min_distance": 0.7168807078231891,
+  "suggested_max_distance": 19.116818875285045,
+  "clip_near": 0.01,
+  "clip_far": 100.0,
+  "clip_source": "unchanged native renderer clipping; navigation suggestions require browser testing",
+  "joint_center_bounds": {
+    "min": [
+      -29.847557067871094,
+      -21.604520797729492,
+      -13.151836395263672
+    ],
+    "max": [
+      23.439167022705078,
+      29.41126251220703,
+      21.585134506225586
+    ],
+    "all_centers_included": true,
+    "Gaussian_support_is_unbounded": true,
+    "not_used_for_orbit_target": true
+  },
+  "target_estimation": {
+    "method": "Least-squares point nearest the nine original camera optical axes. No images, GT, target mask or model edits. Used as an estimated camera-focus target; never the global bounds center.",
+    "valid_navigation_estimate": true,
+    "condition_number": 2.2421371574815137,
+    "median_perpendicular_residual_over_camera_distance": 0.04298972162855097,
+    "all_focus_depths_positive": true,
+    "candidate_inside_joint_center_bounds": true,
+    "is_measured_completion_centroid": false,
+    "is_surface_GT": false,
+    "limitations": "Approximate framing suggestion near the camera focus, not a verified hole center. Browser task may adjust the shared orbit target after visual inspection. Null means no reliable suggestion."
+  },
+  "browser_performance_measured": false,
+  "preset_scope": "free continuous orbit/pan/zoom; presets are only reset locations"
+}

@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "all_ten_scenes_and_reused_cube_share_accepted_backend": true,
+  "executed_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+  "portable_licensed_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+  "executable_AST_equal": true,
+  "backend_files_SHA256": {
+    "__init__.py": "c1d57f2c1f3c64a31d8d9f289c7e6e965cb4639dfec370474a7fb18d1996c8ec",
+    "_C.cpython-39-x86_64-linux-gnu.so": "6d9f5f9d9dc934b56259c1abfd2b6f075709ab847bb4c5b089a655690acf2e9e"
+  },
+  "new_renderer_execution": false,
+  "new_browser_equivalence_claim": false,
+  "reference_source_identity": "renderer_reference/source_identity.json"
+}

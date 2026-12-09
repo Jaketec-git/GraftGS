@@ -1,0 +1,2105 @@
+{
+  "complete": true,
+  "dataset": "Inpaint360",
+  "scene_order": [
+    "cube",
+    "bag",
+    "car",
+    "cone_red",
+    "cone_yellow",
+    "doppelherz",
+    "fruits",
+    "garden_toys",
+    "redbull",
+    "toys",
+    "truck"
+  ],
+  "scenes": {
+    "cube": {
+      "complete": true,
+      "export_status": "existing_Cube_export_reused",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "status": "reused_existing_accepted_export",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_plyfile_and_portable_decoders_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38",
+              "_features_dc": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234",
+              "_features_rest": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1",
+              "_opacity": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2",
+              "_scaling": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4",
+              "_rotation": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405",
+              "filter_3D": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+            },
+            "state_fingerprint": "1e0038ef8663af3612ab027fb59aa114f23bc3f06c1b36acd8470178944b9a6f",
+            "seconds": 4.859064360993216,
+            "native_images_reused_from_prior_verified_exports": true,
+            "new_native_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_plyfile_and_portable_decoders_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+              "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+              "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+              "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+              "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+              "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+              "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+            },
+            "state_fingerprint": "f5096ed3867b9d3a68e116713f9b63ff263dfa112fd39a90f480c187e92da33f",
+            "seconds": 8.327280960016651,
+            "native_images_reused_from_prior_verified_exports": true,
+            "new_native_renders": 0
+          }
+        },
+        "original_export_receipt_SHA256": "e63873088f8c4b1759f6b8cd44925db5c760c58687f0b8765f2aa28d85ea3540",
+        "existing_native_references": 6,
+        "new_model_exports": 0,
+        "new_renders": 0,
+        "new_updates": 0,
+        "GPU_used": false
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "status": "exact_existing_file_SHA_and_accepted_field_receipt_reused",
+          "PLY_SHA256": "abfa30a08f7583a4117faa2bbd5f4b6b59be2ca1345a10495b0ca68db77928d6",
+          "point_count": 745997,
+          "seven_fields_SHA256": {
+            "_xyz": "affee2698a6b78d8348cbab04ae235501e32d9e37d7779abeb884f96619e4b38",
+            "_features_dc": "c2066d26073a756eb6dd83d095464d74ac957ba5e533f050ca93a2105947b234",
+            "_features_rest": "5f3483f70983f8e719956271dee0e5acfc416095ecc45d8d531c43aec12a17e1",
+            "_opacity": "2e984a97e5d42938de24e869c40d89d1e8430fcec0d9101dfe6217b508037ce2",
+            "_scaling": "22acaad5e8eb036c625b6228a70b53a309f9847a3074b96e5417ca1baefe36a4",
+            "_rotation": "8f6f48f60af84f79afe4105d9c0693835b365af7e0715dc443d576ee46943405",
+            "filter_3D": "1a6d75fe62f07e2200ee78f7b868e35d74afaf7b2395839675f0d4019f723572"
+          },
+          "new_reexport": false
+        },
+        "graftgs": {
+          "complete": true,
+          "status": "exact_existing_file_SHA_and_accepted_field_receipt_reused",
+          "PLY_SHA256": "32cafdb5b61daa2a8b0983cc03fe239cc22566235c9362b23c58d615ea7439c7",
+          "point_count": 973970,
+          "seven_fields_SHA256": {
+            "_xyz": "eaf7d6ca2b8bf2505b4c2028d041341406a63b8bb8922fe0508061fdb4d49164",
+            "_features_dc": "382114fc90dcb49a6060b7a3bf198d6c5cd9535ace820eecfedcb0ebafa1da50",
+            "_features_rest": "ff7da0c3d724d8f0ad54c0eb97b77aff457b14e62bfbf75ddbfb4e2e53bac851",
+            "_opacity": "821df0dd3b16e612d677dcdb918e14356071283ffbfe4907baedded95584f540",
+            "_scaling": "c714ecfd745a16ceceb2630447f62065f5b377f2e3c862a95706331716a3b86c",
+            "_rotation": "ed1c1d9c29b89df28aeea87ff757297d07c5e4301a538e519bb7d10c23ca814d",
+            "filter_3D": "181653eba5d7e283e94f67bea078f5f31b1b79ecaf2eeefcf67b0e6752af1d72"
+          },
+          "new_reexport": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "三机位左右场景布局一致。Removed保留亮色折片状残留；GraftGS恢复条纹桌布覆盖，但中末机位仍能看到补片边缘、条纹弯折及小块深色边界。仅查看RGB，未据此宣称真实几何平整。"
+    },
+    "bag": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "bag",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "181b64d8d8da2a77b2a777305fdb63ee854aed12f946e12149a685e038df7e5f",
+              "_features_dc": "4d59a4c0e762d7cf477046f244f35addc408666f8f0f80b13cab562cf80fe6ba",
+              "_features_rest": "f48ff4daac0370cf7d98c87ffc7e144b10a605988e782b7d6cd1ee1e72fd3a19",
+              "_opacity": "d05d90d084aea5ae043e670ebaebd5d85b38f0b2bdfe5847ff3ca3bc03bbb378",
+              "_scaling": "1d8b1715e1701389d90e4368dd206c5d25c86a23805c12234615ffa5d339e18a",
+              "_rotation": "8b66ca2d55a2858cad98bbc6d860e3f01be0bf45e80cbe11d31c2f9848e2e21d",
+              "filter_3D": "0c22b5b6ce83a7667d8265c770e4c182e87a134ffd787155c7f4a10d81cc0293"
+            },
+            "state_fingerprint": "03f2dab2718a428db6bf35ae0bc0dff85965dc7d0f36bc4d7b94c17c4443ff93",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 13.695956356998067,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "109e6735f01f467d544843de7b5f80d63172e5d940ec48c6e225b67399bb8d59",
+              "_features_dc": "825ca681dc41744c06c220dadfc805418a3184a3cef1348167bda2d42e6584bd",
+              "_features_rest": "7d4e4d1b32e60293ae38822596619419ce6ca0bb9acc0fed5e29d79e5fd4f55d",
+              "_opacity": "1da36df6323b74b888bed88840e0d233712d66259fcda3bfe820ba0612184847",
+              "_scaling": "5230a93b425e6505ebbb9452e8d836171f562168b12fedd944b236eb330c8f21",
+              "_rotation": "d518805e603c10499aa2b5fefd53288a85d4d551d1fb50b152db907e10e4cf0e",
+              "filter_3D": "e00a25977aec2eaa7ad5ef07be6ead2f131f353b9307e85671d6a39c11b25dcb"
+            },
+            "state_fingerprint": "df0736384eba8217c1d55df608fca9816459555172eaf295716a2eb739f9f750",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 17.63171417999547,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 32.83715160400607
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "0a9b305fa0408a0cb653f1af7fee68ca31ae6b523a9865589288f7b3277457bc",
+          "point_count": 1583871,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "181b64d8d8da2a77b2a777305fdb63ee854aed12f946e12149a685e038df7e5f",
+            "_features_dc": "4d59a4c0e762d7cf477046f244f35addc408666f8f0f80b13cab562cf80fe6ba",
+            "_features_rest": "f48ff4daac0370cf7d98c87ffc7e144b10a605988e782b7d6cd1ee1e72fd3a19",
+            "_opacity": "d05d90d084aea5ae043e670ebaebd5d85b38f0b2bdfe5847ff3ca3bc03bbb378",
+            "_scaling": "1d8b1715e1701389d90e4368dd206c5d25c86a23805c12234615ffa5d339e18a",
+            "_rotation": "8b66ca2d55a2858cad98bbc6d860e3f01be0bf45e80cbe11d31c2f9848e2e21d",
+            "filter_3D": "0c22b5b6ce83a7667d8265c770e4c182e87a134ffd787155c7f4a10d81cc0293"
+          },
+          "state_fingerprint": "03f2dab2718a428db6bf35ae0bc0dff85965dc7d0f36bc4d7b94c17c4443ff93",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 168,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 9.981012408388779e-05,
+            "scale_max": 4.470241069793701,
+            "opacity_min": 0.0005252796690911055,
+            "opacity_max": 0.9999052286148071,
+            "quaternion_norm_min": 0.4848076105117798,
+            "quaternion_norm_max": 3.007915496826172
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a",
+          "point_count": 1637664,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "109e6735f01f467d544843de7b5f80d63172e5d940ec48c6e225b67399bb8d59",
+            "_features_dc": "825ca681dc41744c06c220dadfc805418a3184a3cef1348167bda2d42e6584bd",
+            "_features_rest": "7d4e4d1b32e60293ae38822596619419ce6ca0bb9acc0fed5e29d79e5fd4f55d",
+            "_opacity": "1da36df6323b74b888bed88840e0d233712d66259fcda3bfe820ba0612184847",
+            "_scaling": "5230a93b425e6505ebbb9452e8d836171f562168b12fedd944b236eb330c8f21",
+            "_rotation": "d518805e603c10499aa2b5fefd53288a85d4d551d1fb50b152db907e10e4cf0e",
+            "filter_3D": "e00a25977aec2eaa7ad5ef07be6ead2f131f353b9307e85671d6a39c11b25dcb"
+          },
+          "state_fingerprint": "df0736384eba8217c1d55df608fca9816459555172eaf295716a2eb739f9f750",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 9.559470345266163e-05,
+            "scale_max": 4.127532005310059,
+            "opacity_min": 3.052303654271782e-08,
+            "opacity_max": 0.9998602867126465,
+            "quaternion_norm_min": 0.459842324256897,
+            "quaternion_norm_max": 3.585850238800049
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "三个机位中Removed中心有黑色模糊残留，GraftGS呈现木纹桌面；补全区域仍有灰色调差、模糊纹理和少量暗点。周边桌椅构图对应。"
+    },
+    "car": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "car",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c",
+              "_features_dc": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6",
+              "_features_rest": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30",
+              "_opacity": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef",
+              "_scaling": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8",
+              "_rotation": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5",
+              "filter_3D": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+            },
+            "state_fingerprint": "a93c4c7b41b3b32e9c3e50dc518e17f821298ec2641e99eff5c4e8fbbbccf8bb",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 22.938305404037237,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+              "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+              "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+              "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+              "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+              "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+              "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+            },
+            "state_fingerprint": "87c6a505d89211937ce545e0ac983e463f2ee52e252f48bf05ad3c87056aabef",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 33.92717471398646,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 59.024211808049586
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "2285e25756a642c50a02b6b274fcab0d8b42a0ddb7f8c541b27066edd8be04e9",
+          "point_count": 3095318,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c",
+            "_features_dc": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6",
+            "_features_rest": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30",
+            "_opacity": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef",
+            "_scaling": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8",
+            "_rotation": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5",
+            "filter_3D": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+          },
+          "state_fingerprint": "a93c4c7b41b3b32e9c3e50dc518e17f821298ec2641e99eff5c4e8fbbbccf8bb",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 196,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00010280333663104102,
+            "scale_max": 5.6151838302612305,
+            "opacity_min": 0.0005702860071323812,
+            "opacity_max": 0.9998909831047058,
+            "quaternion_norm_min": 0.500018835067749,
+            "quaternion_norm_max": 3.835402488708496
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "0bc9b6a6032b35cd2d7981e374ec450bd110049826bdeb797ccfffed415c79ee",
+          "point_count": 3580999,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+            "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+            "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+            "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+            "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+            "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+            "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+          },
+          "state_fingerprint": "87c6a505d89211937ce545e0ac983e463f2ee52e252f48bf05ad3c87056aabef",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 5.938113827141933e-05,
+            "scale_max": 2.8472671508789062,
+            "opacity_min": 5.0685507346770464e-08,
+            "opacity_max": 0.9998789429664612,
+            "quaternion_norm_min": 0.4691760540008545,
+            "quaternion_norm_max": 4.410778522491455
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed有大片黑色删除残留；GraftGS路砖覆盖可见，但中心边缘仍有弧形细线、彩色/深色碎片及纹理不连续，三个机位均原样保留。"
+    },
+    "cone_red": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "cone_red",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4",
+              "_features_dc": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f",
+              "_features_rest": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c",
+              "_opacity": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110",
+              "_scaling": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0",
+              "_rotation": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b",
+              "filter_3D": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+            },
+            "state_fingerprint": "6f6c6abc0c5cb738fff1fae1734b138665cd154208c1fc9ae2f859ccaf62ace6",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 30.827733084966894,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+              "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+              "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+              "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+              "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+              "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+              "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+            },
+            "state_fingerprint": "3a86549ac08c0fcc33cf3783a0a04344e5d3f0a3d2ca255071a2481c0126dfee",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 40.60465199401369,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 73.89344491699012
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "fbe194a84d72a7ebe8be4073405577a16d15fc13ad40af9d6b14ec59a5cb4e23",
+          "point_count": 4179010,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "3d1d1dd9fb315e014619b7f70edd49b0cdb585904489782ea7e472fdc99532e4",
+            "_features_dc": "f7b096ed95f40bd0246d68cacb33086e91925c92ab5e9acc614e94d08d1a773f",
+            "_features_rest": "4d48a90982aa2c406d83f8be1dd9e7e35bc6604b3a5fd6e69ca44f1c43cee66c",
+            "_opacity": "23a626705d969abb32594d82496b1baa9b57521061d47d7632158b4010504110",
+            "_scaling": "6dc42f17699e38b943342ad45b5fa9960373e6e9845e1f993d7ca249cc86bcf0",
+            "_rotation": "c6e14d82f218c506d4defc1e2ac4edc3a512bc7bfe120bd69a463d158682633b",
+            "filter_3D": "ee2315b792ffcb5fb410ce60cabffc8287e9efa45ec7fdf9b42d9782310a989f"
+          },
+          "state_fingerprint": "6f6c6abc0c5cb738fff1fae1734b138665cd154208c1fc9ae2f859ccaf62ace6",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 74,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.0009115816210396588,
+            "scale_max": 12.915281295776367,
+            "opacity_min": 0.0007203142740763724,
+            "opacity_max": 0.9996646642684937,
+            "quaternion_norm_min": 0.46503111720085144,
+            "quaternion_norm_max": 3.6985857486724854
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "80b4b23b447adbe8842dace4a87b829d0d3de20c91baa996948c4494c920cc30",
+          "point_count": 4287074,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "cf6df09ded992b830f31459a53c8ec4c1445e5b0d5852ea0dd976574dbc3ed24",
+            "_features_dc": "f90d0373322084c2074b0ab37eed30d146dcc90e6238730e4721a6c3b80dfee8",
+            "_features_rest": "c37ab2b6b38d276bc4cbf922ca9bd539e6b8e24a41a386bf27ba73b1391d0968",
+            "_opacity": "28eaa45ecfec84232381529674d36c26620ea433dbb378f04c4d43062c3b7513",
+            "_scaling": "dc15bc2c14a752811c62f142946c82c0a98034459dad318604c5982b8787ce06",
+            "_rotation": "969046537c74f35982b48b523a5c657858219a82e302681eab50ed1da5351d77",
+            "filter_3D": "c19a399104045a37658f9c80111302ac93c1b2a022ac79598943844b3ed5783e"
+          },
+          "state_fingerprint": "3a86549ac08c0fcc33cf3783a0a04344e5d3f0a3d2ca255071a2481c0126dfee",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00020830181892961264,
+            "scale_max": 7.43319034576416,
+            "opacity_min": 2.816645583436639e-08,
+            "opacity_max": 0.9997581243515015,
+            "quaternion_norm_min": 0.4633074104785919,
+            "quaternion_norm_max": 3.7928991317749023
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed角部有红黑残片；GraftGS覆盖后蓝色纹理向黑色框边延伸，中机位可见明显翘片外观，末机位仍有红色细线和接缝。没有为展示再裁点或改像素。"
+    },
+    "cone_yellow": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "cone_yellow",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "babf6a205db75f2273b45455cce630e43863c75fd7ec209a7437d4ccc5c4986b",
+              "_features_dc": "4932d7a6e3bf75a2674396e3db84756e73438a26c2f544295b294ffad0d6e1d5",
+              "_features_rest": "a5bd3058d22d9017a14172f13109a1f182e5cb7f2669f65e7126761999f46a09",
+              "_opacity": "d6f51752356955bfff6aa61b2307e9c939be80b04ffdeb54535ff13fbd54dc3a",
+              "_scaling": "a4bb9f6aa51ede8f62a0ae3ea4c962fce6ac04810181f9304c830a3bf2f1668f",
+              "_rotation": "e6709c8815d2a8668c8b906d881b45477f62bd6544d95497ce0e9f3027abd71b",
+              "filter_3D": "7e57186f424572781b82e325ea81bd9d1dea0e1f8ef59b800c01ea01981e7aec"
+            },
+            "state_fingerprint": "3b7cb48eda1e0febcd90116a6f116db1bef866f5f8e3666a1998c38b52d8f4a5",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 19.010286881006323,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "d8c8d8abbb9ffbb82f972dda9560890ee9c8c6c6d5766d108b3ed390ccc5fa58",
+              "_features_dc": "67026dc0eb39ecb57d2d573e9be98637996a17667011c7429895479cca34b607",
+              "_features_rest": "8c250f7f6d478cd3bd3ee8dd66cd79ceaf685e2d2f954e94a443d5f47c1aa8c1",
+              "_opacity": "ba57734131dd3ff208e29e1586446c7f59c45dfaf3c9978fa650ca992c88a743",
+              "_scaling": "4bd32670178be17d5912dca32bcb8275c3fff88c3a6ed91725ceef6bc8a7215f",
+              "_rotation": "8591c9d8114800a972e9d5a59bafb6ab71125707b63c8c17d3ccb30394f55cc7",
+              "filter_3D": "625e3c858118283de0fbc296b616fe5fb3843ee8990d559e8b2dd4bc6b6f2b36"
+            },
+            "state_fingerprint": "5deab94516056f686b36c844728a6b713d3b80f0534711750bcaccfcc19b8f65",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 25.511623871978372,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 46.19535933196312
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "be8a88db053eab7ca525c4f86479acc75a8cd473a551a29c5763aca7594306cb",
+          "point_count": 2586230,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "babf6a205db75f2273b45455cce630e43863c75fd7ec209a7437d4ccc5c4986b",
+            "_features_dc": "4932d7a6e3bf75a2674396e3db84756e73438a26c2f544295b294ffad0d6e1d5",
+            "_features_rest": "a5bd3058d22d9017a14172f13109a1f182e5cb7f2669f65e7126761999f46a09",
+            "_opacity": "d6f51752356955bfff6aa61b2307e9c939be80b04ffdeb54535ff13fbd54dc3a",
+            "_scaling": "a4bb9f6aa51ede8f62a0ae3ea4c962fce6ac04810181f9304c830a3bf2f1668f",
+            "_rotation": "e6709c8815d2a8668c8b906d881b45477f62bd6544d95497ce0e9f3027abd71b",
+            "filter_3D": "7e57186f424572781b82e325ea81bd9d1dea0e1f8ef59b800c01ea01981e7aec"
+          },
+          "state_fingerprint": "3b7cb48eda1e0febcd90116a6f116db1bef866f5f8e3666a1998c38b52d8f4a5",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.0010299888672307134,
+            "scale_max": 2.8188774585723877,
+            "opacity_min": 0.001167437294498086,
+            "opacity_max": 0.9996781945228577,
+            "quaternion_norm_min": 0.433896541595459,
+            "quaternion_norm_max": 3.049941062927246
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "b4707ab305e19073c6b1edd02a65f2615e09e8808e7a3fd5965cf30aaa30bb90",
+          "point_count": 2706541,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "d8c8d8abbb9ffbb82f972dda9560890ee9c8c6c6d5766d108b3ed390ccc5fa58",
+            "_features_dc": "67026dc0eb39ecb57d2d573e9be98637996a17667011c7429895479cca34b607",
+            "_features_rest": "8c250f7f6d478cd3bd3ee8dd66cd79ceaf685e2d2f954e94a443d5f47c1aa8c1",
+            "_opacity": "ba57734131dd3ff208e29e1586446c7f59c45dfaf3c9978fa650ca992c88a743",
+            "_scaling": "4bd32670178be17d5912dca32bcb8275c3fff88c3a6ed91725ceef6bc8a7215f",
+            "_rotation": "8591c9d8114800a972e9d5a59bafb6ab71125707b63c8c17d3ccb30394f55cc7",
+            "filter_3D": "625e3c858118283de0fbc296b616fe5fb3843ee8990d559e8b2dd4bc6b6f2b36"
+          },
+          "state_fingerprint": "5deab94516056f686b36c844728a6b713d3b80f0534711750bcaccfcc19b8f65",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00010707080218708143,
+            "scale_max": 17.03058624267578,
+            "opacity_min": 6.7435430572970745e-09,
+            "opacity_max": 0.9996689558029175,
+            "quaternion_norm_min": 0.48141562938690186,
+            "quaternion_norm_max": 3.4518094062805176
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "GraftGS较Removed显露台阶及铺砖，但台阶立面局部有三角形拼接、模糊边界与细线，尤其正向中机位可辨。三机位相同构图。"
+    },
+    "doppelherz": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "doppelherz",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "6d1265d1ec12d0154e8feabe6448043270f957f65caceeb8a708d04536776ad9",
+              "_features_dc": "808fd699f584ce3c30021be3ee17a817a8d828fe464b62d023ab20d093d0e0e3",
+              "_features_rest": "ffa5c655905154857a82b5a861de71b2039dca4edcd9c43a96a0eb8411cb752f",
+              "_opacity": "cf6ed47ece5ae94c0e034581efa50337b421d4cc5993ac2c23acf41e67a9e5c8",
+              "_scaling": "853339b8211e166ebafbb5ba5043c0a03e62011d4dd10c379cfd60ecb93256d6",
+              "_rotation": "1930acf5e78f4dde9ad6b60ad5dca29e866ba51c6303eae1e77d3ae11f51de6d",
+              "filter_3D": "9c8998445079c28ef4536cbef0176a6669d71c989d6a643508a436b6cc6938b0"
+            },
+            "state_fingerprint": "5c2cac0bf1e121fe4ea8605d7021fc3d6f179ea9fc4c56ef990978a030f74f8c",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 12.790109706984367,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e",
+              "_features_dc": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824",
+              "_features_rest": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a",
+              "_opacity": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e",
+              "_scaling": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30",
+              "_rotation": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704",
+              "filter_3D": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+            },
+            "state_fingerprint": "40f35ea45748bd7f18590cdc7b9723f734748e64b219ffdbd0eef900dc60f4c5",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 17.22588313499,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 31.270387694006786
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "96f3dc741e1e5f79aef86d1ca84d02615f15a886889a67ca6e8e12be1cf467b2",
+          "point_count": 1757720,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "6d1265d1ec12d0154e8feabe6448043270f957f65caceeb8a708d04536776ad9",
+            "_features_dc": "808fd699f584ce3c30021be3ee17a817a8d828fe464b62d023ab20d093d0e0e3",
+            "_features_rest": "ffa5c655905154857a82b5a861de71b2039dca4edcd9c43a96a0eb8411cb752f",
+            "_opacity": "cf6ed47ece5ae94c0e034581efa50337b421d4cc5993ac2c23acf41e67a9e5c8",
+            "_scaling": "853339b8211e166ebafbb5ba5043c0a03e62011d4dd10c379cfd60ecb93256d6",
+            "_rotation": "1930acf5e78f4dde9ad6b60ad5dca29e866ba51c6303eae1e77d3ae11f51de6d",
+            "filter_3D": "9c8998445079c28ef4536cbef0176a6669d71c989d6a643508a436b6cc6938b0"
+          },
+          "state_fingerprint": "5c2cac0bf1e121fe4ea8605d7021fc3d6f179ea9fc4c56ef990978a030f74f8c",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 709,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00010072312579723075,
+            "scale_max": 36.41719436645508,
+            "opacity_min": 0.000658010714687407,
+            "opacity_max": 0.9998863935470581,
+            "quaternion_norm_min": 0.419259250164032,
+            "quaternion_norm_max": 3.8483808040618896
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "384931d2d43cea771cf8528332b0a3aaff31d3ddaf4fdeb518069bb6cebd3bd6",
+          "point_count": 1856857,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e",
+            "_features_dc": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824",
+            "_features_rest": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a",
+            "_opacity": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e",
+            "_scaling": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30",
+            "_rotation": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704",
+            "filter_3D": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+          },
+          "state_fingerprint": "40f35ea45748bd7f18590cdc7b9723f734748e64b219ffdbd0eef900dc60f4c5",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 9.603724902262911e-05,
+            "scale_max": 26.72146987915039,
+            "opacity_min": 2.569175627797904e-08,
+            "opacity_max": 0.9999189972877502,
+            "quaternion_norm_min": 0.43718767166137695,
+            "quaternion_norm_max": 3.2401556968688965
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed桌布中央有浅色变形残留；GraftGS格纹覆盖更连续，局部格纹仍有轻微弯曲/错接。周围两件立放物体及桌椅在三个机位均可见。"
+    },
+    "fruits": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "fruits",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "7eae30c85c141a73fb78bca56a98809a4e7e02143b6c35386048e6e03c7e2dcc",
+              "_features_dc": "afd4d0eb0259bc83cae39a08d03832b3cdd866d155e643e4c4c8137aa0c65851",
+              "_features_rest": "be88612932f732bf690b86ec7d5b287a24daed34913f987671aa5cc8f132c049",
+              "_opacity": "e2b38ddfef914c3c66f82099aa90ffec1c49fc81ad15aff48f3faad3981fa7d7",
+              "_scaling": "e07930def426b04f1f664e7622845d338f843407a2d6bb42d5baf1e7fc5d20fa",
+              "_rotation": "4ff05319161990a0e7a4cddbcc2e75f3e8df349de23a44f28d06ab9f6a007d7f",
+              "filter_3D": "748d75ed2ada99c8aa5d2b00b207b2e15363d572d02844c9e4aa4c9bafe39769"
+            },
+            "state_fingerprint": "058542818fb8f6e797549ac27b4c77bf22e6dffe6ddf5a5524121d4ad70d00e9",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 5.119447283970658,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "94deb39af80f801311a035cf97e3f52a3d25cc06643be177338a58df181ec85a",
+              "_features_dc": "a654c63718ceb0eb959705499aae68373f69cdf423c6ba3b1188ad90306287a6",
+              "_features_rest": "e2bdbf844adb303af9cb86a6f03f00340be40f6a4d89d3175369a1cefc7cb7cf",
+              "_opacity": "fcacccca06d6c9d7239b5550286699ca9519134d58b99757eca79f31b3c682b3",
+              "_scaling": "129483302b5fffa5e0c2c0cf3eadaaab81b77e39480eb0fe175efab87e559d48",
+              "_rotation": "06605e879a18d34e534ffb297023a9ae347a23837399474f5b0812bae257ba16",
+              "filter_3D": "fae5537cd5881e5c7ef0db89ab475349d7198d3b97fb0d6f689e5dd8c49a2330"
+            },
+            "state_fingerprint": "f8cb07f17711ed5ae1596f97f26df3df2c7ac6c3e38d8c7bfd36100ec28fb7fc",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 7.382809014990926,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 13.263023270003032
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "41c9aa2d6d6a787cbd4d84f1d20101f2044370589d0b314f554067dd42800487",
+          "point_count": 951737,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "7eae30c85c141a73fb78bca56a98809a4e7e02143b6c35386048e6e03c7e2dcc",
+            "_features_dc": "afd4d0eb0259bc83cae39a08d03832b3cdd866d155e643e4c4c8137aa0c65851",
+            "_features_rest": "be88612932f732bf690b86ec7d5b287a24daed34913f987671aa5cc8f132c049",
+            "_opacity": "e2b38ddfef914c3c66f82099aa90ffec1c49fc81ad15aff48f3faad3981fa7d7",
+            "_scaling": "e07930def426b04f1f664e7622845d338f843407a2d6bb42d5baf1e7fc5d20fa",
+            "_rotation": "4ff05319161990a0e7a4cddbcc2e75f3e8df349de23a44f28d06ab9f6a007d7f",
+            "filter_3D": "748d75ed2ada99c8aa5d2b00b207b2e15363d572d02844c9e4aa4c9bafe39769"
+          },
+          "state_fingerprint": "058542818fb8f6e797549ac27b4c77bf22e6dffe6ddf5a5524121d4ad70d00e9",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00024362094700336456,
+            "scale_max": 18.178607940673828,
+            "opacity_min": 0.000839519954752177,
+            "opacity_max": 0.9999058842658997,
+            "quaternion_norm_min": 0.4822635054588318,
+            "quaternion_norm_max": 3.1635501384735107
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "35aba4eefbd89045495f2cbcfa938d901c74518889f6e5a20bc52300efc80252",
+          "point_count": 993310,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "94deb39af80f801311a035cf97e3f52a3d25cc06643be177338a58df181ec85a",
+            "_features_dc": "a654c63718ceb0eb959705499aae68373f69cdf423c6ba3b1188ad90306287a6",
+            "_features_rest": "e2bdbf844adb303af9cb86a6f03f00340be40f6a4d89d3175369a1cefc7cb7cf",
+            "_opacity": "fcacccca06d6c9d7239b5550286699ca9519134d58b99757eca79f31b3c682b3",
+            "_scaling": "129483302b5fffa5e0c2c0cf3eadaaab81b77e39480eb0fe175efab87e559d48",
+            "_rotation": "06605e879a18d34e534ffb297023a9ae347a23837399474f5b0812bae257ba16",
+            "filter_3D": "fae5537cd5881e5c7ef0db89ab475349d7198d3b97fb0d6f689e5dd8c49a2330"
+          },
+          "state_fingerprint": "f8cb07f17711ed5ae1596f97f26df3df2c7ac6c3e38d8c7bfd36100ec28fb7fc",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00017339391342829913,
+            "scale_max": 18.178607940673828,
+            "opacity_min": 2.06115369216775e-09,
+            "opacity_max": 0.9999058842658997,
+            "quaternion_norm_min": 0.37761420011520386,
+            "quaternion_norm_max": 3.1635501384735107
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed在桌布色块交界处有矩形模糊残片；GraftGS覆盖该区域，其他水果在三个机位中仍可见。补片较平滑，色块分界和局部纹理仍非完美；末视角真实ID test_test_IMG_2365保持。"
+    },
+    "garden_toys": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "garden_toys",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "dcaf2efed64297cd445ecddae6f90a5b59eaf4ab3ffeff55fdde7f27731e006e",
+              "_features_dc": "75773f9389bd93141a15f9a34c37c7c5e3b8d4efe5df21de9b71429deab6e768",
+              "_features_rest": "6f1913c170abd5ddecdad656854b020f96b0f61963b82d59e127984816c5e22a",
+              "_opacity": "52423f01bfbcdafd190b9192480709a8897c20231f0bfd6bb3f8ba5a2ea9968f",
+              "_scaling": "fdec37b7d6163e2a7316f3dd9b6e8f79bb52412d325ed0249d342d4cd4fadb22",
+              "_rotation": "65f7dab00bb560ed113a6668d1efa4c5b3bdcfba6c7134ec1459283a639fb671",
+              "filter_3D": "9b1bab1ab23f755015ef29d9f73d84f3ce8be5780439ded5095134613cdf6621"
+            },
+            "state_fingerprint": "683aca1d27242a452d92b116d7fe0474b91cf8784842018e07cad77e03e63d41",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 18.98246869200375,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "d3327212415b1e20980c15ea6691c401452b671cd32f9ac128c6c445ce9e1b08",
+              "_features_dc": "e4ab6a766de12c08efb69814f83678fff68259d2b136a8b4d3431a762de1ff3e",
+              "_features_rest": "83310702f87e9fcd112405426cb70c3b49014fdbde01cead32eb054cfcdb5227",
+              "_opacity": "b9a681d15739f1f41f22eff2100461275b52ed49315a0d91c1c286c3cad0c061",
+              "_scaling": "331a843b85c5c6f2c1d63def838f173f7f3fb4135809ec10431bb9f09ddbf913",
+              "_rotation": "8b11df44babd4b39e0de15aa83e0fe0b718f73445eb804b3b2e75f59c4a8a801",
+              "filter_3D": "aa47a1915c4642857a872bef917158defeaae97d3a7a9bc1d295f5051b9886d9"
+            },
+            "state_fingerprint": "fc238d74e2152ed25b4c6514d92cb69a4f19bf73c9606b977a8ed177ee7dff19",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 24.356149644008838,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 45.009178865992
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "2f3aa7d56cb94f640fcacaaedb074c4cd02ea59ef0315faaf42fdaa1dc16bfef",
+          "point_count": 2593060,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "dcaf2efed64297cd445ecddae6f90a5b59eaf4ab3ffeff55fdde7f27731e006e",
+            "_features_dc": "75773f9389bd93141a15f9a34c37c7c5e3b8d4efe5df21de9b71429deab6e768",
+            "_features_rest": "6f1913c170abd5ddecdad656854b020f96b0f61963b82d59e127984816c5e22a",
+            "_opacity": "52423f01bfbcdafd190b9192480709a8897c20231f0bfd6bb3f8ba5a2ea9968f",
+            "_scaling": "fdec37b7d6163e2a7316f3dd9b6e8f79bb52412d325ed0249d342d4cd4fadb22",
+            "_rotation": "65f7dab00bb560ed113a6668d1efa4c5b3bdcfba6c7134ec1459283a639fb671",
+            "filter_3D": "9b1bab1ab23f755015ef29d9f73d84f3ce8be5780439ded5095134613cdf6621"
+          },
+          "state_fingerprint": "683aca1d27242a452d92b116d7fe0474b91cf8784842018e07cad77e03e63d41",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 4,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.001070737256668508,
+            "scale_max": 4.258965969085693,
+            "opacity_min": 0.0010109194554388523,
+            "opacity_max": 0.9998916983604431,
+            "quaternion_norm_min": 0.47281602025032043,
+            "quaternion_norm_max": 3.021627426147461
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "b7e2973b0969d4928079bbfcca5c1f4e9ea18221a5184cf4c68445d9d035a06e",
+          "point_count": 2601061,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "d3327212415b1e20980c15ea6691c401452b671cd32f9ac128c6c445ce9e1b08",
+            "_features_dc": "e4ab6a766de12c08efb69814f83678fff68259d2b136a8b4d3431a762de1ff3e",
+            "_features_rest": "83310702f87e9fcd112405426cb70c3b49014fdbde01cead32eb054cfcdb5227",
+            "_opacity": "b9a681d15739f1f41f22eff2100461275b52ed49315a0d91c1c286c3cad0c061",
+            "_scaling": "331a843b85c5c6f2c1d63def838f173f7f3fb4135809ec10431bb9f09ddbf913",
+            "_rotation": "8b11df44babd4b39e0de15aa83e0fe0b718f73445eb804b3b2e75f59c4a8a801",
+            "filter_3D": "aa47a1915c4642857a872bef917158defeaae97d3a7a9bc1d295f5051b9886d9"
+          },
+          "state_fingerprint": "fc238d74e2152ed25b4c6514d92cb69a4f19bf73c9606b977a8ed177ee7dff19",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.0007915872265584767,
+            "scale_max": 4.689814567565918,
+            "opacity_min": 0.0007110193837434053,
+            "opacity_max": 0.9998916983604431,
+            "quaternion_norm_min": 0.46391135454177856,
+            "quaternion_norm_max": 3.021627426147461
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed中央为黑色残留；GraftGS中央仍有明显矩形叶色拉伸片，中末机位尤其清楚。周围玩偶与场景布局对应；此可见伪影保留，不作为无残留成品描述。"
+    },
+    "redbull": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "redbull",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "272120d57e5389483d442e97a3e397f8444e2284b98226e813ba192b835c293c",
+              "_features_dc": "57076e7abe8780e86e2fa77cd76a7ed6e8d2de35f0985c44fd2264a25af94073",
+              "_features_rest": "575925c5d2cedb750da52deda2095da717b2b92f5843c6880aebcef47742b1d3",
+              "_opacity": "f2d2ca0dfb6e56af928db57a6741145904abf8580dcec084d2de0f517aa80857",
+              "_scaling": "28294c071348fdaa003da42bf27c8250f2a37fb5b700937ac51dfb03afd2b1a2",
+              "_rotation": "9462bbf8c0a3a509d1b8070edeb294d2823d5ac09e2390ae8b721db3958d374c",
+              "filter_3D": "4b65a4c37fa9b22feb2b5d15502e98d3cbf11082a2e8de7f47e3f75e7e133b3b"
+            },
+            "state_fingerprint": "46b05c721f7cae1bc601074697e9316803e391114ae0bc4ddd6a451df8884704",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 14.433284225000534,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "0b682b81f31618370bd090ef3b98835b76476da37364bc26e68abd5229538fa6",
+              "_features_dc": "1311693f1d8ccc65b0ebd4131847cb9644e6612b80938cbbc54c9b33eea7adeb",
+              "_features_rest": "ec4936362068db88c11ad081c9a5fe98a623e31e229661670f279175fbaa733c",
+              "_opacity": "0ef0a4b83a1d3c122695daefddc80c84d577215338481d1839811b3f5639abeb",
+              "_scaling": "232fdffca4bded9b465ed3ff0d7db1ccdc92f69c30a475601b6ed7b01773f362",
+              "_rotation": "5ed651178d44e37dcbcfc88cd9b580f7e7aefb3181cebd5638f0ccb23c51c7fe",
+              "filter_3D": "ec1bdcd0af905dab45ce77d960c6684a4b951feb49da8f9ecd73045e4841850b"
+            },
+            "state_fingerprint": "e2309db295ada698eb5baa12e77a221644aee24fa5a911bf89812166e3300720",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 18.77863871998852,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 34.593161144002806
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "62e34871f9e931112b495ebb7d17c230d2f16ec1b9c4d3d05814dbdb7dcb405e",
+          "point_count": 1973943,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "272120d57e5389483d442e97a3e397f8444e2284b98226e813ba192b835c293c",
+            "_features_dc": "57076e7abe8780e86e2fa77cd76a7ed6e8d2de35f0985c44fd2264a25af94073",
+            "_features_rest": "575925c5d2cedb750da52deda2095da717b2b92f5843c6880aebcef47742b1d3",
+            "_opacity": "f2d2ca0dfb6e56af928db57a6741145904abf8580dcec084d2de0f517aa80857",
+            "_scaling": "28294c071348fdaa003da42bf27c8250f2a37fb5b700937ac51dfb03afd2b1a2",
+            "_rotation": "9462bbf8c0a3a509d1b8070edeb294d2823d5ac09e2390ae8b721db3958d374c",
+            "filter_3D": "4b65a4c37fa9b22feb2b5d15502e98d3cbf11082a2e8de7f47e3f75e7e133b3b"
+          },
+          "state_fingerprint": "46b05c721f7cae1bc601074697e9316803e391114ae0bc4ddd6a451df8884704",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 382,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 9.942341421265155e-05,
+            "scale_max": 6.698558330535889,
+            "opacity_min": 0.0005482332780957222,
+            "opacity_max": 0.9997233152389526,
+            "quaternion_norm_min": 0.4658680558204651,
+            "quaternion_norm_max": 3.5488343238830566
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "490e426c12b23c87e013bf1bfcaffccf584e068c925b38cf9e50f1e3b1dbcaac",
+          "point_count": 2023518,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "0b682b81f31618370bd090ef3b98835b76476da37364bc26e68abd5229538fa6",
+            "_features_dc": "1311693f1d8ccc65b0ebd4131847cb9644e6612b80938cbbc54c9b33eea7adeb",
+            "_features_rest": "ec4936362068db88c11ad081c9a5fe98a623e31e229661670f279175fbaa733c",
+            "_opacity": "0ef0a4b83a1d3c122695daefddc80c84d577215338481d1839811b3f5639abeb",
+            "_scaling": "232fdffca4bded9b465ed3ff0d7db1ccdc92f69c30a475601b6ed7b01773f362",
+            "_rotation": "5ed651178d44e37dcbcfc88cd9b580f7e7aefb3181cebd5638f0ccb23c51c7fe",
+            "filter_3D": "ec1bdcd0af905dab45ce77d960c6684a4b951feb49da8f9ecd73045e4841850b"
+          },
+          "state_fingerprint": "e2309db295ada698eb5baa12e77a221644aee24fa5a911bf89812166e3300720",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 9.938277798937634e-05,
+            "scale_max": 9.9014253616333,
+            "opacity_min": 2.4066400428068846e-08,
+            "opacity_max": 0.9997902512550354,
+            "quaternion_norm_min": 0.3338349163532257,
+            "quaternion_norm_max": 3.2469820976257324
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed桌面有长条亮暗残片；GraftGS桌布条纹大体连贯，但中末视角仍见细小棕/暗碎点及局部不连续。"
+    },
+    "toys": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "toys",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "22331cb41b1e7b27a6433292df44310af2f70bb5e988e56cfa7aaf9776f3cfa2",
+              "_features_dc": "63d54fe688021213361ce93e94a682c827c40bdad25c7bb683ef1f482febc177",
+              "_features_rest": "6aa4c23cdc0aeddfd690cdd04de1f39bd5c8d1d91f876472be31d36a7d4d76f1",
+              "_opacity": "e3ed7e1a098c94b59742516eaba3b03447d71d118cdf9d77aaf3542f2053d050",
+              "_scaling": "fa835ad5685eb87deb4a3968fe7afe18840674f8e16d3088ac35dff81c9fbf41",
+              "_rotation": "efd1387fc8d5afd4a393e185aaec22a795c6225c054cde9fded10436081334a2",
+              "filter_3D": "5d3cf3655de8a45329cfe537ba1abefdd168d379a94a05ca7148dcb7f4d4e75f"
+            },
+            "state_fingerprint": "9cd9009accfc856f33b34a1f5d963a8b56f5d90b13cd8e6f8849e2515940b36c",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 8.908352064958308,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "afacf07f9a92bfec0919a5880201b3529058031f6c453476c46d82a6cad6a518",
+              "_features_dc": "eabcaa834685f679b469f7a711c31e55d5c86bab3e063bbc3a1c5e061d89b163",
+              "_features_rest": "d9cc5f45425df801dbbe0b8b7ea657119b4243c2fb097ed3719053b537775799",
+              "_opacity": "3bc189f483ce8e5ae66b93235644947635c3bab88efe35ffeafe7e2c06b98b8e",
+              "_scaling": "803c0c39545664b3155ad806ebd930000eca7d9606427b3095ad8579d11dde9c",
+              "_rotation": "61c5ec1a7fa528c66dae4d4155a45d384b120799e90001564191dc06e2b360fb",
+              "filter_3D": "fe5e9243a0ab871fbe47161e7dc6386d1ecf94af52c64423c89d2e3a65c529a1"
+            },
+            "state_fingerprint": "46f43cc82709a6864c3debb7f9f8fa2c7f22502cfe53b335b19621793fa8e434",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 12.509044528007507,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 22.412855689995922
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "dd9aa1a24687b72fb3389265cbd9fdf3a791e08e0f29fbc510531135bfd4eb3b",
+          "point_count": 1219297,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "22331cb41b1e7b27a6433292df44310af2f70bb5e988e56cfa7aaf9776f3cfa2",
+            "_features_dc": "63d54fe688021213361ce93e94a682c827c40bdad25c7bb683ef1f482febc177",
+            "_features_rest": "6aa4c23cdc0aeddfd690cdd04de1f39bd5c8d1d91f876472be31d36a7d4d76f1",
+            "_opacity": "e3ed7e1a098c94b59742516eaba3b03447d71d118cdf9d77aaf3542f2053d050",
+            "_scaling": "fa835ad5685eb87deb4a3968fe7afe18840674f8e16d3088ac35dff81c9fbf41",
+            "_rotation": "efd1387fc8d5afd4a393e185aaec22a795c6225c054cde9fded10436081334a2",
+            "filter_3D": "5d3cf3655de8a45329cfe537ba1abefdd168d379a94a05ca7148dcb7f4d4e75f"
+          },
+          "state_fingerprint": "9cd9009accfc856f33b34a1f5d963a8b56f5d90b13cd8e6f8849e2515940b36c",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 59,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00010035806189989671,
+            "scale_max": 4.0949578285217285,
+            "opacity_min": 0.0007239587139338255,
+            "opacity_max": 0.9997584223747253,
+            "quaternion_norm_min": 0.4950774610042572,
+            "quaternion_norm_max": 2.9947092533111572
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "2a3c8c93e69767a599bccf422e87f5eb7577baef37c065adfa90f7e9e87b9cb8",
+          "point_count": 1345731,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "afacf07f9a92bfec0919a5880201b3529058031f6c453476c46d82a6cad6a518",
+            "_features_dc": "eabcaa834685f679b469f7a711c31e55d5c86bab3e063bbc3a1c5e061d89b163",
+            "_features_rest": "d9cc5f45425df801dbbe0b8b7ea657119b4243c2fb097ed3719053b537775799",
+            "_opacity": "3bc189f483ce8e5ae66b93235644947635c3bab88efe35ffeafe7e2c06b98b8e",
+            "_scaling": "803c0c39545664b3155ad806ebd930000eca7d9606427b3095ad8579d11dde9c",
+            "_rotation": "61c5ec1a7fa528c66dae4d4155a45d384b120799e90001564191dc06e2b360fb",
+            "filter_3D": "fe5e9243a0ab871fbe47161e7dc6386d1ecf94af52c64423c89d2e3a65c529a1"
+          },
+          "state_fingerprint": "46f43cc82709a6864c3debb7f9f8fa2c7f22502cfe53b335b19621793fa8e434",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.0001863126817625016,
+            "scale_max": 3.499570369720459,
+            "opacity_min": 5.0577551036212753e-08,
+            "opacity_max": 0.9999143481254578,
+            "quaternion_norm_min": 0.4888908565044403,
+            "quaternion_norm_max": 3.017932176589966
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed桌面有三处暗色残留；GraftGS木纹桌面仍有局部暗斑与纹理模糊，首视角中央可见。三机位构图及桌板方向一致。"
+    },
+    "truck": {
+      "complete": true,
+      "export_status": "new_full_state_export",
+      "server_or_existing_receipt": {
+        "complete": true,
+        "scene": "truck",
+        "models": {
+          "removed": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb",
+              "_features_dc": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a",
+              "_features_rest": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb",
+              "_opacity": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4",
+              "_scaling": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a",
+              "_rotation": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742",
+              "filter_3D": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+            },
+            "state_fingerprint": "e7de7289da9e1de5303e79f27856fbdf273720b629a8be5e3e34e2e1f5105b79",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 7.795227075985167,
+            "new_renders": 0
+          },
+          "graftgs": {
+            "complete": true,
+            "accepted_field_SHA256_match": true,
+            "independent_legacy_and_portable_reloads_match": true,
+            "seven_fields_reloaded": {
+              "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+              "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+              "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+              "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+              "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+              "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+              "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+            },
+            "state_fingerprint": "b6f7b0c27201de17a0d52e867406ed84daf619d6da85d3c37630dcbe55e64ff1",
+            "raw_Inf_logits_preserved": true,
+            "native_activation_CPU_finite": true,
+            "seconds": 10.974078767991159,
+            "new_renders": 0
+          }
+        },
+        "reference_count": 6,
+        "camera_count": 9,
+        "model_coordinates_unchanged": true,
+        "new_updates": 0,
+        "new_renders": 0,
+        "GT_RGB_reads": 0,
+        "seconds": 19.66044550796505
+      },
+      "local_models": {
+        "removed": {
+          "complete": true,
+          "PLY_SHA256": "bf386f47b6ea43eccdcea58a50cef67bcd647b57f0e790e64bd74db453fc36e7",
+          "point_count": 1069411,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "fa790b0de299a9a5ed04c03add1c5db8ca1502696fe1a2f3f7c92237e17e04fb",
+            "_features_dc": "c2b654f9068b7c97b0e3f0424952c34e7713993c130e7296c7a37ca18f8a255a",
+            "_features_rest": "28d0d60d9c3f16e197e51cf1099b76dc46566c421e4443cfd13968a5685528cb",
+            "_opacity": "441a81b726bbb79d22f8a8ce027232e323cb445bcb8cd9fdb5889cea7fe2c3d4",
+            "_scaling": "95a050e53415e691ec0b6197dcec59725d0f16be7dbc3cceb062381dea64248a",
+            "_rotation": "180ed6ede4a892b69527ef6782d4c6879cc5fafb40dbc9a551bb00506e6eb742",
+            "filter_3D": "6e7d31374f54f35e8b63fbb49c176ae0e89d4dc8d1d57a571480bb76929a0f18"
+          },
+          "state_fingerprint": "e7de7289da9e1de5303e79f27856fbdf273720b629a8be5e3e34e2e1f5105b79",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 6,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.0006372231291607022,
+            "scale_max": 4.126015663146973,
+            "opacity_min": 0.0007024208316579461,
+            "opacity_max": 0.999927282333374,
+            "quaternion_norm_min": 0.4937003552913666,
+            "quaternion_norm_max": 3.2075788974761963
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        },
+        "graftgs": {
+          "complete": true,
+          "PLY_SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+          "point_count": 1180790,
+          "all_63_float32_properties": true,
+          "seven_fields_SHA256": {
+            "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+            "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+            "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+            "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+            "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+            "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+            "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+          },
+          "state_fingerprint": "b6f7b0c27201de17a0d52e867406ed84daf619d6da85d3c37630dcbe55e64ff1",
+          "numeric_counts": {
+            "_xyz": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_dc": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_features_rest": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_opacity": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_scaling": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "_rotation": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            },
+            "filter_3D": {
+              "NaN": 0,
+              "positive_inf": 0,
+              "negative_inf": 0
+            }
+          },
+          "activated_fields_finite": true,
+          "activation_extrema_CPU_diagnostic": {
+            "scale_min": 0.00019459966279100627,
+            "scale_max": 5.891247272491455,
+            "opacity_min": 3.061819597860449e-08,
+            "opacity_max": 0.9999100565910339,
+            "quaternion_norm_min": 0.4811217486858368,
+            "quaternion_norm_max": 3.219813108444214
+          },
+          "all_centers_bounds_match": true,
+          "chunk_points": 32768,
+          "new_updates": 0,
+          "new_renders": 0,
+          "GPU_used": false
+        }
+      },
+      "reference_images_verified": 6,
+      "cameras_verified": 9,
+      "source_and_visible_artifacts_preserved": true,
+      "manual_reference_observation": "Removed有大块黑黄残留；GraftGS显露桌面，但可见大面积偏浅补片边界、餐垫附近黑块/细线及零散彩色点，三机位均保留。"
+    }
+  },
+  "new_full_PLYs": 20,
+  "new_PLY_point_count": 43223142,
+  "new_PLY_bytes": 10892262922,
+  "external_Cube_PLYs_reused": 2,
+  "new_reference_PNGs_byte_reused": 60,
+  "external_Cube_reference_PNGs_reused": 6,
+  "camera_presets_verified": 99,
+  "new_updates": 0,
+  "new_renders": 0,
+  "GT_RGB_reads": 0,
+  "GPU_used": false,
+  "server_CPU_affinity": [
+    0
+  ],
+  "server_math_threads": 1,
+  "server_export_seconds": 400.5981475849985,
+  "transfer_seconds": 1024.7969999999914,
+  "local_independent_verification_seconds": 101.51600000000326,
+  "all_original_source_SHA256_and_mtimes_unchanged": true,
+  "source_snapshots_checked": 127,
+  "server_export_receipt_SHA256": "a4327735d336025bee20b551b3acceb9a5362b73ca6bc5144bbef0da7f9c2ecb",
+  "all_new_models_independently_decoded_on_server_and_local": true,
+  "Cube_verification_scope": "Existing accepted seven-field decoder receipt reused; both complete PLY file SHAs freshly checked. No new Cube export or render.",
+  "native_reference_validation": "All 66 referenced PNG file and decoded RGB8 SHAs and native sizes verified. All 99 requested camera records exact.",
+  "visual_review": {
+    "boards": 11,
+    "unique_camera_views": 33,
+    "native_image_panes": 66,
+    "all_414_views_manually_reviewed": false,
+    "review_receipt_SHA256": "8649c449375b713fc1778b7c6e43a671fa9f3df88cda73a89aaeb087ed93d333"
+  },
+  "browser_render_equivalence_verified": false,
+  "browser_performance_measured": false,
+  "navigation_estimates": "Camera-axis least squares, not measured hole centers or GT. Null for unreliable estimates.",
+  "null_navigation_target_scenes": [],
+  "geometry_or_mask_modifications": false,
+  "website_code_modified": false,
+  "metadata_numeric_check": {
+    "original_camera_record_and_SHA_exact": true,
+    "derived_numeric_atol": 1e-12,
+    "derived_numeric_rtol": 1e-14,
+    "v1_equality_failure_preserved": true,
+    "Cube_successful_checks_reused": true,
+    "observed_derived_value_max_absolute_difference": 2.2737367544323206e-13,
+    "exported_files_not_rewritten_for_cross_platform_rounding": true
+  }
+}
