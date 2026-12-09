@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "format": "GRAFTGS1",
+  "sourceManifestSHA256": "a52a5ecf09b697f5f8970ad1ad3f126680d03a4fd4dfb1db331d2ad4dc113cfd",
+  "models": [
+    {
+      "id": "removed",
+      "scene": "bag",
+      "parts": [
+        {
+          "path": "models/bag/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "0cc925b2f1a1f4ae4708b644ca01b88562e4c2d1f62d0ec7f58a1bbffc074def"
+        },
+        {
+          "path": "models/bag/removed.gsc.gz.part01",
+          "bytes": 28691794,
+          "SHA256": "9e49003e871ba41c9008e6d0f8472d4dae1ea893a73748fe6292e1137f681c83"
+        }
+      ],
+      "points": 1583871,
+      "bytes": 79023442,
+      "SHA256": "33a19562f20412252fdb7b1f9783d5cbb2f2911e12bccf8e8abeb7a13f509621",
+      "sourceSHA256": "0a9b305fa0408a0cb653f1af7fee68ca31ae6b523a9865589288f7b3277457bc",
+      "sourceBytes": 399137049,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.027671244836621867,
+      "logScaleQuantizationMax": 0.005197352794375831,
+      "dcRGBQuantizationMax": 0.004062320554957699,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003457963466644287,
+      "decodedBytes": 101813404,
+      "seconds": 10.047
+    },
+    {
+      "id": "graftgs",
+      "scene": "bag",
+      "parts": [
+        {
+          "path": "models/bag/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "b58e8a3f2222931bd94603565654c299f2317b90fcf32c264d348482dc874c52"
+        },
+        {
+          "path": "models/bag/graftgs.gsc.gz.part01",
+          "bytes": 30172965,
+          "SHA256": "203df75c0d5f690ae4756d3f1f43f07f4b91f50d3b228fd9e8163021e4e763d2"
+        }
+      ],
+      "points": 1637664,
+      "bytes": 80504613,
+      "SHA256": "c7e086eac502d2105f38070d942be4b145f71124d5941eaac65b203ee0db689b",
+      "sourceSHA256": "0f57f489a0b2dae68a408cc6100d486623e97190cc394c1854e60d04658aee9a",
+      "sourceBytes": 412692885,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.028398808758279825,
+      "logScaleQuantizationMax": 0.004520937377989753,
+      "dcRGBQuantizationMax": 0.004013561501222507,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003102866467088461,
+      "decodedBytes": 105271348,
+      "seconds": 9.61
+    },
+    {
+      "id": "removed",
+      "scene": "car",
+      "parts": [
+        {
+          "path": "models/car/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "54eea4ce72f99db362544c3249045aa400931496f191261d26db597f4e75757c"
+        },
+        {
+          "path": "models/car/removed.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "0293772513a93af5fb7f42687be2c82b6042bb8022fd2b20c2ca47e5af997fb3"
+        },
+        {
+          "path": "models/car/removed.gsc.gz.part02",
+          "bytes": 50331648,
+          "SHA256": "82ff15b94086d3df8128fef419ebf68224e5891494a413232576938d1bfecddf"
+        },
+        {
+          "path": "models/car/removed.gsc.gz.part03",
+          "bytes": 2204487,
+          "SHA256": "3dc372ab34a5b756f7fc58a810e71818b9696f0f8cf5fec3aad6ac56e44ae347"
+        }
+      ],
+      "points": 3095318,
+      "bytes": 153199431,
+      "SHA256": "186a332023c53aeeb752ab2b96792c40b81776ad41c51a3b56e9d34f352335c8",
+      "sourceSHA256": "2285e25756a642c50a02b6b274fcab0d8b42a0ddb7f8c541b27066edd8be04e9",
+      "sourceBytes": 780021693,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.030013095127060296,
+      "logScaleQuantizationMax": 0.004046208464622225,
+      "dcRGBQuantizationMax": 0.005202140527613031,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004231317434459925,
+      "decodedBytes": 198971172,
+      "seconds": 18.766
+    },
+    {
+      "id": "graftgs",
+      "scene": "car",
+      "parts": [
+        {
+          "path": "models/car/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "1f168dee9c78321a704388c75bcdd0091555fa2d443282ff2861bd422caefb9f"
+        },
+        {
+          "path": "models/car/graftgs.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "ce50a47f6a40bf0063fd9b27338d44f4c0f5389e36a7a36a2ae9dccaccec971f"
+        },
+        {
+          "path": "models/car/graftgs.gsc.gz.part02",
+          "bytes": 50331648,
+          "SHA256": "a07023cd3c01f8546293acfb49905a1d6e8751d5478bc238c7c66f28ae3ed149"
+        },
+        {
+          "path": "models/car/graftgs.gsc.gz.part03",
+          "bytes": 11402173,
+          "SHA256": "a2faccf144b77f60aaa4cbb5244de9af0864052249a9a1dc839061f5443e42b8"
+        }
+      ],
+      "points": 3580999,
+      "bytes": 162397117,
+      "SHA256": "b8a52f2aab61c9a44c618b10e8a981e2281e5bcd8ff7de5845a210ff14ee1002",
+      "sourceSHA256": "0bc9b6a6032b35cd2d7981e374ec450bd110049826bdeb797ccfffed415c79ee",
+      "sourceBytes": 902413305,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.030547029749612875,
+      "logScaleQuantizationMax": 0.003940284893077184,
+      "dcRGBQuantizationMax": 0.005790496573728765,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003688748460263014,
+      "decodedBytes": 230191340,
+      "seconds": 20.531
+    },
+    {
+      "id": "removed",
+      "scene": "cone_red",
+      "parts": [
+        {
+          "path": "models/cone_red/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "2a154f5d95277923785c110f6755ad40fb59289265b72a5ccedaac6e2f73d05a"
+        },
+        {
+          "path": "models/cone_red/removed.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "291fe1f6e44acf569a019bcddd910e21211e6184f175210a893706e9d07beb1e"
+        },
+        {
+          "path": "models/cone_red/removed.gsc.gz.part02",
+          "bytes": 50331648,
+          "SHA256": "d0d611b5fa744e3438b835800fcefb604b3b4d69cbbcec131ef322048dcfa4b1"
+        },
+        {
+          "path": "models/cone_red/removed.gsc.gz.part03",
+          "bytes": 47608006,
+          "SHA256": "3b7916ea176f0e7c04907925cfa120770b66e46c2131ff8745ad3c25207efa0c"
+        }
+      ],
+      "points": 4179010,
+      "bytes": 198602950,
+      "SHA256": "33cd0bf691152543d55635d7294860a5e89c48f7e3960f695e33c696cf69356a",
+      "sourceSHA256": "fbe194a84d72a7ebe8be4073405577a16d15fc13ad40af9d6b14ec59a5cb4e23",
+      "sourceBytes": 1053112077,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.07158159720233925,
+      "logScaleQuantizationMax": 0.0035631146249182066,
+      "dcRGBQuantizationMax": 0.0062536258323520055,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004853127524256706,
+      "decodedBytes": 268632236,
+      "seconds": 25.734
+    },
+    {
+      "id": "graftgs",
+      "scene": "cone_red",
+      "parts": [
+        {
+          "path": "models/cone_red/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "8c6e0f6741ee9df8663cdc88c7f18b721df1f015d442594096b2b95ebe96876f"
+        },
+        {
+          "path": "models/cone_red/graftgs.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "d4a8b967405786621ac4ef4d9a9e6ecf5ae481b144b5c3bc96407704bdc538cd"
+        },
+        {
+          "path": "models/cone_red/graftgs.gsc.gz.part02",
+          "bytes": 50331648,
+          "SHA256": "f244c6c4b24579e8f5bb8bf3686f7b39dc7f141a740c46b3238034fd63847d51"
+        },
+        {
+          "path": "models/cone_red/graftgs.gsc.gz.part03",
+          "bytes": 47472178,
+          "SHA256": "15914cd8ec68e0b2e56dadb00f230a06533af9aaed9a03229d2ffc97886ee64e"
+        }
+      ],
+      "points": 4287074,
+      "bytes": 198467122,
+      "SHA256": "ec51f2c73276d2b1b5e00e454333792ba39fc0d8b7f7a51f51be4d838fc773ec",
+      "sourceSHA256": "80b4b23b447adbe8842dace4a87b829d0d3de20c91baa996948c4494c920cc30",
+      "sourceBytes": 1080344205,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.06938547263047212,
+      "logScaleQuantizationMax": 0.003235791319159631,
+      "dcRGBQuantizationMax": 0.008053136573118347,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004693337716162205,
+      "decodedBytes": 275578716,
+      "seconds": 25.531
+    },
+    {
+      "id": "removed",
+      "scene": "cone_yellow",
+      "parts": [
+        {
+          "path": "models/cone_yellow/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "fbf8bcc76faf942ca04309089d8d53eabf1ee720f7142aa2e4d20caf1ab503ce"
+        },
+        {
+          "path": "models/cone_yellow/removed.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "b852bfddbe0799fc0d07e300450409c49ef132d49fe116026393779adef3b00c"
+        },
+        {
+          "path": "models/cone_yellow/removed.gsc.gz.part02",
+          "bytes": 26058814,
+          "SHA256": "9a9050c84af4050367f87b2d8ca1e5f7023f0bb7a09dd0fcc95f96db152b4ef8"
+        }
+      ],
+      "points": 2586230,
+      "bytes": 126722110,
+      "SHA256": "a88db33f58ea0112b8c7faf31adc0f501ce3e5b1022f0c77c5406d1bda3912a3",
+      "sourceSHA256": "be8a88db053eab7ca525c4f86479acc75a8cd473a551a29c5763aca7594306cb",
+      "sourceBytes": 651731517,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.014907033721819118,
+      "logScaleQuantizationMax": 0.0029644994092477006,
+      "dcRGBQuantizationMax": 0.005787936846415209,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.0036592481192201376,
+      "decodedBytes": 166246332,
+      "seconds": 15.297
+    },
+    {
+      "id": "graftgs",
+      "scene": "cone_yellow",
+      "parts": [
+        {
+          "path": "models/cone_yellow/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "f9b93a020180871ee31015fe6b880bae08398f5aa28b03bd5fdb9d9da6eb5b2f"
+        },
+        {
+          "path": "models/cone_yellow/graftgs.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "1526b550afd550c2cba13fa2098881e3c0593fa634750e2a9c0262c4aeca17e2"
+        },
+        {
+          "path": "models/cone_yellow/graftgs.gsc.gz.part02",
+          "bytes": 27370221,
+          "SHA256": "98880aba08065ad7aa270dd5939ce59dd598822a0a9728f3c66aa51648883ded"
+        }
+      ],
+      "points": 2706541,
+      "bytes": 128033517,
+      "SHA256": "e1d13bd5566b7f1c9a2c5666835596c7ad33a8c39e41a0afea05f56e6f2b2459",
+      "sourceSHA256": "b4707ab305e19073c6b1edd02a65f2615e09e8808e7a3fd5965cf30aaa30bb90",
+      "sourceBytes": 682049889,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.019274352408643836,
+      "logScaleQuantizationMax": 0.0035171662607500487,
+      "dcRGBQuantizationMax": 0.005880124428693012,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003583080368116498,
+      "decodedBytes": 173980076,
+      "seconds": 15.625
+    },
+    {
+      "id": "removed",
+      "scene": "doppelherz",
+      "parts": [
+        {
+          "path": "models/doppelherz/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "3820f182a2c64a3acd519664bf15b30d828951001e2e2f042d49cc2274173b07"
+        },
+        {
+          "path": "models/doppelherz/removed.gsc.gz.part01",
+          "bytes": 24980172,
+          "SHA256": "f2e08302b6f68bec36af59baf82ba2de81b2ea33825fcf43402c433cbcca8fb9"
+        }
+      ],
+      "points": 1757720,
+      "bytes": 75311820,
+      "SHA256": "3cebc21172121fbd489f48fb48c55bc1f465316d6c081779516d85e770c0edbb",
+      "sourceSHA256": "96f3dc741e1e5f79aef86d1ca84d02615f15a886889a67ca6e8e12be1cf467b2",
+      "sourceBytes": 442946997,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.07458506529658848,
+      "logScaleQuantizationMax": 0.003439277031787924,
+      "dcRGBQuantizationMax": 0.007774603133108071,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004442005418241024,
+      "decodedBytes": 112988700,
+      "seconds": 10.781
+    },
+    {
+      "id": "graftgs",
+      "scene": "doppelherz",
+      "parts": [
+        {
+          "path": "models/doppelherz/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "aa2bcde059190848810f24f2a9404c94df2c44d987d527a6dc89c80ceed150aa"
+        },
+        {
+          "path": "models/doppelherz/graftgs.gsc.gz.part01",
+          "bytes": 26080247,
+          "SHA256": "4dc800c37946c66e41ec9f712e7ff60e8f62df388085a2509340a2b2bb448a3c"
+        }
+      ],
+      "points": 1856857,
+      "bytes": 76411895,
+      "SHA256": "9d6cf59b2fd036edafb34b9569bd54b8440364354b4e5eb15b45970cab086961",
+      "sourceSHA256": "384931d2d43cea771cf8528332b0a3aaff31d3ddaf4fdeb518069bb6cebd3bd6",
+      "sourceBytes": 467929521,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.06800101335653608,
+      "logScaleQuantizationMax": 0.0034600879672916918,
+      "dcRGBQuantizationMax": 0.005870871917874165,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004118277225643396,
+      "decodedBytes": 119361332,
+      "seconds": 11.109
+    },
+    {
+      "id": "removed",
+      "scene": "fruits",
+      "parts": [
+        {
+          "path": "models/fruits/removed.gsc.gz.part00",
+          "bytes": 44985217,
+          "SHA256": "95a65544e2747bba8f0d6161ed65ca2ae487a887cf3f3ac7834e02c261ce6249"
+        }
+      ],
+      "points": 951737,
+      "bytes": 44985217,
+      "SHA256": "95a65544e2747bba8f0d6161ed65ca2ae487a887cf3f3ac7834e02c261ce6249",
+      "sourceSHA256": "41c9aa2d6d6a787cbd4d84f1d20101f2044370589d0b314f554067dd42800487",
+      "sourceBytes": 239839280,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.014876444862712113,
+      "logScaleQuantizationMax": 0.004147508393750776,
+      "dcRGBQuantizationMax": 0.0050848535462921785,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003272859612479806,
+      "decodedBytes": 61179060,
+      "seconds": 5.484
+    },
+    {
+      "id": "graftgs",
+      "scene": "fruits",
+      "parts": [
+        {
+          "path": "models/fruits/graftgs.gsc.gz.part00",
+          "bytes": 45590823,
+          "SHA256": "ee071267b9a305c965d83c4a6c87ec3ac8c3e69d263f4e0a859e0929e49e6e7c"
+        }
+      ],
+      "points": 993310,
+      "bytes": 45590823,
+      "SHA256": "ee071267b9a305c965d83c4a6c87ec3ac8c3e69d263f4e0a859e0929e49e6e7c",
+      "sourceSHA256": "35aba4eefbd89045495f2cbcfa938d901c74518889f6e5a20bc52300efc80252",
+      "sourceBytes": 250315676,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.014876444862712113,
+      "logScaleQuantizationMax": 0.004147882219166732,
+      "dcRGBQuantizationMax": 0.0050848535462921785,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003272859612479806,
+      "decodedBytes": 63851468,
+      "seconds": 5.641
+    },
+    {
+      "id": "removed",
+      "scene": "garden_toys",
+      "parts": [
+        {
+          "path": "models/garden_toys/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "21f2188f6f27367c847d4d4f70db2e737c68133d6cab3cd29dfbf1a4b3f71005"
+        },
+        {
+          "path": "models/garden_toys/removed.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "11cedd0cdc10dfbaea9a52bd8e83d748862f64185d954c9df5a6499e9824aabd"
+        },
+        {
+          "path": "models/garden_toys/removed.gsc.gz.part02",
+          "bytes": 26091999,
+          "SHA256": "b148415dc4d971493fc0d1d11e2e0242eb57807efd73afc8ee997a76b19ba1b9"
+        }
+      ],
+      "points": 2593060,
+      "bytes": 126755295,
+      "SHA256": "59c2be4b9ccc5702c5f80c105d660b074bd32ec06dbd973e467530ae5ba50bbb",
+      "sourceSHA256": "2f3aa7d56cb94f640fcacaaedb074c4cd02ea59ef0315faaf42fdaa1dc16bfef",
+      "sourceBytes": 653452677,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.013066645418659206,
+      "logScaleQuantizationMax": 0.0032746346698360185,
+      "dcRGBQuantizationMax": 0.005024682774263267,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004082202445715666,
+      "decodedBytes": 166685396,
+      "seconds": 15.594
+    },
+    {
+      "id": "graftgs",
+      "scene": "garden_toys",
+      "parts": [
+        {
+          "path": "models/garden_toys/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "061e8af1963a32589143536a13507fce75db5c4b28a296575a7c4f9ae500cecf"
+        },
+        {
+          "path": "models/garden_toys/graftgs.gsc.gz.part01",
+          "bytes": 50331648,
+          "SHA256": "3f2bd38e6cc35171565916cb89fce60323d9550e24923be46e0d837e9e09b074"
+        },
+        {
+          "path": "models/garden_toys/graftgs.gsc.gz.part02",
+          "bytes": 26452991,
+          "SHA256": "a7185f0e774ba5b2ca9d01ded884188c40b827d5047979c2adcc20e01a40330b"
+        }
+      ],
+      "points": 2601061,
+      "bytes": 127116287,
+      "SHA256": "b435d4018e436b09c41faf4d7be2adb6356ab4b02b03933706368d7a8a9791d4",
+      "sourceSHA256": "b7e2973b0969d4928079bbfcca5c1f4e9ea18221a5184cf4c68445d9d035a06e",
+      "sourceBytes": 655468929,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.013030042867283598,
+      "logScaleQuantizationMax": 0.0032763159519770824,
+      "dcRGBQuantizationMax": 0.005024682774263267,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004082202445715666,
+      "decodedBytes": 167199692,
+      "seconds": 15.563
+    },
+    {
+      "id": "removed",
+      "scene": "redbull",
+      "parts": [
+        {
+          "path": "models/redbull/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "c13786371d3dac08783af6663c6d1e17c788e6561c98be98423c14c4db809358"
+        },
+        {
+          "path": "models/redbull/removed.gsc.gz.part01",
+          "bytes": 42297594,
+          "SHA256": "a956bd7eca23ba30425764d8c5ed95ffc7116dd4e6ea1c6208e64a2a8de97c44"
+        }
+      ],
+      "points": 1973943,
+      "bytes": 92629242,
+      "SHA256": "e92fe1f396320c2c563ec4022ce270bae3543cf6cfd10f4ebd2a3a98942a1b31",
+      "sourceSHA256": "62e34871f9e931112b495ebb7d17c230d2f16ec1b9c4d3d05814dbdb7dcb405e",
+      "sourceBytes": 497435193,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.025496934049876074,
+      "logScaleQuantizationMax": 0.004123019799226135,
+      "dcRGBQuantizationMax": 0.004604074534247826,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004904951434582472,
+      "decodedBytes": 126887740,
+      "seconds": 12.75
+    },
+    {
+      "id": "graftgs",
+      "scene": "redbull",
+      "parts": [
+        {
+          "path": "models/redbull/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "0736c4c332bf431d845a7ee4558d2c22d6eaab6fab5613a3570704ed976d0e21"
+        },
+        {
+          "path": "models/redbull/graftgs.gsc.gz.part01",
+          "bytes": 42808271,
+          "SHA256": "5e7164c2b98bbfe0b79e62710115a4868b44ea605924f2445664aacd27fc84e7"
+        }
+      ],
+      "points": 2023518,
+      "bytes": 93139919,
+      "SHA256": "1b0dbd449f174f4a8f25a12eb99b54d54e38de8a580f2ac90d495111daaeaf74",
+      "sourceSHA256": "490e426c12b23c87e013bf1bfcaffccf584e068c925b38cf9e50f1e3b1dbcaac",
+      "sourceBytes": 509928093,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.02473246113637373,
+      "logScaleQuantizationMax": 0.003862176822427621,
+      "dcRGBQuantizationMax": 0.005323164018930182,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004933004267513752,
+      "decodedBytes": 130074508,
+      "seconds": 12.125
+    },
+    {
+      "id": "removed",
+      "scene": "toys",
+      "parts": [
+        {
+          "path": "models/toys/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "4354d37970294ed4d8d790e7d834857131e543a9a5d5c37dab6e7359e3a0871c"
+        },
+        {
+          "path": "models/toys/removed.gsc.gz.part01",
+          "bytes": 10250563,
+          "SHA256": "53686d9093584aaab4b1fbadf0ec5ab299b1e7a50a32a858def93ff14c7dbed3"
+        }
+      ],
+      "points": 1219297,
+      "bytes": 60582211,
+      "SHA256": "b752310e3d0682af742889f32b035b4ff9378916490813d4b5393bd64c96ac95",
+      "sourceSHA256": "dd9aa1a24687b72fb3389265cbd9fdf3a791e08e0f29fbc510531135bfd4eb3b",
+      "sourceBytes": 307264401,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.01078259904150869,
+      "logScaleQuantizationMax": 0.00417524372261191,
+      "dcRGBQuantizationMax": 0.0036581958041471685,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.0031585553660988808,
+      "decodedBytes": 78378140,
+      "seconds": 7.203
+    },
+    {
+      "id": "graftgs",
+      "scene": "toys",
+      "parts": [
+        {
+          "path": "models/toys/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "415252bc5a65b35a3275106870f6b46cff712af8ed1e08234fb99a51f66cb297"
+        },
+        {
+          "path": "models/toys/graftgs.gsc.gz.part01",
+          "bytes": 12479744,
+          "SHA256": "03cac4285c2880ae79e32e9fe0b7482f43253a90930d2fc2ba7d2d84a15b00e3"
+        }
+      ],
+      "points": 1345731,
+      "bytes": 62811392,
+      "SHA256": "cddce9865bdaae52b13656cc925e100841242b536200f6976ed54d665cc34c93",
+      "sourceSHA256": "2a3c8c93e69767a599bccf422e87f5eb7577baef37c065adfa90f7e9e87b9cb8",
+      "sourceBytes": 339125769,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.011363535682477277,
+      "logScaleQuantizationMax": 0.004239988932978278,
+      "dcRGBQuantizationMax": 0.003598852718577683,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.003419496351853013,
+      "decodedBytes": 86505484,
+      "seconds": 8.062
+    },
+    {
+      "id": "removed",
+      "scene": "truck",
+      "parts": [
+        {
+          "path": "models/truck/removed.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "80de06e34774d8497b3a57f6578755833e19682fd7f4c570662a5b4ce63255e7"
+        },
+        {
+          "path": "models/truck/removed.gsc.gz.part01",
+          "bytes": 573326,
+          "SHA256": "af8aed28e288240b87fb09d189d432385a2119d2ba75aebc223ae9fedbb660ee"
+        }
+      ],
+      "points": 1069411,
+      "bytes": 50904974,
+      "SHA256": "7a5d6e917305c0facba9947396576fe004a7da220c3e5208020d31da820d1827",
+      "sourceSHA256": "bf386f47b6ea43eccdcea58a50cef67bcd647b57f0e790e64bd74db453fc36e7",
+      "sourceBytes": 269493129,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.009795771549407917,
+      "logScaleQuantizationMax": 0.003326271519516588,
+      "dcRGBQuantizationMax": 0.0043580710887908825,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004261234775185585,
+      "decodedBytes": 68743316,
+      "seconds": 6.219
+    },
+    {
+      "id": "graftgs",
+      "scene": "truck",
+      "parts": [
+        {
+          "path": "models/truck/graftgs.gsc.gz.part00",
+          "bytes": 50331648,
+          "SHA256": "19eb8f53b01d7307f280b0fc271248a25af111291118f73c7f8fda41d3592a0b"
+        },
+        {
+          "path": "models/truck/graftgs.gsc.gz.part01",
+          "bytes": 2069530,
+          "SHA256": "e7f20c102c7190562d5d0de2243d3cf571523b004820cb30e6363f7417990dd9"
+        }
+      ],
+      "points": 1180790,
+      "bytes": 52401178,
+      "SHA256": "cecfafd34e2f0a2824a9e8ae2e1895249d576634a8cdd2c485cc9c701021a384",
+      "sourceSHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+      "sourceBytes": 297560637,
+      "omittedPoints": 0,
+      "shDegree": 3,
+      "positionQuantizationMaxWorldUnits": 0.011395233001412208,
+      "logScaleQuantizationMax": 0.003271055827509528,
+      "dcRGBQuantizationMax": 0.004692537644330308,
+      "opacityQuantizationMax": 0.00196078431372549,
+      "shCoefficientQuantizationMax": 0.004226675257086754,
+      "decodedBytes": 75902892,
+      "seconds": 6.703
+    }
+  ],
+  "omittedPoints": 0,
+  "shDegree": 3,
+  "filter3D": "Baked into scale and opacity before quantization.",
+  "equivalence": "Web preview derivatives, not pixel-exact native CUDA rendering.",
+  "transport": "Concatenate parts in manifest order before gzip decompression. Each part is SHA-256 verified by the browser."
+}
