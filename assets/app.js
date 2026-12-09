@@ -5,26 +5,69 @@
   spare.id = 'scene-preload'; spare.hidden = true; spare.setAttribute('aria-hidden', 'true');
   $('image-frame').append(spare);
   for (const player of [video, spare]) { player.muted = true; player.defaultMuted = true; player.playsInline = true; player.preload = 'auto'; player.autoplay = false; }
-  let av1Enabled = !!video.canPlayType('video/mp4; codecs="av01.0.08M.08"'), viewerModule = null;
+  let viewerModule = null, clipBuffer = null, prefetchEpoch = 0;
   let selectedAt = 0, firstFrameShown = false;
-  const deliveryPromise = fetch('./assets/delivery.json?v=20261209-speed1').then(r=>r.ok?r.json():{}).catch(()=>({}));
+  const playbackPromise = fetch('./assets/playback.json?v=20261209-buffer1').then(r=>r.ok?r.json():null).catch(()=>null);
+  const bufferPromise = import('./video-buffer.js?v=20261209-buffer1').then(({createVideoBuffer})=>clipBuffer=createVideoBuffer());
+  bufferPromise.catch(()=>{});
   let scenes = [], selected = 0, selectionToken = 0;
   let playing = true, failed = false, blocked = false, frameCallback = null;
   let tourStarted = false, tourNear = false, tourVisible = false;
   let cubeViewer = null, cubeLoading = false, cubeEpoch = 0, cubeInView = false;
   let interactiveScenes = [], interactiveScene = null, cubeManifestAbort = null;
   const prepareViewer = () => viewerModule ||= import('./cube-viewer.js?v=20261209-speed1').catch(error=>{viewerModule=null;throw error;});
-  const playbackURL = scene => av1Enabled && scene.fastVideo ? scene.fastVideo.url : scene.video;
-  function clearSpare() {
-    if (!spare.hasAttribute('src')) return;
-    spare.pause(); spare.removeAttribute('src'); spare.removeAttribute('data-scene'); spare.load();
+  function releaseClip(player) {
+    const old = player.getAttribute('src');
+    player.pause(); player.removeAttribute('src');
+    for (const key of ['scene','complete','cacheHit','source','failed']) delete player.dataset[key];
+    player.load();
+    if (old?.startsWith('blob:')) URL.revokeObjectURL(old);
   }
-  function prefetchNext() {
-    if (!scenes.length || !playing || !tourVisible || document.hidden || cubeLoading || failed || video.readyState < 3) return;
-    if (!video.buffered.length || video.buffered.end(video.buffered.length-1) < Math.min(video.duration-.1, video.currentTime+3)) return;
-    const next = scenes[(selected+1)%scenes.length], url = playbackURL(next);
-    if (spare.dataset.scene === next.id && spare.getAttribute('src') === url) return;
-    clearSpare(); spare.dataset.scene = next.id; spare.src = url; spare.load();
+  function attachClip(player, scene, clip) {
+    releaseClip(player);
+    player.dataset.scene = scene.id; player.dataset.complete = 'true';
+    player.dataset.cacheHit = String(clip.fromCache); player.dataset.source = scene.video;
+    player.src = URL.createObjectURL(clip.blob); player.load();
+  }
+  function clearSpare() {
+    ++prefetchEpoch;
+    clipBuffer?.cancelExcept([scenes[selected]?.id]);
+    if (spare.hasAttribute('src') || spare.dataset.scene) releaseClip(spare);
+  }
+  async function prefetchNext() {
+    if (!scenes.length || !playing || !tourVisible || document.hidden || cubeLoading || failed || video.readyState < 2 || video.dataset.complete !== 'true') return;
+    const next = scenes[(selected+1)%scenes.length];
+    if (spare.dataset.scene === next.id) return;
+    clearSpare(); spare.dataset.scene = next.id;
+    const epoch = prefetchEpoch, target = spare;
+    try {
+      const buffer = await bufferPromise;
+      if (epoch !== prefetchEpoch) return;
+      const clip = await buffer.get(next.clip);
+      if (epoch !== prefetchEpoch || target !== spare) return;
+      attachClip(target, next, clip);
+    } catch {
+      if (epoch === prefetchEpoch) { releaseClip(target); target.dataset.scene = next.id; target.dataset.failed = 'true'; }
+    }
+  }
+  async function loadSelectedClip(scene, token) {
+    try {
+      const buffer = await bufferPromise;
+      if (token !== selectionToken) return;
+      const clip = await buffer.get(scene.clip, {onProgress(received,total) {
+        if (token !== selectionToken) return;
+        $('player').dataset.clipBytesLoaded = String(received);
+        updateTourStatus(`Preparing video · ${Math.floor(100*received/total)}%`);
+      }});
+      if (token !== selectionToken) return;
+      attachClip(video, scene, clip);
+      $('player').dataset.cacheHit = String(clip.fromCache);
+      $('player').dataset.clipBytesLoaded = String(clip.blob.size);
+      updateTourStatus(); syncTour();
+    } catch (error) {
+      if (token !== selectionToken || error.name === 'AbortError') return;
+      failed = true; updateTourStatus('Video download failed · Retry');
+    }
   }
 
   function updateTourStatus(message) {
@@ -78,6 +121,7 @@
   }
   async function syncTour() {
     if (!scenes.length || !tourStarted || !playing || failed || document.hidden || !tourVisible) { video.pause(); updateTourStatus(); return; }
+    if (video.dataset.complete !== 'true') { video.pause(); updateTourStatus('Preparing video…'); return; }
     if (video.ended) { selectScene(selected + 1); return; }
     const token = selectionToken;
     try {
@@ -98,6 +142,7 @@
     selected = (index + scenes.length) % scenes.length;
     const scene = scenes[selected];
     selectedAt = performance.now(); firstFrameShown = false;
+    for (const key of ['firstFrameMs','cacheHit','clipBytesLoaded']) delete $('player').dataset[key];
     failed = blocked = false; $('image-frame').classList.remove('has-frame');
     $('mobile-poster').srcset = scene.mobilePoster;
     $('scene-image').src = scene.poster;
@@ -122,21 +167,25 @@
     for (const button of $('scene-gallery').children) button.setAttribute('aria-pressed', String(button.dataset.scene === scene.id));
     $('page-error').hidden = true;
     // Reuse the next scene's actual media buffer; all four panes still share every frame.
-    fitImage(); updateTimeline();
+    fitImage(); updateTimeline(0);
     if (load) {
       tourStarted = true; $('player').dataset.started = 'true';
-      const url = playbackURL(scene);
-      const warm = spare.dataset.scene === scene.id && spare.getAttribute('src') === url && spare.readyState >= 2 &&
+      const warm = spare.dataset.scene === scene.id && spare.dataset.complete === 'true' && spare.readyState >= 2 &&
         spare.videoWidth === scene.width && spare.videoHeight === scene.height && Math.abs(spare.duration-scene.duration)<.1;
       if (warm) {
         const previous = video; video = spare; spare = previous;
         video.id = 'scene-video'; video.hidden = false; video.removeAttribute('aria-hidden');
         spare.id = 'scene-preload'; spare.hidden = true; spare.setAttribute('aria-hidden','true'); spare.autoplay = false;
         clearSpare(); showFrame(0);
-      } else { clearSpare(); video.src = url; video.load(); }
+        $('player').dataset.cacheHit = video.dataset.cacheHit;
+        $('player').dataset.clipBytesLoaded = String(scene.bytes);
+      } else {
+        clearSpare(); releaseClip(video);
+        loadSelectedClip(scene, selectionToken);
+      }
       video.setAttribute('aria-label', `${scene.label}: synchronized original, ground truth, removed and GraftGS video`);
       $('player').dataset.prebuffered = String(warm);
-      $('player').dataset.format = av1Enabled && scene.fastVideo ? 'av1' : 'h264';
+      $('player').dataset.format = 'h264';
       updateTourStatus(); syncTour();
     } else {
       $('player').dataset.started = 'false';
@@ -193,9 +242,6 @@
   listen('waiting', () => { if (playing) updateTourStatus('Buffering…'); });
   listen('ended', () => { if (playing && !document.hidden && tourVisible) selectScene(selected + 1); });
   listen('error', () => {
-    if (av1Enabled && scenes[selected]?.fastVideo && video.getAttribute('src') === scenes[selected].fastVideo.url) {
-      av1Enabled = false; clearSpare(); selectScene(selected); return;
-    }
     failed = true; updateTourStatus();
   });
   }
@@ -362,8 +408,13 @@
           scene.cutFrames.some((frame, i) => frame !== Math.floor((i + 1) * scene.frames / scene.uniqueViewCount))) throw new Error('Unexpected camera sequence');
     }
     if (manifest.scenes.reduce((sum, scene) => sum + scene.uniqueViewCount, 0) !== manifest.uniqueViewCount) throw new Error('Unexpected view count');
-    const delivery = await deliveryPromise;
-    scenes = manifest.scenes.map(scene => ({...scene, fastVideo:delivery.videos?.[scene.id]})); makeGallery();
+    const playback = await playbackPromise;
+    if (playback?.schemaVersion !== 1 || playback.policy !== 'complete-clip-before-play') throw new Error('Video playback settings unavailable');
+    scenes = manifest.scenes.map(scene => {
+      const clip = playback.clips[scene.id];
+      if (!clip || clip.id !== scene.id || clip.url !== scene.video || clip.bytes !== scene.bytes || !/^[0-9a-f]{64}$/.test(clip.SHA256)) throw new Error('Unexpected video source');
+      return {...scene, clip};
+    }); makeGallery();
     const id = new URLSearchParams(location.search).get('scene') || manifest.defaultScene;
     const index = scenes.findIndex(scene => scene.id === id);
     selectScene(index < 0 ? 0 : index, tourNear);

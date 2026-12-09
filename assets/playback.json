@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "format": "H.264",
+  "policy": "complete-clip-before-play",
+  "clips": {
+    "cube": {
+      "id": "cube",
+      "url": "./assets/results/inpaint360-nine-views/cube/fourgrid-web.mp4",
+      "bytes": 3288115,
+      "SHA256": "ced7df77eef8978224f7c5a3b805ed235a144817535062287fdaf2b332dcb598"
+    },
+    "bag": {
+      "id": "bag",
+      "url": "./assets/results/inpaint360-nine-views/bag/fourgrid-web.mp4",
+      "bytes": 6342971,
+      "SHA256": "3be232b05f52782ee1bd2f0c1ff9503493eaded2fca3788c44db4d84e8ef6350"
+    },
+    "car": {
+      "id": "car",
+      "url": "./assets/results/inpaint360-nine-views/car/fourgrid-web.mp4",
+      "bytes": 6766554,
+      "SHA256": "2350e498ccd1c268008a8e3fbfbfdf69a043bccd06440742b449fbe804685b37"
+    },
+    "cone_red": {
+      "id": "cone_red",
+      "url": "./assets/results/inpaint360-nine-views/cone_red/fourgrid-web.mp4",
+      "bytes": 9880171,
+      "SHA256": "e6eb35c7c3d4a7f3c261de2a785e1087b70316f7d39d201d559dc3023bc0f841"
+    },
+    "cone_yellow": {
+      "id": "cone_yellow",
+      "url": "./assets/results/inpaint360-nine-views/cone_yellow/fourgrid-web.mp4",
+      "bytes": 7893216,
+      "SHA256": "8220201084adcaf601efcd68b72a1f605fdaee0918b75b8e7eb6123e082e6221"
+    },
+    "doppelherz": {
+      "id": "doppelherz",
+      "url": "./assets/results/inpaint360-nine-views/doppelherz/fourgrid-web.mp4",
+      "bytes": 5286767,
+      "SHA256": "261a23d7e595e5669144a7e2f4d3e9e77a18a2f826808a98641e17898282741c"
+    },
+    "fruits": {
+      "id": "fruits",
+      "url": "./assets/results/inpaint360-nine-views/fruits/fourgrid-web.mp4",
+      "bytes": 3058081,
+      "SHA256": "ec1c698c8c564db2cb62dcc15b5e75f880aa9b62dd25b684d2b02fc6afe46d14"
+    },
+    "garden_toys": {
+      "id": "garden_toys",
+      "url": "./assets/results/inpaint360-nine-views/garden_toys/fourgrid-web.mp4",
+      "bytes": 9234531,
+      "SHA256": "17334c8133a0b7e1744f46228a0430b61976f6b92ad3fa471525ed61c92c0226"
+    },
+    "redbull": {
+      "id": "redbull",
+      "url": "./assets/results/inpaint360-nine-views/redbull/fourgrid-web.mp4",
+      "bytes": 6958713,
+      "SHA256": "51a4508797204189b75f8f42956b705ade925ecc6b2974dc6e43c9cfc371b8fc"
+    },
+    "toys": {
+      "id": "toys",
+      "url": "./assets/results/inpaint360-nine-views/toys/fourgrid-web.mp4",
+      "bytes": 6444900,
+      "SHA256": "f0da145ed4f0d8a0ef5ed641bdc57a7cdf0bc0cb12f16849483acea177e427e8"
+    },
+    "truck": {
+      "id": "truck",
+      "url": "./assets/results/inpaint360-nine-views/truck/fourgrid-web.mp4",
+      "bytes": 4167533,
+      "SHA256": "0ed8701b36820b043a98c2c50d02db500d38c1a607be9c9d67001df1354ba638"
+    }
+  }
+}
