@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "date": "2026-12-10 Asia/Shanghai",
+  "source_scientific_files_matching": 851,
+  "template_difference_only_in_paths": true,
+  "fresh_RGB_SHA_links": 116,
+  "binary_masks_SHA_and_pixels": 116,
+  "ordered_training_IDs": 1088,
+  "ordered_test_IDs": 414,
+  "raw_RGB_file_identities": 1502,
+  "matched_current_model_field_manifests": 11,
+  "core_reconstruction_dependencies": 24,
+  "exact_SHA_relocated_reference_aliases": 2,
+  "raw_GT_JPEG_in_package": 0,
+  "private_path_or_credential_findings": 0,
+  "no_new_model_decode_training_render_or_calibration": true,
+  "verification_scope": "Existing file/metadata identity and package structure, not another scientific pipeline execution.",
+  "large_model_SHA_scope": "Historical verified model SHA plus current stat/exists, not new large-model hashing or decoding."
+}

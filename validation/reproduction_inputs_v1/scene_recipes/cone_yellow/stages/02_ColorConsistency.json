@@ -1,0 +1,342 @@
+{
+  "original_file_SHA256": "a83fca33a6e9fa75a85bd0bebc5b9fa16eeafae9f2c431b318b6d63d9dea6c24",
+  "path_aliases_are_not_deployed_paths": true,
+  "not_a_standalone_portable_training_config": true,
+  "scene_job": {
+    "scene": "cone_yellow",
+    "job": {
+      "sparse_source": "data/inpaint360/cone_yellow/sparse/0",
+      "reference_name": "test_IMG_1134",
+      "image_size": [
+        1466,
+        952
+      ],
+      "test_names": [
+        "test_IMG_1135.JPG",
+        "test_IMG_1136.JPG",
+        "test_IMG_1137.JPG",
+        "test_IMG_1138.JPG",
+        "test_IMG_1139.JPG",
+        "test_IMG_1140.JPG",
+        "test_IMG_1141.JPG",
+        "test_IMG_1142.JPG",
+        "test_IMG_1143.JPG",
+        "test_IMG_1144.JPG",
+        "test_IMG_1145.JPG",
+        "test_IMG_1146.JPG",
+        "test_IMG_1147.JPG",
+        "test_IMG_1148.JPG",
+        "test_IMG_1149.JPG",
+        "test_IMG_1150.JPG",
+        "test_IMG_1151.JPG",
+        "test_IMG_1152.JPG",
+        "test_IMG_1153.JPG",
+        "test_IMG_1154.JPG",
+        "test_IMG_1155.JPG",
+        "test_IMG_1156.JPG",
+        "test_IMG_1157.JPG",
+        "test_IMG_1158.JPG",
+        "test_IMG_1159.JPG",
+        "test_IMG_1160.JPG"
+      ],
+      "train_names": [
+        "IMG_1058.JPG",
+        "IMG_1059.JPG",
+        "IMG_1060.JPG",
+        "IMG_1061.JPG",
+        "IMG_1062.JPG",
+        "IMG_1063.JPG",
+        "IMG_1064.JPG",
+        "IMG_1065.JPG",
+        "IMG_1066.JPG",
+        "IMG_1067.JPG",
+        "IMG_1068.JPG",
+        "IMG_1069.JPG",
+        "IMG_1070.JPG",
+        "IMG_1071.JPG",
+        "IMG_1072.JPG",
+        "IMG_1073.JPG",
+        "IMG_1074.JPG",
+        "IMG_1075.JPG",
+        "IMG_1076.JPG",
+        "IMG_1077.JPG",
+        "IMG_1078.JPG",
+        "IMG_1079.JPG",
+        "IMG_1080.JPG",
+        "IMG_1081.JPG",
+        "IMG_1082.JPG",
+        "IMG_1083.JPG",
+        "IMG_1084.JPG",
+        "IMG_1085.JPG",
+        "IMG_1086.JPG",
+        "IMG_1087.JPG",
+        "IMG_1088.JPG",
+        "IMG_1089.JPG",
+        "IMG_1090.JPG",
+        "IMG_1091.JPG",
+        "IMG_1092.JPG",
+        "IMG_1093.JPG",
+        "IMG_1094.JPG",
+        "IMG_1095.JPG",
+        "IMG_1096.JPG",
+        "IMG_1097.JPG",
+        "IMG_1098.JPG",
+        "IMG_1099.JPG",
+        "IMG_1100.JPG",
+        "IMG_1101.JPG",
+        "IMG_1102.JPG",
+        "IMG_1103.JPG",
+        "IMG_1104.JPG",
+        "IMG_1105.JPG",
+        "IMG_1106.JPG",
+        "IMG_1107.JPG",
+        "IMG_1108.JPG",
+        "IMG_1109.JPG",
+        "IMG_1110.JPG",
+        "IMG_1111.JPG",
+        "IMG_1112.JPG",
+        "IMG_1113.JPG",
+        "IMG_1114.JPG",
+        "IMG_1115.JPG",
+        "IMG_1116.JPG",
+        "IMG_1117.JPG",
+        "IMG_1118.JPG",
+        "IMG_1119.JPG",
+        "IMG_1120.JPG",
+        "IMG_1121.JPG",
+        "IMG_1122.JPG",
+        "IMG_1123.JPG",
+        "IMG_1124.JPG",
+        "IMG_1125.JPG",
+        "IMG_1126.JPG",
+        "IMG_1127.JPG",
+        "IMG_1128.JPG",
+        "IMG_1129.JPG",
+        "IMG_1130.JPG",
+        "IMG_1131.JPG",
+        "IMG_1132.JPG",
+        "IMG_1133.JPG",
+        "test_IMG_1134.JPG"
+      ]
+    },
+    "data": "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/scratch/inpaint360_cone_yellow/data/inpaint360gs_gpgs/cone_yellow",
+    "reference_path": "data/inpaint360/cone_yellow/images/test_IMG_1134.JPG",
+    "reference_mask": "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/scratch/inpaint360_cone_yellow/data/inpaint360gs_gpgs/cone_yellow/reference/mask/test_IMG_1134.png",
+    "validity": "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/validity.npy",
+    "reference_manifest_source": "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/scratch/inpaint360_cone_yellow/data/inpaint360gs_gpgs/cone_yellow/gpgs_manifest.json",
+    "reference_manifest_SHA256": "2353f0cff6632359c5c78edcde0a73cc5702fcdb59165d83701c41291c873bcd",
+    "code": "historical_s13/src_v15",
+    "kind": "ply",
+    "model": "historical_runs/inpaint360_20261013/pp3d_all11_20261017/cone_yellow/seed0/point_cloud/iteration_3000/point_cloud.ply",
+    "model_SHA256": "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b",
+    "version": "S13_all11",
+    "regression_native": "historical_s13/output/A5PPP3D_ALL11/cone_yellow/seed0/test/ours_3000/renders/00000.png",
+    "regression_RGB_SHA256": "b4e98b1129a81bf6ff3d7d8b212758f2b896c47782c8a1d9d9ad6b5b871699f0",
+    "N_ids": "historical_s13/output/A5PPP3D_ALL11/cone_yellow/seed0/N_ids.npy",
+    "model_config": "historical_s13/reports/pp3d_all11_20261017/cone_yellow/config.json",
+    "display_cameras": [
+      "test_IMG_1135",
+      "test_IMG_1148",
+      "test_IMG_1160",
+      "test_IMG_1134"
+    ],
+    "keep_cameras": [
+      "test_IMG_1135",
+      "test_IMG_1139",
+      "test_IMG_1143",
+      "test_IMG_1147",
+      "test_IMG_1152",
+      "test_IMG_1156",
+      "test_IMG_1160"
+    ],
+    "inputs_SHA256": {
+      "historical_runs/inpaint360_20261013/pp3d_all11_20261017/cone_yellow/seed0/point_cloud/iteration_3000/point_cloud.ply": "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b",
+      "data/inpaint360/cone_yellow/images/test_IMG_1134.JPG": "72120cfc9df0333d5cc1c05a33f4e38a05c18aeed4a21933c7e2a41b854d879f",
+      "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/scratch/inpaint360_cone_yellow/data/inpaint360gs_gpgs/cone_yellow/reference/mask/test_IMG_1134.png": "dce3435f650dd1d761878996e0830e4b78f838560d6ce05ba3068e1b3fa1f74a",
+      "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/validity.npy": "1b3871d1ee7a292363247fe2d3adbaf6a60254b72ece8580acd2c4a1f500a793",
+      "historical_runs/S21_valid_20261022_v1/scenes/cone_yellow/scratch/inpaint360_cone_yellow/data/inpaint360gs_gpgs/cone_yellow/gpgs_manifest.json": "2353f0cff6632359c5c78edcde0a73cc5702fcdb59165d83701c41291c873bcd",
+      "historical_s13/output/A5PPP3D_ALL11/cone_yellow/seed0/N_ids.npy": "114d9163b404206b2bbf6b59703c0cc2ac9460df34791a04a480d91faad4b9f9",
+      "historical_s13/reports/pp3d_all11_20261017/cone_yellow/config.json": "d0d68292711add8740a14aaa1602f151bb8b5234d7e9ff4e3caa66e4120428a0",
+      "historical_s13/output/A5PPP3D_ALL11/cone_yellow/seed0/test/ours_3000/renders/00000.png": "fb2081914ab413ae6b338fc407b912d08077a221618f5051402a5d6c7001e7ea",
+      "data/inpaint360/cone_yellow/sparse/0/cameras.bin": "a2092aa28a2313694e2f5a9ae40adf087d6fa52cd30c26b7ace679084d75e9f2",
+      "data/inpaint360/cone_yellow/sparse/0/images.bin": "f61e33f93c912acf77f52a56346e1342c2616fcb2600b49ea2fcea53295cf821",
+      "historical_s13/src_v15/gaussian_renderer/__init__.py": "fac41bb16692cc8ae69f8fde6beb1d5c4c29bf23cbb7c03ed9eaf211f975b1dd",
+      "historical_s13/src_v15/scene/gaussian_model.py": "24cab7a5f61ba74a6077535500f1aeee417e37b37135ec4d7ed997b4d38876a5",
+      "historical_s13/src_v15/scene/colmap_loader.py": "2794dca63cc8ed2d1f86850046e848c11e4a7cf72e6a3c5d12f4087cbf5ed34a",
+      "historical_s13/src_v15/utils/graphics_utils.py": "7be47f7528907c92cb8130573cd1b8d6ed5e4080baa85d4013a89c8e1af61ed8",
+      "historical_s13/src_v15/utils/sh_utils.py": "7d1ff267546390635e6d1f68c4f88c4a8b052482d5c9be1d32f06bc69e9a96e7"
+    },
+    "support_dilation_pixels": 8,
+    "diagnosis_id": "cone_yellow_diagnose",
+    "previous_update": "historical_runs/Inpaint360_AllScenes_TargetedRepair_20261126_v1/runs/cone_yellow_train/color_update.npz",
+    "previous_complete": "historical_runs/Inpaint360_AllScenes_TargetedRepair_20261126_v1/runs/cone_yellow_train/worker_complete.json",
+    "previous_update_SHA256": "224bd9f19c2dc1b702a2765ab886423e0113c6fc60cde2b26e0d4363551f5276",
+    "previous_complete_SHA256": "97dcb662ecb6da64975aac5dcebaa9be7351150bb12cda7a69df2ae303062cad",
+    "regression_native_original": "historical_s13/output/A5PPP3D_ALL11/cone_yellow/seed0/test/ours_3000/renders/00000.png"
+  },
+  "protocol": {
+    "user_authorization": "2026-11-26 有效果，但不是很明显，再优化优化看看",
+    "scene_order": [
+      "bag",
+      "cube",
+      "doppelherz",
+      "garden_toys",
+      "car",
+      "cone_red",
+      "cone_yellow",
+      "fruits",
+      "redbull",
+      "toys",
+      "truck"
+    ],
+    "per_scene_updates": 1500,
+    "max_new_training_candidates_per_scene": 1,
+    "start": "same original per-scene registered start as preceding round, not its possibly degraded terminal",
+    "optimizer": "Adam RGB DC increments, lr cosine 0.002 -> 0.0002, betas(0.9,0.999), eps1e-8, seed0, state reset",
+    "selection": "original reference derived support unchanged; center inside support; positive white-color alpha contribution, including native-SH-clamped nodes; >=90% reference contribution inside support",
+    "RGB_component_bound": 1.0,
+    "frozen": "all geometry, opacity, highSH, filter, topology and unselected DC",
+    "reference": "same one legally registered clean reference; no test GT RGB",
+    "filter": "sigma2 normalized Gaussian,13x13, complete legal source support",
+    "transport": "previous depth/cycle/alpha gate plus original model self-reference RGB loop MAE<=0.03; target original Rv + warp(J-Rref0), clamp training target [0,1] with raw OOR recorded",
+    "loss": "L1_ref + .25 L1_highpass + .5 L1_trusted_residual + 5 L1_outside_selected_contribution + 1 L1_inside_contribution_without_trusted_target + .02 L1_point_reference_preclamp + .002 mean(delta_RGB^2)",
+    "point_reference": "bilinear J at projected node center; same source support; reference expected-depth agreement<=3%; raw reference SH color including unclamped value; all source SH frozen except DC",
+    "untrusted_view_preservation": "preserve original native RGB for selected-node contribution lacking trusted transport; targets are not clean truth",
+    "derived_mask_pixels": {
+      "bag": 8,
+      "cube": 8,
+      "doppelherz": 8,
+      "garden_toys": 8,
+      "car": 128,
+      "cone_red": 8,
+      "cone_yellow": 8,
+      "fruits": 8,
+      "redbull": 8,
+      "toys": 8,
+      "truck": 64
+    },
+    "original_masks_unchanged": true,
+    "fixed_crops": "exact previous first/mid/last/reference crop coordinates, no new selection",
+    "test_GT_RGB": false,
+    "new_benchmark_metrics": false,
+    "image_PP": false,
+    "stop": "after diagnosis, one1500step candidate each, independent audit, same-view comparison delivery; no extra trial or best checkpoint selection"
+  },
+  "additional_protocols": {},
+  "source_files": [
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/coordinator.py",
+      "bytes": 1360,
+      "SHA256": "d72ab16414730224716f1935fd5730e4b552b7c66143d567e5e046670ba5f10f"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/geometry_cameras.py",
+      "bytes": 1436,
+      "SHA256": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/model_codec.py",
+      "bytes": 1611,
+      "SHA256": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/scene_guard.py",
+      "bytes": 5400,
+      "SHA256": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/scene_worker.py",
+      "bytes": 17077,
+      "SHA256": "cbe474dfe6d4d6e460d1ad005d98bff70756bb42589a3ad9c7e323b47066d292"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/science_common.py",
+      "bytes": 2693,
+      "SHA256": "36eeb2fe289a34b6b8b28e256d9deccce73054cf7d2b914c489980bcb1e22010"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/sitecustomize.py",
+      "bytes": 625,
+      "SHA256": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\coordinator.py",
+      "bytes": 1360,
+      "SHA256": "d72ab16414730224716f1935fd5730e4b552b7c66143d567e5e046670ba5f10f"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\geometry_cameras.py",
+      "bytes": 1436,
+      "SHA256": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\model_codec.py",
+      "bytes": 1611,
+      "SHA256": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\scene_guard.py",
+      "bytes": 5400,
+      "SHA256": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\scene_worker.py",
+      "bytes": 17077,
+      "SHA256": "cbe474dfe6d4d6e460d1ad005d98bff70756bb42589a3ad9c7e323b47066d292"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\science_common.py",
+      "bytes": 2693,
+      "SHA256": "36eeb2fe289a34b6b8b28e256d9deccce73054cf7d2b914c489980bcb1e22010"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\sitecustomize.py",
+      "bytes": 625,
+      "SHA256": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/coordinator.py",
+      "bytes": 1706,
+      "SHA256": "d4cdb6f49c57006b297314c31918174d049b567f23aae1e3f27ad613900faa59"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/geometry_cameras.py",
+      "bytes": 1436,
+      "SHA256": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/model_codec.py",
+      "bytes": 1611,
+      "SHA256": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/scene_guard.py",
+      "bytes": 5406,
+      "SHA256": "4647c5144f8c9593015e4f453e818f27b79926432921c33673ebda2ba7576291"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/scene_worker.py",
+      "bytes": 18666,
+      "SHA256": "ee3bcdd5be721a769d86522aae6e7a5a0dca5cfb2ab2c4a6178122c067d35171"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/science_common.py",
+      "bytes": 2820,
+      "SHA256": "176da945c905740598da925c330fbc908ce1d7adf3d64ed85844b570eaafe41d"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/sitecustomize.py",
+      "bytes": 625,
+      "SHA256": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+    }
+  ],
+  "registered_sources": {
+    "coordinator.py": "d72ab16414730224716f1935fd5730e4b552b7c66143d567e5e046670ba5f10f",
+    "geometry_cameras.py": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b",
+    "model_codec.py": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3",
+    "scene_guard.py": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c",
+    "scene_worker.py": "cbe474dfe6d4d6e460d1ad005d98bff70756bb42589a3ad9c7e323b47066d292",
+    "science_common.py": "36eeb2fe289a34b6b8b28e256d9deccce73054cf7d2b914c489980bcb1e22010",
+    "sitecustomize.py": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+  }
+}

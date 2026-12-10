@@ -1,0 +1,1531 @@
+{
+  "scene": "car",
+  "dataset": "Inpaint360",
+  "RGB": [
+    {
+      "path": "data/inpaint360/car/images/IMG_0001.JPG",
+      "camera_id": "IMG_0001",
+      "name": "IMG_0001.JPG",
+      "role": "training",
+      "bytes": 5871104,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "374fcb07f95029b6cfe9d639ca4b52cebe45e94bd807820b9bcfff49231682af",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0002.JPG",
+      "camera_id": "IMG_0002",
+      "name": "IMG_0002.JPG",
+      "role": "training",
+      "bytes": 5846774,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "f6cae7b75b1a56864a0293bc0817116b28f0887dd61042299b9527e3e0e4e336",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0003.JPG",
+      "camera_id": "IMG_0003",
+      "name": "IMG_0003.JPG",
+      "role": "training",
+      "bytes": 5792093,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "898ad38d1e78c959fbedb7c3184386edab48c13287fa04f1b844c45b67c12e6b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0004.JPG",
+      "camera_id": "IMG_0004",
+      "name": "IMG_0004.JPG",
+      "role": "training",
+      "bytes": 5764091,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "434fc2b5d36a686f4f85c87e2e503e365480861bb3f569679c982fd10bbf2b50",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0005.JPG",
+      "camera_id": "IMG_0005",
+      "name": "IMG_0005.JPG",
+      "role": "training",
+      "bytes": 5741597,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "9c815d1e917e40c2d878ac20700b6e7ff1e22419081b46a18b4daf2131f3a4a7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0006.JPG",
+      "camera_id": "IMG_0006",
+      "name": "IMG_0006.JPG",
+      "role": "training",
+      "bytes": 5617476,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "dd96e7c9ac1ff9d740fb8af9b1e60e6a4853fa330d098703a48e16dda73afe39",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0007.JPG",
+      "camera_id": "IMG_0007",
+      "name": "IMG_0007.JPG",
+      "role": "training",
+      "bytes": 5530354,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "ad53767fb4b26eda5ef79bcf8868576a7c0872ba902783aeed811357c6d82ad3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0008.JPG",
+      "camera_id": "IMG_0008",
+      "name": "IMG_0008.JPG",
+      "role": "training",
+      "bytes": 5354244,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "af1b1b53d8a8b37e185ba0f9fddfdfca81042efb74269fa657085c3c47445305",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0020.JPG",
+      "camera_id": "IMG_0020",
+      "name": "IMG_0020.JPG",
+      "role": "training",
+      "bytes": 5397829,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "8b0d9e667673615d48b23a91b764d3377ccb016aee5e34b425ca366867e302d7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0021.JPG",
+      "camera_id": "IMG_0021",
+      "name": "IMG_0021.JPG",
+      "role": "training",
+      "bytes": 5499271,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "ffb1aa0a00b64a545fcdd4dc5904ca0a0849941c5d93a5e0ec4e5fe1e8922c77",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0022.JPG",
+      "camera_id": "IMG_0022",
+      "name": "IMG_0022.JPG",
+      "role": "training",
+      "bytes": 5608798,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "9d2f7b6b2a013c671c62f91ad53bf5ac956ecccd2e84569dd7dd0a62f66c94af",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0023.JPG",
+      "camera_id": "IMG_0023",
+      "name": "IMG_0023.JPG",
+      "role": "training",
+      "bytes": 5775400,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "b957caff46bb56500e510b405529bebea34d01953934d8adcd0bdabd4256fce3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0024.JPG",
+      "camera_id": "IMG_0024",
+      "name": "IMG_0024.JPG",
+      "role": "training",
+      "bytes": 5789769,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "43beb202991fe67a7e95df4477554bd2d22e0e7d50d7db2b83931fa5ef827ff5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0025.JPG",
+      "camera_id": "IMG_0025",
+      "name": "IMG_0025.JPG",
+      "role": "training",
+      "bytes": 5774759,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "a7370dfd7257a84b28a2bf70bf3cad98c57aae27c00101ff887d1b0227974073",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0026.JPG",
+      "camera_id": "IMG_0026",
+      "name": "IMG_0026.JPG",
+      "role": "training",
+      "bytes": 5591831,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "c683da28bae4b996fec323ca323e6678eef07c279b0482406ab819bcf717c0fd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0027.JPG",
+      "camera_id": "IMG_0027",
+      "name": "IMG_0027.JPG",
+      "role": "training",
+      "bytes": 5545111,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "9766ae8aefe001ac08ece23f38e36bb93fa051c32d05261ba7163fc0e6235703",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0028.JPG",
+      "camera_id": "IMG_0028",
+      "name": "IMG_0028.JPG",
+      "role": "training",
+      "bytes": 5564566,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "2ac628e15bda6291e5d17ac63687dc21742da17c2f0e697ea46b7c24b044c822",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0029.JPG",
+      "camera_id": "IMG_0029",
+      "name": "IMG_0029.JPG",
+      "role": "training",
+      "bytes": 5517628,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "7968d5082a489906d06dbcbf594056990b169f643fdae8130c1e89033e594659",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0030.JPG",
+      "camera_id": "IMG_0030",
+      "name": "IMG_0030.JPG",
+      "role": "training",
+      "bytes": 5409079,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "8581a7eb13a5942bd905f8e6a30bded51dd2790f7048577d83eabd1b0cabdf92",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0031.JPG",
+      "camera_id": "IMG_0031",
+      "name": "IMG_0031.JPG",
+      "role": "training",
+      "bytes": 5345042,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "96e9dbd9e025c6051bfa648c156f72d90f75640f4f6d9eee5522d7932d778eed",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0032.JPG",
+      "camera_id": "IMG_0032",
+      "name": "IMG_0032.JPG",
+      "role": "training",
+      "bytes": 5198413,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "62f2005baa14ea1ab1b2c6987cc5b900b6c1168d19b5810a6f00929f2061c300",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0033.JPG",
+      "camera_id": "IMG_0033",
+      "name": "IMG_0033.JPG",
+      "role": "training",
+      "bytes": 5143126,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "bbfd21b3c5daedddf84e1d43b5b606fe05c48421b0936d94043ce3440bff35fc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0034.JPG",
+      "camera_id": "IMG_0034",
+      "name": "IMG_0034.JPG",
+      "role": "training",
+      "bytes": 5038531,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "cafb7c119d20453c3ae3d39b548d6db33e5d63e0ab17e1b31db6d7f68c6d37cb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0035.JPG",
+      "camera_id": "IMG_0035",
+      "name": "IMG_0035.JPG",
+      "role": "training",
+      "bytes": 5159989,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "84a28811aa7062bd899879de56536e42d3a1a21d430b9a39b5960e303dbebee6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0036.JPG",
+      "camera_id": "IMG_0036",
+      "name": "IMG_0036.JPG",
+      "role": "training",
+      "bytes": 5257580,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "51679a5b5eb758a24aa090552c6141d08038a6da53322825c15f13d065c21165",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0037.JPG",
+      "camera_id": "IMG_0037",
+      "name": "IMG_0037.JPG",
+      "role": "training",
+      "bytes": 5332907,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "5cdfed440ace257808abcedc052ceed6e564cd1687fbca21b85ee7abd7c77638",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0038.JPG",
+      "camera_id": "IMG_0038",
+      "name": "IMG_0038.JPG",
+      "role": "training",
+      "bytes": 5248498,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "f078b2312cb46017be8eb347828964753c33d98ef67da639c82b87cf0fdb27d9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0039.JPG",
+      "camera_id": "IMG_0039",
+      "name": "IMG_0039.JPG",
+      "role": "training",
+      "bytes": 5250643,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "e5a094ed63521bae33b809c9ea7e7a093f2e92558e8c6079483b869d0783917d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0040.JPG",
+      "camera_id": "IMG_0040",
+      "name": "IMG_0040.JPG",
+      "role": "training",
+      "bytes": 5333162,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "e2c53c336053f604d5d221d8e6ab9b718ff15fef691259adde2f731e4a47a9ca",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0041.JPG",
+      "camera_id": "IMG_0041",
+      "name": "IMG_0041.JPG",
+      "role": "training",
+      "bytes": 5312384,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "a6c47c06eb57fd256601983f8bbdbc5ed131ef0e80fe6ce55cad39bf1ae0b645",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0042.JPG",
+      "camera_id": "IMG_0042",
+      "name": "IMG_0042.JPG",
+      "role": "training",
+      "bytes": 5388008,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "2d3f8e350ee23e1a45f8af034b990a9a58162be8899c2d9c96f70d1bcbc15776",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0043.JPG",
+      "camera_id": "IMG_0043",
+      "name": "IMG_0043.JPG",
+      "role": "training",
+      "bytes": 5441581,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "440b292ee5c518ab2a4f41381f1bcac2538cef3e473b42881c6a848a4f28cea2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0044.JPG",
+      "camera_id": "IMG_0044",
+      "name": "IMG_0044.JPG",
+      "role": "training",
+      "bytes": 5449111,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "3144c69529e7d6f3e0e7a51093f57c575cc8622ea908524335b7cb4652f228e6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0045.JPG",
+      "camera_id": "IMG_0045",
+      "name": "IMG_0045.JPG",
+      "role": "training",
+      "bytes": 5527049,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "950339c25477a628d508f863b1de1ea9edda0d72e74134f8b06ff198d3d38678",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0046.JPG",
+      "camera_id": "IMG_0046",
+      "name": "IMG_0046.JPG",
+      "role": "training",
+      "bytes": 5443447,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "06989d0bc6e593a71c9bf2181e8d856c512a65e5c90e1e9aed73e792f1f53670",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0047.JPG",
+      "camera_id": "IMG_0047",
+      "name": "IMG_0047.JPG",
+      "role": "training",
+      "bytes": 5409288,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "888323db4337e245e7725063c6d45faf8df179eb1043ab8e05690cc5678d78b6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0048.JPG",
+      "camera_id": "IMG_0048",
+      "name": "IMG_0048.JPG",
+      "role": "training",
+      "bytes": 5444588,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "98d645ff459b9e57499213024097de58dc12a3235480078bf6ad2aa74d8afcf5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0049.JPG",
+      "camera_id": "IMG_0049",
+      "name": "IMG_0049.JPG",
+      "role": "training",
+      "bytes": 5458732,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "59502cb51dc63b9d4eaf8920e6b16f656c60a8ccfffdd7c3ba9ebf7012fd2e01",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0050.JPG",
+      "camera_id": "IMG_0050",
+      "name": "IMG_0050.JPG",
+      "role": "training",
+      "bytes": 5709264,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "6b2dd995f2816247da387b6ba157ba7fb43fce41a1606d9acf00a4b065786c0c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0051.JPG",
+      "camera_id": "IMG_0051",
+      "name": "IMG_0051.JPG",
+      "role": "training",
+      "bytes": 5714845,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "6387b7de61abeca8748c154e142d0de3184b0be9fde2d90e90ff3319c71b878d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0052.JPG",
+      "camera_id": "IMG_0052",
+      "name": "IMG_0052.JPG",
+      "role": "training",
+      "bytes": 5657758,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "e8636061afa00fef6469d68165669737bf46d4a32c8b73eb065a8c6488d7ee0d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0053.JPG",
+      "camera_id": "IMG_0053",
+      "name": "IMG_0053.JPG",
+      "role": "training",
+      "bytes": 5624706,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "d968959f47d41552672e4ddc07e9020413f8c2afe1df7e02893bf4575097f375",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0054.JPG",
+      "camera_id": "IMG_0054",
+      "name": "IMG_0054.JPG",
+      "role": "training",
+      "bytes": 5486831,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "7f16c9392b234cc6b7f79fd49a338872f9a2f7b0c5d207a709c383d973a9c266",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0055.JPG",
+      "camera_id": "IMG_0055",
+      "name": "IMG_0055.JPG",
+      "role": "training",
+      "bytes": 5393648,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "7867ebe00c4a019cb49b8ccf444f965a51c0c106e8c82b663f2e69158d006cea",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0059.JPG",
+      "camera_id": "IMG_0059",
+      "name": "IMG_0059.JPG",
+      "role": "training",
+      "bytes": 5029526,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "c88b8049572e5ef04c4a330dc351d0dba8979a33ff0c2be453d63d33e13ab8d3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0060.JPG",
+      "camera_id": "IMG_0060",
+      "name": "IMG_0060.JPG",
+      "role": "training",
+      "bytes": 5067896,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "0f88bea2123a3bc6a0b7943b8c23127efb38632815293828e494dcdb6d42eb1e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0061.JPG",
+      "camera_id": "IMG_0061",
+      "name": "IMG_0061.JPG",
+      "role": "training",
+      "bytes": 5175539,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "e916a118999b2fa8e7058d5e3580bfe0246d0809c8b86374e1907d7e4a548a28",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0062.JPG",
+      "camera_id": "IMG_0062",
+      "name": "IMG_0062.JPG",
+      "role": "training",
+      "bytes": 5210331,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "43e33bb7cc4fb4e450a18a5e963899c878f46e032a98d634cb78c3c8d56a5005",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0063.JPG",
+      "camera_id": "IMG_0063",
+      "name": "IMG_0063.JPG",
+      "role": "training",
+      "bytes": 5019233,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "e8ed88410f0856750eeecb7d6b53b5cc283fd8f9fe7ae687b57d7cff617db771",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0064.JPG",
+      "camera_id": "IMG_0064",
+      "name": "IMG_0064.JPG",
+      "role": "training",
+      "bytes": 5024523,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "71027864faf6de08395e9792ee93f6ac91042c61015f6431c9e2ac19cb6b81c9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0068.JPG",
+      "camera_id": "IMG_0068",
+      "name": "IMG_0068.JPG",
+      "role": "training",
+      "bytes": 5271490,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "cd0f77e9d48a5ba1bdad3dc566e06894583f6bfde9055c7b32bb2333e3aaac07",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0069.JPG",
+      "camera_id": "IMG_0069",
+      "name": "IMG_0069.JPG",
+      "role": "training",
+      "bytes": 5389572,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "2ea8241c52b8b41fc2e3109c7bb3759417752bdfe6d0bf59581ea6237df0d12e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0070.JPG",
+      "camera_id": "IMG_0070",
+      "name": "IMG_0070.JPG",
+      "role": "training",
+      "bytes": 5419286,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "df25d3dd7eddad64ecd9fcdb61590d3536171aa15b170b7027b12c24dcbdda50",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0071.JPG",
+      "camera_id": "IMG_0071",
+      "name": "IMG_0071.JPG",
+      "role": "training",
+      "bytes": 5392509,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "1e7679de0d33d218da77996e772bfb5e870f355cc29062b8c322be3ac9dfc636",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0072.JPG",
+      "camera_id": "IMG_0072",
+      "name": "IMG_0072.JPG",
+      "role": "training",
+      "bytes": 5528927,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "20beb3981a525255f6dd3c24447e728a446ec5941b795f4fc1d0ba08b139902f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0073.JPG",
+      "camera_id": "IMG_0073",
+      "name": "IMG_0073.JPG",
+      "role": "training",
+      "bytes": 5549612,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "4ea435e73ce6bce65dbf4ad7c22000c33e9669d7d88652cfdbcb4e78cfc74a90",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0074.JPG",
+      "camera_id": "IMG_0074",
+      "name": "IMG_0074.JPG",
+      "role": "training",
+      "bytes": 5680210,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "afa6075f9b169a699a0231d3c1868639163c20016171b0d304b05e2f48de15c9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0075.JPG",
+      "camera_id": "IMG_0075",
+      "name": "IMG_0075.JPG",
+      "role": "training",
+      "bytes": 5476858,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "b90d7213eb6ece348c745602e254f1f565c708f2db9e27a3e6b1134f5bd55b55",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0076.JPG",
+      "camera_id": "IMG_0076",
+      "name": "IMG_0076.JPG",
+      "role": "training",
+      "bytes": 5466435,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "ae39d22213dc961ebf31c2bfd539007014cf34dc6591c993ce44df30cba59ddf",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0077.JPG",
+      "camera_id": "IMG_0077",
+      "name": "IMG_0077.JPG",
+      "role": "training",
+      "bytes": 5349303,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "c9fd1ff88364ea960d8299698fa606496d1cb169161c34fe971b633348b499c9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0079.JPG",
+      "camera_id": "IMG_0079",
+      "name": "IMG_0079.JPG",
+      "role": "training",
+      "bytes": 5002487,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "6887b140dbef1fa4e4c5248c74277bb694fd32cd8294d42e4e90f9e796beebdc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0080.JPG",
+      "camera_id": "IMG_0080",
+      "name": "IMG_0080.JPG",
+      "role": "training",
+      "bytes": 4846450,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "0e2c603bcf0d74bb8864829b11a16ab4d436a2458cd17f0fcecfe04cc2af581f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0089.JPG",
+      "camera_id": "IMG_0089",
+      "name": "IMG_0089.JPG",
+      "role": "training",
+      "bytes": 4875492,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "605aa41f2ca6b41018a993f1d0a1bf74d3155449204f4e510feecbaab3fe195a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0090.JPG",
+      "camera_id": "IMG_0090",
+      "name": "IMG_0090.JPG",
+      "role": "training",
+      "bytes": 4994561,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "10600d1eb2a52bfbcb79d61c4cabc7866c8cdf74dd291b3788da646ffdff0c5f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0091.JPG",
+      "camera_id": "IMG_0091",
+      "name": "IMG_0091.JPG",
+      "role": "training",
+      "bytes": 5088300,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "f8fbc9e6e132773bfaff77ca0424961507f315bf0829a9c645f7d35f9913907c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0092.JPG",
+      "camera_id": "IMG_0092",
+      "name": "IMG_0092.JPG",
+      "role": "training",
+      "bytes": 5356889,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "fa0ee87d609580c770e96d11696f0921b080053067b00edba17969c2ebd5dba5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/IMG_0093.JPG",
+      "camera_id": "IMG_0093",
+      "name": "IMG_0093.JPG",
+      "role": "training",
+      "bytes": 5405573,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "14205ce2a75f7506bcda72eab5fbc01ffb9da4615086919992d0e93233e71df3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0102.JPG",
+      "camera_id": "test_IMG_0102",
+      "name": "test_IMG_0102.JPG",
+      "role": "training_reference",
+      "bytes": 2951293,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "e93d08da51c5be4fd891768645bc160d1c5d7c0548bf4700a3b405bc59e63d28",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0103.JPG",
+      "camera_id": "test_IMG_0103",
+      "name": "test_IMG_0103.JPG",
+      "role": "test",
+      "bytes": 2890772,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "65c7a0462103b03fccde7bad9ea4a783a9d54d1b6bc2f1e41fcf4540c5596657",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0104.JPG",
+      "camera_id": "test_IMG_0104",
+      "name": "test_IMG_0104.JPG",
+      "role": "test",
+      "bytes": 2901314,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "2805090cd09b5b64d0834119bb44c90c7e04c1a182f23fef5f4234834eb96610",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0105.JPG",
+      "camera_id": "test_IMG_0105",
+      "name": "test_IMG_0105.JPG",
+      "role": "test",
+      "bytes": 2911511,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "f1dc7bda50f01f4080632c91ccadc72717c3b51c0b50c91cb8efacc4fc023803",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0106.JPG",
+      "camera_id": "test_IMG_0106",
+      "name": "test_IMG_0106.JPG",
+      "role": "test",
+      "bytes": 2927538,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "d2de0bac58a6f18b4fb37fedf3dfcae735ebd8d5147f525c5736ee2ea08064e6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0107.JPG",
+      "camera_id": "test_IMG_0107",
+      "name": "test_IMG_0107.JPG",
+      "role": "test",
+      "bytes": 2878071,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "70e849ca141b6d0d5ba377ba8a0f7ba57b8485c74e6852d3a23ef111d3d699c5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0108.JPG",
+      "camera_id": "test_IMG_0108",
+      "name": "test_IMG_0108.JPG",
+      "role": "test",
+      "bytes": 2860032,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "203ba62a2a3ad3227c972c652d144be64e524c0a74823678207c88dbb1fad5a4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0109.JPG",
+      "camera_id": "test_IMG_0109",
+      "name": "test_IMG_0109.JPG",
+      "role": "test",
+      "bytes": 2916146,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "6446eac46b6173a456d2ab4a8e82a8f1ac3232e26d5ee2e4abc68711d9efc5c9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0110.JPG",
+      "camera_id": "test_IMG_0110",
+      "name": "test_IMG_0110.JPG",
+      "role": "test",
+      "bytes": 2932913,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "393319efe47a9b35507cd4ee905000ee4152c7651181c330d2bac1a5d46f123c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0111.JPG",
+      "camera_id": "test_IMG_0111",
+      "name": "test_IMG_0111.JPG",
+      "role": "test",
+      "bytes": 2868250,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "80a11fa78fedcde8438073076f7597ebe545162c87325046e3093ec5bc09e385",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0112.JPG",
+      "camera_id": "test_IMG_0112",
+      "name": "test_IMG_0112.JPG",
+      "role": "test",
+      "bytes": 2823559,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "a689a9aaf57ed5101bdbe860ca9a9f8784d50aad8b77f2b5ecec7b63b4f20691",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0113.JPG",
+      "camera_id": "test_IMG_0113",
+      "name": "test_IMG_0113.JPG",
+      "role": "test",
+      "bytes": 2855614,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "07db2c6cb1a6d862574121d5808fca4d94d3d4375209a2c1a3122f619d694228",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0114.JPG",
+      "camera_id": "test_IMG_0114",
+      "name": "test_IMG_0114.JPG",
+      "role": "test",
+      "bytes": 2972676,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "d489830822b7c569e683619bddb72e398372a7a7f3ab9052c1eb316a3d0f5b79",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0115.JPG",
+      "camera_id": "test_IMG_0115",
+      "name": "test_IMG_0115.JPG",
+      "role": "test",
+      "bytes": 3048267,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "ca1c71b85651bdee5e729b2063c6c03b2dd0f91d634a3001b35f494955531f66",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0116.JPG",
+      "camera_id": "test_IMG_0116",
+      "name": "test_IMG_0116.JPG",
+      "role": "test",
+      "bytes": 3139492,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "9108fc07cae4420f91e052fecad0486d4644c9085ef48598a250a57abf8d4b7d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0117.JPG",
+      "camera_id": "test_IMG_0117",
+      "name": "test_IMG_0117.JPG",
+      "role": "test",
+      "bytes": 3236389,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "04af13891322af84778fd9edd3412840152a65b4e6d226cb996612639427a72a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0118.JPG",
+      "camera_id": "test_IMG_0118",
+      "name": "test_IMG_0118.JPG",
+      "role": "test",
+      "bytes": 3035446,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "7046f744e8418bf4d7a5efcf1d26ef5e8bbc0316bb2009a7ac25eb669fa0bf4a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0119.JPG",
+      "camera_id": "test_IMG_0119",
+      "name": "test_IMG_0119.JPG",
+      "role": "test",
+      "bytes": 3018584,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "05d10ce64f38dd062456423481c21c18a4f14edbb3aa260d27cc5047bc4b6cbf",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0120.JPG",
+      "camera_id": "test_IMG_0120",
+      "name": "test_IMG_0120.JPG",
+      "role": "test",
+      "bytes": 3136884,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "8dd0a670f9fe9ab8c11ce1ad48d30b5c0e35c16bd624fbf28f5c5a20b73791e5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0121.JPG",
+      "camera_id": "test_IMG_0121",
+      "name": "test_IMG_0121.JPG",
+      "role": "test",
+      "bytes": 2950992,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "06479f33223de63691cd90d2d9cc289deb81bf5a71696fdfe13d609762a20995",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0122.JPG",
+      "camera_id": "test_IMG_0122",
+      "name": "test_IMG_0122.JPG",
+      "role": "test",
+      "bytes": 2916227,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "65b848845c74dc4e22142772ea97aff44e1da4b817229a598200b80846b7ee20",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0123.JPG",
+      "camera_id": "test_IMG_0123",
+      "name": "test_IMG_0123.JPG",
+      "role": "test",
+      "bytes": 2866726,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "18c5c06f4406677b4d4eb53fe956a614e80cb2e774ba0a307f031461a3e9cefc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0124.JPG",
+      "camera_id": "test_IMG_0124",
+      "name": "test_IMG_0124.JPG",
+      "role": "test",
+      "bytes": 2843050,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "8abd972fcff4a347666847c05531b26caaf54d0e91caac551bef7d10e83db9f0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0125.JPG",
+      "camera_id": "test_IMG_0125",
+      "name": "test_IMG_0125.JPG",
+      "role": "test",
+      "bytes": 2842522,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "f9d81dcb3f8cadee47c991d39ca487581c3b1e8f6ac5ec20a7ec7510e26e5551",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0126.JPG",
+      "camera_id": "test_IMG_0126",
+      "name": "test_IMG_0126.JPG",
+      "role": "test",
+      "bytes": 2827977,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "5cd6a4ecc4711f8f9f19e953f0ef6f216c37059869d5d174858a401ce5cc4113",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0127.JPG",
+      "camera_id": "test_IMG_0127",
+      "name": "test_IMG_0127.JPG",
+      "role": "test",
+      "bytes": 2778645,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "3cf551fc530df953fd4a942d0075700c9bc7e4176531b229a9da18eba1b1e1cc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0128.JPG",
+      "camera_id": "test_IMG_0128",
+      "name": "test_IMG_0128.JPG",
+      "role": "test",
+      "bytes": 2779324,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "cb861c682ba6f5b3cc00856b917481c6703437fc446e91548ed2926d611af6cc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0129.JPG",
+      "camera_id": "test_IMG_0129",
+      "name": "test_IMG_0129.JPG",
+      "role": "test",
+      "bytes": 3003795,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "4265111f28723903764d44716c2a6e467bf3d273244059b41c6ad5733ed05e72",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0130.JPG",
+      "camera_id": "test_IMG_0130",
+      "name": "test_IMG_0130.JPG",
+      "role": "test",
+      "bytes": 2804676,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "227f7910ee51986c429529e8e20bdc66613186ce4e4c94858d611aff08eda721",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0131.JPG",
+      "camera_id": "test_IMG_0131",
+      "name": "test_IMG_0131.JPG",
+      "role": "test",
+      "bytes": 2768038,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "c6c1ef9a2982102762749d416907db0b18e7dda7e2f91d46195a750f092e8be1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0132.JPG",
+      "camera_id": "test_IMG_0132",
+      "name": "test_IMG_0132.JPG",
+      "role": "test",
+      "bytes": 2785547,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "005ab832a23517485822f30ae69834fa0755d7147e8d8ab3244ec62d31afbf8b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0133.JPG",
+      "camera_id": "test_IMG_0133",
+      "name": "test_IMG_0133.JPG",
+      "role": "test",
+      "bytes": 2837887,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "2852342567ef9798cc89665e0d889ee7333ca9bae388edeefe81d925efe756f3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0134.JPG",
+      "camera_id": "test_IMG_0134",
+      "name": "test_IMG_0134.JPG",
+      "role": "test",
+      "bytes": 2887781,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "da0e60ade2fb9ea8f1e30c174039c9cab6e73e4c56899130335551499dbc22c5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0135.JPG",
+      "camera_id": "test_IMG_0135",
+      "name": "test_IMG_0135.JPG",
+      "role": "test",
+      "bytes": 2893925,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "f27dd60b5c2cd6385e5dfc8466845442a8c182ef9f1d3e57d4af63c7466e7fee",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0136.JPG",
+      "camera_id": "test_IMG_0136",
+      "name": "test_IMG_0136.JPG",
+      "role": "test",
+      "bytes": 2866707,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "721733e42b1b4142759e5df99cc87d6f2153b8648bd41ce34500b45642d593cc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0137.JPG",
+      "camera_id": "test_IMG_0137",
+      "name": "test_IMG_0137.JPG",
+      "role": "test",
+      "bytes": 2868234,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "1a2aebd6941f1826f79652fa772ab620846093750117c717a4c2ef6ad5a6325f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0138.JPG",
+      "camera_id": "test_IMG_0138",
+      "name": "test_IMG_0138.JPG",
+      "role": "test",
+      "bytes": 2902289,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "b45478977007f2c911aa130d6dfc33d98315a0a91f13ae14f9867b945a8e009b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0139.JPG",
+      "camera_id": "test_IMG_0139",
+      "name": "test_IMG_0139.JPG",
+      "role": "test",
+      "bytes": 2934324,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "b3efbb65a5614458f6e0c1bd58ca6e39be6827df8fce99308bdac5337ba5b7b0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0140.JPG",
+      "camera_id": "test_IMG_0140",
+      "name": "test_IMG_0140.JPG",
+      "role": "test",
+      "bytes": 2961887,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "97b86e105a7635fdbe837585d2e501db692efdf2a48cb2e7f99abb1739dc3904",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/car/images/test_IMG_0141.JPG",
+      "camera_id": "test_IMG_0141",
+      "name": "test_IMG_0141.JPG",
+      "role": "test",
+      "bytes": 2964128,
+      "size": [
+        3840,
+        2158
+      ],
+      "mode": "RGB",
+      "SHA256": "6941b8d90466ac6707162d1e54364e7a3cc6ea8187280bb3ad0c76c072dee969",
+      "included": false
+    }
+  ],
+  "reference_camera": "test_IMG_0102",
+  "reference_training_use": "first object-free test view supplied as reference and excluded from evaluation",
+  "frozen_resolution": 2,
+  "camera_files": [
+    {
+      "path": "data/inpaint360/car/sparse/0/cameras.bin",
+      "bytes": 64,
+      "SHA256": "3700943c065959415ea0c6240de7a9eb846ec492356f5c9c9c1396ec05e57b20",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/car/sparse/0/images.bin",
+      "bytes": 25762311,
+      "SHA256": "d2bb732300f3349f12a574d1d9c30fd8a2fd014baa15a035149d55cec47efcf4",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/car/sparse/0/points3D.bin",
+      "bytes": 8502487,
+      "SHA256": "74eb52bc5d702df0ce93c5e61bb6885ee5f4f627d423c180ce07def94bfec098",
+      "exists_at_handoff": true
+    }
+  ],
+  "source_manifest_SHA256": "75d51e5e1d6ca594c3ecf8cf3a01f471356e46481f76e1a6241d63f93d8a32a3",
+  "raw_archive_byte_identity_not_claimed": true,
+  "test_names_retained_exactly": true,
+  "historical_PP_teacher_cameras_may_not_be_independent_holdouts": true
+}

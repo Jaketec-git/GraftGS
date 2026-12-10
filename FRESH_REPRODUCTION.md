@@ -42,6 +42,8 @@ Run from the cloned repository. The installer refuses an existing environment, p
 
 ## 2. Provide raw inputs and generic weights
 
+**Fixed validated example:** follow [GARDEN_TOYS.md](GARDEN_TOYS.md) for the exact 116-view garden_toys input set. The source now includes its corrected masks, exact RGB/reference identities, verification command and fixed scene template. That walkthrough replaces the generic input-layout and config-making examples in Sections 2–3 below; installation and pipeline execution are shared.
+
 ```text
 my_scene/
   images/                # rectified RGB training images at a common size
@@ -155,7 +157,7 @@ Fixed native inspection images are for checking the pipeline. They are not new b
 
 The release validation documents the scene, exact installation, all stage receipts, actual external model-file reads, terminal reconstruction and native RGB checks. Completing one scene validates that execution path; it does not establish that every possible dataset or historical customized parent has been rerun from raw images.
 
-The repository retains third-party attribution and source fingerprints. The inherited research/non-commercial Gaussian-Splatting terms and other upstream notices are listed in [THIRD_PARTY.md](THIRD_PARTY.md). Dataset inputs, supplied references and large weights/models are not embedded in Git. Do not apply a blanket MIT license to inherited code.
+The repository retains third-party attribution and source fingerprints. The inherited research/non-commercial Gaussian-Splatting terms and other upstream notices are listed in [THIRD_PARTY.md](THIRD_PARTY.md). The 116 corrected garden_toys masks and input identities are included in Git. Dataset RGB photographs, the supplied reference image, and large weights/models remain external downloads. Do not apply a blanket MIT license to inherited code.
 
 ## Stage-by-stage execution and resume
 
@@ -181,4 +183,6 @@ A failed stage retains its incomplete directory. Do not delete markers or blindl
 
 ## Input availability
 
-The source provides a 116-view `validation/fresh_garden_toys/scene.template.json`, input checksums, and existing execution evidence. It does not include the original RGB photographs, corrected masks, or supplied clean reference file. Obtain the legitimate dataset and provide those exact inputs for the recorded example, or register your own scene using `make_fresh_config.py`. See [DATA_PREPARATION.md](DATA_PREPARATION.md). Do not substitute held-out test GT for the required training reference.
+The [reproduction input bundle](validation/reproduction_inputs_v1/README.md) includes the exact 116 corrected garden_toys masks, ordered training list, RGB/reference checksums, fixed configuration, dependency lock and existing execution evidence. [GARDEN_TOYS.md](GARDEN_TOYS.md) provides the complete acquisition-to-run walkthrough. The original photographs and the exact reference `test_IMG_2367.JPG` come from the official dataset; the verifier checks their identities before training. This reference is explicitly registered as training data and excluded from the separate 25-image test list.
+
+The bundle also records 1,088 training/reference RGB identities and 414 registered test identities across all 11 scenes, plus their historical recipes. Historical intermediate models, teacher inputs, environments and most scene mask sets are not all distributed. See [DATA_PREPARATION.md](DATA_PREPARATION.md); these records do not establish all-scene raw-input reproduction.

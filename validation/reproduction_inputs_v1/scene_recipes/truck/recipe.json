@@ -1,0 +1,209 @@
+{
+  "dataset": "Inpaint360",
+  "scene": "truck",
+  "version": "S13",
+  "current_state_fingerprint": "b6f7b0c27201de17a0d52e867406ed84daf619d6da85d3c37630dcbe55e64ff1",
+  "reproduction_status": "terminal_reconstruction_chain_identified__raw_training_recipe_partial",
+  "raw_end_to_end_reproduced_by_this_package": false,
+  "existing_terminal_field_verification": "reused 2026-12-09 complete PLY receipts; not redecoded this handoff",
+  "base_model": {
+    "logical_path": "historical_runs/inpaint360_20261013/pp3d_all11_20261017/truck/seed0/point_cloud/iteration_3000/point_cloud.ply",
+    "registered_path_alias": "historical_runs/inpaint360_20261013/pp3d_all11_20261017/truck/seed0/point_cloud/iteration_3000/point_cloud.ply",
+    "bytes": 297560637,
+    "SHA256": "dd2b977dd0d05131246c34db9d18f9c50095fae37696c7d70d4801c7945e15e7",
+    "status": "present",
+    "hash_verification": "historical_SHA_and_current_stat_only",
+    "packaged": false,
+    "download_url": null,
+    "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+  },
+  "operations": [],
+  "ordered_stages": [
+    {
+      "stage": "historical_A5P_parent",
+      "parameter_updates": {
+        "initial_loss_evaluations": 30000,
+        "deletion_updates": 300,
+        "PointMAE_last_epoch": 50,
+        "projection_epochs": 201,
+        "E1_loss_evaluations": 3000
+      },
+      "seed": 0,
+      "command_closure": "partial",
+      "note": "Historical parent preparation and camera solution, not the new garden_toys raw calibration. Exact early-stage argv and a portable bundle of all intermediate input products are not assembled here.",
+      "parent_location_alias": "historical_s13/output/A5P/truck/seed0"
+    },
+    {
+      "stage": "S13_PP3D_ALL11_v1",
+      "parameter_updates": 1200,
+      "seed": 0,
+      "seed_evidence": "torch/manual_seed, numpy and random set to 0 in the registered training source",
+      "configuration_file": "stages/01_S13_PP3D_ALL11_v1.json",
+      "configuration_SHA256": "0d8b509722c8b829e12ca624909bb040e5d2a468d2dc4bb093cd3899fdc370c9",
+      "source_command_receipt_SHA256": "94a5d6d0f734a69da8dcb501579e6515ffd8468e390414ea7abae64b144be140",
+      "historical_training_argv": [
+        "historical_environment/env/bin/python",
+        "-u",
+        "historical_s13/pp3d_all11_20261017/train_scene.py",
+        "truck"
+      ],
+      "requires_PP_teacher_images": true,
+      "teacher_view_roles": [
+        {
+          "frame": "00000",
+          "camera": "test_IMG_0976",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00001",
+          "camera": "test_IMG_0977",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00002",
+          "camera": "test_IMG_0978",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00003",
+          "camera": "test_IMG_0979",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00004",
+          "camera": "test_IMG_0980",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00005",
+          "camera": "test_IMG_0981",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00006",
+          "camera": "test_IMG_0982",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00007",
+          "camera": "test_IMG_0983",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00008",
+          "camera": "test_IMG_0984",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00009",
+          "camera": "test_IMG_0985",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00010",
+          "camera": "test_IMG_0986",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00012",
+          "camera": "test_IMG_0988",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00019",
+          "camera": "test_IMG_0995",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00020",
+          "camera": "test_IMG_0996",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00021",
+          "camera": "test_IMG_0997",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00022",
+          "camera": "test_IMG_0998",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00023",
+          "camera": "test_IMG_0999",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00024",
+          "camera": "test_IMG_1000",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00025",
+          "camera": "test_IMG_1001",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00026",
+          "camera": "test_IMG_1002",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00027",
+          "camera": "test_IMG_1003",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00028",
+          "camera": "test_IMG_1004",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00029",
+          "camera": "test_IMG_1005",
+          "split": "distillation_train"
+        }
+      ],
+      "note": "Old test cameras used to fit PP teachers are not independent evaluation; other diagnostics compare frozen PP targets only.",
+      "no_new_output_image_PP": true
+    }
+  ],
+  "input_manifest": "../../dataset_manifests/truck/inputs.json",
+  "train_list": "../../dataset_manifests/truck/train.txt",
+  "test_list": "../../dataset_manifests/truck/test.txt",
+  "reference": {
+    "camera_id": "test_IMG_0975",
+    "source": {
+      "path": "data/inpaint360/truck/images/test_IMG_0975.JPG",
+      "bytes": 2874738,
+      "SHA256": "fdc1ba8ad1209c21fc8b1576a15befdfbdbec57612d11a99450b01d37a10fa60",
+      "exists_at_handoff": true
+    },
+    "role": "first object-free test view supplied as reference and excluded from evaluation",
+    "not_in_test_list": true
+  },
+  "historical_PP_teacher_fitting": true,
+  "new_output_image_PP": false,
+  "removed_is_direct_after_ancestor": false,
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "frozen_fields_SHA256": {
+    "_xyz": "2b5f14191afafb24405ce62f34d0a8c60d0faaa14a4a86349e7eae7d9063700f",
+    "_features_dc": "2ee6b0cf0c0b8f08cfd713ee1a449052722bf349d7123d9be20874612ce1393a",
+    "_features_rest": "7046f58e1f138735aaef2b81f80afbfb9288b79ffde7b4c99a20b7cc276c2417",
+    "_opacity": "8cf9474722df0a7ff95750b32bef199e809dd484ace3cce700987830bafce6f1",
+    "_scaling": "593855953a1b784a1523251849761ae235a46492eee8dae651950a1b4be40c1c",
+    "_rotation": "86f2b9e7a4e776b92b805f2885582a55b11757f7b4748c858b4cb28cda1a3723",
+    "filter_3D": "58a3a376cb2eb4b19bcf0c85c52461c46d46a1e698bdf5bc86077d86c84960d1"
+  },
+  "gaps": [
+    "尚未将该历史场景的原始初始化、Point-MAE、投影、E1 和后续人工接续全部整理成一个可迁移原图命令链；不能声称已从原图统一复刻网页终态。",
+    "历史运行脚本/配置保留了固定工作目录及派发保护；本包给出源码 SHA、逻辑别名和历史入口，未迁移这些脚本，也未执行它们。",
+    "dependencies.json 中的旧模型、颜色增量、派生支持、图及阶段输入仅登记，没有随小包复制或新增公开下载 URL。完整 After PLY 已在前次三维素材中交付，可用于终态查看。",
+    "包含历史 PP 教师拟合；教师图、mask、旧 A5P 原生图及对应相机划分是重训所需依赖。不得将教师相机称为独立测试。",
+    "本包未复制该场完整训练 mask 集；已有校正与历史 mask 身份在配方/依赖中区分，不得以其他任务的 mask 替代。"
+  ],
+  "missing_or_relocated_dependencies": [],
+  "not_a_single_uniform_training_branch": true
+}

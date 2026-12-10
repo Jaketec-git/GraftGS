@@ -1,0 +1,1361 @@
+{
+  "schema": "graftgs_reproduction_inputs_integrated_v1",
+  "date": "2026-12-10",
+  "files": [
+    {
+      "path": "dataset_manifests/bag/inputs.json",
+      "bytes": 60490,
+      "SHA256": "c4ef4e0fe2aa64e3875cce5c119cbe89e3f8240f4a13328de57bccd01aa164a2"
+    },
+    {
+      "path": "dataset_manifests/bag/test.txt",
+      "bytes": 1083,
+      "SHA256": "3d8c7f0d1becbf662a1b495a731dbe04082a1613df962243c297442e8c61b6de"
+    },
+    {
+      "path": "dataset_manifests/bag/train.txt",
+      "bytes": 1391,
+      "SHA256": "3b6c5be3f15516d2a6ae2c01593adf1161e46b6dc66bc0e41447657efda5e974"
+    },
+    {
+      "path": "dataset_manifests/car/inputs.json",
+      "bytes": 41867,
+      "SHA256": "c63f8c7f6237242caec27565316c75497175cc115411996ad161fb79965c0a2e"
+    },
+    {
+      "path": "dataset_manifests/car/test.txt",
+      "bytes": 741,
+      "SHA256": "74ddf2899ce011cd103c9f7ab820170ec76f8970d815f29ad7464abadc91a18d"
+    },
+    {
+      "path": "dataset_manifests/car/train.txt",
+      "bytes": 957,
+      "SHA256": "fc0293c53c82cfc793a6b7884ef0637a2c920a4060ec978e4c67f0ed4a8fcf36"
+    },
+    {
+      "path": "dataset_manifests/cone_red/inputs.json",
+      "bytes": 54940,
+      "SHA256": "e8e32e82550669ec30ce0b38c88a66ed245f88302d3950b52396b6922a474ec7"
+    },
+    {
+      "path": "dataset_manifests/cone_red/test.txt",
+      "bytes": 646,
+      "SHA256": "95e755f58dd9ac255d79c97c42f7d64aa91f093ef64e68c1f9f488c839d27d31"
+    },
+    {
+      "path": "dataset_manifests/cone_red/train.txt",
+      "bytes": 1489,
+      "SHA256": "654c52d8b0ae034ae95c0ed7d318ba111ff0e01bf126f5722a2a4a52e5077728"
+    },
+    {
+      "path": "dataset_manifests/cone_yellow/inputs.json",
+      "bytes": 41076,
+      "SHA256": "ee8270c6d642401db764eb1981487d276833b1352a24142ea9922c674c54282a"
+    },
+    {
+      "path": "dataset_manifests/cone_yellow/test.txt",
+      "bytes": 494,
+      "SHA256": "85c9a51f9e0e8ee2588afe542dc01fce7cf737622d6eebbaf0b8ab16efb91995"
+    },
+    {
+      "path": "dataset_manifests/cone_yellow/train.txt",
+      "bytes": 1083,
+      "SHA256": "3991f933063807b22bf3c4f1e1603f9496d63599de67e71c5b98127c12b39eaa"
+    },
+    {
+      "path": "dataset_manifests/cube/inputs.json",
+      "bytes": 52311,
+      "SHA256": "35511cade7aaaf39ea52706c27818707ea3fd4cb53f7a7dbf0dc30d6c8d3fc27"
+    },
+    {
+      "path": "dataset_manifests/cube/test.txt",
+      "bytes": 1007,
+      "SHA256": "827aba7b991b8081465cba7927975dbab7dc5c1112b7ddcc3186067938daa9ad"
+    },
+    {
+      "path": "dataset_manifests/cube/train.txt",
+      "bytes": 1139,
+      "SHA256": "a0aa216e503be04a68222d2b479b68510bad90c1dbf81077714f6eaee88bf785"
+    },
+    {
+      "path": "dataset_manifests/doppelherz/inputs.json",
+      "bytes": 45532,
+      "SHA256": "607f19f8905d627f070fc323a03c4092c4bf7603500d386eef76ab9e7b644415"
+    },
+    {
+      "path": "dataset_manifests/doppelherz/test.txt",
+      "bytes": 437,
+      "SHA256": "16afad4f8e1b073f2fe9d31ffa3cc6b4ef72cba6f666c6364e2dd95e61e7aed1"
+    },
+    {
+      "path": "dataset_manifests/doppelherz/train.txt",
+      "bytes": 1293,
+      "SHA256": "dc93b77f98ef9d44c336d9989fd56af9cea917a00bac27b2d8b44dd2e6bce126"
+    },
+    {
+      "path": "dataset_manifests/fruits/inputs.json",
+      "bytes": 42083,
+      "SHA256": "0dbd5e99aefa91dc7c0b48eed325715da06cbc1a1c7dfb912777130eb3f326c9"
+    },
+    {
+      "path": "dataset_manifests/fruits/test.txt",
+      "bytes": 518,
+      "SHA256": "c0c0df591fc72941ec4cd1ac57b579f7d1e67462f38c0c86b22a44041a9a6d35"
+    },
+    {
+      "path": "dataset_manifests/fruits/train.txt",
+      "bytes": 1125,
+      "SHA256": "8c8b505ecefbca46c445953ff8fcf5f068191114cf3b5acc36e253827f20c76b"
+    },
+    {
+      "path": "dataset_manifests/garden_toys/inputs.json",
+      "bytes": 55659,
+      "SHA256": "44c2e9a24a0092afd1e86e0395e6d2d2f1abac3a424292ffbd4cb3cb811a2614"
+    },
+    {
+      "path": "dataset_manifests/garden_toys/test.txt",
+      "bytes": 475,
+      "SHA256": "d741e2ae1a32bd042580cb9ee92c30358676cfea7597a9378c8788d232bf202c"
+    },
+    {
+      "path": "dataset_manifests/garden_toys/train.txt",
+      "bytes": 1629,
+      "SHA256": "c9a7e931812ec58cf88d369e82f10312c17eb34cfdecfd78cab8055a60e3427f"
+    },
+    {
+      "path": "dataset_manifests/redbull/inputs.json",
+      "bytes": 72425,
+      "SHA256": "8246922f7b7a4d1064e6d1e3fa42e5e0aa44fb568d9465d5e0f3fade0313e8cd"
+    },
+    {
+      "path": "dataset_manifests/redbull/test.txt",
+      "bytes": 1558,
+      "SHA256": "71dccade6004d30c31102dbc65d9f8da35472982cfb951f1ddf57f70d3234f8c"
+    },
+    {
+      "path": "dataset_manifests/redbull/train.txt",
+      "bytes": 1447,
+      "SHA256": "a7c09fd1cc58b4ec3d92346c0a1df34241955a824fc608fe51778e8dba0e7a26"
+    },
+    {
+      "path": "dataset_manifests/toys/inputs.json",
+      "bytes": 50320,
+      "SHA256": "822a1de91a1c9b3881b0db1775e45fda5e700de23d348d50ecf788dc072ac41e"
+    },
+    {
+      "path": "dataset_manifests/toys/test.txt",
+      "bytes": 171,
+      "SHA256": "13bfada864e2df08a7fe17de3cbe71220fc072b89b8e2ed48d340bb0b6e85095"
+    },
+    {
+      "path": "dataset_manifests/toys/train.txt",
+      "bytes": 1699,
+      "SHA256": "c50fa3056837eb96177f9428a0fd33b41aff61439aaf88348058dfa3bcc9ce77"
+    },
+    {
+      "path": "dataset_manifests/truck/inputs.json",
+      "bytes": 71196,
+      "SHA256": "466b266f5eb6743e54c68144fcfac898e6f7ae1aa4d7ff52272e9b30d1ca603e"
+    },
+    {
+      "path": "dataset_manifests/truck/test.txt",
+      "bytes": 741,
+      "SHA256": "af95b1d52899c58e06209e9fd95f27bf93caf27a655ba1967111c2ec6a427287"
+    },
+    {
+      "path": "dataset_manifests/truck/train.txt",
+      "bytes": 2035,
+      "SHA256": "75f0eb1a14582c3e0ea310be86100923a1317c6bdad29ce2c4eec3468dc2d4da"
+    },
+    {
+      "path": "dataset_sources.json",
+      "bytes": 2717,
+      "SHA256": "6447d4826e14a09bbbd14a8566ce384c196c6abece7e1866ba8b4737eb0edd09"
+    },
+    {
+      "path": "evidence_public/environment/clean_install_env_requirements.installed.txt",
+      "bytes": 2251,
+      "SHA256": "62fc540d4582b5bc2102c0cc906b37fb9d055ab7d05602453c54e48765b55560"
+    },
+    {
+      "path": "evidence_public/environment/fresh_env_requirements.installed.txt",
+      "bytes": 2251,
+      "SHA256": "62fc540d4582b5bc2102c0cc906b37fb9d055ab7d05602453c54e48765b55560"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/audit_summary.json",
+      "bytes": 746,
+      "SHA256": "928c518be4ba70f499a4404e98b1651741b7861aace6252faa48154adcf80a64"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/calibration.json",
+      "bytes": 306,
+      "SHA256": "2f8dc4d39b6109de993f898e4d0287d67f0a0e0aa37127ab78afba9f7ac19f3e"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/complete.json",
+      "bytes": 831,
+      "SHA256": "03c1ea97ab1f9769d2ebba487a3ec993a44f897f68d97ed18a16c3899f65ede8"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/curves.json",
+      "bytes": 649,
+      "SHA256": "c971064525cd448c8abf138977ed167e3537d589ca71d1689d05200a8ec07076"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/executed_source_lock.json",
+      "bytes": 112614,
+      "SHA256": "f0d3fd4189048b4c2e140ec5edf93ac7b0cb22474012fa2f7cd2aebf55761728"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/independent_reconstruction.json",
+      "bytes": 4518,
+      "SHA256": "069548e59c8660f7a615c5f5ef20d2920da6d088cf445b443d262d2f9ed9b821"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/inputs.json",
+      "bytes": 30589,
+      "SHA256": "4a0485c37adb814b837a67c1eed6d3dac90a0cc2e5e06ed07860c236527d4c5e"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/model_reads.json",
+      "bytes": 118775,
+      "SHA256": "6a9c3a82a5419d9a6d6b31a5cee5d5d351de5902faaddf1042a976906bec8ded"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/preflight.json",
+      "bytes": 1260,
+      "SHA256": "db206da283c20df973bea3ff4be3d6eeb49d7df0d7602ba612122b7411f5f134"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/README.md",
+      "bytes": 1216,
+      "SHA256": "2fbfd468cb4eba2dfb47f48306b4a6b92142fdfaa76607b6e89cf8726973d27f"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/resources.json",
+      "bytes": 5797,
+      "SHA256": "593c80b1ce17df4fa93a0c7ac855163b8db883a5d2e493db326a554cf89df448"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/scene.template.json",
+      "bytes": 3290,
+      "SHA256": "86a7df14bfa8aa28e0b25dd532ef3f9b2a1824e1d883815ef8d4b27bd35b8557"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/stages.json",
+      "bytes": 5599,
+      "SHA256": "81c94535d07353395cd8f083901ed9a4040cb34c2bd57cb55be0c01654b021bb"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/train.txt",
+      "bytes": 1629,
+      "SHA256": "c9a7e931812ec58cf88d369e82f10312c17eb34cfdecfd78cab8055a60e3427f"
+    },
+    {
+      "path": "evidence_public/fresh_garden_toys/visual_review.json",
+      "bytes": 2125,
+      "SHA256": "2c6d44ba607d13c698992dbbd605eb9082ef2e703cac53efb9cf14eab234857f"
+    },
+    {
+      "path": "evidence_public/fresh_stage_commands_and_receipts.json",
+      "bytes": 105304,
+      "SHA256": "890f9034664fd9deeb9425382e66613fdd1c79b0c88a455e736b6959f536c6a4"
+    },
+    {
+      "path": "evidence_public/handoff_scope.json",
+      "bytes": 1218,
+      "SHA256": "f4b2703b67f1d12ac798ca7658a9841ab5ecb7de67d6cec112af875469cc9467"
+    },
+    {
+      "path": "evidence_public/package_verification.json",
+      "bytes": 854,
+      "SHA256": "f41aba97aad34921e59e6eb046b05ff4b1e304af1d626d512e4efeb262b03d57"
+    },
+    {
+      "path": "garden_toys_fresh/budgets.json",
+      "bytes": 863,
+      "SHA256": "315203a169674af3ebc0e63088443d07d0cb0ab749f2e3f5240e1869e7ceb664"
+    },
+    {
+      "path": "garden_toys_fresh/commands.txt",
+      "bytes": 3131,
+      "SHA256": "a5ffae4d839242d9306c6712f86a079b6761774f31239453e59dbd03a9c6221e"
+    },
+    {
+      "path": "garden_toys_fresh/config/fresh_dependencies.json",
+      "bytes": 297,
+      "SHA256": "7747d8868dc65a9d3853bcc816694669be42a9b2ab83b4b69689546db86b57ed"
+    },
+    {
+      "path": "garden_toys_fresh/config/fresh_dgh.json",
+      "bytes": 772,
+      "SHA256": "7c4d6a2156e2e22d568a9cc4b7ac6ae2ec9f0d073f6784e1e9c3aa1cead003f6"
+    },
+    {
+      "path": "garden_toys_fresh/config/fresh_e1.json",
+      "bytes": 838,
+      "SHA256": "48e3e2857e125c4821f7e4d720b12a5c396c3f35ca04881f3a52062f0bf8f8f7"
+    },
+    {
+      "path": "garden_toys_fresh/config/fresh_protocol.json",
+      "bytes": 901,
+      "SHA256": "64945a1d407b9f854e714a0361288becd19c30804a9d166506f5b6c5730e0dda"
+    },
+    {
+      "path": "garden_toys_fresh/config/observed_environment.json",
+      "bytes": 197,
+      "SHA256": "7e90080313bd26f264f1abe82385317168159d09cde688f52c4bcce7d3ad9165"
+    },
+    {
+      "path": "garden_toys_fresh/input_manifest.json",
+      "bytes": 107320,
+      "SHA256": "12014dbc74677a99494142b980846f8ead407fd4b2ae2b524d698fe00632e4d9"
+    },
+    {
+      "path": "garden_toys_fresh/requirements-fresh-lock.txt",
+      "bytes": 2095,
+      "SHA256": "d541e742268b4c586a5b3dea4ab785e12c200514652ed694e061817bd59d6a9f"
+    },
+    {
+      "path": "garden_toys_fresh/scene.example.json",
+      "bytes": 3416,
+      "SHA256": "36d3d9e4c702212e3f50d19e0b806a14d899ae9fa6e0551a36e685a875fe8dea"
+    },
+    {
+      "path": "garden_toys_fresh/scene.json",
+      "bytes": 3416,
+      "SHA256": "36d3d9e4c702212e3f50d19e0b806a14d899ae9fa6e0551a36e685a875fe8dea"
+    },
+    {
+      "path": "garden_toys_fresh/test.txt",
+      "bytes": 475,
+      "SHA256": "d741e2ae1a32bd042580cb9ee92c30358676cfea7597a9378c8788d232bf202c"
+    },
+    {
+      "path": "garden_toys_fresh/train.txt",
+      "bytes": 1629,
+      "SHA256": "c9a7e931812ec58cf88d369e82f10312c17eb34cfdecfd78cab8055a60e3427f"
+    },
+    {
+      "path": "handoff_manifest.json",
+      "bytes": 72707,
+      "SHA256": "bb61cafbbf5970100f8e8221051a565763077aede70e62782035ce7c4b30d75e"
+    },
+    {
+      "path": "integration.json",
+      "bytes": 4455,
+      "SHA256": "6be4c449b8a16eedeeac138f8eaf3ff03a852d52ed2b9245552572d2924cda88"
+    },
+    {
+      "path": "PROJECT_SOURCE_LICENSE.txt",
+      "bytes": 1376,
+      "SHA256": "77ad3b978343b3347b46e47b12e00e0a1d67acb435724a003986c429db978dee"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2252.png",
+      "bytes": 2055,
+      "SHA256": "ac8c89d5be73435b465ec7ad12e66d7d09257715a4906806b3125a41b3718ea5"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2253.png",
+      "bytes": 2067,
+      "SHA256": "c4943b8ed5baab48b5a1459eff9d2d87d6e5576380da58963306f0a12f1e962c"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2254.png",
+      "bytes": 2085,
+      "SHA256": "476a129ca12e3ceb9ea46cd20dbaffb1479f79fb5efbdeac1981025355db4261"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2255.png",
+      "bytes": 2087,
+      "SHA256": "0cb842f05d29c5483b3c9f37a81aba2db92b6e3b1781efc7456d53d81a6f3ce0"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2256.png",
+      "bytes": 2088,
+      "SHA256": "da261c1a6c4b78bc555b437f08dbc17438107fe4b4a01b98df5131e5ec5c9bb9"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2257.png",
+      "bytes": 2065,
+      "SHA256": "bcaa6325d3c1b856818db65e5b920f53fe55df69d5e930e1ee4e785bd89acd4d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2258.png",
+      "bytes": 2062,
+      "SHA256": "4f9c464363886a165b6e2a7c4eefb468db4708c4b18b41468f708ea8dcd2646d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2259.png",
+      "bytes": 2035,
+      "SHA256": "c7e40cab8f946957a5c7ab8f009e9b4177d4e3bce58c8892145b241953337701"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2260.png",
+      "bytes": 2028,
+      "SHA256": "1111b085e347d28461c0e75003ea2de9c58838453e42679a170ac1fec793fc70"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2261.png",
+      "bytes": 1983,
+      "SHA256": "4ca410483823bf680987d9afd7363124b4aae94563270ecf4b915184734c49b0"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2262.png",
+      "bytes": 1974,
+      "SHA256": "7670f8a1365dae9d1f23264d9507ddabdd9d735e9b1a2a8cf4fe5ca1f97d0ff0"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2263.png",
+      "bytes": 2009,
+      "SHA256": "f87a95e1e3c20fb1e7594a484f3f3b109c745d3160f59eaac3404c0140b64ce9"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2264.png",
+      "bytes": 2080,
+      "SHA256": "d768add93752b63ec8c2124a06a00ce7f76c293e10d267f266b128c1018b5c4d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2265.png",
+      "bytes": 2112,
+      "SHA256": "5e4e20e40ce57291eb61406e3ed339d9bb42c36c4970ce0983bb038b4a98ff3c"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2266.png",
+      "bytes": 2168,
+      "SHA256": "f8a6b26972bb418e1985c8fd622ace4493c1a1be28684128aa3d23f61d1064b1"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2267.png",
+      "bytes": 2235,
+      "SHA256": "300943b8ed45b3ebc57fa463216d20b6ddd2650fea99c04ffa82a6a2f2a26dad"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2268.png",
+      "bytes": 2313,
+      "SHA256": "f5699e5716e32029f1beb4dfeb75f6b3056e0f7c44266acda504818af26474a6"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2269.png",
+      "bytes": 2231,
+      "SHA256": "4ca3af74eb62a4024a4d07857e7766af850ecc3a0b0eb842e27c961e554b813a"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2270.png",
+      "bytes": 2239,
+      "SHA256": "fad0298f892e02e1c3eac2681cad35bc4f08da0c072d1aa5eb525fbfedd9460b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2271.png",
+      "bytes": 2150,
+      "SHA256": "1e0d412d5f6278f8e400684e2bb868477c821585d6f5bae3f30148d7efb17345"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2272.png",
+      "bytes": 2130,
+      "SHA256": "8b4ea73b62f96ec4ce8269d1a05486fa5f1ed3840b86dabc662156e9d3cd82ce"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2273.png",
+      "bytes": 2119,
+      "SHA256": "3379b531385c0e21e6eb4f7dc5ef0cc9971d73d2ed979d3db217829bd6baaf7b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2274.png",
+      "bytes": 2079,
+      "SHA256": "45dd3d1a7dd11d69d37681b9b1283a7a7b0740e124577e9a2fc984831a78b3c9"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2275.png",
+      "bytes": 2100,
+      "SHA256": "7177bfdc243189c1297fcd358ad61f671223f7881fad48e7c1b08a1271c63fd8"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2276.png",
+      "bytes": 2119,
+      "SHA256": "2193829f5a1db48b1e41da7519ad7104a12b2a966db528594d0f408476413267"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2277.png",
+      "bytes": 2171,
+      "SHA256": "b0b7ab0101b6f6d51fff94047a96b07d40d3f219aec8972b2cc86a11071332ba"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2278.png",
+      "bytes": 2196,
+      "SHA256": "fc119931b5e985da88e8bafdf9223e00baf798c07eb7ef84df9b551deb8f4970"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2279.png",
+      "bytes": 2216,
+      "SHA256": "59d7892fd1d7fb500082187cb5f68cd376223683a4ec5451dc9cd61439a2f7b1"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2280.png",
+      "bytes": 2221,
+      "SHA256": "0afc038cb166b00f136d1686a1680a0a742b15905686de482312d47cecadabe9"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2281.png",
+      "bytes": 2219,
+      "SHA256": "1318df9024c47970ea9afce1f68a7a9989761be4875675494234d1f26d8026ae"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2282.png",
+      "bytes": 2220,
+      "SHA256": "cfa0f7cc89f83ff34d54b709e8d0e51e4128245a4da93e4e97f101b1244dde53"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2283.png",
+      "bytes": 2120,
+      "SHA256": "746137a1bfb3976f92664bf3b701f59631d838b63cbabe3fc28fe59c1674c842"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2284.png",
+      "bytes": 2047,
+      "SHA256": "1a9cabb4b66d1342e1c1fe2bd4c93cfe26934470a97972674c7a97d76393e29d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2285.png",
+      "bytes": 2007,
+      "SHA256": "cbf3948745d40a196eb33b74af1fa18ab0f83731b73a3612312fd1d7032aecee"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2286.png",
+      "bytes": 1951,
+      "SHA256": "70bdc0d6457485ff09b946dcd1dcc2b2f485b0c06452d621e2f4d3d779bcc870"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2287.png",
+      "bytes": 1915,
+      "SHA256": "0567a7b7ffff9c7b9f26c0270edf134f605196721e4dc2d9f84612f92c0d5c56"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2288.png",
+      "bytes": 2006,
+      "SHA256": "5ae86f69ac53593c426022a03697b99f628ad751d85ac477cb454eb839dbb4ab"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2289.png",
+      "bytes": 2081,
+      "SHA256": "56440e849e1707f1ba91423f1820e7cc917077759039e0cd18dcc8da4f5afd30"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2290.png",
+      "bytes": 2127,
+      "SHA256": "91c99649833fd284f47e0dfd93c4e05f5996eda64bb764b234367bba8b2be6f8"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2291.png",
+      "bytes": 2210,
+      "SHA256": "42d984a45cd25bc21be8c0b7c2447cc7f3f656c773212ef2dda0061ecd98e030"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2292.png",
+      "bytes": 2155,
+      "SHA256": "19aba514f6daca6c1fc600f560166920c65107dd01b0835911e5a54d928c6bb5"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2293.png",
+      "bytes": 2170,
+      "SHA256": "0342ecab29b3938949cb82515583ef70743370c08ea08feebc3c2c022fdcd8ae"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2294.png",
+      "bytes": 2212,
+      "SHA256": "673449cced392579034037da3f0a4cc889b2b00f153e207b2cc9d638641f7e72"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2295.png",
+      "bytes": 2161,
+      "SHA256": "32ce074d54a73cfc0c0c68e6cc18ffaa0406a7ad7e6305686d7612665dce6d1a"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2296.png",
+      "bytes": 2097,
+      "SHA256": "01f1cbbb5bb678a143b1c278e50fe944657a2d731c2371709652e77ce6cd2a84"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2297.png",
+      "bytes": 2146,
+      "SHA256": "d56a517f8ce240659d47107c0eb9e7ef97737a9fd0748905a6368f5828c6a2ed"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2298.png",
+      "bytes": 2233,
+      "SHA256": "074aa66411b30cb5e35d44233cabacb7524590517b27c6ac990fd642d0173df9"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2299.png",
+      "bytes": 2207,
+      "SHA256": "368b47d9a04f28065a0927fb79998dd6e4193fe8f2938dbe146e23707dad15cc"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2300.png",
+      "bytes": 2215,
+      "SHA256": "193efe3f171fee55dc581bdc1fd89bf06a5ae7a8cc95a8df4f3db264713fa136"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2301.png",
+      "bytes": 2157,
+      "SHA256": "ee181df1278978e7ad025db2d2c29ec1a3212355ff2089f8a212da2a5561c2df"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2302.png",
+      "bytes": 2215,
+      "SHA256": "0f7df583792d5314f8b3fdc461c0106ec055c3647c22f12563e9bc9628ac4b31"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2303.png",
+      "bytes": 2235,
+      "SHA256": "643488ed4e2226d9ec0d4e61064a6a0d1db506fc301e7cb70588e9741884e1e3"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2304.png",
+      "bytes": 2238,
+      "SHA256": "e8abcb515457a5068002731b7a86577fca0a45a3cdc72b741afa02ee46a90847"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2305.png",
+      "bytes": 2352,
+      "SHA256": "b41840d10fa1386a39bd8b0d2e434a9438f2ba0a0be62dbf040fae6156b0f521"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2306.png",
+      "bytes": 2440,
+      "SHA256": "c6bcf040873764647deb976d318f899f51dff60189e3f636a26d355fb2f0444c"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2307.png",
+      "bytes": 2580,
+      "SHA256": "71a7a0ceb9714337a70c4e3b77bc610d82c6c45d827c0c17ded1b4329872ba5a"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2308.png",
+      "bytes": 2589,
+      "SHA256": "0778afdf128aa129c150485211666ec14b33b000ae7ebf45f779d9b245c2c2c2"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2309.png",
+      "bytes": 2673,
+      "SHA256": "df3b42ac6ad3890d34c927bd92b93da49b34d8f777339df9600fdf29fda06545"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2310.png",
+      "bytes": 2609,
+      "SHA256": "5209b826ba519aee75c4412efbb65268c621473f36e6ccdf304202b1bd1369a2"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2311.png",
+      "bytes": 2441,
+      "SHA256": "bec1b75f374220b8e4b4594a388043a7b59d2f80b3c01b925f51aad34ece016b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2312.png",
+      "bytes": 2379,
+      "SHA256": "dc9a3a48aba11f9dddfd203e572e028e0eacdd79c2abad4a897b4f1daaf3f7ac"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2313.png",
+      "bytes": 2446,
+      "SHA256": "eb2c89a6a01a775e0323a8d261cb7f16de4ec8716a113c3c8e4cbd421aa825d5"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2314.png",
+      "bytes": 2579,
+      "SHA256": "80921bea81ab09954f6b82ad833da64d5e87997d826be59322085127e7c82be2"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2315.png",
+      "bytes": 2596,
+      "SHA256": "417a535e4c2635e9eb171cceb8387ac25ea27fcf7d6213e7e007ab79fb62fcc9"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2316.png",
+      "bytes": 2598,
+      "SHA256": "5629248fca440c50761b3df5f201e77bbe56c1e9f487242825addf0e2acd70de"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2317.png",
+      "bytes": 2613,
+      "SHA256": "b8521acf118678311c52613d5be353998c1fbeac0aa80676842134115a72808d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2318.png",
+      "bytes": 2463,
+      "SHA256": "aced1937795a5d292fdafd0b64bdb643bd57d66bfe3da24f6d0c6d036172cb2e"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2319.png",
+      "bytes": 2364,
+      "SHA256": "f8c32efd1cd49f1a993474a16fe0fa0005bd81e5cf17c6e0ab9c8a41f4e12e03"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2320.png",
+      "bytes": 2348,
+      "SHA256": "c2d34373b2bac3614de7da5c522763783b208ec9bc0f98d88c1056a6cd741b05"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2321.png",
+      "bytes": 2142,
+      "SHA256": "626e3fc08708ba2857a0f06d6103234d0830c52a4b4536a9324f241eff9d598a"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2322.png",
+      "bytes": 2351,
+      "SHA256": "09c78d1bf7bab8c07ba2c85973fed48b46f998122b17654ec863e52b7ddbd8d7"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2323.png",
+      "bytes": 2304,
+      "SHA256": "292c5a6d3109bc92a0fdbcd67d60e777729c7be8656cfd018b0f0d766f69e45b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2324.png",
+      "bytes": 2333,
+      "SHA256": "d4b455d675c347eade5a9dafece23d3557a9455d5e122df47680a82f7845e0c2"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2325.png",
+      "bytes": 2331,
+      "SHA256": "36bd492b66e908a12a88e6afd063de28ee251ceb1246a1b25abbf51347d77303"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2326.png",
+      "bytes": 2291,
+      "SHA256": "a569a4ac5a8a070e9a38a7a5f995f5139180996a1e2d0ce334cddcba82292100"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2327.png",
+      "bytes": 2279,
+      "SHA256": "3c251b0e5b62eb1d2bfeea3256662b7fe6af7e831038bb768a839b09a13c2153"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2328.png",
+      "bytes": 2250,
+      "SHA256": "bb1c21055b615e83326bea384d8eda48fe0bf164f5bd5dcab7878c1e2b5ec63d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2329.png",
+      "bytes": 2199,
+      "SHA256": "cc4d8115ba7c7e39f49c3a61ed92c5d7c06c53e5e8e5de77b7968b0455a70bef"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2330.png",
+      "bytes": 2178,
+      "SHA256": "e2c25a4a03e94821ab825ac37869cc17294ace345d9abf1fff50f1dfb621d92b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2331.png",
+      "bytes": 2761,
+      "SHA256": "c7fbfcce5a4d4b5126a06c11717ff0a31b90fc02e8fd1b937107f7561d146701"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2332.png",
+      "bytes": 2610,
+      "SHA256": "d95fd0296b7e1ef82a62046768c7a85fb44e4c7acf06d8ff55c8f2f9b50405f2"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2333.png",
+      "bytes": 2472,
+      "SHA256": "b4533e4a091f5d0fc7d0c343570968d68265cc53553776c3e4a1b24605251052"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2334.png",
+      "bytes": 2446,
+      "SHA256": "1e5da237038e054b3ec8f9dc6bbca228492821824ff0614033649e9e282e14da"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2335.png",
+      "bytes": 2631,
+      "SHA256": "a082d919f4fd634bba9360da0b9a3348f6e03faa7d6827ba24818fdf22039fdd"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2336.png",
+      "bytes": 2855,
+      "SHA256": "10bfc0ac2376f54bb10deb6d7dca9f41ad0a52674732116e8ad699daa243e75f"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2337.png",
+      "bytes": 2808,
+      "SHA256": "1591471258be2a2629f9c260220abbcae86fe46cc8f1e451648d3a8609e904a7"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2338.png",
+      "bytes": 2626,
+      "SHA256": "d08a81cf5255d15feac4fb6fb2b8ee23ad3dc41b8b6236746a16808159b6ad72"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2339.png",
+      "bytes": 2687,
+      "SHA256": "55f8b01072dcdc503b1bbb08df114916006b90bb6ff201e5c63527d6c8f7362a"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2340.png",
+      "bytes": 2960,
+      "SHA256": "df6f40356b77fd882daf0710f9025ef85e32a31668e614cf168adbfef938de13"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2341.png",
+      "bytes": 3180,
+      "SHA256": "1d6df1b84b34f7ef587fa3aa94c39087dce72a24047b9d383c315aabe20a868c"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2342.png",
+      "bytes": 3121,
+      "SHA256": "c55e8f22e17fb68c0f2e8f409f6454a4cf36c2f4e637894b87cb2e204a15a8e1"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2343.png",
+      "bytes": 2870,
+      "SHA256": "d8c2b5cf31f64666efa13f3ccbd618ed02e55ac00d5babe7e8ab5b8745ccb099"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2344.png",
+      "bytes": 2677,
+      "SHA256": "b857c784ab951f636d799967401c9364915c6c0dfabebecbe7f36c00bdf31070"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2345.png",
+      "bytes": 2773,
+      "SHA256": "79374ab5eb7e02e68c8ef32dd9d4290eb78962fdfad09c53943f78e6c0cf8466"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2346.png",
+      "bytes": 2997,
+      "SHA256": "74e68ce033e5ea46aa6ad13426f8514a922811ef6ebbfb57afcaa262627414b8"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2347.png",
+      "bytes": 3133,
+      "SHA256": "8c7de6c87d81a74908dc359c9b184911ada6e92e9b3156824a2a68262455be89"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2348.png",
+      "bytes": 3062,
+      "SHA256": "7ff2a0c8a28816e06a3f398a57b7bedef33b54a6bed47821f304e0ee0f4d40cf"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2349.png",
+      "bytes": 2764,
+      "SHA256": "4a6e4a25171550dba8b3cd277688d8364fca4e898580d10ae9e6923dc76b82e8"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2350.png",
+      "bytes": 2615,
+      "SHA256": "fe60d32b565f883785a42a333312897725b750c7046eb455b454d2e2ea9f3186"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2351.png",
+      "bytes": 2893,
+      "SHA256": "7d48731e1eab3cdab399dceab899ec6a7c2feb982b32337156746ed800538f67"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2352.png",
+      "bytes": 3116,
+      "SHA256": "79bb37a23bf6e3d006d2792b84449197584276fe0b4b9c3419641486adf7ed5b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2353.png",
+      "bytes": 2853,
+      "SHA256": "f91232eb305fcd01e4a5cf295755dd58e1c24aec8dcde1fd02ce4de6c9c6d58c"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2354.png",
+      "bytes": 2672,
+      "SHA256": "bfc3593083d3deaec3e40335a3deab18c0737054d524faf64014389d6813728f"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2355.png",
+      "bytes": 2654,
+      "SHA256": "3252fb260b528bb3805af1a883819e73b1de694d4693f4e58e40749201ae0856"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2356.png",
+      "bytes": 3015,
+      "SHA256": "66f9f88e96dc43c21a0024569a96a7b3b187c7a1d6e43066087e36adfabdbd7b"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2357.png",
+      "bytes": 3293,
+      "SHA256": "572f26f8194fb2e94e134d1c9d101894a2001cfd5ad0c80db6edefd29a9753d5"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2358.png",
+      "bytes": 3348,
+      "SHA256": "d0c606d1ba86f3941eb3a0ffec0fe6913a9ed6194b4921807b73513e6e1db1ba"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2359.png",
+      "bytes": 2886,
+      "SHA256": "45f543c37c3b9b981464fb389a8387b89bd16c127081f80c430df10d23a9d483"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2360.png",
+      "bytes": 2837,
+      "SHA256": "c3657fd949a86e1251681ee48c0608a6da2ca1b93df6e39c7e50c30df1536121"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2361.png",
+      "bytes": 3097,
+      "SHA256": "e9a8982fca1e296b30320034e3c25dc34257f9b77d25fb57f8f9b69eb1b057e5"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2362.png",
+      "bytes": 3225,
+      "SHA256": "eb70bad3f52b86b4f8545782490be9105e3149df8da42aff1a1946b9d7c48e0f"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2363.png",
+      "bytes": 3359,
+      "SHA256": "90ece1de45841578d9f75b05035fe8404b88d49e0e4ea23fbfae71be793ee43d"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2364.png",
+      "bytes": 3138,
+      "SHA256": "843908d948b85d77e93f495b4512d3d08382b455c6ce01dda150b71fc810e5e2"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2365.png",
+      "bytes": 2726,
+      "SHA256": "d244644b8c38b2b55e829cc07fa28096be1414d5f24af21711932f1481872c97"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/IMG_2366.png",
+      "bytes": 2740,
+      "SHA256": "df3b85b8fb526aee3234bf58272e8ef0a57f0073f5b22ee3d6e4265a95351648"
+    },
+    {
+      "path": "public_inputs/garden_toys_corrected_masks/test_IMG_2367.png",
+      "bytes": 3708,
+      "SHA256": "ba31fc138926baaadf3da14faf248c337a6674643032c4eedced15ccb0cf391f"
+    },
+    {
+      "path": "public_inputs/NOTICE.txt",
+      "bytes": 677,
+      "SHA256": "7a18d20b12beb15bae30fce35278800adaf9aae0b5aef3e307df5be69272baf0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5713,
+      "SHA256": "acabaf2d4d844c45bd573df155cc7a5ceabb4b6e70217dc555b80aaeca03efef"
+    },
+    {
+      "path": "scene_recipes/bag/commands.txt",
+      "bytes": 1548,
+      "SHA256": "95dd6446178b837dc136624cc32bd9dffd972968682582f30d60a97f82d79906"
+    },
+    {
+      "path": "scene_recipes/bag/delivered_models.json",
+      "bytes": 19524,
+      "SHA256": "bf4bdabe3d573e21a741be79624f1d7ceb1cdc0c896b979818f57a02b1ba6793"
+    },
+    {
+      "path": "scene_recipes/bag/dependencies.json",
+      "bytes": 93423,
+      "SHA256": "752c2f70643c8d58821f77884a91560b721bcc45b3ab692718d72ec7b2274d79"
+    },
+    {
+      "path": "scene_recipes/bag/recipe.json",
+      "bytes": 9329,
+      "SHA256": "b2a0184b28303fdce7b212804735b4d7d761ca4e6d055507fce8cc87d44ef879"
+    },
+    {
+      "path": "scene_recipes/bag/stages/01_S12_BAG_PP3D_v4.json",
+      "bytes": 35628,
+      "SHA256": "ac9a0702e35eea0c022fae90762d25afca2b14de44d62f382ef6d283e800d6f5"
+    },
+    {
+      "path": "scene_recipes/car/commands.txt",
+      "bytes": 1756,
+      "SHA256": "f38f2c40b1e6865b3f932054ab538ccfd524f94c42244bcc62b5c8d26c3f8cb2"
+    },
+    {
+      "path": "scene_recipes/car/delivered_models.json",
+      "bytes": 19751,
+      "SHA256": "03cfd40681155787bc183663aa0ffac8dd40c9e922183f5c4a1cd0050a50b67e"
+    },
+    {
+      "path": "scene_recipes/car/dependencies.json",
+      "bytes": 105947,
+      "SHA256": "1d2acd3721425ef8cab5acd21d2ecdec942eaf7595c1b3fc44d3df3e23573ea7"
+    },
+    {
+      "path": "scene_recipes/car/recipe.json",
+      "bytes": 18184,
+      "SHA256": "5b5aae2e717e29ca674fcb80bfcabb34bf1f8234e07506966c3060e7f5b87b3b"
+    },
+    {
+      "path": "scene_recipes/car/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 35297,
+      "SHA256": "3ccb3d4062b404dce9f8e7af19e4fd4da6d9e6789e83852f4d01607f6ca340cb"
+    },
+    {
+      "path": "scene_recipes/car/stages/02_ColorConsistency.json",
+      "bytes": 16169,
+      "SHA256": "a0d8e3a09709ddbe82e4d401fbf9b7d9448f84f178e29181595aeccf0f9f7fe9"
+    },
+    {
+      "path": "scene_recipes/car/stages/02_ColorConsistency_receipt_summary.json",
+      "bytes": 1542,
+      "SHA256": "867348739dae51c834a31454ec019e83bc66869c279261df96eea435e3e902d9"
+    },
+    {
+      "path": "scene_recipes/cone_red/commands.txt",
+      "bytes": 1953,
+      "SHA256": "69a6b33faa27e9c82172837719b4313e934d3abc463fa646b37bd8bffabb3788"
+    },
+    {
+      "path": "scene_recipes/cone_red/delivered_models.json",
+      "bytes": 19963,
+      "SHA256": "ce87357f47e3a5999d110d4d40f8a42bcc129201932c335cfdd755a8e1127d67"
+    },
+    {
+      "path": "scene_recipes/cone_red/dependencies.json",
+      "bytes": 93848,
+      "SHA256": "4e2ac587590d6c17ed34486812ee11eed20ec547548969205b1291926b31f02c"
+    },
+    {
+      "path": "scene_recipes/cone_red/recipe.json",
+      "bytes": 22852,
+      "SHA256": "c6f5529021347605afb4a5d5b2d57c95025ed5bdedda6dc3273687ad4eb840cc"
+    },
+    {
+      "path": "scene_recipes/cone_red/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 22625,
+      "SHA256": "7b934bd0b5d2f44db1963b84e660717f1b847b6b337b5a3cdbd8eb1684dc2fbd"
+    },
+    {
+      "path": "scene_recipes/cone_red/stages/02_ColorConsistency.json",
+      "bytes": 17141,
+      "SHA256": "1ab696d190d60950b7c2806a53b673ebc2196d7c6810dc4798636447380c6309"
+    },
+    {
+      "path": "scene_recipes/cone_red/stages/02_ColorConsistency_receipt_summary.json",
+      "bytes": 1547,
+      "SHA256": "5825f3b0d14fc7e1079ec827d4ad1b46a058a24680032ed0e20f3082e3951c8e"
+    },
+    {
+      "path": "scene_recipes/cone_red/stages/03_ConnectedSurface.json",
+      "bytes": 20304,
+      "SHA256": "54ef1976fa4d6a7138fbe6fc6148dc0a0186ff2a89413dadae81db4ad5ba2fa3"
+    },
+    {
+      "path": "scene_recipes/cone_red/stages/03_ConnectedSurface_receipt_summary.json",
+      "bytes": 948,
+      "SHA256": "f98d46b51e1b80d47fb38ee1c0ea706f2f53bf58b47dcebe49a30d327716dfc6"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/commands.txt",
+      "bytes": 1965,
+      "SHA256": "7ae6dc1be294c873063237ecd3d5d83cc152a1a416325d1f1b1c034d0ae97984"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/delivered_models.json",
+      "bytes": 19989,
+      "SHA256": "23c2b8f7e87b43f9896136200c36df0f50f18b500036da30c85dc21d08919622"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/dependencies.json",
+      "bytes": 112969,
+      "SHA256": "6ca0fcb477bbd7064328a722a5cf5b7c0f68d6d0f157edd3c585bfe0b47d0c67"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/recipe.json",
+      "bytes": 24256,
+      "SHA256": "d6fdc9bb649b2ee55f1bf1ba68b49e170a8313319b2b4eca1d4549ea3dfc7f87"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 32153,
+      "SHA256": "5b1a5a3f5d1f2f2c723dafdee085bad041c60f8859947b16a48512df9dc0d12b"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/stages/02_ColorConsistency.json",
+      "bytes": 16281,
+      "SHA256": "88fec33cc4b9080d8d68d4bb02253a7fa55b18ec04fe455d94082ae53bb40238"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/stages/02_ColorConsistency_receipt_summary.json",
+      "bytes": 1550,
+      "SHA256": "39eda72e3cc461649b03cc928803e1d5cec10be76e6396c73eb69ebbcf2e81ef"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/stages/03_ConnectedSurface.json",
+      "bytes": 19666,
+      "SHA256": "8ca1f83b341746a432d44785380bbb266baa42277b1ac84b0fe77472a11af7e5"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/stages/03_ConnectedSurface_receipt_summary.json",
+      "bytes": 951,
+      "SHA256": "9e9628d74ae145de3d1f8673a749b00b76c4867d713535d8acbbf9a6e73c3b45"
+    },
+    {
+      "path": "scene_recipes/cube/commands.txt",
+      "bytes": 1932,
+      "SHA256": "5adbae792e50d75dfc736d4a67a2b8c21524622aebf29d6fb08eb5d640f829be"
+    },
+    {
+      "path": "scene_recipes/cube/delivered_models.json",
+      "bytes": 16826,
+      "SHA256": "26114d9021bfc634769e11ac1b1120104d9a8de983c92d0df96650ae32fd7ccd"
+    },
+    {
+      "path": "scene_recipes/cube/dependencies.json",
+      "bytes": 103103,
+      "SHA256": "d1f8657b92ea4bcb98cae36975911eb25454838e0296aab10d4ab069d80d5337"
+    },
+    {
+      "path": "scene_recipes/cube/recipe.json",
+      "bytes": 22453,
+      "SHA256": "ceae464ae7561470aecc66af85063ae1f351b64d5edc0f699ef3d6f0e274df2c"
+    },
+    {
+      "path": "scene_recipes/cube/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 27536,
+      "SHA256": "c1cf864eb8cd9e1c45fafc1d4111705c8da36d18b5f75b285d61c342fd91cd93"
+    },
+    {
+      "path": "scene_recipes/cube/stages/02_ColorConsistency.json",
+      "bytes": 16946,
+      "SHA256": "cfa042c96bc91d681dc862b2e7572e688b1bdee22f79d1e9f53f5cc651ae22ec"
+    },
+    {
+      "path": "scene_recipes/cube/stages/02_ColorConsistency_receipt_summary.json",
+      "bytes": 1543,
+      "SHA256": "9beced0c03c2fe2d1cb665c87c35689875cd3fd3303821a1841a02824e05db1c"
+    },
+    {
+      "path": "scene_recipes/cube/stages/03_PracticalSurface.json",
+      "bytes": 20650,
+      "SHA256": "888722aef09b52062649c8997fc80c31dee2310f8408cd979ad59ebe04e39a3b"
+    },
+    {
+      "path": "scene_recipes/cube/stages/03_PracticalSurface_receipt_summary.json",
+      "bytes": 1041,
+      "SHA256": "9ac076dbad541d8ec92b5463de1f3b39732e87cac7e6d98ce414b1432e7c55cc"
+    },
+    {
+      "path": "scene_recipes/doppelherz/commands.txt",
+      "bytes": 1956,
+      "SHA256": "0493e4893d229857b3c85bd14574cf838e25bc3c8c2aa6c0e34198a4aba86e1a"
+    },
+    {
+      "path": "scene_recipes/doppelherz/delivered_models.json",
+      "bytes": 19981,
+      "SHA256": "97c547c73c7e4053fe7c64aa356dd6bf4648994f3ec1a55a604761373f9f01ba"
+    },
+    {
+      "path": "scene_recipes/doppelherz/dependencies.json",
+      "bytes": 91695,
+      "SHA256": "2502e27dd972c7f40f53a9dd4795ff0d1e6205afc112e93d0163e466702b4c2f"
+    },
+    {
+      "path": "scene_recipes/doppelherz/recipe.json",
+      "bytes": 21664,
+      "SHA256": "30706d634a9ab06f29d0b38d4d2e54e8a74099ed7227460cafaa92b91b272d4a"
+    },
+    {
+      "path": "scene_recipes/doppelherz/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 21904,
+      "SHA256": "7cb1f16976057e1184a836ab281d982bfcdaf71bd5dac7851430629a5173b626"
+    },
+    {
+      "path": "scene_recipes/doppelherz/stages/02_ColorConsistency.json",
+      "bytes": 16531,
+      "SHA256": "7fcd28a64187fe685a2058f5c07df0aee9335157d935750783e0a1c2789700a1"
+    },
+    {
+      "path": "scene_recipes/doppelherz/stages/02_ColorConsistency_receipt_summary.json",
+      "bytes": 1549,
+      "SHA256": "d535434286f37f57ee7933b3d84d6d4ac468264908b41c9d8c7282a38b3f6910"
+    },
+    {
+      "path": "scene_recipes/doppelherz/stages/03_PracticalSurface.json",
+      "bytes": 20643,
+      "SHA256": "d6f1390b6fd6ada686b24d9f2c6f43f6ac260108700c1d4aedd39b1a7fe2cdd8"
+    },
+    {
+      "path": "scene_recipes/doppelherz/stages/03_PracticalSurface_receipt_summary.json",
+      "bytes": 1047,
+      "SHA256": "24dc93dbe7eea7407d641bdc156717b5aa18cdf7dfb96507b80b498f07cf41e9"
+    },
+    {
+      "path": "scene_recipes/fruits/commands.txt",
+      "bytes": 1695,
+      "SHA256": "cb5e9bfc35f641685b9b464e97b11c752027736168f6d82f7a8b5a6bcd6ba7f0"
+    },
+    {
+      "path": "scene_recipes/fruits/delivered_models.json",
+      "bytes": 19780,
+      "SHA256": "125df62373623020ba7463996b2fba81ae0d0d5c2c71815df46344f2b78a9e5a"
+    },
+    {
+      "path": "scene_recipes/fruits/dependencies.json",
+      "bytes": 388097,
+      "SHA256": "c5560365448a5e9a872f57900d3be21d08381f8fa85cee0d3c13b24949fb83b0"
+    },
+    {
+      "path": "scene_recipes/fruits/recipe.json",
+      "bytes": 29302,
+      "SHA256": "43e6371d72aae8e3e2d76f9184b06da6e7229e9c78064b58b104da5e91a77c68"
+    },
+    {
+      "path": "scene_recipes/fruits/stages/01_Coverage_and_ColorPolish.json",
+      "bytes": 89079,
+      "SHA256": "6ceed26a526e31135326b2cf12b5892770a2858b58db8e5135e244e0a4cd9542"
+    },
+    {
+      "path": "scene_recipes/fruits/stages/01_Coverage_and_ColorPolish_receipt_summary.json",
+      "bytes": 951,
+      "SHA256": "4cfa3c15d3261d1b0179504c3cf62b0cda77011440718b978a8bb29003af7c49"
+    },
+    {
+      "path": "scene_recipes/garden_toys/commands.txt",
+      "bytes": 1451,
+      "SHA256": "085ce558fc1236bc2cfcb2138d1002bc33a2e23d9317ddd2c912678624c01fbf"
+    },
+    {
+      "path": "scene_recipes/garden_toys/delivered_models.json",
+      "bytes": 19835,
+      "SHA256": "0e334b5c48d0397aca224f7abb96e410149ae7b0151cd13e60aafcd12ce45370"
+    },
+    {
+      "path": "scene_recipes/garden_toys/dependencies.json",
+      "bytes": 852074,
+      "SHA256": "ffa61ee4fcbb8b504055688f13ff881b5938466a210d6ac82202d931e9b24825"
+    },
+    {
+      "path": "scene_recipes/garden_toys/recipe.json",
+      "bytes": 13884,
+      "SHA256": "2d1e84c1793814c53d65c4bdd1c112e38dd68df077131696baf8d6d3fc88c07a"
+    },
+    {
+      "path": "scene_recipes/garden_toys/stages/01_DGH.json",
+      "bytes": 335957,
+      "SHA256": "b5093071c1f4395321e64d688a53cfe05848c2a825c9c5b6e6d8909592d210dc"
+    },
+    {
+      "path": "scene_recipes/garden_toys/stages/01_DGH_receipt_summary.json",
+      "bytes": 249,
+      "SHA256": "ca2d371e181479893fd9eec9dee8be52fc6e77548247c6751725b06e95a96f2f"
+    },
+    {
+      "path": "scene_recipes/index.json",
+      "bytes": 4072,
+      "SHA256": "052b0e7bc14dcbfcd5313d4ea054202317148068ef799478caffe8961d66aa71"
+    },
+    {
+      "path": "scene_recipes/README.md",
+      "bytes": 2332,
+      "SHA256": "7ac5667ed7a148eed4f43c4e0390089a38a0c8df89f1fb594e1530366042f777"
+    },
+    {
+      "path": "scene_recipes/redbull/commands.txt",
+      "bytes": 1758,
+      "SHA256": "4c7c40823d8efbd650f91c1dd3f86ee8081baefafc4972cd50df1119ac32be15"
+    },
+    {
+      "path": "scene_recipes/redbull/delivered_models.json",
+      "bytes": 19772,
+      "SHA256": "b7f9c0aa07f7fc8dd5daf5865b5621b4f4a649bd1bf23136c0006db914fab988"
+    },
+    {
+      "path": "scene_recipes/redbull/dependencies.json",
+      "bytes": 105460,
+      "SHA256": "ccbd6a3e3f0b4b30d8a10cfeb26025a70b7d7061bb122d404649eb7d201f56c5"
+    },
+    {
+      "path": "scene_recipes/redbull/recipe.json",
+      "bytes": 16365,
+      "SHA256": "3634556d021558262e23dcdab60a4828ec7e3d68ed4aa4335075a8fec1dc5924"
+    },
+    {
+      "path": "scene_recipes/redbull/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 36018,
+      "SHA256": "eb5e64c789a27ee5e38be57e504a3706a8336f63d6fab59e30dc4964a29457f1"
+    },
+    {
+      "path": "scene_recipes/redbull/stages/02_LocalColor.json",
+      "bytes": 15674,
+      "SHA256": "38c308fa2752bc14f5a81ccadb2ae5b6aa01c1860d18fb0b5d8d600932c2d4ab"
+    },
+    {
+      "path": "scene_recipes/redbull/stages/02_LocalColor_receipt_summary.json",
+      "bytes": 1546,
+      "SHA256": "42637a02ba83bffc03c40c297c85d837bcd8545825394851028c6ba433bccc08"
+    },
+    {
+      "path": "scene_recipes/toys/commands.txt",
+      "bytes": 1749,
+      "SHA256": "70cad65084cab7be2de79170b91ea447e237e26722c40b266810266cb284a354"
+    },
+    {
+      "path": "scene_recipes/toys/delivered_models.json",
+      "bytes": 19747,
+      "SHA256": "47c923166a7c9ab31e2673069644845485f2bdf9f33b80df8f033b078f42edce"
+    },
+    {
+      "path": "scene_recipes/toys/dependencies.json",
+      "bytes": 68666,
+      "SHA256": "84180f27e52e098308ada2148b8c7c3767908f65df54bf54f3d38f8eca6cbc8e"
+    },
+    {
+      "path": "scene_recipes/toys/recipe.json",
+      "bytes": 13686,
+      "SHA256": "ecdf4ec2faf249b7f5fef38b278032630be1034706724b2ec37b408030a0ce70"
+    },
+    {
+      "path": "scene_recipes/toys/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 17835,
+      "SHA256": "105cf6a7b19f1693b795fc2ddc56c1ff5badbf7929c0097f88b58d1afde90792"
+    },
+    {
+      "path": "scene_recipes/toys/stages/02_LocalColor.json",
+      "bytes": 13838,
+      "SHA256": "7ed663a936eb79f772ac2cd0342786d2a6ce7cafc26fdfb2c75e2fffe26d72e1"
+    },
+    {
+      "path": "scene_recipes/toys/stages/02_LocalColor_receipt_summary.json",
+      "bytes": 1543,
+      "SHA256": "766844ab9dcde2d9ba1feeea3d83798644aecc4f1257a52d35ba8e5eb9d4cf48"
+    },
+    {
+      "path": "scene_recipes/truck/commands.txt",
+      "bytes": 1554,
+      "SHA256": "4daf74ee910ea3b027dd932bc0e4490b16a0db0d65965c6c51773bf50cf2e996"
+    },
+    {
+      "path": "scene_recipes/truck/delivered_models.json",
+      "bytes": 19537,
+      "SHA256": "579b99b46581b237cd23040e8f879b4d8f043a847046ec77f04650d6a33d9aa6"
+    },
+    {
+      "path": "scene_recipes/truck/dependencies.json",
+      "bytes": 81562,
+      "SHA256": "30d98283a2058b4cd33f0557e41fc0193e7198872221c36700ca12e4dc09d1f8"
+    },
+    {
+      "path": "scene_recipes/truck/recipe.json",
+      "bytes": 8549,
+      "SHA256": "a1ee609f3b1f675de0a528db83a1d4c5433e0366c084ac07835cc24ac3e6b194"
+    },
+    {
+      "path": "scene_recipes/truck/stages/01_S13_PP3D_ALL11_v1.json",
+      "bytes": 30332,
+      "SHA256": "7959f90f3ebb650d97a19134bbf1f31cba3fcdbc79a25c048b3bea6a037596ed"
+    },
+    {
+      "path": "source_release.json",
+      "bytes": 551,
+      "SHA256": "68af763453e57c5751b57af64cb59ee7c22f76aaf774c9a60334943f7749e77a"
+    },
+    {
+      "path": "tools/verify_inputs.py",
+      "bytes": 1813,
+      "SHA256": "cbbf8f0f022d890b8e9193337bd34ed0380e900842500fa08755dce0c4994b71"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+garden_toys: complete raw-input reproduction
+
+Follow the executable walkthrough in ../../../GARDEN_TOYS.md from the GraftGS repository root. The full installation, pipeline budgets, output layout and resume behavior are documented in ../../../FRESH_REPRODUCTION.md.
+
+Input identities:
+- 116 ordered training RGB files, including the clean training reference test_IMG_2367.JPG.
+- 116 corrected binary masks included in ../public_inputs/garden_toys_corrected_masks.
+- 25 separately listed test images; the completed fresh calibration did not calibrate or evaluate these test cameras.
+- Original RGB/reference files must be acquired from the official dataset; see ../dataset_sources.json.
+- Generic Point-MAE and VGG19 weights must match the pinned SHA256 values in config/fresh_dependencies.json.
+
+Keep train_views, reference.camera_id, all resolutions, mask polarity, seed and display cameras unchanged. Replace only images_dir, masks_dir, reference.path and the two dependency paths. The RGB dimensions are 2933 x 1905; masks are 1466 x 952 with white_remove polarity.
+
+Read-only input check, after installation:
+python validation/reproduction_inputs_v1/tools/verify_inputs.py --dataset-root /path/to/inpaint360
+
+After writing garden_toys.private.json, use a new run directory:
+python -m graftgs.fresh prepare --config /path/to/runs/garden_toys.private.json --output /path/to/runs/garden_toys
+CUDA_VISIBLE_DEVICES= taskset -c 0,1 python -m graftgs.fresh calibrate --run /path/to/runs/garden_toys
+taskset -c 0,1 python tools/run_guarded.py --gpu 0 --log-dir /path/to/runs/garden_toys_gpu_guard -- python -m graftgs.fresh run --run /path/to/runs/garden_toys
+
+Change the GPU and CPU allocation to resources assigned to you. The guard retains its exclusive-idle, temperature, Xid and free-disk checks.
+
+Executed order: initial reconstruction (30000 loss evaluations / 29999 Adam updates); deletion (300); deleted depth/depth clouds; Point-MAE last epoch 50 and at most 200 coverage-driven inference rounds; projection refinement (201 epochs, epoch-200 checkpoint); E1 (3000 loss evaluations / 2999 Adam updates); DGH (500); independent ColorFit, MaterialFit and SurfaceCapacity arms (1000 each); independent native reload checks and input-read audit. Point-MAE's internal seed is 14356; other registered stages use seed 0. E1 surface loss is active from its first step; the separate depth/normal regularization starts after iteration 500.
+
+Existing evidence is in ../evidence_public/fresh_garden_toys and ../evidence_public/fresh_stage_commands_and_receipts.json. Those stage argv paths are logical historical aliases for audit, not runnable public paths. The completed CPU calibration took about 23 h 29 min; the guarded GPU chain including checks/pauses took about 62 min. GPU calibration has only a one-pair compatibility check. This packaging work did not rerun calibration or training.
+
+The new camera solution and fresh E1_DGH_Visual-v1 terminals are not claimed to match the historical gallery garden_toys PLY pixel-for-pixel. Visible seams and stretched fragments remain possible. No best visual arm is selected automatically.

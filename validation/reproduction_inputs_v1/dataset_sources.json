@@ -1,0 +1,42 @@
+{
+  "dataset": "Inpaint360 (published by Inpaint360GS)",
+  "checked_date": "2026-12-10",
+  "official_project": "https://dfki-av.github.io/inpaint360gs/",
+  "official_repository": "https://github.com/dfki-av/Inpaint360GS",
+  "official_download_script": "https://github.com/dfki-av/Inpaint360GS/blob/main/scripts/download_inpaint360gs_dataset.sh",
+  "official_data_folder": "https://drive.google.com/drive/folders/1UIOPtSJ638VxqLm4yMEcE9hE5mGBwuHH",
+  "official_inpaint360_archive": "https://drive.google.com/file/d/1YLpop12JRbzglJfx0FUFUZ2GLaBfZX_x/view",
+  "archive_filename": "inpaint360.zip",
+  "upstream_dataset_release_tag": null,
+  "archive_SHA256": null,
+  "version_identity": "Frozen local input snapshot identified by 1,502 exact file SHA256 values plus 33 camera-file hashes. No named official dataset version or downloaded-archive hash was retained. The current remote archive has not been downloaded/rehashed here.",
+  "scenes": [
+    "cube",
+    "bag",
+    "car",
+    "cone_red",
+    "cone_yellow",
+    "doppelherz",
+    "fruits",
+    "garden_toys",
+    "redbull",
+    "toys",
+    "truck"
+  ],
+  "training_count_including_11_references": 1088,
+  "test_count": 414,
+  "reference_policy": "Each single supplied clean reference is in train.txt and excluded from test.txt, even if its name starts with test_. RGB role lists override filename heuristics.",
+  "distribution": {
+    "raw_RGB_and_test_GT": "External official download only; no JPEG imagery in this package. Follow the original publisher terms.",
+    "reference_J": "External path to the exact registered dataset RGB. No new reference generation; no redistribution here.",
+    "corrected_masks": "116 existing garden_toys project-corrected binary masks included, byte-identical to the successful run. Other scenes have identity/configuration records, not a blanket raw-reproduction claim.",
+    "code_license_not_dataset_license": "Upstream repository LICENSE.txt is Apache-2.0; the project-page CC BY-SA statement covers that page. Neither is asserted here to relicense downloaded dataset imagery.",
+    "download_steps": [
+      "Get only inpaint360.zip through the official data folder or file link. The optional others.zip is unnecessary.",
+      "Extract without renaming images, including test_test_IMG_2365.JPG in fruits.",
+      "Verify the per-scene manifests before using the data; do not resize originals to force a match.",
+      "Set the four input/weight path locations in garden_toys_fresh/scene.json; use the shipped corrected masks unchanged."
+    ]
+  },
+  "additional_collection": "360-USID and the 18-scene/54-terminal collection are not included or newly published by this package."
+}

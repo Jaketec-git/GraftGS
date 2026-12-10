@@ -1,0 +1,512 @@
+{
+  "dataset": "Inpaint360",
+  "scene": "cone_yellow",
+  "version": "ConnectedSurface + 500",
+  "current_state_fingerprint": "5deab94516056f686b36c844728a6b713d3b80f0534711750bcaccfcc19b8f65",
+  "reproduction_status": "terminal_reconstruction_chain_identified__raw_training_recipe_partial",
+  "raw_end_to_end_reproduced_by_this_package": false,
+  "existing_terminal_field_verification": "reused 2026-12-09 complete PLY receipts; not redecoded this handoff",
+  "base_model": {
+    "logical_path": "historical_runs/inpaint360_20261013/pp3d_all11_20261017/cone_yellow/seed0/point_cloud/iteration_3000/point_cloud.ply",
+    "registered_path_alias": "historical_runs/inpaint360_20261013/pp3d_all11_20261017/cone_yellow/seed0/point_cloud/iteration_3000/point_cloud.ply",
+    "bytes": 670642857,
+    "SHA256": "5aa8270badde502f814addbeac9a3514c8531249adb4d7401a1bcebb6f91417b",
+    "status": "present",
+    "hash_verification": "historical_SHA_and_current_stat_only",
+    "packaged": false,
+    "download_url": null,
+    "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+  },
+  "operations": [
+    {
+      "operation": "DC_overlay",
+      "dependency": {
+        "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/runs/cone_yellow_train/color_update.npz",
+        "registered_path_alias": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/runs/cone_yellow_train/color_update.npz",
+        "bytes": 1016831,
+        "SHA256": "731af2b7322ba16aab4cd1c10941b2d26f4c0c02304c4dece9861879a1dfc7ba",
+        "status": "present",
+        "hash_verification": "rehashed_20261210",
+        "packaged": false,
+        "download_url": null,
+        "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+      }
+    },
+    {
+      "operation": "append_patch",
+      "dependency": {
+        "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/runs/cone_yellow_fit/fit500_patch.npz",
+        "registered_path_alias": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/runs/cone_yellow_fit/fit500_patch.npz",
+        "bytes": 811626,
+        "SHA256": "71667e2279c40d9225ad412f24292f497bb04ff74a505b8fb8e31bffbe02de26",
+        "status": "present",
+        "hash_verification": "rehashed_20261210",
+        "packaged": false,
+        "download_url": null,
+        "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+      }
+    }
+  ],
+  "ordered_stages": [
+    {
+      "stage": "historical_A5P_parent",
+      "parameter_updates": {
+        "initial_loss_evaluations": 30000,
+        "deletion_updates": 300,
+        "PointMAE_last_epoch": 50,
+        "projection_epochs": 201,
+        "E1_loss_evaluations": 3000
+      },
+      "seed": 0,
+      "command_closure": "partial",
+      "note": "Historical parent preparation and camera solution, not the new garden_toys raw calibration. Exact early-stage argv and a portable bundle of all intermediate input products are not assembled here.",
+      "parent_location_alias": "historical_s13/output/A5P/cone_yellow/seed0"
+    },
+    {
+      "stage": "S13_PP3D_ALL11_v1",
+      "parameter_updates": 1200,
+      "seed": 0,
+      "seed_evidence": "torch/manual_seed, numpy and random set to 0 in the registered training source",
+      "configuration_file": "stages/01_S13_PP3D_ALL11_v1.json",
+      "configuration_SHA256": "d0d68292711add8740a14aaa1602f151bb8b5234d7e9ff4e3caa66e4120428a0",
+      "source_command_receipt_SHA256": "339575895a9af4a17f6006d14258a81b7141a07bde8941e41ee636f9b2c69a93",
+      "historical_training_argv": [
+        "historical_environment/env/bin/python",
+        "-u",
+        "historical_s13/pp3d_all11_20261017/train_scene.py",
+        "cone_yellow"
+      ],
+      "requires_PP_teacher_images": true,
+      "teacher_view_roles": [
+        {
+          "frame": "00000",
+          "camera": "test_IMG_1135",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00001",
+          "camera": "test_IMG_1136",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00002",
+          "camera": "test_IMG_1137",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00003",
+          "camera": "test_IMG_1138",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00004",
+          "camera": "test_IMG_1139",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00005",
+          "camera": "test_IMG_1140",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00006",
+          "camera": "test_IMG_1141",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00007",
+          "camera": "test_IMG_1142",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00010",
+          "camera": "test_IMG_1145",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00011",
+          "camera": "test_IMG_1146",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00012",
+          "camera": "test_IMG_1147",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00013",
+          "camera": "test_IMG_1148",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00014",
+          "camera": "test_IMG_1149",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00015",
+          "camera": "test_IMG_1150",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00016",
+          "camera": "test_IMG_1151",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00017",
+          "camera": "test_IMG_1152",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00018",
+          "camera": "test_IMG_1153",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00019",
+          "camera": "test_IMG_1154",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00020",
+          "camera": "test_IMG_1155",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00021",
+          "camera": "test_IMG_1156",
+          "split": "optimization_holdout"
+        },
+        {
+          "frame": "00022",
+          "camera": "test_IMG_1157",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00023",
+          "camera": "test_IMG_1158",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00024",
+          "camera": "test_IMG_1159",
+          "split": "distillation_train"
+        },
+        {
+          "frame": "00025",
+          "camera": "test_IMG_1160",
+          "split": "distillation_train"
+        }
+      ],
+      "note": "Old test cameras used to fit PP teachers are not independent evaluation; other diagnostics compare frozen PP targets only.",
+      "no_new_output_image_PP": true
+    },
+    {
+      "stage": "ColorConsistency",
+      "parameter_updates": 1500,
+      "seed": 0,
+      "configuration_file": "stages/02_ColorConsistency.json",
+      "configuration_SHA256": "a83fca33a6e9fa75a85bd0bebc5b9fa16eeafae9f2c431b318b6d63d9dea6c24",
+      "registered_sources": {
+        "coordinator.py": "d72ab16414730224716f1935fd5730e4b552b7c66143d567e5e046670ba5f10f",
+        "geometry_cameras.py": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b",
+        "model_codec.py": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3",
+        "scene_guard.py": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c",
+        "scene_worker.py": "cbe474dfe6d4d6e460d1ad005d98bff70756bb42589a3ad9c7e323b47066d292",
+        "science_common.py": "36eeb2fe289a34b6b8b28e256d9deccce73054cf7d2b914c489980bcb1e22010",
+        "sitecustomize.py": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+      },
+      "available_source_files": [
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/coordinator.py",
+          "bytes": 1360,
+          "SHA256": "d72ab16414730224716f1935fd5730e4b552b7c66143d567e5e046670ba5f10f"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/geometry_cameras.py",
+          "bytes": 1436,
+          "SHA256": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/model_codec.py",
+          "bytes": 1611,
+          "SHA256": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/scene_guard.py",
+          "bytes": 5400,
+          "SHA256": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/scene_worker.py",
+          "bytes": 17077,
+          "SHA256": "cbe474dfe6d4d6e460d1ad005d98bff70756bb42589a3ad9c7e323b47066d292"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/science_common.py",
+          "bytes": 2693,
+          "SHA256": "36eeb2fe289a34b6b8b28e256d9deccce73054cf7d2b914c489980bcb1e22010"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/sitecustomize.py",
+          "bytes": 625,
+          "SHA256": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\coordinator.py",
+          "bytes": 1360,
+          "SHA256": "d72ab16414730224716f1935fd5730e4b552b7c66143d567e5e046670ba5f10f"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\geometry_cameras.py",
+          "bytes": 1436,
+          "SHA256": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\model_codec.py",
+          "bytes": 1611,
+          "SHA256": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\scene_guard.py",
+          "bytes": 5400,
+          "SHA256": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\scene_worker.py",
+          "bytes": 17077,
+          "SHA256": "cbe474dfe6d4d6e460d1ad005d98bff70756bb42589a3ad9c7e323b47066d292"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\science_common.py",
+          "bytes": 2693,
+          "SHA256": "36eeb2fe289a34b6b8b28e256d9deccce73054cf7d2b914c489980bcb1e22010"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts\\sitecustomize.py",
+          "bytes": 625,
+          "SHA256": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/coordinator.py",
+          "bytes": 1706,
+          "SHA256": "d4cdb6f49c57006b297314c31918174d049b567f23aae1e3f27ad613900faa59"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/geometry_cameras.py",
+          "bytes": 1436,
+          "SHA256": "9894babb5bc8da5c81dce0518ec1ad18eebc97e1d649fed4db75378a5931ce1b"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/model_codec.py",
+          "bytes": 1611,
+          "SHA256": "542ec577bd9c956764708ed637959d3a36b6deabedf77c08e9596bd6e2af4ba3"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/scene_guard.py",
+          "bytes": 5406,
+          "SHA256": "4647c5144f8c9593015e4f453e818f27b79926432921c33673ebda2ba7576291"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/scene_worker.py",
+          "bytes": 18666,
+          "SHA256": "ee3bcdd5be721a769d86522aae6e7a5a0dca5cfb2ab2c4a6178122c067d35171"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/science_common.py",
+          "bytes": 2820,
+          "SHA256": "176da945c905740598da925c330fbc908ce1d7adf3d64ed85844b570eaafe41d"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts_v2/sitecustomize.py",
+          "bytes": 625,
+          "SHA256": "23788aee7a2563ae3a16ee64172405961e91a10fbe6864a7de4f5c44a771ab8c"
+        }
+      ],
+      "command_source": {
+        "source_SHA256": "0f394e4eae819166b87fef71b540c142f0a9fb8aa0cc9dbd71e60c7c2bc4ed4c",
+        "line": 38,
+        "text": "  log=(folder/'worker.log').open('xb');worker=subprocess.Popen([str(PY),str(ROOT/'scripts/scene_worker.py'),str(jobfile)],env=environment(job['scene'],gpu,cpu),stdout=log,stderr=subprocess.STDOUT,start_new_session=True)"
+      },
+      "historical_entrypoint": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/scripts/scene_worker.py",
+      "registered_job_arguments": [
+        {
+          "path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/jobs/cone_yellow_diagnose.json",
+          "original_SHA256": "9471fb2b06697430aac0837d7dc26d6e0b7d7199e82b9941eeb8c9f0ed6ca25c",
+          "content": {
+            "id": "cone_yellow_diagnose",
+            "scene": "cone_yellow",
+            "gpu": 7,
+            "cpu": 1,
+            "stage": "diagnose"
+          }
+        },
+        {
+          "path": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/jobs/cone_yellow_train.json",
+          "original_SHA256": "f63fcc0dc98d66607f4d58daa910d5225b1f636d6c6ccec548ed78743d02b741",
+          "content": {
+            "id": "cone_yellow_train",
+            "scene": "cone_yellow",
+            "gpu": 7,
+            "cpu": 1,
+            "stage": "train"
+          }
+        }
+      ],
+      "command_closure": "historical_entry_and_job_spec_only; upstream preparation/derived inputs not a public standalone CLI",
+      "existing_success_receipt_SHA256": "411d2e2c08ed41a8118820c5ab886cdc8a3642eba6c626ede336416424aa97a5"
+    },
+    {
+      "stage": "ConnectedSurface",
+      "parameter_updates": 500,
+      "seed": 0,
+      "configuration_file": "stages/03_ConnectedSurface.json",
+      "configuration_SHA256": "2d9fd3d834323ced7d7b50eba505395db98204fb7df9e9f3be1ab5f77eb91345",
+      "registered_sources": {
+        "coordinator.py": "396150fd0d779032a2fd44becbcf647a7117a8fb1b31856078dc5898575c3e40",
+        "current_model.py": "17410f65b6ef34206265ad9262f8b10ce36c53bc185ae82cffa46ab75a588982",
+        "geometry_cameras.py": "a4cd7b02241d1ee34ba6932344416800dec95ffac1b24a30cb3760d32f454cb5",
+        "model_codec.py": "2865d75ad48008f0a3ca1be5f496178d33df695f8c5f29766ba3180541a91e9d",
+        "scene_guard.py": "3181d0182366346f0a29b104e917373d5b82550e7265d8fa05b6f90ff2b85259",
+        "scene_worker.py": "c98aa35acc84f3c3db23694bf3bfa000499b0c8140c5136fe2d4f9b5f7821f8e",
+        "science_common.py": "01f36fe0577ef15481d89ec41ad281090c6c21342dc386699527e826bb7525c1",
+        "sitecustomize.py": "6fdb4350369b5b1427d4e2fa4f2c815a936a710e83f2b074cb983eaa9f3d11b9"
+      },
+      "available_source_files": [
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/coordinator.py",
+          "bytes": 1284,
+          "SHA256": "396150fd0d779032a2fd44becbcf647a7117a8fb1b31856078dc5898575c3e40"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/current_model.py",
+          "bytes": 1425,
+          "SHA256": "17410f65b6ef34206265ad9262f8b10ce36c53bc185ae82cffa46ab75a588982"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/geometry_cameras.py",
+          "bytes": 1414,
+          "SHA256": "a4cd7b02241d1ee34ba6932344416800dec95ffac1b24a30cb3760d32f454cb5"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/model_codec.py",
+          "bytes": 1581,
+          "SHA256": "2865d75ad48008f0a3ca1be5f496178d33df695f8c5f29766ba3180541a91e9d"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/scene_guard.py",
+          "bytes": 5328,
+          "SHA256": "3181d0182366346f0a29b104e917373d5b82550e7265d8fa05b6f90ff2b85259"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/scene_worker.py",
+          "bytes": 14549,
+          "SHA256": "c98aa35acc84f3c3db23694bf3bfa000499b0c8140c5136fe2d4f9b5f7821f8e"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/science_common.py",
+          "bytes": 2657,
+          "SHA256": "01f36fe0577ef15481d89ec41ad281090c6c21342dc386699527e826bb7525c1"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/sitecustomize.py",
+          "bytes": 613,
+          "SHA256": "6fdb4350369b5b1427d4e2fa4f2c815a936a710e83f2b074cb983eaa9f3d11b9"
+        }
+      ],
+      "command_source": {
+        "source_SHA256": "3181d0182366346f0a29b104e917373d5b82550e7265d8fa05b6f90ff2b85259",
+        "line": 38,
+        "text": "  log=(folder/'worker.log').open('xb');worker=subprocess.Popen([str(PY),str(ROOT/'scripts/scene_worker.py'),str(jobfile)],env=environment(job['scene'],gpu,cpu),stdout=log,stderr=subprocess.STDOUT,start_new_session=True)"
+      },
+      "historical_entrypoint": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/scripts/scene_worker.py",
+      "registered_job_arguments": [
+        {
+          "path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/jobs/cone_yellow_fit.json",
+          "original_SHA256": "ed38d2cbeddf84b2f0f33dd92946f7d69c3a76281bd13879e064217625b43f84",
+          "content": {
+            "scene": "cone_yellow",
+            "id": "cone_yellow_fit",
+            "stage": "fit",
+            "gpu": 7,
+            "cpu": 1
+          }
+        },
+        {
+          "path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/jobs/cone_yellow_preview.json",
+          "original_SHA256": "80c90a0e6f02a88ea4f81f383cd0dc3451f9c108d2f985eea931b296786ab600",
+          "content": {
+            "scene": "cone_yellow",
+            "id": "cone_yellow_preview",
+            "stage": "preview",
+            "gpu": 7,
+            "cpu": 1
+          }
+        },
+        {
+          "path": "historical_runs/Inpaint360_ConeConnectedSurfaceRepair_20261127_v1/jobs/cone_yellow_verify.json",
+          "original_SHA256": "c5da8248bc8228108d331f562b932bc871c159831837ea09f7246d3d7aad0fa9",
+          "content": {
+            "scene": "cone_yellow",
+            "id": "cone_yellow_verify",
+            "stage": "verify",
+            "gpu": 7,
+            "cpu": 1
+          }
+        }
+      ],
+      "command_closure": "historical_entry_and_job_spec_only; upstream preparation/derived inputs not a public standalone CLI",
+      "existing_success_receipt_SHA256": "9ef81567d9da18ab9e96218f1aafb634f6902a7271601d2cffbd566673baf79a"
+    }
+  ],
+  "input_manifest": "../../dataset_manifests/cone_yellow/inputs.json",
+  "train_list": "../../dataset_manifests/cone_yellow/train.txt",
+  "test_list": "../../dataset_manifests/cone_yellow/test.txt",
+  "reference": {
+    "camera_id": "test_IMG_1134",
+    "source": {
+      "path": "data/inpaint360/cone_yellow/images/test_IMG_1134.JPG",
+      "bytes": 4566603,
+      "SHA256": "72120cfc9df0333d5cc1c05a33f4e38a05c18aeed4a21933c7e2a41b854d879f",
+      "exists_at_handoff": true
+    },
+    "role": "first object-free test view supplied as reference and excluded from evaluation",
+    "not_in_test_list": true
+  },
+  "historical_PP_teacher_fitting": true,
+  "new_output_image_PP": false,
+  "removed_is_direct_after_ancestor": false,
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "frozen_fields_SHA256": {
+    "_xyz": "d8c8d8abbb9ffbb82f972dda9560890ee9c8c6c6d5766d108b3ed390ccc5fa58",
+    "_features_dc": "67026dc0eb39ecb57d2d573e9be98637996a17667011c7429895479cca34b607",
+    "_features_rest": "8c250f7f6d478cd3bd3ee8dd66cd79ceaf685e2d2f954e94a443d5f47c1aa8c1",
+    "_opacity": "ba57734131dd3ff208e29e1586446c7f59c45dfaf3c9978fa650ca992c88a743",
+    "_scaling": "4bd32670178be17d5912dca32bcb8275c3fff88c3a6ed91725ceef6bc8a7215f",
+    "_rotation": "8591c9d8114800a972e9d5a59bafb6ab71125707b63c8c17d3ccb30394f55cc7",
+    "filter_3D": "625e3c858118283de0fbc296b616fe5fb3843ee8990d559e8b2dd4bc6b6f2b36"
+  },
+  "gaps": [
+    "尚未将该历史场景的原始初始化、Point-MAE、投影、E1 和后续人工接续全部整理成一个可迁移原图命令链；不能声称已从原图统一复刻网页终态。",
+    "历史运行脚本/配置保留了固定工作目录及派发保护；本包给出源码 SHA、逻辑别名和历史入口，未迁移这些脚本，也未执行它们。",
+    "dependencies.json 中的旧模型、颜色增量、派生支持、图及阶段输入仅登记，没有随小包复制或新增公开下载 URL。完整 After PLY 已在前次三维素材中交付，可用于终态查看。",
+    "包含历史 PP 教师拟合；教师图、mask、旧 A5P 原生图及对应相机划分是重训所需依赖。不得将教师相机称为独立测试。",
+    "本包未复制该场完整训练 mask 集；已有校正与历史 mask 身份在配方/依赖中区分，不得以其他任务的 mask 替代。"
+  ],
+  "missing_or_relocated_dependencies": [
+    {
+      "logical_path": "data/inpaint360/cone_yellow/images/test_IMG_1134.JPG",
+      "registered_path_alias": "historical_s13/data/A5P/cone_yellow/reference/test_IMG_1134.JPG",
+      "bytes": 4566603,
+      "SHA256": "72120cfc9df0333d5cc1c05a33f4e38a05c18aeed4a21933c7e2a41b854d879f",
+      "status": "relocated_exact_SHA256",
+      "hash_verification": "rehashed_20261210",
+      "packaged": false,
+      "download_url": null,
+      "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+    }
+  ],
+  "not_a_single_uniform_training_branch": true
+}

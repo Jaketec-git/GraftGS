@@ -1,0 +1,376 @@
+{
+  "original_file_SHA256": "684a2310caf5fc67cc2ef96f16793bb4b88868d2d683bb23589e7f73d2e75bf1",
+  "path_aliases_are_not_deployed_paths": true,
+  "not_a_standalone_portable_training_config": true,
+  "scene_job": {
+    "scene": "doppelherz",
+    "job": {
+      "sparse_source": "data/inpaint360/doppelherz/sparse/0",
+      "reference_name": "test_IMG_3569",
+      "image_size": [
+        1472,
+        952
+      ],
+      "test_names": [
+        "test_IMG_3570.JPG",
+        "test_IMG_3571.JPG",
+        "test_IMG_3572.JPG",
+        "test_IMG_3573.JPG",
+        "test_IMG_3574.JPG",
+        "test_IMG_3575.JPG",
+        "test_IMG_3576.JPG",
+        "test_IMG_3577.JPG",
+        "test_IMG_3578.JPG",
+        "test_IMG_3579.JPG",
+        "test_IMG_3580.JPG",
+        "test_IMG_3581.JPG",
+        "test_IMG_3582.JPG",
+        "test_IMG_3583.JPG",
+        "test_IMG_3584.JPG",
+        "test_IMG_3585.JPG",
+        "test_IMG_3586.JPG",
+        "test_IMG_3587.JPG",
+        "test_IMG_3588.JPG",
+        "test_IMG_3589.JPG",
+        "test_IMG_3590.JPG",
+        "test_IMG_3591.JPG",
+        "test_IMG_3592.JPG"
+      ],
+      "train_names": [
+        "IMG_3478.JPG",
+        "IMG_3479.JPG",
+        "IMG_3480.JPG",
+        "IMG_3481.JPG",
+        "IMG_3482.JPG",
+        "IMG_3483.JPG",
+        "IMG_3484.JPG",
+        "IMG_3485.JPG",
+        "IMG_3486.JPG",
+        "IMG_3487.JPG",
+        "IMG_3488.JPG",
+        "IMG_3489.JPG",
+        "IMG_3490.JPG",
+        "IMG_3491.JPG",
+        "IMG_3492.JPG",
+        "IMG_3493.JPG",
+        "IMG_3494.JPG",
+        "IMG_3495.JPG",
+        "IMG_3496.JPG",
+        "IMG_3497.JPG",
+        "IMG_3498.JPG",
+        "IMG_3499.JPG",
+        "IMG_3500.JPG",
+        "IMG_3501.JPG",
+        "IMG_3502.JPG",
+        "IMG_3503.JPG",
+        "IMG_3504.JPG",
+        "IMG_3505.JPG",
+        "IMG_3506.JPG",
+        "IMG_3507.JPG",
+        "IMG_3508.JPG",
+        "IMG_3509.JPG",
+        "IMG_3510.JPG",
+        "IMG_3511.JPG",
+        "IMG_3512.JPG",
+        "IMG_3513.JPG",
+        "IMG_3514.JPG",
+        "IMG_3515.JPG",
+        "IMG_3516.JPG",
+        "IMG_3517.JPG",
+        "IMG_3518.JPG",
+        "IMG_3519.JPG",
+        "IMG_3520.JPG",
+        "IMG_3521.JPG",
+        "IMG_3522.JPG",
+        "IMG_3523.JPG",
+        "IMG_3524.JPG",
+        "IMG_3525.JPG",
+        "IMG_3526.JPG",
+        "IMG_3527.JPG",
+        "IMG_3528.JPG",
+        "IMG_3529.JPG",
+        "IMG_3530.JPG",
+        "IMG_3531.JPG",
+        "IMG_3532.JPG",
+        "IMG_3533.JPG",
+        "IMG_3534.JPG",
+        "IMG_3535.JPG",
+        "IMG_3536.JPG",
+        "IMG_3537.JPG",
+        "IMG_3538.JPG",
+        "IMG_3539.JPG",
+        "IMG_3540.JPG",
+        "IMG_3541.JPG",
+        "IMG_3542.JPG",
+        "IMG_3543.JPG",
+        "IMG_3544.JPG",
+        "IMG_3545.JPG",
+        "IMG_3546.JPG",
+        "IMG_3547.JPG",
+        "IMG_3548.JPG",
+        "IMG_3549.JPG",
+        "IMG_3550.JPG",
+        "IMG_3551.JPG",
+        "IMG_3552.JPG",
+        "IMG_3553.JPG",
+        "IMG_3554.JPG",
+        "IMG_3555.JPG",
+        "IMG_3556.JPG",
+        "IMG_3557.JPG",
+        "IMG_3558.JPG",
+        "IMG_3559.JPG",
+        "IMG_3560.JPG",
+        "IMG_3561.JPG",
+        "IMG_3562.JPG",
+        "IMG_3563.JPG",
+        "IMG_3564.JPG",
+        "IMG_3565.JPG",
+        "IMG_3566.JPG",
+        "IMG_3567.JPG",
+        "IMG_3568.JPG",
+        "test_IMG_3569.JPG"
+      ]
+    },
+    "data": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz",
+    "reference_path": "data/inpaint360/doppelherz/images/test_IMG_3569.JPG",
+    "reference_mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/reference/mask/test_IMG_3569.png",
+    "validity": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/validity.npy",
+    "reference_manifest_source": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/gpgs_manifest.json",
+    "reference_manifest_SHA256": "7e65f8ca04d72edd89a94e01163401ca3f76ee8c1c59e5cce288ca6487223e62",
+    "code": "historical_s13/src_v15",
+    "kind": "ply",
+    "model": "historical_runs/inpaint360_20261013/pp3d_all11_20261017/doppelherz/seed0/point_cloud/iteration_3000/point_cloud.ply",
+    "model_SHA256": "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547",
+    "version": "S13_all11",
+    "regression_native": "historical_s13/output/A5PPP3D_ALL11/doppelherz/seed0/test/ours_3000/renders/00000.png",
+    "regression_RGB_SHA256": "23fe42587e166cbb772ad57d30bf3259aeae29e6637cb8a38a28f5753cfc0122",
+    "N_ids": "historical_s13/output/A5PPP3D_ALL11/doppelherz/seed0/N_ids.npy",
+    "model_config": "historical_s13/reports/pp3d_all11_20261017/doppelherz/config.json",
+    "display_cameras": [
+      "test_IMG_3570",
+      "test_IMG_3581",
+      "test_IMG_3592",
+      "test_IMG_3569"
+    ],
+    "keep_cameras": [
+      "test_IMG_3570",
+      "test_IMG_3574",
+      "test_IMG_3577",
+      "test_IMG_3581",
+      "test_IMG_3585",
+      "test_IMG_3588",
+      "test_IMG_3592"
+    ],
+    "inputs_SHA256": {
+      "historical_runs/inpaint360_20261013/pp3d_all11_20261017/doppelherz/seed0/point_cloud/iteration_3000/point_cloud.ply": "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547",
+      "data/inpaint360/doppelherz/images/test_IMG_3569.JPG": "67157b202208f6c17a2437d2415607a22a3ada3bee1962296ada42e7c9db06d6",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/reference/mask/test_IMG_3569.png": "561feb8a2fff51112e4798dcffac1c43097ba34f2113982a8243be9ec76f7cb9",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/validity.npy": "f69f4688d5bfc278061f6523b6191ede524086fb454825c01a32664897a2ddf9",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/gpgs_manifest.json": "7e65f8ca04d72edd89a94e01163401ca3f76ee8c1c59e5cce288ca6487223e62",
+      "historical_s13/output/A5PPP3D_ALL11/doppelherz/seed0/N_ids.npy": "aa36cd442b5a3a72522256b15d08f63bd9e0bd8841c35e211c3c7ba48402fef4",
+      "historical_s13/reports/pp3d_all11_20261017/doppelherz/config.json": "08b1c97712a3873287bc966d70905018093d5ab5486033214b324aa9c4981de0",
+      "historical_s13/output/A5PPP3D_ALL11/doppelherz/seed0/test/ours_3000/renders/00000.png": "79dd1369241d8ac39120d43c3c8d2700d4f76cc7e49b84dece2edf62ca57a37f",
+      "data/inpaint360/doppelherz/sparse/0/cameras.bin": "722692346fec7b811ccd445467e000eff16bd66d2e5de800383925633c40b491",
+      "data/inpaint360/doppelherz/sparse/0/images.bin": "78ce8bc35d3989f21f2de3c8febc5f190acf44e37ef57bad181be5fb403e8b4a",
+      "historical_s13/src_v15/gaussian_renderer/__init__.py": "fac41bb16692cc8ae69f8fde6beb1d5c4c29bf23cbb7c03ed9eaf211f975b1dd",
+      "historical_s13/src_v15/scene/gaussian_model.py": "24cab7a5f61ba74a6077535500f1aeee417e37b37135ec4d7ed997b4d38876a5",
+      "historical_s13/src_v15/scene/colmap_loader.py": "2794dca63cc8ed2d1f86850046e848c11e4a7cf72e6a3c5d12f4087cbf5ed34a",
+      "historical_s13/src_v15/utils/graphics_utils.py": "7be47f7528907c92cb8130573cd1b8d6ed5e4080baa85d4013a89c8e1af61ed8",
+      "historical_s13/src_v15/utils/sh_utils.py": "7d1ff267546390635e6d1f68c4f88c4a8b052482d5c9be1d32f06bc69e9a96e7",
+      "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/runs/doppelherz_train/color_update.npz": "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7",
+      "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/runs/doppelherz_train/worker_complete.json": "44f2c60a582be7c79cbe795e606a88640e1223e2cdb0d62e41b01c99d584c41b",
+      "data/inpaint360/doppelherz/images/IMG_3478.JPG": "d663147f9321a521b3c6359baa426efc8b8bdc8986353f9ea91cbb12c26b4424",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3478.png": "5ca50271cb003ce905938ddf9b87b9f464a18889fad7c640f8a4a4f3ea5b5490",
+      "data/inpaint360/doppelherz/images/IMG_3491.JPG": "77f279761aefa5edd1e08fd970a363eb0a1c21f0be5b917e63b66c85737d42a3",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3491.png": "8bd7f5abb6ca3f8fda2beeb51edb1da1f212e1e730cf5b88f1d410d2795a3764",
+      "data/inpaint360/doppelherz/images/IMG_3504.JPG": "553cfffb0173896be43ae5ee27e4878adb734d7f2a74e521fd6290abec10e7fe",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3504.png": "151818c81699be87fd9aa43d6807d592fcf08be0770a52b72fe21921677b350f",
+      "data/inpaint360/doppelherz/images/IMG_3517.JPG": "1e0f840cf1ecaf609fc43991504442d3ca950a1f5d3a16b691d943dc41de9d36",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3517.png": "efda10e4e2e30c35f266f52195e08da110c550d436be31fac1def29a61e7cc04",
+      "data/inpaint360/doppelherz/images/IMG_3529.JPG": "dfaf20bc3916f571a733e49676f24607461ccfc566de4228ee6367d7776194f6",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3529.png": "993abf3c98da4ce359d96850d37ab3527b06ff20270563d0131bfa1e0be29f59",
+      "data/inpaint360/doppelherz/images/IMG_3542.JPG": "0d249477cb988c86380985dd2172984d4ab1108a2a8b30fd6c9c484f62b03d0f",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3542.png": "4cee47fcd884396245008880b2c21c909b79239dd927285c4e989685683f2c5d",
+      "data/inpaint360/doppelherz/images/IMG_3555.JPG": "0b03b3ede66730d871c2a1288da15292fc55a8f8890005201d01d61f4fcac0af",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3555.png": "531b1334377da80fcd340b89386cffde997f245306b1e9b3897ac86f284a6599",
+      "data/inpaint360/doppelherz/images/IMG_3568.JPG": "cfbe6bb7aa15e94482a591befe209b685dffadf60be62d5ea4f66beb20261aac",
+      "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3568.png": "c264545980529206a524fc1406822ab1b7f70cc889a62e471a60026565933eb8"
+    },
+    "support_dilation_pixels": 8,
+    "diagnosis_id": "doppelherz_diagnose",
+    "previous_update": "historical_runs/Inpaint360_AllScenes_TargetedRepair_20261126_v1/runs/doppelherz_train/color_update.npz",
+    "previous_complete": "historical_runs/Inpaint360_AllScenes_TargetedRepair_20261126_v1/runs/doppelherz_train/worker_complete.json",
+    "previous_update_SHA256": "f4632c52e8c5c34860b4f1d63bd6ac0e875f5acac59e8a0872ac62587b115137",
+    "previous_complete_SHA256": "dc38f4de37b73af7761073af68991ff94562da1184d45f50fb2d8fe14360ac47",
+    "regression_native_original": "historical_s13/output/A5PPP3D_ALL11/doppelherz/seed0/test/ours_3000/renders/00000.png",
+    "current_update": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/runs/doppelherz_train/color_update.npz",
+    "current_complete": "historical_runs/Inpaint360_AllScenes_ColorConsistency_20261126_v1/runs/doppelherz_train/worker_complete.json",
+    "current_overlay_SHA256": "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7",
+    "current_overlay_updates": 1500,
+    "train_samples": [
+      "IMG_3478",
+      "IMG_3491",
+      "IMG_3504",
+      "IMG_3517",
+      "IMG_3529",
+      "IMG_3542",
+      "IMG_3555",
+      "IMG_3568"
+    ],
+    "training_inputs": {
+      "IMG_3478": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3478.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3478.png"
+      },
+      "IMG_3491": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3491.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3491.png"
+      },
+      "IMG_3504": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3504.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3504.png"
+      },
+      "IMG_3517": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3517.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3517.png"
+      },
+      "IMG_3529": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3529.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3529.png"
+      },
+      "IMG_3542": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3542.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3542.png"
+      },
+      "IMG_3555": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3555.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3555.png"
+      },
+      "IMG_3568": {
+        "RGB": "data/inpaint360/doppelherz/images/IMG_3568.JPG",
+        "mask": "historical_runs/S21_valid_20261022_v1/scenes/doppelherz/scratch/inpaint360_doppelherz/data/inpaint360gs_gpgs/doppelherz/mask/IMG_3568.png"
+      }
+    }
+  },
+  "protocol": {
+    "parent": "same verified per-scene current overlay as prior three-round study; none of33 rejected candidates used",
+    "surface": "old-only rendered background with alpha>.98 and legal-reference RGB MAE<.06, ring12..160; robust inverse-depth planes for flat scenes; up to3 planes for steps; local inverse-depth interpolation for vegetation/insufficient planar evidence. Shared single 3D patch; no per-camera mesh or warp. Estimated, not true depth.",
+    "support": "original mask untouched; explicit derived support = original/N footprint plus local reference-error connected components>.045, size>=8, radius96 (car256,truck128), dilation16; large depth foreground components>=128 at least3percent nearer and reference MAE<.1, dilated4 are protected. Nonplanar vegetation does not use a false global-plane foreground rule.",
+    "replacement": "Only explicit original-opacity suppression: actual DC contribution inside derived support>.85, protected contribution<.001, near estimated surface .6..1.04; N may be farther behind only if>.95 contained. No old geometry/color/highSH/filter change. Append one reference-pixel Gaussian per unprotected support pixel, plane/local tangent covariance, normal std5percent of smaller tangent std, opacity .995 interior/8px feather, .1-pixel normal offset. All source identities retained.",
+    "color": "single legal J; smooth parent-J boundary offset limited +-0.04, sigma12, 40px interior decay; target only, not output PP. Absolute patch DC inRGB[0,1], highSH0. Reference init and500-update fit both retained.",
+    "fit": "500 updates each, seed0 Adam lr.002 betas(.9,.999)eps1e-8; only new patchDC. ReferenceRGB+.25sigma2/13 highpass+5native preservation outside union of actual removed/new contribution (dilated8)+.001 DC amplitude. Geometry/opacity/SHrest frozen after construction. 8 original train poses, one legal reference.",
+    "assessment": "All414 fixed test poses and88train poses plus11legal references; no testGT RGB. Same fixed3displayposes and1reference per scene, same crops. Report black/lowalpha coverage, surface depth proxy, actual protected foreground and edit-exterior changes. No automatic adoption merely from reference improvement; visually inspect every scene and retain rejected candidates.",
+    "budget": "at most11x500 new fitting updates under24h; first5pilot then6remaining only after visual review; engineering retries only failed jobs under new paths",
+    "no_test_GT_RGB": true,
+    "no_image_PP": true,
+    "no_original_mask_change": true,
+    "no_history_cleanup": true,
+    "no_formal_baseline_override": true
+  },
+  "additional_protocols": {
+    "scene_settings": {
+      "bag": {
+        "surface": "planar",
+        "scope_pixels": 96
+      },
+      "cube": {
+        "surface": "planar",
+        "scope_pixels": 96
+      },
+      "doppelherz": {
+        "surface": "planar",
+        "scope_pixels": 96
+      },
+      "garden_toys": {
+        "surface": "nonplanar",
+        "scope_pixels": 96
+      },
+      "car": {
+        "surface": "planar",
+        "scope_pixels": 256
+      },
+      "cone_red": {
+        "surface": "piecewise",
+        "scope_pixels": 96
+      },
+      "cone_yellow": {
+        "surface": "piecewise",
+        "scope_pixels": 96
+      },
+      "fruits": {
+        "surface": "planar",
+        "scope_pixels": 96
+      },
+      "redbull": {
+        "surface": "planar",
+        "scope_pixels": 96
+      },
+      "toys": {
+        "surface": "planar",
+        "scope_pixels": 96
+      },
+      "truck": {
+        "surface": "planar",
+        "scope_pixels": 128
+      }
+    }
+  },
+  "source_files": [
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/coordinator.py",
+      "bytes": 1316,
+      "SHA256": "40b48d5c63ec024cfc97b06704f8e6443d55447e2b6b476b2d9a8e00aa3da4dc"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/current_model.py",
+      "bytes": 1425,
+      "SHA256": "17410f65b6ef34206265ad9262f8b10ce36c53bc185ae82cffa46ab75a588982"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/geometry_cameras.py",
+      "bytes": 1414,
+      "SHA256": "a4cd7b02241d1ee34ba6932344416800dec95ffac1b24a30cb3760d32f454cb5"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/model_codec.py",
+      "bytes": 1581,
+      "SHA256": "2865d75ad48008f0a3ca1be5f496178d33df695f8c5f29766ba3180541a91e9d"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/scene_guard.py",
+      "bytes": 5328,
+      "SHA256": "3181d0182366346f0a29b104e917373d5b82550e7265d8fa05b6f90ff2b85259"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/scene_worker.py",
+      "bytes": 15072,
+      "SHA256": "3654ba14402439b8faf1e3bfaf6950c7207adc0f00ea34ef04e8286954e21b54"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/science_common.py",
+      "bytes": 2653,
+      "SHA256": "cc07439562b266c5a1b824154078e605fc905385cbbdecda2516f07e92bbb69a"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/sitecustomize.py",
+      "bytes": 613,
+      "SHA256": "6fdb4350369b5b1427d4e2fa4f2c815a936a710e83f2b074cb983eaa9f3d11b9"
+    },
+    {
+      "logical_path": "historical_runs/Inpaint360_PracticalSurfaceRepair_20261127_v3/scripts/surface_utils.py",
+      "bytes": 6581,
+      "SHA256": "39842d98df2ceb6704c05d0e4b348ba83bcad9c83706c7f7f15142035936a341"
+    }
+  ],
+  "registered_sources": {
+    "coordinator.py": "40b48d5c63ec024cfc97b06704f8e6443d55447e2b6b476b2d9a8e00aa3da4dc",
+    "current_model.py": "17410f65b6ef34206265ad9262f8b10ce36c53bc185ae82cffa46ab75a588982",
+    "geometry_cameras.py": "a4cd7b02241d1ee34ba6932344416800dec95ffac1b24a30cb3760d32f454cb5",
+    "model_codec.py": "2865d75ad48008f0a3ca1be5f496178d33df695f8c5f29766ba3180541a91e9d",
+    "scene_guard.py": "3181d0182366346f0a29b104e917373d5b82550e7265d8fa05b6f90ff2b85259",
+    "scene_worker.py": "3654ba14402439b8faf1e3bfaf6950c7207adc0f00ea34ef04e8286954e21b54",
+    "science_common.py": "cc07439562b266c5a1b824154078e605fc905385cbbdecda2516f07e92bbb69a",
+    "sitecustomize.py": "6fdb4350369b5b1427d4e2fa4f2c815a936a710e83f2b074cb983eaa9f3d11b9",
+    "surface_utils.py": "39842d98df2ceb6704c05d0e4b348ba83bcad9c83706c7f7f15142035936a341"
+  }
+}

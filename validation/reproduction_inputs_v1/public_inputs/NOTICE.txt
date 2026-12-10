@@ -1,0 +1,5 @@
+This directory contains the 116 corrected binary garden_toys masks used in the completed fresh validation. It contains no original RGB photographs, supplied clean reference image, or GT JPEGs.
+
+White (255) selects pixels to remove; black (0) selects pixels to retain. The masks are 1466 x 952 and are byte-identical to the registered successful-run inputs. Do not repaint, threshold, or interpolate them to accommodate different photographs.
+
+Project-owned contributions retain the research/non-commercial terms in PROJECT_SOURCE_LICENSE.txt and the repository LICENSE. Rights to the original dataset remain with its providers; this package does not relicense dataset imagery.

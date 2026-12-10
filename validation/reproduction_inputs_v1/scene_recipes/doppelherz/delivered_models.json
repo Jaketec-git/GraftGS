@@ -1,0 +1,582 @@
+{
+  "scene": "doppelherz",
+  "dataset": "Inpaint360",
+  "models": {
+    "removed": {
+      "file": "scenes/doppelherz/models/removed.ply",
+      "path_base": "asset_root",
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "point_count": 1757720,
+      "PLY_SHA256": "96f3dc741e1e5f79aef86d1ca84d02615f15a886889a67ca6e8e12be1cf467b2",
+      "bytes": 442946997,
+      "inference_fields_SHA256": {
+        "_xyz": "6d1265d1ec12d0154e8feabe6448043270f957f65caceeb8a708d04536776ad9",
+        "_features_dc": "808fd699f584ce3c30021be3ee17a817a8d828fe464b62d023ab20d093d0e0e3",
+        "_features_rest": "ffa5c655905154857a82b5a861de71b2039dca4edcd9c43a96a0eb8411cb752f",
+        "_opacity": "cf6ed47ece5ae94c0e034581efa50337b421d4cc5993ac2c23acf41e67a9e5c8",
+        "_scaling": "853339b8211e166ebafbb5ba5043c0a03e62011d4dd10c379cfd60ecb93256d6",
+        "_rotation": "1930acf5e78f4dde9ad6b60ad5dca29e866ba51c6303eae1e77d3ae11f51de6d",
+        "filter_3D": "9c8998445079c28ef4536cbef0176a6669d71c989d6a643508a436b6cc6938b0"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            1757720,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "6d1265d1ec12d0154e8feabe6448043270f957f65caceeb8a708d04536776ad9"
+        },
+        "_features_dc": {
+          "shape": [
+            1757720,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "808fd699f584ce3c30021be3ee17a817a8d828fe464b62d023ab20d093d0e0e3"
+        },
+        "_features_rest": {
+          "shape": [
+            1757720,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "ffa5c655905154857a82b5a861de71b2039dca4edcd9c43a96a0eb8411cb752f"
+        },
+        "_opacity": {
+          "shape": [
+            1757720,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "cf6ed47ece5ae94c0e034581efa50337b421d4cc5993ac2c23acf41e67a9e5c8"
+        },
+        "_scaling": {
+          "shape": [
+            1757720,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "853339b8211e166ebafbb5ba5043c0a03e62011d4dd10c379cfd60ecb93256d6"
+        },
+        "_rotation": {
+          "shape": [
+            1757720,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "1930acf5e78f4dde9ad6b60ad5dca29e866ba51c6303eae1e77d3ae11f51de6d"
+        },
+        "filter_3D": {
+          "shape": [
+            1757720,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "9c8998445079c28ef4536cbef0176a6669d71c989d6a643508a436b6cc6938b0"
+        }
+      },
+      "state_fingerprint": "5c2cac0bf1e121fe4ea8605d7021fc3d6f179ea9fc4c56ef990978a030f74f8c",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": true,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            1757720,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            1757720,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            1757720,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            1757720,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 709,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            1757720,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            1757720,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            1757720,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.00010072312579723075,
+          "scale_max": 36.41719436645508,
+          "opacity_min": 0.000658010714687407,
+          "opacity_max": 0.9998863935470581,
+          "quaternion_norm_min": 0.419259250164032,
+          "quaternion_norm_max": 3.8483808040618896,
+          "nonzero_filter_points": 1757720
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -210.7684783935547,
+          -173.1748046875,
+          -128.0649871826172
+        ],
+        "center_max": [
+          154.00775146484375,
+          97.30709838867188,
+          164.94883728027344
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "S21_valid_20261022_v1 deletion_300",
+        "checkpoint_id": "doppelherz_deletion300",
+        "model_file_SHA256": "96f3dc741e1e5f79aef86d1ca84d02615f15a886889a67ca6e8e12be1cf467b2",
+        "inference_fields_SHA256": {
+          "_xyz": "6d1265d1ec12d0154e8feabe6448043270f957f65caceeb8a708d04536776ad9",
+          "_features_dc": "808fd699f584ce3c30021be3ee17a817a8d828fe464b62d023ab20d093d0e0e3",
+          "_features_rest": "ffa5c655905154857a82b5a861de71b2039dca4edcd9c43a96a0eb8411cb752f",
+          "_opacity": "cf6ed47ece5ae94c0e034581efa50337b421d4cc5993ac2c23acf41e67a9e5c8",
+          "_scaling": "853339b8211e166ebafbb5ba5043c0a03e62011d4dd10c379cfd60ecb93256d6",
+          "_rotation": "1930acf5e78f4dde9ad6b60ad5dca29e866ba51c6303eae1e77d3ae11f51de6d",
+          "filter_3D": "9c8998445079c28ef4536cbef0176a6669d71c989d6a643508a436b6cc6938b0"
+        },
+        "point_count": 1757720,
+        "subset_verification": {
+          "original_point_count": 1783791,
+          "removed_point_count": 26071,
+          "retained_point_count": 1757720,
+          "fields_equal_to_original_retained_subset": {
+            "_xyz": true,
+            "_features_dc": true,
+            "_features_rest": true,
+            "_opacity": true,
+            "_scaling": true,
+            "_rotation": true,
+            "filter_3D": true
+          },
+          "original_PLY_SHA256": "36d605dbb005136574599da5e4932865bd3807e39b3fa59ba8abc68d4c6cfafc",
+          "obj_idx_SHA256": "a0033142794df9d760bbe738ff5e6b62986e8236bf330a9e3db6748345a0a376"
+        },
+        "raw_numeric_summary": {
+          "_xyz": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_dc": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_rest": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_opacity": {
+            "NaN": 0,
+            "positive_inf": 709,
+            "negative_inf": 0
+          },
+          "_scaling": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_rotation": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "filter_3D": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          }
+        },
+        "raw_opacity_note": "Historical infinite opacity logits, where present, are kept exactly; sigmoid/filter rendering outputs checked finite. No point deletion or replacement in this export."
+      }
+    },
+    "graftgs": {
+      "file": "scenes/doppelherz/models/graftgs.ply",
+      "path_base": "asset_root",
+      "version": "PracticalSurface + 500",
+      "point_count": 1856857,
+      "PLY_SHA256": "384931d2d43cea771cf8528332b0a3aaff31d3ddaf4fdeb518069bb6cebd3bd6",
+      "bytes": 467929521,
+      "inference_fields_SHA256": {
+        "_xyz": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e",
+        "_features_dc": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824",
+        "_features_rest": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a",
+        "_opacity": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e",
+        "_scaling": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30",
+        "_rotation": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704",
+        "filter_3D": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            1856857,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e"
+        },
+        "_features_dc": {
+          "shape": [
+            1856857,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824"
+        },
+        "_features_rest": {
+          "shape": [
+            1856857,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a"
+        },
+        "_opacity": {
+          "shape": [
+            1856857,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e"
+        },
+        "_scaling": {
+          "shape": [
+            1856857,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30"
+        },
+        "_rotation": {
+          "shape": [
+            1856857,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704"
+        },
+        "filter_3D": {
+          "shape": [
+            1856857,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+        }
+      },
+      "state_fingerprint": "40f35ea45748bd7f18590cdc7b9723f734748e64b219ffdbd0eef900dc60f4c5",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": false,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            1856857,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            1856857,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            1856857,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            1856857,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            1856857,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            1856857,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            1856857,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 9.603724902262911e-05,
+          "scale_max": 26.72146987915039,
+          "opacity_min": 2.569175627797904e-08,
+          "opacity_max": 0.9999189972877502,
+          "quaternion_norm_min": 0.43718767166137695,
+          "quaternion_norm_max": 3.2401556968688965,
+          "nonzero_filter_points": 1770878
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -319.9560241699219,
+          -218.43353271484375,
+          -99.64448547363281
+        ],
+        "center_max": [
+          195.07321166992188,
+          73.13333129882812,
+          145.47377014160156
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "PracticalSurface + 500",
+        "visual_mainline": "Ours-Visual-v1-20261130",
+        "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+        "state_fingerprint": "40f35ea45748bd7f18590cdc7b9723f734748e64b219ffdbd0eef900dc60f4c5",
+        "inference_fields_SHA256": {
+          "_xyz": "51f517bebc45d402d7f3fd21c838919cc7214858ebfb39228bf2dc7bf6555e8e",
+          "_features_dc": "aac99c8997ec2d4f4865d1e53061f708a926f70aaed2e42609cd2d49e18d2824",
+          "_features_rest": "8cf2ebdf3fd89a5da6dcfecca1b5ce2da4ea6caeb7fb8c68a97b1be75539613a",
+          "_opacity": "f22a85afdb5fcfd0d58d8538dc3889c591281e1cafaef78b49e90020ed02545e",
+          "_scaling": "268fbe7f794f1232b399d0f9eaf5ced473ba0e4e0e373da5d450d259bc0f9d30",
+          "_rotation": "5b2da4ba38d0bbec934a1f82bc7bf53ec105f6d1b2047f43d2138a621e4c7704",
+          "filter_3D": "abe87bde838a2db96b53a4c718881affb97c93907ef30c8019030e25b18782de"
+        },
+        "point_count": 1856857,
+        "reconstruction": {
+          "entry": "mainline_model.load_model(i360_doppelherz, mainline_manifest)",
+          "base_PLY_SHA256": "7f910f586ef8659deb4af2fc15b4430cb48696057fac55c09874313b7a356547",
+          "operations": [
+            {
+              "type": "DC_overlay",
+              "artifact_SHA256": "e197e19fd36af57558b90ff748d2d45a34938a7778b1e72071e837f46a18f7b7"
+            },
+            {
+              "type": "append_patch",
+              "artifact_SHA256": "fa5212f3f84478fe1bc79a3274f3fc151bb1a0db1cc60feea5ca14076fac2b96"
+            }
+          ]
+        },
+        "historical_PP_teacher_fitting": true,
+        "new_image_postprocessing": false,
+        "same_terminal_used_every_frame": true
+      }
+    }
+  },
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "before_is_direct_after_ancestor": false,
+  "historical_PP_teacher_fitting": true,
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "model_coordinates_unchanged": true,
+  "renderer_identity": {
+    "native_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+    "backend_files_SHA256": {
+      "__init__.py": "c1d57f2c1f3c64a31d8d9f289c7e6e965cb4639dfec370474a7fb18d1996c8ec",
+      "_C.cpython-39-x86_64-linux-gnu.so": "6d9f5f9d9dc934b56259c1abfd2b6f075709ab847bb4c5b089a655690acf2e9e"
+    },
+    "settings": {
+      "active_SH_degree": 3,
+      "filter_3D": "native scale and opacity compensation preserved",
+      "kernel_size": 0.0,
+      "scaling_modifier": 1.0,
+      "background_RGB": [
+        0,
+        0,
+        0
+      ],
+      "RGB8": "floor(255*clamp(rgb,0,1)+0.5)"
+    },
+    "same_as_accepted_cube_backend": true,
+    "new_browser_equivalence_check": false
+  },
+  "references": [
+    {
+      "file": "scenes/doppelherz/references/test_IMG_3570/removed.png",
+      "camera_id": "test_IMG_3570",
+      "camera_SHA256": "1417b72eea1b1a0a95ded33692a190a310031e82a1a5aff416463e0ff8222507",
+      "model": "removed",
+      "PNG_SHA256": "83c515d973c630553b5d0b44a0b6624ae69d636c43aa16cbcd80ae23b2a6574f",
+      "RGB8_SHA256": "4701f6da88c4f0d9b675c9f1a9d228149c9422a9dce4a6704043219608a7483d",
+      "native_size": [
+        1472,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/doppelherz/references/test_IMG_3570/graftgs.png",
+      "camera_id": "test_IMG_3570",
+      "camera_SHA256": "1417b72eea1b1a0a95ded33692a190a310031e82a1a5aff416463e0ff8222507",
+      "model": "graftgs",
+      "PNG_SHA256": "4dd8f7b8992420a00b9b4937472487726452d601f9eac31b295bdf5f7d5f2fc0",
+      "RGB8_SHA256": "7f6363e7167f59ef4f7162dcbf4f00b9c961a15ade5dca44ff2f55885606a0e2",
+      "native_size": [
+        1472,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/doppelherz/references/test_IMG_3581/removed.png",
+      "camera_id": "test_IMG_3581",
+      "camera_SHA256": "3b401973ee56a42796ae98911a589cf792e17550bd55c4a3c4531c8af05fe533",
+      "model": "removed",
+      "PNG_SHA256": "649049bf29382b18a7ae7f4dfbe80fc05b900bbbf0c44e0cc5011c172a8d29a9",
+      "RGB8_SHA256": "723cefa7854e9e205a58825a42f3a3891c89290fbcf409036590aafba2f63886",
+      "native_size": [
+        1472,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/doppelherz/references/test_IMG_3581/graftgs.png",
+      "camera_id": "test_IMG_3581",
+      "camera_SHA256": "3b401973ee56a42796ae98911a589cf792e17550bd55c4a3c4531c8af05fe533",
+      "model": "graftgs",
+      "PNG_SHA256": "dfc6a0deda76eb8a3fac0986c35abe9a4ccd31d89d5980cb1351448038a7d96a",
+      "RGB8_SHA256": "640af06f4db4779d61bfe1dfaa2094f37de50fef447368816b5dafe4e22149a5",
+      "native_size": [
+        1472,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/doppelherz/references/test_IMG_3592/removed.png",
+      "camera_id": "test_IMG_3592",
+      "camera_SHA256": "8ca400fa6b8c678e6f8b20e6812a99c36ff7a3bb6d857325bc13769819e216d8",
+      "model": "removed",
+      "PNG_SHA256": "234b21b56394fcbce5ad8fbe3eae864ebf8ee884fa5f251f6b6d615797217497",
+      "RGB8_SHA256": "90f0166619911575345e85db543383d07c84800c7af45cc45060cb1799ca6e39",
+      "native_size": [
+        1472,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/doppelherz/references/test_IMG_3592/graftgs.png",
+      "camera_id": "test_IMG_3592",
+      "camera_SHA256": "8ca400fa6b8c678e6f8b20e6812a99c36ff7a3bb6d857325bc13769819e216d8",
+      "model": "graftgs",
+      "PNG_SHA256": "cf892ecf98043372c1296d96027fe533f9cae3ddc5960f7af7b354c0afeb1015",
+      "RGB8_SHA256": "822632110405a9d6604a790ab9cceaeb24d4fec578335faf2d967918e31755c1",
+      "native_size": [
+        1472,
+        952
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    }
+  ]
+}

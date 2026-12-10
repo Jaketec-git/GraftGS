@@ -1,0 +1,578 @@
+{
+  "scene": "car",
+  "dataset": "Inpaint360",
+  "models": {
+    "removed": {
+      "file": "scenes/car/models/removed.ply",
+      "path_base": "asset_root",
+      "version": "S21_valid_20261022_v1 deletion_300",
+      "point_count": 3095318,
+      "PLY_SHA256": "2285e25756a642c50a02b6b274fcab0d8b42a0ddb7f8c541b27066edd8be04e9",
+      "bytes": 780021693,
+      "inference_fields_SHA256": {
+        "_xyz": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c",
+        "_features_dc": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6",
+        "_features_rest": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30",
+        "_opacity": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef",
+        "_scaling": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8",
+        "_rotation": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5",
+        "filter_3D": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            3095318,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c"
+        },
+        "_features_dc": {
+          "shape": [
+            3095318,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6"
+        },
+        "_features_rest": {
+          "shape": [
+            3095318,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30"
+        },
+        "_opacity": {
+          "shape": [
+            3095318,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef"
+        },
+        "_scaling": {
+          "shape": [
+            3095318,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8"
+        },
+        "_rotation": {
+          "shape": [
+            3095318,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5"
+        },
+        "filter_3D": {
+          "shape": [
+            3095318,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+        }
+      },
+      "state_fingerprint": "a93c4c7b41b3b32e9c3e50dc518e17f821298ec2641e99eff5c4e8fbbbccf8bb",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": true,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            3095318,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            3095318,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            3095318,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            3095318,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 196,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            3095318,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            3095318,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            3095318,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 0.00010280333663104102,
+          "scale_max": 5.6151838302612305,
+          "opacity_min": 0.0005702860071323812,
+          "opacity_max": 0.9998909831047058,
+          "quaternion_norm_min": 0.500018835067749,
+          "quaternion_norm_max": 3.835402488708496,
+          "nonzero_filter_points": 3095318
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -72.70823669433594,
+          -18.669557571411133,
+          -94.1315689086914
+        ],
+        "center_max": [
+          61.02207565307617,
+          63.86105728149414,
+          32.385128021240234
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "S21_valid_20261022_v1 deletion_300",
+        "checkpoint_id": "car_deletion300",
+        "model_file_SHA256": "2285e25756a642c50a02b6b274fcab0d8b42a0ddb7f8c541b27066edd8be04e9",
+        "inference_fields_SHA256": {
+          "_xyz": "d29db1310b5d9f499ce83bdefffe9afc7e4420ef8e5d6f747f876a0e6a7b4f6c",
+          "_features_dc": "0623b777e8d09a3a3dd0e27dd82a6c56b2cbd2b24788fb104ce74ef864bf32e6",
+          "_features_rest": "8f98e0ea7688287fc9d181c64dc0dd5bd2dec566f538e74a2325b9b42bfffb30",
+          "_opacity": "c7de41147e575ece546d1eff020bcb954d1428adfa836db7cf8da520205663ef",
+          "_scaling": "fcb038357a2f34b349c1c1c465237b22fdb11ade9e2e5204884ed3703f6aadf8",
+          "_rotation": "d050c26f0c6823173b446081703a0fb5d7e60afc23dc1171d501ce130e671db5",
+          "filter_3D": "3e79f1f64c109271aac4bffb470781eb54674c5713b829db424c2da5c37f062d"
+        },
+        "point_count": 3095318,
+        "subset_verification": {
+          "original_point_count": 3212886,
+          "removed_point_count": 117568,
+          "retained_point_count": 3095318,
+          "fields_equal_to_original_retained_subset": {
+            "_xyz": true,
+            "_features_dc": true,
+            "_features_rest": true,
+            "_opacity": true,
+            "_scaling": true,
+            "_rotation": true,
+            "filter_3D": true
+          },
+          "original_PLY_SHA256": "23ad28dbf5485ea907e361c16210458afe72b785dc0e13cefe7d2faa164a9d00",
+          "obj_idx_SHA256": "b9173c8a37c0ec639c7a2d59d440215ffa6717be3e8d34502bec5735783190a5"
+        },
+        "raw_numeric_summary": {
+          "_xyz": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_dc": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_features_rest": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_opacity": {
+            "NaN": 0,
+            "positive_inf": 196,
+            "negative_inf": 0
+          },
+          "_scaling": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "_rotation": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          },
+          "filter_3D": {
+            "NaN": 0,
+            "positive_inf": 0,
+            "negative_inf": 0
+          }
+        },
+        "raw_opacity_note": "Historical infinite opacity logits, where present, are kept exactly; sigmoid/filter rendering outputs checked finite. No point deletion or replacement in this export."
+      }
+    },
+    "graftgs": {
+      "file": "scenes/car/models/graftgs.ply",
+      "path_base": "asset_root",
+      "version": "S13 + ColorConsistency1500",
+      "point_count": 3580999,
+      "PLY_SHA256": "0bc9b6a6032b35cd2d7981e374ec450bd110049826bdeb797ccfffed415c79ee",
+      "bytes": 902413305,
+      "inference_fields_SHA256": {
+        "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+        "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+        "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+        "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+        "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+        "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+        "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+      },
+      "fields": {
+        "_xyz": {
+          "shape": [
+            3580999,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066"
+        },
+        "_features_dc": {
+          "shape": [
+            3580999,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386"
+        },
+        "_features_rest": {
+          "shape": [
+            3580999,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85"
+        },
+        "_opacity": {
+          "shape": [
+            3580999,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3"
+        },
+        "_scaling": {
+          "shape": [
+            3580999,
+            3
+          ],
+          "dtype": "float32",
+          "SHA256": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1"
+        },
+        "_rotation": {
+          "shape": [
+            3580999,
+            4
+          ],
+          "dtype": "float32",
+          "SHA256": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7"
+        },
+        "filter_3D": {
+          "shape": [
+            3580999,
+            1
+          ],
+          "dtype": "float32",
+          "SHA256": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+        }
+      },
+      "state_fingerprint": "87c6a505d89211937ce545e0ac983e463f2ee52e252f48bf05ad3c87056aabef",
+      "format": "binary_little_endian 1.0 / 63 float32 scalar properties",
+      "SH_degree": 3,
+      "filter_3D_preserved": true,
+      "complete_self_contained_inference_state": true,
+      "historical_PLY_byte_identical": false,
+      "numeric_summary": {
+        "_xyz": {
+          "shape": [
+            3580999,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_dc": {
+          "shape": [
+            3580999,
+            1,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_features_rest": {
+          "shape": [
+            3580999,
+            15,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_opacity": {
+          "shape": [
+            3580999,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_scaling": {
+          "shape": [
+            3580999,
+            3
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "_rotation": {
+          "shape": [
+            3580999,
+            4
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "filter_3D": {
+          "shape": [
+            3580999,
+            1
+          ],
+          "dtype": "float32",
+          "NaN": 0,
+          "positive_inf": 0,
+          "negative_inf": 0
+        },
+        "native_activation_CPU": {
+          "finite": true,
+          "scale_min": 5.938113827141933e-05,
+          "scale_max": 2.8472671508789062,
+          "opacity_min": 5.0685507346770464e-08,
+          "opacity_max": 0.9998789429664612,
+          "quaternion_norm_min": 0.4691760540008545,
+          "quaternion_norm_max": 4.410778522491455,
+          "nonzero_filter_points": 3207430
+        }
+      },
+      "bounds": {
+        "center_min": [
+          -97.40411376953125,
+          -18.134489059448242,
+          -109.64397430419922
+        ],
+        "center_max": [
+          45.49020004272461,
+          75.29520416259766,
+          30.909799575805664
+        ],
+        "all_points_included": true,
+        "not_a_clip_or_filter": true
+      },
+      "accepted_model": {
+        "version": "S13 + ColorConsistency1500",
+        "visual_mainline": "Ours-Visual-v1-20261130",
+        "mainline_manifest_SHA256": "b8c77fc9ef5c7a8a72d1efe67d0e59ceb583075eb4266f7ac032c15341edb6a7",
+        "state_fingerprint": "87c6a505d89211937ce545e0ac983e463f2ee52e252f48bf05ad3c87056aabef",
+        "inference_fields_SHA256": {
+          "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+          "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+          "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+          "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+          "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+          "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+          "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+        },
+        "point_count": 3580999,
+        "reconstruction": {
+          "entry": "mainline_model.load_model(i360_car, mainline_manifest)",
+          "base_PLY_SHA256": "f2108b87877ddb6451434ef26b5d54d1b5205544168fb675667c61e4610b7e64",
+          "operations": [
+            {
+              "type": "DC_overlay",
+              "artifact_SHA256": "26afef83a33ee98f119dc68e3937369568e9d643443bd2dab2a37f4d5c710f28"
+            }
+          ]
+        },
+        "historical_PP_teacher_fitting": true,
+        "new_image_postprocessing": false,
+        "same_terminal_used_every_frame": true
+      }
+    }
+  },
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "before_is_direct_after_ancestor": false,
+  "historical_PP_teacher_fitting": true,
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "model_coordinates_unchanged": true,
+  "renderer_identity": {
+    "native_adapter_SHA256": "158a6f8fe8784414b042ba13bce65359f5d44597be8c066a65401f254dec6f7f",
+    "backend_files_SHA256": {
+      "__init__.py": "c1d57f2c1f3c64a31d8d9f289c7e6e965cb4639dfec370474a7fb18d1996c8ec",
+      "_C.cpython-39-x86_64-linux-gnu.so": "6d9f5f9d9dc934b56259c1abfd2b6f075709ab847bb4c5b089a655690acf2e9e"
+    },
+    "settings": {
+      "active_SH_degree": 3,
+      "filter_3D": "native scale and opacity compensation preserved",
+      "kernel_size": 0.0,
+      "scaling_modifier": 1.0,
+      "background_RGB": [
+        0,
+        0,
+        0
+      ],
+      "RGB8": "floor(255*clamp(rgb,0,1)+0.5)"
+    },
+    "same_as_accepted_cube_backend": true,
+    "new_browser_equivalence_check": false
+  },
+  "references": [
+    {
+      "file": "scenes/car/references/test_IMG_0103/removed.png",
+      "camera_id": "test_IMG_0103",
+      "camera_SHA256": "3476a42b79e6a1a7047cbf3f07c64a86ed770808c64f36abb43b276dd5561056",
+      "model": "removed",
+      "PNG_SHA256": "7f02b8d479a1467740b917acce4c66e8899da53396c2bbb9e9dea930199b1580",
+      "RGB8_SHA256": "909e193e500f48da853290c22a5b086fd90434e477a80de4415a00d2a799b3cc",
+      "native_size": [
+        1920,
+        1079
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/car/references/test_IMG_0103/graftgs.png",
+      "camera_id": "test_IMG_0103",
+      "camera_SHA256": "3476a42b79e6a1a7047cbf3f07c64a86ed770808c64f36abb43b276dd5561056",
+      "model": "graftgs",
+      "PNG_SHA256": "b1cdc0a8e0a8ee8798fc0593b8a742d885f0ff56554a1372c48dadb99c232217",
+      "RGB8_SHA256": "077cea1a692bdde2f07b74390adb4ecb25e12f283b79bc9d5faa62cb739e1772",
+      "native_size": [
+        1920,
+        1079
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/car/references/test_IMG_0122/removed.png",
+      "camera_id": "test_IMG_0122",
+      "camera_SHA256": "aad6910f1eee7421c1b138d206a727ebc67620a66f3e7072afb9245b450db916",
+      "model": "removed",
+      "PNG_SHA256": "148bb30031a5df898d62e1528de28e8371a5ad02b2564cfb1d2a46d8683d58cf",
+      "RGB8_SHA256": "09a759a8f99bf958cbcf998719c7c0dc2d6c71dd76ce2c5e336cb7bbb9e2785d",
+      "native_size": [
+        1920,
+        1079
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/car/references/test_IMG_0122/graftgs.png",
+      "camera_id": "test_IMG_0122",
+      "camera_SHA256": "aad6910f1eee7421c1b138d206a727ebc67620a66f3e7072afb9245b450db916",
+      "model": "graftgs",
+      "PNG_SHA256": "9c4dc9115873917a1f0537d0426bd18aa6ff3161f1e71da11abc3a756ed919de",
+      "RGB8_SHA256": "e7ee23aa46d0ff8e9c7f6878d6b7ce1cde3313faf5d082f699ecefa24956939f",
+      "native_size": [
+        1920,
+        1079
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/car/references/test_IMG_0141/removed.png",
+      "camera_id": "test_IMG_0141",
+      "camera_SHA256": "07c47f684f366a1ad524c7dd7d735c0fc1e8694b31b931900de53224576cbace",
+      "model": "removed",
+      "PNG_SHA256": "91ce54b538f652119aeaed0fe198359906bdfb2a4b70e498f927a5211f577e33",
+      "RGB8_SHA256": "68ee18a4e5d26d4ed0b60fadd6205f329c1f7c0da1f028e72a00f2bab176dabf",
+      "native_size": [
+        1920,
+        1079
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    },
+    {
+      "file": "scenes/car/references/test_IMG_0141/graftgs.png",
+      "camera_id": "test_IMG_0141",
+      "camera_SHA256": "07c47f684f366a1ad524c7dd7d735c0fc1e8694b31b931900de53224576cbace",
+      "model": "graftgs",
+      "PNG_SHA256": "3550a61a3d9b726ccd3aa83f5cdb76d4577fe2911030e61e0ae1e3603c3b3c3e",
+      "RGB8_SHA256": "403d1aba853d658fc999c840885db0facbfcc74577471b7a93b2736c7dfe65c6",
+      "native_size": [
+        1920,
+        1079
+      ],
+      "byte_identical_reuse": true,
+      "new_render": false
+    }
+  ]
+}

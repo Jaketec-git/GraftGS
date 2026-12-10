@@ -5,7 +5,7 @@
 **Ming Yang¹ · Yaoxing Wang¹ · Shuohui Shi² · Jiaxu Tian¹ · Chaowei Wang¹ · Jingjun Sun¹ · Shan Gao¹**  
 ¹ Northwestern Polytechnical University · ² Chang’an University
 
-[Project page](https://jaketec-git.github.io/GraftGS/) · [Native models](https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1) · [Training guide](FRESH_REPRODUCTION.md) · [中文复现步骤](REPRODUCE_ZH.md)
+[Project page](https://jaketec-git.github.io/GraftGS/) · [Native models](https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1) · [Training guide](FRESH_REPRODUCTION.md) · [garden_toys walkthrough](GARDEN_TOYS.md)
 
 ![GraftGS pipeline](https://jaketec-git.github.io/GraftGS/assets/paper/pipeline-1100.webp)
 
@@ -18,6 +18,7 @@ GraftGS completes 3D scenes by transferring compatible Gaussian shapes from the 
 | Download the project-page models | [Native model guide](NATIVE_MODELS.md) | 11 Inpaint360 scenes; 11 completed + 11 Removed complete FP32 PLYs |
 | Render the released state | [Renderer instructions](NATIVE_MODELS.md#2-install-the-native-renderer) | 9 inspection poses per scene; 3 native reference poses per model |
 | Train from images, masks and a clean reference | [Full reproduction guide](FRESH_REPRODUCTION.md) | Existing `E1_DGH_Visual-v1` source; one complete garden_toys run validated |
+| Reproduce the fixed garden_toys example | [Step-by-step walkthrough](GARDEN_TOYS.md) | 116 included corrected masks, exact ordered RGB/reference identities, existing end-to-end evidence |
 | Prepare your dataset | [Data preparation](DATA_PREPARATION.md) | Explicit image/mask pairing, training split and reference identity |
 | Inspect validation/evaluation | [Validation](VALIDATION.md), [evaluation](EVALUATION.md) | Measured execution evidence and a separate fixed-pair evaluation protocol |
 
@@ -48,13 +49,13 @@ Follow [FRESH_REPRODUCTION.md](FRESH_REPRODUCTION.md) in order:
 5. Remove the target, complete depth, refine projected supervision, run E1 geometric adaptation and DGH color harmonization.
 6. Run three independent visual refinement arms, reconstruct their saved state, and inspect native renders and provenance receipts.
 
-Commands, input layouts, budgets, outputs and resume behavior are documented there. The measured garden_toys run used CPU COLMAP (about 23 h 29 min) followed by about 62 min for the guarded GPU pipeline and checks. The optional GPU-calibration backend has only an isolated compatibility check; see [GPU_CALIBRATION.md](GPU_CALIBRATION.md). Dataset photographs, masks and the clean reference remain external inputs; [DATA_PREPARATION.md](DATA_PREPARATION.md) records what is distributed.
+Commands, input layouts, budgets, outputs and resume behavior are documented there. The measured garden_toys run used CPU COLMAP (about 23 h 29 min) followed by about 62 min for the guarded GPU pipeline and checks. The optional GPU-calibration backend has only an isolated compatibility check; see [GPU_CALIBRATION.md](GPU_CALIBRATION.md). For the fixed example, [GARDEN_TOYS.md](GARDEN_TOYS.md) connects official RGB acquisition, the 116 bundled corrected masks, checksum verification, path configuration and the complete pipeline. Photographs (including the exact training reference) and generic weights remain external downloads. [DATA_PREPARATION.md](DATA_PREPARATION.md) records the available inputs and historical-recipe gaps.
 
 ## Reproducibility and provenance
 
 The native release preserves all seven FP32 inference fields, degree-3 SH and `filter_3D`; it is distinct from the quantized browser representation. Historical teacher use and scene-specific parents remain disclosed. Nine Removed comparison models are not direct ancestors of the completed models. No model parameters, benchmark scores or training results were changed for packaging.
 
-The optional 18-scene/54-terminal historical visual-refinement catalog is documented in [SNAPSHOT_REPRODUCTION.md](SNAPSHOT_REPRODUCTION.md); its external assets are not part of this 22-model release. No all-scene fresh-training or benchmark equivalence is claimed. See [RELEASE_STATUS.md](RELEASE_STATUS.md).
+The optional 18-scene/54-terminal historical visual-refinement catalog is documented in [SNAPSHOT_REPRODUCTION.md](SNAPSHOT_REPRODUCTION.md); its external assets are not part of this 22-model release. The new [reproduction input bundle](validation/reproduction_inputs_v1/README.md) also records all 11 scenes' ordered splits and historical recipes. Those records do not supply every historical training dependency; no all-scene fresh-training or benchmark equivalence is claimed. See [RELEASE_STATUS.md](RELEASE_STATUS.md).
 
 ## Acknowledgements and terms
 

@@ -1,0 +1,1643 @@
+{
+  "scene": "doppelherz",
+  "dataset": "Inpaint360",
+  "RGB": [
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3478.JPG",
+      "camera_id": "IMG_3478",
+      "name": "IMG_3478.JPG",
+      "role": "training",
+      "bytes": 3347266,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "d663147f9321a521b3c6359baa426efc8b8bdc8986353f9ea91cbb12c26b4424",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3479.JPG",
+      "camera_id": "IMG_3479",
+      "name": "IMG_3479.JPG",
+      "role": "training",
+      "bytes": 3360697,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "7ff1228cbe232bd5b4cda194a3ab13a2dbc074103e5b621dc8b49fce467dea42",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3480.JPG",
+      "camera_id": "IMG_3480",
+      "name": "IMG_3480.JPG",
+      "role": "training",
+      "bytes": 3507444,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "714ae36faceaf8edb9aedabe6ed9e1cfe88e8dedbd3a28cbf5e835dde505a4bc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3481.JPG",
+      "camera_id": "IMG_3481",
+      "name": "IMG_3481.JPG",
+      "role": "training",
+      "bytes": 3447280,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "6a639238c91f430a643d0a3a97411a35175614b1d0adcd123f4d06f8a6b149dd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3482.JPG",
+      "camera_id": "IMG_3482",
+      "name": "IMG_3482.JPG",
+      "role": "training",
+      "bytes": 3144831,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "d1cbf2b403f69b1022a0ce5fe37f393b99216e3efda25be39620a3a8c6fedde4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3483.JPG",
+      "camera_id": "IMG_3483",
+      "name": "IMG_3483.JPG",
+      "role": "training",
+      "bytes": 3444922,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "832eacdc5dfd933531f4e3ad49e1b76782c5b5a2bd15cf60bae5e3d198192c6c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3484.JPG",
+      "camera_id": "IMG_3484",
+      "name": "IMG_3484.JPG",
+      "role": "training",
+      "bytes": 3401050,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "a1ca8ff1dfa1df56ffd7a800899163be467269f0716f3e8f730dca8ff2beac4a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3485.JPG",
+      "camera_id": "IMG_3485",
+      "name": "IMG_3485.JPG",
+      "role": "training",
+      "bytes": 3425409,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "b3d7effe7e51bbcadbd2b52d4cc44c690576c048f0f453467d1030454cb90733",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3486.JPG",
+      "camera_id": "IMG_3486",
+      "name": "IMG_3486.JPG",
+      "role": "training",
+      "bytes": 3377690,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "ebe17cb23a87342f808defc0d6b648e64a842d48b9887637193dd6b31359b6f7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3487.JPG",
+      "camera_id": "IMG_3487",
+      "name": "IMG_3487.JPG",
+      "role": "training",
+      "bytes": 3344832,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "3a388016aa521d6f4851f200a062a5b31c2b2291504d8f37966db99d45e43dba",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3488.JPG",
+      "camera_id": "IMG_3488",
+      "name": "IMG_3488.JPG",
+      "role": "training",
+      "bytes": 3377496,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "c1dbdfee8f6bccae6e8993ad66f1c3a00f8430ddd1949e93853e94d928efd4bb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3489.JPG",
+      "camera_id": "IMG_3489",
+      "name": "IMG_3489.JPG",
+      "role": "training",
+      "bytes": 3404620,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "7ae234ac030e478711eb913ce329df6c831e58dd89567f61dc5c462cfa9707c5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3490.JPG",
+      "camera_id": "IMG_3490",
+      "name": "IMG_3490.JPG",
+      "role": "training",
+      "bytes": 3480952,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1d826c2f8d5666ba9d413c343a03cce01b09e775372489e2df6d5fb601ad3b15",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3491.JPG",
+      "camera_id": "IMG_3491",
+      "name": "IMG_3491.JPG",
+      "role": "training",
+      "bytes": 3212798,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "77f279761aefa5edd1e08fd970a363eb0a1c21f0be5b917e63b66c85737d42a3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3492.JPG",
+      "camera_id": "IMG_3492",
+      "name": "IMG_3492.JPG",
+      "role": "training",
+      "bytes": 3224916,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "6d87561bf4053d9741364bcce038ca80aa8d0871c2357aa3753cb89b4630fcdd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3493.JPG",
+      "camera_id": "IMG_3493",
+      "name": "IMG_3493.JPG",
+      "role": "training",
+      "bytes": 3003429,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "e56eec3d2562edf502859be1588462c5d23f78bda2ded0cb400ac2cfa8f17cb6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3494.JPG",
+      "camera_id": "IMG_3494",
+      "name": "IMG_3494.JPG",
+      "role": "training",
+      "bytes": 3225315,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "aa60fc70fce00dc840a523b01a5339fe1f50fdb322e9fb51a14e791d703a2f9f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3495.JPG",
+      "camera_id": "IMG_3495",
+      "name": "IMG_3495.JPG",
+      "role": "training",
+      "bytes": 3243759,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "22dfa9d8f904ebea0cbf52aa2c071c4c23fc55302628c58b328a30b755cbcc1f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3496.JPG",
+      "camera_id": "IMG_3496",
+      "name": "IMG_3496.JPG",
+      "role": "training",
+      "bytes": 3173907,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "4fcbe4580091b53d897b710026f8d2c37763d56434e43abe891927db06499dfe",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3497.JPG",
+      "camera_id": "IMG_3497",
+      "name": "IMG_3497.JPG",
+      "role": "training",
+      "bytes": 3250431,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "77d551a195c2fb2ea7afbf361a332ef7db2dcb516b632e91ceec6c9cb00f9549",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3498.JPG",
+      "camera_id": "IMG_3498",
+      "name": "IMG_3498.JPG",
+      "role": "training",
+      "bytes": 3278519,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "ab83544a79cb72162bf331f6d77b3521bb659e1f30a5625f6191e1c3309cf5b4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3499.JPG",
+      "camera_id": "IMG_3499",
+      "name": "IMG_3499.JPG",
+      "role": "training",
+      "bytes": 3297534,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "b4f01b4268945c785f62e5e37a0aa8fcbd1efbc6200699fdbaa980f3bb14a6ac",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3500.JPG",
+      "camera_id": "IMG_3500",
+      "name": "IMG_3500.JPG",
+      "role": "training",
+      "bytes": 3333388,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "dba304cb193fbac37c12bcd3ba0287c5c513ffc40f0654d51f81b5f63fd8505e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3501.JPG",
+      "camera_id": "IMG_3501",
+      "name": "IMG_3501.JPG",
+      "role": "training",
+      "bytes": 3287071,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1564c24bc58c70dad489be60c89a3bfb58b20ecb2528d033631acdeba4bcdd64",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3502.JPG",
+      "camera_id": "IMG_3502",
+      "name": "IMG_3502.JPG",
+      "role": "training",
+      "bytes": 3361280,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "650de97ff31efedcd8719677e4aa64cdc592bd7c4415c46850f6b5bbdb13f8f0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3503.JPG",
+      "camera_id": "IMG_3503",
+      "name": "IMG_3503.JPG",
+      "role": "training",
+      "bytes": 3375955,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "713a4795512487ff2ca5bd2c2277d25e03ff06e2289830277f327685c7334098",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3504.JPG",
+      "camera_id": "IMG_3504",
+      "name": "IMG_3504.JPG",
+      "role": "training",
+      "bytes": 3054259,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "553cfffb0173896be43ae5ee27e4878adb734d7f2a74e521fd6290abec10e7fe",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3505.JPG",
+      "camera_id": "IMG_3505",
+      "name": "IMG_3505.JPG",
+      "role": "training",
+      "bytes": 3224148,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "c7713cfd58152d3e324987ab27a027f89fcaade4277e58ea9f05f9f0eaa5b67c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3506.JPG",
+      "camera_id": "IMG_3506",
+      "name": "IMG_3506.JPG",
+      "role": "training",
+      "bytes": 3061476,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "185be350b63f7c51dea8575ba681a903e394d7d037da7fda44415f25673a2b61",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3507.JPG",
+      "camera_id": "IMG_3507",
+      "name": "IMG_3507.JPG",
+      "role": "training",
+      "bytes": 3200758,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "10fb6cc87c8ef320dad88f01b2a4497e40a4cf3fff71e7dd4858e7993f051e84",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3508.JPG",
+      "camera_id": "IMG_3508",
+      "name": "IMG_3508.JPG",
+      "role": "training",
+      "bytes": 3348232,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "c13461c0b16aab1b969897ce959fbc44881f3a0ebeea90e09e66ad46b0885b91",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3509.JPG",
+      "camera_id": "IMG_3509",
+      "name": "IMG_3509.JPG",
+      "role": "training",
+      "bytes": 3228404,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "ce2448c19c56bbf6d005600b6c9124639067039a0040e7612a5d7d7ce2ffbaf8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3510.JPG",
+      "camera_id": "IMG_3510",
+      "name": "IMG_3510.JPG",
+      "role": "training",
+      "bytes": 3240902,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1db17e0dc584ba8d333e9abb6efd2b1685750459c7fa32d98e66c22f23124cfb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3511.JPG",
+      "camera_id": "IMG_3511",
+      "name": "IMG_3511.JPG",
+      "role": "training",
+      "bytes": 3230013,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "91370fdb6396793af549afc30b8b1505ba6e61a171eb2e5d7ddf9b176636138b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3512.JPG",
+      "camera_id": "IMG_3512",
+      "name": "IMG_3512.JPG",
+      "role": "training",
+      "bytes": 3213419,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "41c7115c5ab42471cbe3a25312607d864ac3a9bd0e23b86a9ccddac657e37480",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3513.JPG",
+      "camera_id": "IMG_3513",
+      "name": "IMG_3513.JPG",
+      "role": "training",
+      "bytes": 3158271,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "ca9fe781e368d1b075c9a4adffe80f34397fa81c3814b0959e04d1cf779ef46c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3514.JPG",
+      "camera_id": "IMG_3514",
+      "name": "IMG_3514.JPG",
+      "role": "training",
+      "bytes": 2982912,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0ad2549cc8a5ec52a3fc152d74396843ff0ad323a0bb970cdfe5e29b06757c80",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3515.JPG",
+      "camera_id": "IMG_3515",
+      "name": "IMG_3515.JPG",
+      "role": "training",
+      "bytes": 3064048,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "b48f0e3f64457ac15d2641216140f53bfa78db14450d0daf8b6f6e98889e8835",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3516.JPG",
+      "camera_id": "IMG_3516",
+      "name": "IMG_3516.JPG",
+      "role": "training",
+      "bytes": 3235941,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "df5ff12710a5889096fa1d1d37da7f14adfa5c6af65580735eff9daabd461ed6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3517.JPG",
+      "camera_id": "IMG_3517",
+      "name": "IMG_3517.JPG",
+      "role": "training",
+      "bytes": 3230229,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1e0f840cf1ecaf609fc43991504442d3ca950a1f5d3a16b691d943dc41de9d36",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3518.JPG",
+      "camera_id": "IMG_3518",
+      "name": "IMG_3518.JPG",
+      "role": "training",
+      "bytes": 3139419,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "d37a9289f765a3af37a23fd2d04587a7ab3124cd4885dea49f9bf4f3857694e1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3519.JPG",
+      "camera_id": "IMG_3519",
+      "name": "IMG_3519.JPG",
+      "role": "training",
+      "bytes": 3250960,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "a7105a1ffa897fcfe70de700a2790b4cde0814016a808e4bafb301d2e1dcbd53",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3520.JPG",
+      "camera_id": "IMG_3520",
+      "name": "IMG_3520.JPG",
+      "role": "training",
+      "bytes": 3345551,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "72515f434c4cb45e51a1a5309c2b265ee5f6986358c9bff2dbd3566c9b12523a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3521.JPG",
+      "camera_id": "IMG_3521",
+      "name": "IMG_3521.JPG",
+      "role": "training",
+      "bytes": 3415310,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "7f429a7750ac4173b67b30cdbc7abecce2760fe5ee553837881ea7910429020c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3522.JPG",
+      "camera_id": "IMG_3522",
+      "name": "IMG_3522.JPG",
+      "role": "training",
+      "bytes": 3373056,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "41670a00b53e514e19085bd846d82899b87a3d1ef47f12e03c52c0d22bacd504",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3523.JPG",
+      "camera_id": "IMG_3523",
+      "name": "IMG_3523.JPG",
+      "role": "training",
+      "bytes": 3291882,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "61a081340b831c3f3ff33e76026cb1ddb81cd5b93200a1445dfedbddfdc0eb42",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3524.JPG",
+      "camera_id": "IMG_3524",
+      "name": "IMG_3524.JPG",
+      "role": "training",
+      "bytes": 3342522,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "3066d54b7fa24bb544156a2e770da3c947cfb25213558e223676e5e9d02ac26a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3525.JPG",
+      "camera_id": "IMG_3525",
+      "name": "IMG_3525.JPG",
+      "role": "training",
+      "bytes": 3335654,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "5ba0af860f186a25d14e6e99d4faf7e80cd6c625cacf3ebd4cec62828ffa2035",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3526.JPG",
+      "camera_id": "IMG_3526",
+      "name": "IMG_3526.JPG",
+      "role": "training",
+      "bytes": 3193191,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "2785512bf51cba8eab6326b6c6d87fdb2d7370d3a84e54092cf400216676016f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3527.JPG",
+      "camera_id": "IMG_3527",
+      "name": "IMG_3527.JPG",
+      "role": "training",
+      "bytes": 3231842,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "5a3dc76eedd183d00d2b4010d69479631649d81c1badfaecd5e98099812c4c33",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3528.JPG",
+      "camera_id": "IMG_3528",
+      "name": "IMG_3528.JPG",
+      "role": "training",
+      "bytes": 3245776,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0d7fbcce9b62976b54fdefcaf19bcdb1576690ed5f8702200363b268ee34b14a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3529.JPG",
+      "camera_id": "IMG_3529",
+      "name": "IMG_3529.JPG",
+      "role": "training",
+      "bytes": 3204419,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "dfaf20bc3916f571a733e49676f24607461ccfc566de4228ee6367d7776194f6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3530.JPG",
+      "camera_id": "IMG_3530",
+      "name": "IMG_3530.JPG",
+      "role": "training",
+      "bytes": 3434757,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "f5290b37b5b433894c70c0483605ec73c21313846e2e9269741784a0f3378125",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3531.JPG",
+      "camera_id": "IMG_3531",
+      "name": "IMG_3531.JPG",
+      "role": "training",
+      "bytes": 3438505,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "6df00443f311cdec09ce375e9e55b852ede231de33a8d9cdce4926c4b1dc5b96",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3532.JPG",
+      "camera_id": "IMG_3532",
+      "name": "IMG_3532.JPG",
+      "role": "training",
+      "bytes": 3416395,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "a43127fe1ff6282049b1f420ff9bbcaffa87ee94ce1e4884e31c68ae6f58ba6c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3533.JPG",
+      "camera_id": "IMG_3533",
+      "name": "IMG_3533.JPG",
+      "role": "training",
+      "bytes": 3358760,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "bfef98fe58d9f4b3d3abeaadec30ab9f427e0c4ca1a6aca95020c47f06e8d042",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3534.JPG",
+      "camera_id": "IMG_3534",
+      "name": "IMG_3534.JPG",
+      "role": "training",
+      "bytes": 3426326,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1d4b750c9e33dd17f9b14bb29885bf82ed22a08afc801422401cac7b3943dbf5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3535.JPG",
+      "camera_id": "IMG_3535",
+      "name": "IMG_3535.JPG",
+      "role": "training",
+      "bytes": 3412157,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "47fcfed757cd69c2431ae77903fd1e3b48a57f51518a5b56ee4b43d298b37450",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3536.JPG",
+      "camera_id": "IMG_3536",
+      "name": "IMG_3536.JPG",
+      "role": "training",
+      "bytes": 3356474,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "d00709744d684611bb768d168bd289780baabd88ce6819344f79b8a1b36b6af8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3537.JPG",
+      "camera_id": "IMG_3537",
+      "name": "IMG_3537.JPG",
+      "role": "training",
+      "bytes": 3375127,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "9b1eabb5fc9cb0cdabd461b8700eaf87f9801528f732ff2d5601f7532926504a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3538.JPG",
+      "camera_id": "IMG_3538",
+      "name": "IMG_3538.JPG",
+      "role": "training",
+      "bytes": 3389333,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "18477df764097a4aa3b434fbea384c1fb7eceb99554021547947b87842908b3c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3539.JPG",
+      "camera_id": "IMG_3539",
+      "name": "IMG_3539.JPG",
+      "role": "training",
+      "bytes": 3417178,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1cc029953cb47d03c99c1329dec36a3e0c135dbeec4adeeedbc04807d9be1e80",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3540.JPG",
+      "camera_id": "IMG_3540",
+      "name": "IMG_3540.JPG",
+      "role": "training",
+      "bytes": 3414148,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "62db047810618cbbabbab88240c9a1aacaa837b6c9c4c26fbb15afca4830e0d0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3541.JPG",
+      "camera_id": "IMG_3541",
+      "name": "IMG_3541.JPG",
+      "role": "training",
+      "bytes": 3391907,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "bfd3feb54d08a743147e299201b11510091646edde718ff64d12e9d4577ff356",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3542.JPG",
+      "camera_id": "IMG_3542",
+      "name": "IMG_3542.JPG",
+      "role": "training",
+      "bytes": 3360353,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0d249477cb988c86380985dd2172984d4ab1108a2a8b30fd6c9c484f62b03d0f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3543.JPG",
+      "camera_id": "IMG_3543",
+      "name": "IMG_3543.JPG",
+      "role": "training",
+      "bytes": 3366870,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "dbea59a717a217568816fa02d36d69f86189f15163317bb8bbbecde5b2168476",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3544.JPG",
+      "camera_id": "IMG_3544",
+      "name": "IMG_3544.JPG",
+      "role": "training",
+      "bytes": 3340846,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "b256fb7551986f714254c1e988afe7083c287f009b5ee149dc7b473668cee64a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3545.JPG",
+      "camera_id": "IMG_3545",
+      "name": "IMG_3545.JPG",
+      "role": "training",
+      "bytes": 3389941,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "5291ab0f437ab85a859777a0cc82f6a30474668913c4f4a0d568870a1e110d5e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3546.JPG",
+      "camera_id": "IMG_3546",
+      "name": "IMG_3546.JPG",
+      "role": "training",
+      "bytes": 3384391,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "232c294730fbcc5004611ed33669a21fb4f0feda44511a4f5db6a91877601d68",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3547.JPG",
+      "camera_id": "IMG_3547",
+      "name": "IMG_3547.JPG",
+      "role": "training",
+      "bytes": 3422783,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "9d0a4d0fd297c5c5e78ca83e6284fb3d1564936ef3bb0e3424fde8f8389d6e06",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3548.JPG",
+      "camera_id": "IMG_3548",
+      "name": "IMG_3548.JPG",
+      "role": "training",
+      "bytes": 3278014,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "085c54222e93258d3876f82863d44f4e8386426c6362f0549a7d02e5e7982f37",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3549.JPG",
+      "camera_id": "IMG_3549",
+      "name": "IMG_3549.JPG",
+      "role": "training",
+      "bytes": 3270495,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0acb056aa87a2d44c22b417505caba897e2bd7f0b79541833d9ccd66b2e6cff0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3550.JPG",
+      "camera_id": "IMG_3550",
+      "name": "IMG_3550.JPG",
+      "role": "training",
+      "bytes": 3297667,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "7145dc0f03ee8661ae2937f8fffbc95e734f411ca008497d5c93293adffbd7d5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3551.JPG",
+      "camera_id": "IMG_3551",
+      "name": "IMG_3551.JPG",
+      "role": "training",
+      "bytes": 3365099,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "dce4b537f8a721ebf079298964a712c6737b5c9df8693eb45844df2bc8e60bfd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3552.JPG",
+      "camera_id": "IMG_3552",
+      "name": "IMG_3552.JPG",
+      "role": "training",
+      "bytes": 3329947,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "2b39571b10f8c18d99c85a46bcbef029734c3b5c37559da5788a49eb5a43ca6c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3553.JPG",
+      "camera_id": "IMG_3553",
+      "name": "IMG_3553.JPG",
+      "role": "training",
+      "bytes": 3322266,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "ecba47219c46ae17b2395641a19d2f81fb2840512a1e6e0cb6dc86ca9f723346",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3554.JPG",
+      "camera_id": "IMG_3554",
+      "name": "IMG_3554.JPG",
+      "role": "training",
+      "bytes": 2759874,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "2d05654702c2e5162478315ddfc2da1630329d61ee1c93060da5e39257fccc7a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3555.JPG",
+      "camera_id": "IMG_3555",
+      "name": "IMG_3555.JPG",
+      "role": "training",
+      "bytes": 2783874,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0b03b3ede66730d871c2a1288da15292fc55a8f8890005201d01d61f4fcac0af",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3556.JPG",
+      "camera_id": "IMG_3556",
+      "name": "IMG_3556.JPG",
+      "role": "training",
+      "bytes": 2712848,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "fd293dbce4d6efe95d578e51053e608a161afe8088e6c1c8f9d40cc3fb5a8c8d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3557.JPG",
+      "camera_id": "IMG_3557",
+      "name": "IMG_3557.JPG",
+      "role": "training",
+      "bytes": 2877427,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "d8931aac9f29ba85969a90388c31b7b4870b38e7c7b767ee1dffcba0228241ab",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3558.JPG",
+      "camera_id": "IMG_3558",
+      "name": "IMG_3558.JPG",
+      "role": "training",
+      "bytes": 2784453,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "6a725878a627ec539f7d002347b576b1061177088e7caf1f06afa3de5c02f79d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3559.JPG",
+      "camera_id": "IMG_3559",
+      "name": "IMG_3559.JPG",
+      "role": "training",
+      "bytes": 3267334,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1a064844121630d46c78db9f735f38171ef050337d3c0b45b54e50f1d05e918b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3560.JPG",
+      "camera_id": "IMG_3560",
+      "name": "IMG_3560.JPG",
+      "role": "training",
+      "bytes": 3310900,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "f24889eff65f3abbde60b8d2f174e15d4a8a6ddb6c785549e4c4c2b1903dcb06",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3561.JPG",
+      "camera_id": "IMG_3561",
+      "name": "IMG_3561.JPG",
+      "role": "training",
+      "bytes": 3264697,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "bfa71953be12c2611475c340052a1e22b99b4df2e3d11351f4a5c604a69f9d27",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3562.JPG",
+      "camera_id": "IMG_3562",
+      "name": "IMG_3562.JPG",
+      "role": "training",
+      "bytes": 3132534,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0c8a8999842efe8d3e8f4e04f884e0c4fb7873ef7b9d5f862f5a5394006bd7e7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3563.JPG",
+      "camera_id": "IMG_3563",
+      "name": "IMG_3563.JPG",
+      "role": "training",
+      "bytes": 3404843,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "af1671c111d1b09568bce9bce7b7b472a68bf273c8b2501792fee46e0209f7b6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3564.JPG",
+      "camera_id": "IMG_3564",
+      "name": "IMG_3564.JPG",
+      "role": "training",
+      "bytes": 3404444,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "a4b42cdc16fe78c97f44850090897a0caaf45f8b93899566d59b848a65d18ea4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3565.JPG",
+      "camera_id": "IMG_3565",
+      "name": "IMG_3565.JPG",
+      "role": "training",
+      "bytes": 3554318,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1f396da8536c96326a2b7298f573d73c867f976d811e81f3ff5d84b93185f8be",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3566.JPG",
+      "camera_id": "IMG_3566",
+      "name": "IMG_3566.JPG",
+      "role": "training",
+      "bytes": 3315508,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "0c1bc251d4181e90a93b17f8ee381da41fd51d117e879afdf3e1e87ef8c341de",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3567.JPG",
+      "camera_id": "IMG_3567",
+      "name": "IMG_3567.JPG",
+      "role": "training",
+      "bytes": 3421498,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "f38a1196180628ca5f086e3c04da960f4c656cf683b47e593228351de60300db",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/IMG_3568.JPG",
+      "camera_id": "IMG_3568",
+      "name": "IMG_3568.JPG",
+      "role": "training",
+      "bytes": 3552033,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "cfbe6bb7aa15e94482a591befe209b685dffadf60be62d5ea4f66beb20261aac",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3569.JPG",
+      "camera_id": "test_IMG_3569",
+      "name": "test_IMG_3569.JPG",
+      "role": "training_reference",
+      "bytes": 3481852,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "67157b202208f6c17a2437d2415607a22a3ada3bee1962296ada42e7c9db06d6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3570.JPG",
+      "camera_id": "test_IMG_3570",
+      "name": "test_IMG_3570.JPG",
+      "role": "test",
+      "bytes": 3467605,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "153d6747debe9731a2a70c6f997ced3e536187c1f299ebdd95acaacf88657d7a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3571.JPG",
+      "camera_id": "test_IMG_3571",
+      "name": "test_IMG_3571.JPG",
+      "role": "test",
+      "bytes": 3294754,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "c980fd8e4c4884eed4899f2f5f10c6fb2e0e704f2f70b708583fc55259a2ad09",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3572.JPG",
+      "camera_id": "test_IMG_3572",
+      "name": "test_IMG_3572.JPG",
+      "role": "test",
+      "bytes": 3346985,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "fe385b845564e522a3b0d2055ea7a934221af4101ca1cc766bab36ea943c758d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3573.JPG",
+      "camera_id": "test_IMG_3573",
+      "name": "test_IMG_3573.JPG",
+      "role": "test",
+      "bytes": 3333893,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "11c530a140f3ef1b73eebe0ca6c0b7cf66bf424eb8cb9c457bb3cd86b97de07f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3574.JPG",
+      "camera_id": "test_IMG_3574",
+      "name": "test_IMG_3574.JPG",
+      "role": "test",
+      "bytes": 3386187,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "edf4223d32c10f149eed163f494b713538e6f9ab9eb7c293614a1c176cc8d90e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3575.JPG",
+      "camera_id": "test_IMG_3575",
+      "name": "test_IMG_3575.JPG",
+      "role": "test",
+      "bytes": 3408530,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "5099fdc1f2ff40a1e3fc8b7b6e22cef9bd474cc1adb850d3fc136c181685b155",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3576.JPG",
+      "camera_id": "test_IMG_3576",
+      "name": "test_IMG_3576.JPG",
+      "role": "test",
+      "bytes": 3414911,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "2e5a300744ac7e887fc91c191f40a827e57d3f2e5516c6a11fcf4f8da6c218ab",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3577.JPG",
+      "camera_id": "test_IMG_3577",
+      "name": "test_IMG_3577.JPG",
+      "role": "test",
+      "bytes": 3367865,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "456379c9872cf725464dbdba8b6955e2d857d19dca77ad44ef751ad3165b0ee6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3578.JPG",
+      "camera_id": "test_IMG_3578",
+      "name": "test_IMG_3578.JPG",
+      "role": "test",
+      "bytes": 3337961,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "3b71cd155dbe29b325e0027d2425f3e66f08411bf45b5d225efa3ceb4f45c052",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3579.JPG",
+      "camera_id": "test_IMG_3579",
+      "name": "test_IMG_3579.JPG",
+      "role": "test",
+      "bytes": 3222433,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "7eab2abc2b7312e9e51dbdfe8b2dbce4eb12cb7b6b94a88b3693fbe15c48c3c7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3580.JPG",
+      "camera_id": "test_IMG_3580",
+      "name": "test_IMG_3580.JPG",
+      "role": "test",
+      "bytes": 3288150,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "99559e8939626de45ee66696c1f61d690edc87d65656cd9818d5d3e5fdf90462",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3581.JPG",
+      "camera_id": "test_IMG_3581",
+      "name": "test_IMG_3581.JPG",
+      "role": "test",
+      "bytes": 3440956,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "94eb8847aef18bde312505d139bb6eecb244b9b19e04fe5fac39e3a712d4857f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3582.JPG",
+      "camera_id": "test_IMG_3582",
+      "name": "test_IMG_3582.JPG",
+      "role": "test",
+      "bytes": 3365166,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "176737967a43d82a3ab5822aa2737feaeab8b1bf89e95d6c0a4a7edbec1feaed",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3583.JPG",
+      "camera_id": "test_IMG_3583",
+      "name": "test_IMG_3583.JPG",
+      "role": "test",
+      "bytes": 3417509,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "1e468a6bbac0923356a1eb8ca24d3610342e7397d5649119c9a3bd17c2ffc49d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3584.JPG",
+      "camera_id": "test_IMG_3584",
+      "name": "test_IMG_3584.JPG",
+      "role": "test",
+      "bytes": 3304807,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "f24b5930c7bf740734ea4e001df71b3b36787d3c80ba505f470ee80ecf28a8b1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3585.JPG",
+      "camera_id": "test_IMG_3585",
+      "name": "test_IMG_3585.JPG",
+      "role": "test",
+      "bytes": 3407990,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "2e51200c52d55823fd38889a54fc4a1d03fe6b8487584e158632241bdcb90e7f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3586.JPG",
+      "camera_id": "test_IMG_3586",
+      "name": "test_IMG_3586.JPG",
+      "role": "test",
+      "bytes": 3409904,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "97dd04b6616765fd08b57e3f99a84fb45196c802dc72216473b9ea5b1ac3d749",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3587.JPG",
+      "camera_id": "test_IMG_3587",
+      "name": "test_IMG_3587.JPG",
+      "role": "test",
+      "bytes": 3415392,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "231f7af9182ebca5dc79782bc7b9fafb0ea511dd027fcb669e96ea8d1e5cc4ee",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3588.JPG",
+      "camera_id": "test_IMG_3588",
+      "name": "test_IMG_3588.JPG",
+      "role": "test",
+      "bytes": 3428263,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "2cf19751f50f6bd015e12ee869af9c57d4687db08835f9b156811f25bb624699",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3589.JPG",
+      "camera_id": "test_IMG_3589",
+      "name": "test_IMG_3589.JPG",
+      "role": "test",
+      "bytes": 3406541,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "c945acc9992770d6ea6c299bcc5c290f8a76ffb25a2a8730f9f8115606916450",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3590.JPG",
+      "camera_id": "test_IMG_3590",
+      "name": "test_IMG_3590.JPG",
+      "role": "test",
+      "bytes": 3456814,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "f23a6fc8baaafa97a05dffdc64f00e495796bfa0b99c9089b74683daf98e5aaa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3591.JPG",
+      "camera_id": "test_IMG_3591",
+      "name": "test_IMG_3591.JPG",
+      "role": "test",
+      "bytes": 3376143,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "ee91bb63a490f89ef8081b156283b4b0b73f8d34ccb974838ddb44492bdc445b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/doppelherz/images/test_IMG_3592.JPG",
+      "camera_id": "test_IMG_3592",
+      "name": "test_IMG_3592.JPG",
+      "role": "test",
+      "bytes": 3522878,
+      "size": [
+        2943,
+        1905
+      ],
+      "mode": "RGB",
+      "SHA256": "9d128d42f97404004cfbfaf372e9a423a23a1d13d04f99f3335a2b50b7da7dd2",
+      "included": false
+    }
+  ],
+  "reference_camera": "test_IMG_3569",
+  "reference_training_use": "first object-free test view supplied as reference and excluded from evaluation",
+  "frozen_resolution": 2,
+  "camera_files": [
+    {
+      "path": "data/inpaint360/doppelherz/sparse/0/cameras.bin",
+      "bytes": 64,
+      "SHA256": "722692346fec7b811ccd445467e000eff16bd66d2e5de800383925633c40b491",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/doppelherz/sparse/0/images.bin",
+      "bytes": 28339719,
+      "SHA256": "78ce8bc35d3989f21f2de3c8febc5f190acf44e37ef57bad181be5fb403e8b4a",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/doppelherz/sparse/0/points3D.bin",
+      "bytes": 7065141,
+      "SHA256": "7d19f4942f99551b3a1d988cd28e18421b9ca4d8ef86c90753b2e803870fa881",
+      "exists_at_handoff": true
+    }
+  ],
+  "source_manifest_SHA256": "7e65f8ca04d72edd89a94e01163401ca3f76ee8c1c59e5cce288ca6487223e62",
+  "raw_archive_byte_identity_not_claimed": true,
+  "test_names_retained_exactly": true,
+  "historical_PP_teacher_cameras_may_not_be_independent_holdouts": true
+}

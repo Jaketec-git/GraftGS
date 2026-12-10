@@ -1,0 +1,1531 @@
+{
+  "scene": "fruits",
+  "dataset": "Inpaint360",
+  "RGB": [
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2285.JPG",
+      "camera_id": "IMG_2285",
+      "name": "IMG_2285.JPG",
+      "role": "training",
+      "bytes": 2604066,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d2d0286dffd894d100bcd25618d1c4e4a281935915ebab06957801ccbfdcaf77",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2286.JPG",
+      "camera_id": "IMG_2286",
+      "name": "IMG_2286.JPG",
+      "role": "training",
+      "bytes": 2576687,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "247ea8291eafd39b2ea58e906f69fc7d75dc44812d89568eac58d914f1442ab8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2287.JPG",
+      "camera_id": "IMG_2287",
+      "name": "IMG_2287.JPG",
+      "role": "training",
+      "bytes": 2955100,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "108f0bf06d20af4776349cee13e337a5e39937dbc8334c73a06235c2e2cf36e6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2288.JPG",
+      "camera_id": "IMG_2288",
+      "name": "IMG_2288.JPG",
+      "role": "training",
+      "bytes": 2956736,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9c86f21df164e747e065ebc2fd85d3f0ad5269ec08c56c657b492ecf468b46bb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2289.JPG",
+      "camera_id": "IMG_2289",
+      "name": "IMG_2289.JPG",
+      "role": "training",
+      "bytes": 2814729,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9098223895f88d09c67a9d8e157c0d51d7c141bc72e27968b10d3ceb37b56b75",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2290.JPG",
+      "camera_id": "IMG_2290",
+      "name": "IMG_2290.JPG",
+      "role": "training",
+      "bytes": 2742777,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "887b85248d5c4a838ffb4528b254572f0e9407ed18e55b9e419e38a798414596",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2291.JPG",
+      "camera_id": "IMG_2291",
+      "name": "IMG_2291.JPG",
+      "role": "training",
+      "bytes": 2702601,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7e5704120e04a7f32da61bd97ead97695abbbea06e3b1738a2c9d78f16b900d3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2292.JPG",
+      "camera_id": "IMG_2292",
+      "name": "IMG_2292.JPG",
+      "role": "training",
+      "bytes": 2642739,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b4db435d79fc28725a001208e6f54abbda98b806ec014fe027561f4d785a8fcc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2293.JPG",
+      "camera_id": "IMG_2293",
+      "name": "IMG_2293.JPG",
+      "role": "training",
+      "bytes": 2619868,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "274dbd51519b2f20fa0e7f94b56513d948af9110bfb1ccace932346d61b4baf5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2294.JPG",
+      "camera_id": "IMG_2294",
+      "name": "IMG_2294.JPG",
+      "role": "training",
+      "bytes": 2547260,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1612e640e6e8b307f14fd0e25c5c4d3941bd71f611081ebd085500542032060a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2295.JPG",
+      "camera_id": "IMG_2295",
+      "name": "IMG_2295.JPG",
+      "role": "training",
+      "bytes": 2601995,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "aaaa67638d91d581e3a711a15a74da1d46128806f92416d0c5bc5322c6a8f470",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2296.JPG",
+      "camera_id": "IMG_2296",
+      "name": "IMG_2296.JPG",
+      "role": "training",
+      "bytes": 2519878,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ed644624c870b7d5141e8f3c5282d1ff98481a31a0131e8ad0908266dc525661",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2297.JPG",
+      "camera_id": "IMG_2297",
+      "name": "IMG_2297.JPG",
+      "role": "training",
+      "bytes": 2627546,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e145fe663a58cad0695e09e5aedb74c59ec30824d8b00d62164cbee818449035",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2298.JPG",
+      "camera_id": "IMG_2298",
+      "name": "IMG_2298.JPG",
+      "role": "training",
+      "bytes": 2637204,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c8b62a9137f27a0241f704dd628e0b1879f57c85ddba3bc239e3a3036621bcad",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2299.JPG",
+      "camera_id": "IMG_2299",
+      "name": "IMG_2299.JPG",
+      "role": "training",
+      "bytes": 2665656,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c73062fbad1b4e6f005ebc9f1e85820ffe80e25329b89811bf115114096e7c29",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2300.JPG",
+      "camera_id": "IMG_2300",
+      "name": "IMG_2300.JPG",
+      "role": "training",
+      "bytes": 2639782,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "adf6a3eccd8b3591bae7ca49f185d910a402c897054b528f50fd1d864a554b5b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2301.JPG",
+      "camera_id": "IMG_2301",
+      "name": "IMG_2301.JPG",
+      "role": "training",
+      "bytes": 2618028,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "263ae0d3ff09e78907739e7e248054a075fadd0d5472f3e5ef031a264edb94cd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2302.JPG",
+      "camera_id": "IMG_2302",
+      "name": "IMG_2302.JPG",
+      "role": "training",
+      "bytes": 2587779,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5fbff02b4f62341ad6516c2e42e745b72de8a0754dfffad0a430a9b2ed3d84f5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2303.JPG",
+      "camera_id": "IMG_2303",
+      "name": "IMG_2303.JPG",
+      "role": "training",
+      "bytes": 2609325,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1754758b5d8078f54edee6fe7704fb10eabcf291e6f84e477b622238a90aa960",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2304.JPG",
+      "camera_id": "IMG_2304",
+      "name": "IMG_2304.JPG",
+      "role": "training",
+      "bytes": 2538992,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "eee64cf58df70905db3473ffdf8e279b40f4ffe85282ee8ce32920e0d5696ab0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2305.JPG",
+      "camera_id": "IMG_2305",
+      "name": "IMG_2305.JPG",
+      "role": "training",
+      "bytes": 2335535,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "3a9a3f6e35a2ab3c37dbc764295b384760e38fc35a25756fbf9468e8e9a0a9b0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2306.JPG",
+      "camera_id": "IMG_2306",
+      "name": "IMG_2306.JPG",
+      "role": "training",
+      "bytes": 2303574,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "329574cd3e6d933efaa44bb987e6424e9a4540bb00c2ad1f42a997e71569a70e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2307.JPG",
+      "camera_id": "IMG_2307",
+      "name": "IMG_2307.JPG",
+      "role": "training",
+      "bytes": 2240703,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cfb96043b0a108bcb2a118c8eb28e19c297abf74ae6ae6686f42ecb9bea12a4f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2308.JPG",
+      "camera_id": "IMG_2308",
+      "name": "IMG_2308.JPG",
+      "role": "training",
+      "bytes": 2270635,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7b76fd23d50c8f5752089b02e9d00fe74cbd899e939ba17f8acc528699ece017",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2309.JPG",
+      "camera_id": "IMG_2309",
+      "name": "IMG_2309.JPG",
+      "role": "training",
+      "bytes": 2361250,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9de079444c34992690a30551bb4be7793d57f293c31ab29bf3577acaa8776b4a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2310.JPG",
+      "camera_id": "IMG_2310",
+      "name": "IMG_2310.JPG",
+      "role": "training",
+      "bytes": 2270436,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "190ab5cd7cc3f4eeae5ffd76d7eaf7dba5fa266c8fb9b0bb0208818afd03533a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2311.JPG",
+      "camera_id": "IMG_2311",
+      "name": "IMG_2311.JPG",
+      "role": "training",
+      "bytes": 2306441,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ad2f85bffa191a67c3091ea0e707eb470cbd55eea2c0f1ee86377289d3277587",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2312.JPG",
+      "camera_id": "IMG_2312",
+      "name": "IMG_2312.JPG",
+      "role": "training",
+      "bytes": 2771654,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "2efb308545684e34970ba00b946012bf6ee0f6a567adc75234f05aba02e37e9a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2313.JPG",
+      "camera_id": "IMG_2313",
+      "name": "IMG_2313.JPG",
+      "role": "training",
+      "bytes": 2715765,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e49e675d0ad9404b1ec09f0a030d0f5e78bdcc0185c5a4fddca844732d1b7f58",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2314.JPG",
+      "camera_id": "IMG_2314",
+      "name": "IMG_2314.JPG",
+      "role": "training",
+      "bytes": 2837510,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a97c24a5952f82d7ba5b22ef01421bedb34eebd4236d1f65f8c512c4baf35053",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2315.JPG",
+      "camera_id": "IMG_2315",
+      "name": "IMG_2315.JPG",
+      "role": "training",
+      "bytes": 2905548,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e74e429f4838e4d2a0fde349389d48b6dac7cd4dd2ae57411704372bf6b4ba9f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2316.JPG",
+      "camera_id": "IMG_2316",
+      "name": "IMG_2316.JPG",
+      "role": "training",
+      "bytes": 2798133,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7bff1dce9e504ff57865d29497c722f4db0357a30ecb9fda8cacce31cdfc1557",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2317.JPG",
+      "camera_id": "IMG_2317",
+      "name": "IMG_2317.JPG",
+      "role": "training",
+      "bytes": 2781109,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "3121464f22106ec391140e6d3e5c4e3adc2a32c9ba82ee363c061cd1e52e55d2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2318.JPG",
+      "camera_id": "IMG_2318",
+      "name": "IMG_2318.JPG",
+      "role": "training",
+      "bytes": 2688777,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9ed64c92d05b7be997d36a462ac9ec659d98410c0c1f731ca2f41aa66b7a44e2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2319.JPG",
+      "camera_id": "IMG_2319",
+      "name": "IMG_2319.JPG",
+      "role": "training",
+      "bytes": 2519838,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "329e42737148d061e388360c3d48120e5ece6fe11dc98e838011cff6e37147d8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2320.JPG",
+      "camera_id": "IMG_2320",
+      "name": "IMG_2320.JPG",
+      "role": "training",
+      "bytes": 2460184,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b3e51a52d5edb48692ec2035ba5536dafab0815fe2d464be674178f07e64e510",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2321.JPG",
+      "camera_id": "IMG_2321",
+      "name": "IMG_2321.JPG",
+      "role": "training",
+      "bytes": 2401258,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "74f4de77786d9aa78dde682054844f6bc426db9a335124c02a74aae0aefd60a0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2322.JPG",
+      "camera_id": "IMG_2322",
+      "name": "IMG_2322.JPG",
+      "role": "training",
+      "bytes": 2563201,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "2a71e9f2ad8b336b554453420031a31705827f8adeb17532ad871bfda3d630f7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2323.JPG",
+      "camera_id": "IMG_2323",
+      "name": "IMG_2323.JPG",
+      "role": "training",
+      "bytes": 2553435,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8f03460cc53d78986f2a162834ae6ca3c097b6478eafaa265010e4c8f95c74e4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2324.JPG",
+      "camera_id": "IMG_2324",
+      "name": "IMG_2324.JPG",
+      "role": "training",
+      "bytes": 2532913,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "99d4e3d68cbc1673872fae1802cfcf45d23d7598593e393ab2c3306bfdf2fda8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2325.JPG",
+      "camera_id": "IMG_2325",
+      "name": "IMG_2325.JPG",
+      "role": "training",
+      "bytes": 2562995,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "802edfb2123c589dd74fa0059e804e1447f50f127ba16f8914d7c08329cdf0cd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2326.JPG",
+      "camera_id": "IMG_2326",
+      "name": "IMG_2326.JPG",
+      "role": "training",
+      "bytes": 2567291,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "23a8f0b1d678363e0628a6e98a8a2abe621d1ba54fc0be44f79db05412410dd4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2327.JPG",
+      "camera_id": "IMG_2327",
+      "name": "IMG_2327.JPG",
+      "role": "training",
+      "bytes": 2537566,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b5d4310042c6f41bd4bf28df3ae840d4f152a9d8a567c8de829b3f5c9cfd91fd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2328.JPG",
+      "camera_id": "IMG_2328",
+      "name": "IMG_2328.JPG",
+      "role": "training",
+      "bytes": 2547973,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "65a084c4d308620090ed447a19657c7b17dd980ea616f34c13c6829555f858aa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2329.JPG",
+      "camera_id": "IMG_2329",
+      "name": "IMG_2329.JPG",
+      "role": "training",
+      "bytes": 2335154,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "da14a09d3e7be74f5ae6ce0ede00acbf2f858e2d4a57eabe2ca1024c60ec1303",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2330.JPG",
+      "camera_id": "IMG_2330",
+      "name": "IMG_2330.JPG",
+      "role": "training",
+      "bytes": 2285757,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "feadf5997898310c5c6d67983cd05ee0fa2135410e19fc2612011b60394be796",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2331.JPG",
+      "camera_id": "IMG_2331",
+      "name": "IMG_2331.JPG",
+      "role": "training",
+      "bytes": 2378814,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fc46ab3a92015a1f1a6119e75c10945ca07a5309047e160163e39240324a31b0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2332.JPG",
+      "camera_id": "IMG_2332",
+      "name": "IMG_2332.JPG",
+      "role": "training",
+      "bytes": 2490842,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5ed3d786b1e8416f677e54b05a3efd6ec0c4a17a3104d5a27d39802475d0cfaa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2333.JPG",
+      "camera_id": "IMG_2333",
+      "name": "IMG_2333.JPG",
+      "role": "training",
+      "bytes": 2371590,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "545d933726065caa2753461f660daba6724560c47d6216d2451d1fa537a60eb3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2334.JPG",
+      "camera_id": "IMG_2334",
+      "name": "IMG_2334.JPG",
+      "role": "training",
+      "bytes": 2393214,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d510e631b4519a9d8e5d953a95cacb6d7bf888079c79d1f6684e37291a288ac4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2335.JPG",
+      "camera_id": "IMG_2335",
+      "name": "IMG_2335.JPG",
+      "role": "training",
+      "bytes": 2336755,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a2e851bb71d20836ec35cd6692f7ca9c1a6b569631531dc85d40b2ae3fced38a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2336.JPG",
+      "camera_id": "IMG_2336",
+      "name": "IMG_2336.JPG",
+      "role": "training",
+      "bytes": 2276836,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "62a079846353cb2bfbc1f0f560f7dc49e1126f6cde282727c8778faaedf380c6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2337.JPG",
+      "camera_id": "IMG_2337",
+      "name": "IMG_2337.JPG",
+      "role": "training",
+      "bytes": 2380350,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f18887320a323db3a831d3ce3ab7369bef053c51c889e6511828f82dc1f56ee5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2338.JPG",
+      "camera_id": "IMG_2338",
+      "name": "IMG_2338.JPG",
+      "role": "training",
+      "bytes": 2331445,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "13fad2d4b84cbb1227a1ec1366e8c8a9276564d459a1a1ae70b75fd22d2b4b5b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2339.JPG",
+      "camera_id": "IMG_2339",
+      "name": "IMG_2339.JPG",
+      "role": "training",
+      "bytes": 2408858,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9fa5c067c406379960c913b07a5a80fdfca08abacccd306a77ace94f158a6aa6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2340.JPG",
+      "camera_id": "IMG_2340",
+      "name": "IMG_2340.JPG",
+      "role": "training",
+      "bytes": 2535537,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "44a2563d09e02ce046218aba870ab1ccd5b28ffa2a85e12bbf8cdaf8736118f6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2341.JPG",
+      "camera_id": "IMG_2341",
+      "name": "IMG_2341.JPG",
+      "role": "training",
+      "bytes": 2559100,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "da5faa6ebd4a64b2e1dc7e57709774bee9efe6a556e92f46c0b084c1aa71529e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2342.JPG",
+      "camera_id": "IMG_2342",
+      "name": "IMG_2342.JPG",
+      "role": "training",
+      "bytes": 2667848,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "2376509936981bce31b0185685425f362a24e8917ee156e6dfe85b172816697d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2343.JPG",
+      "camera_id": "IMG_2343",
+      "name": "IMG_2343.JPG",
+      "role": "training",
+      "bytes": 2497283,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1ff43598abcc327edf36973fe438fbdc1e59e66669b7726c114fb0253d595eb1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2344.JPG",
+      "camera_id": "IMG_2344",
+      "name": "IMG_2344.JPG",
+      "role": "training",
+      "bytes": 2547656,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "83828847f593de1afb5c05e14a934499967203a9583b2146f2dd01b0b23b71ac",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2345.JPG",
+      "camera_id": "IMG_2345",
+      "name": "IMG_2345.JPG",
+      "role": "training",
+      "bytes": 2448179,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "26aeaa70853ba4c3da1acdeecd3a48d8bf9c10eeb627639482954191b3d17a9f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2346.JPG",
+      "camera_id": "IMG_2346",
+      "name": "IMG_2346.JPG",
+      "role": "training",
+      "bytes": 2562550,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "80665670a62b88db77221f5ef635d0e9037b6515040216079b30cefa02ade0a1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2347.JPG",
+      "camera_id": "IMG_2347",
+      "name": "IMG_2347.JPG",
+      "role": "training",
+      "bytes": 2607757,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "325be2468b5bdcdcd39aeba613caba755bbebe757cdf35d3ac83a7b5e601e17f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2348.JPG",
+      "camera_id": "IMG_2348",
+      "name": "IMG_2348.JPG",
+      "role": "training",
+      "bytes": 2623603,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ac68758bdb1e520c3cd9e7f54d28c8f5d633da9aec7c40cce432ec21ca7c92c2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2349.JPG",
+      "camera_id": "IMG_2349",
+      "name": "IMG_2349.JPG",
+      "role": "training",
+      "bytes": 2595956,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "00d452c8f33e7c605df8cd70fae44477eb96b70b3b508e0d632eb0d929e0c45d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2350.JPG",
+      "camera_id": "IMG_2350",
+      "name": "IMG_2350.JPG",
+      "role": "training",
+      "bytes": 2504836,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ff925bdad5a9001d715ede362604cfe0e51e4b66356308c1fc91bc52732f38a8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2351.JPG",
+      "camera_id": "IMG_2351",
+      "name": "IMG_2351.JPG",
+      "role": "training",
+      "bytes": 2486043,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d8cd562ab0f861c28c9bd823901bc5bf6242773cec5c1526073f3e926c1a4c17",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2352.JPG",
+      "camera_id": "IMG_2352",
+      "name": "IMG_2352.JPG",
+      "role": "training",
+      "bytes": 2436056,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "bc17841542ebbb7c255ac71e7f6fffb306513dbd6a94424da9a53837422633e9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2353.JPG",
+      "camera_id": "IMG_2353",
+      "name": "IMG_2353.JPG",
+      "role": "training",
+      "bytes": 2576069,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1bfe5da1e63c51f85e7e8d41a0542ed2de782bba55a4960e7ab40c0695cbf1fc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2354.JPG",
+      "camera_id": "IMG_2354",
+      "name": "IMG_2354.JPG",
+      "role": "training",
+      "bytes": 2508543,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "bbf431d07154bad7dfab5de64a92ce2a11b5872fb32ae8b4bbe6b9b329b050da",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2355.JPG",
+      "camera_id": "IMG_2355",
+      "name": "IMG_2355.JPG",
+      "role": "training",
+      "bytes": 2474577,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "be87c00d1dd816ee626560e4d3447c844d55ce573506110b3acb2ca51bd7ca21",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2356.JPG",
+      "camera_id": "IMG_2356",
+      "name": "IMG_2356.JPG",
+      "role": "training",
+      "bytes": 2441129,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f528c7849170af4fc247788d87a0c66ee373e6179008f70701983730e34bda67",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2357.JPG",
+      "camera_id": "IMG_2357",
+      "name": "IMG_2357.JPG",
+      "role": "training",
+      "bytes": 2501916,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "12a4877077346f362a9b3dadcff5a9f0fe1d5d31e18ed49230473ea986609436",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2358.JPG",
+      "camera_id": "IMG_2358",
+      "name": "IMG_2358.JPG",
+      "role": "training",
+      "bytes": 2685184,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "33dbd1ea70509c0fff09fc0f511b972a5a06e98a5869062f4b20ab8426dd7434",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2359.JPG",
+      "camera_id": "IMG_2359",
+      "name": "IMG_2359.JPG",
+      "role": "training",
+      "bytes": 2665182,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c09750c455a22776aeafd894d61bcb46ec77467e96f6e428af903018cc8922f0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2360.JPG",
+      "camera_id": "IMG_2360",
+      "name": "IMG_2360.JPG",
+      "role": "training",
+      "bytes": 2441941,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ed03de0ee6f6b1601a6f4257366347e0bf2fd4d8f4dd8408c4d5317f4a29b951",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2361.JPG",
+      "camera_id": "IMG_2361",
+      "name": "IMG_2361.JPG",
+      "role": "training",
+      "bytes": 2675195,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8f15f82eb080abe9cd7d9e5056007526c62cfd0c16939d2be31ffe348d6e948d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2362.JPG",
+      "camera_id": "IMG_2362",
+      "name": "IMG_2362.JPG",
+      "role": "training",
+      "bytes": 2437028,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "32539a5722a34ad11ae20cede378133356b4c4fdb550df1a967bc6d5659cc0b4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/IMG_2363.JPG",
+      "camera_id": "IMG_2363",
+      "name": "IMG_2363.JPG",
+      "role": "training",
+      "bytes": 2472329,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e102e6aa539b31ee16b3603c73924858b3bef46698b273b9fb5114e18b2a520d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2364.JPG",
+      "camera_id": "test_IMG_2364",
+      "name": "test_IMG_2364.JPG",
+      "role": "training_reference",
+      "bytes": 2436166,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "058f8f0d6897b9bb3521f5d097a90911127b488bda145ebbc5b202b3e96aa074",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2366.JPG",
+      "camera_id": "test_IMG_2366",
+      "name": "test_IMG_2366.JPG",
+      "role": "test",
+      "bytes": 2371533,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "66593858753b7540c06975f617ddcebb9cc61a3135daa53a9f498356b6942374",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2367.JPG",
+      "camera_id": "test_IMG_2367",
+      "name": "test_IMG_2367.JPG",
+      "role": "test",
+      "bytes": 2298518,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "38c0f4cfbc55a67a790cccd977770e5b9a5f58c11c54fc4fe12fd20fa33ea140",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2368.JPG",
+      "camera_id": "test_IMG_2368",
+      "name": "test_IMG_2368.JPG",
+      "role": "test",
+      "bytes": 2313317,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cf8df219d0d730ad736d4ba0ede9bbc55cbe8942ef5f0ad8ed0357dd0b083c18",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2369.JPG",
+      "camera_id": "test_IMG_2369",
+      "name": "test_IMG_2369.JPG",
+      "role": "test",
+      "bytes": 2400532,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ea1e4914663f5fe3ab5d8ae6d5ebc610efd93360437a886bf1c6a4c166cf2ef2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2370.JPG",
+      "camera_id": "test_IMG_2370",
+      "name": "test_IMG_2370.JPG",
+      "role": "test",
+      "bytes": 2406169,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fe553047f5e256883a38019d42d6acccfdf64e2d7f7610e821e64b99705e4b48",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2371.JPG",
+      "camera_id": "test_IMG_2371",
+      "name": "test_IMG_2371.JPG",
+      "role": "test",
+      "bytes": 2413477,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cd1da11faeeade69ab8e2bdb3acf8613cf18719c4c1d529c9830dcdbce3015dc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2372.JPG",
+      "camera_id": "test_IMG_2372",
+      "name": "test_IMG_2372.JPG",
+      "role": "test",
+      "bytes": 2390601,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ad39f6477da414c3a42b78cc2296990eab7c459f961618ccfc8a935e26d3ce36",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2373.JPG",
+      "camera_id": "test_IMG_2373",
+      "name": "test_IMG_2373.JPG",
+      "role": "test",
+      "bytes": 2427052,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "41f99642447aa6ae846812e4984d51ca59b58e893bf601d65c070cf455d189a1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2374.JPG",
+      "camera_id": "test_IMG_2374",
+      "name": "test_IMG_2374.JPG",
+      "role": "test",
+      "bytes": 2647804,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "3cfbf98138bcbbc022f1246fd7b119704eed98c128a64b629dcd6b48dd08ce31",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2375.JPG",
+      "camera_id": "test_IMG_2375",
+      "name": "test_IMG_2375.JPG",
+      "role": "test",
+      "bytes": 2421596,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "936cf8abf101f4d9ca6e217e43bc140865a79a44e207f228bd07214651b9693b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2376.JPG",
+      "camera_id": "test_IMG_2376",
+      "name": "test_IMG_2376.JPG",
+      "role": "test",
+      "bytes": 2455036,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "55ca4bdfcc00835cc45ea6f41df423c7cff50004d3c6ba627b1d971bd13aedc4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2377.JPG",
+      "camera_id": "test_IMG_2377",
+      "name": "test_IMG_2377.JPG",
+      "role": "test",
+      "bytes": 2425393,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "3368c0665993b102c23c32b794c12fed0967fa95dc4d13c826eddc4dde2cd90a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2378.JPG",
+      "camera_id": "test_IMG_2378",
+      "name": "test_IMG_2378.JPG",
+      "role": "test",
+      "bytes": 2372950,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "17d034024ff74cf3cce41202d61a344c17a595fac5f10d124da98fea99afa91d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2379.JPG",
+      "camera_id": "test_IMG_2379",
+      "name": "test_IMG_2379.JPG",
+      "role": "test",
+      "bytes": 2511758,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "76cb4b41594b5703a36d2feef09669105e7cfd95b671e5de413b495a843e5983",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2380.JPG",
+      "camera_id": "test_IMG_2380",
+      "name": "test_IMG_2380.JPG",
+      "role": "test",
+      "bytes": 2473339,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "07e8090d9e38c59c43137e1c9f7d3f4bf8e7cfd716f70d4903c0c8ef494ff0f3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2381.JPG",
+      "camera_id": "test_IMG_2381",
+      "name": "test_IMG_2381.JPG",
+      "role": "test",
+      "bytes": 2493623,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b812e67414ce9e5152960cdf1e92a734c27b78504962bf773a86c6faf3e99c5a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2382.JPG",
+      "camera_id": "test_IMG_2382",
+      "name": "test_IMG_2382.JPG",
+      "role": "test",
+      "bytes": 2518390,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "dbfb627c6ea2b6e40f3adb27eadd6b09d6b6d36d0de051925a692caaf0e78b61",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2383.JPG",
+      "camera_id": "test_IMG_2383",
+      "name": "test_IMG_2383.JPG",
+      "role": "test",
+      "bytes": 2432629,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "815c109082922d2ce53c98fc4733fb27e4ef9d08335a203b94a9901acb071c03",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2384.JPG",
+      "camera_id": "test_IMG_2384",
+      "name": "test_IMG_2384.JPG",
+      "role": "test",
+      "bytes": 2460935,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4b837cfcd048b970903fcb3e4879742be89f8ce48a0265f6bcd95f21cfe27126",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2385.JPG",
+      "camera_id": "test_IMG_2385",
+      "name": "test_IMG_2385.JPG",
+      "role": "test",
+      "bytes": 2534057,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9e0582055c388ffb67f2844ab7d80c66f96061195801b39f4d99aad1efa43361",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2386.JPG",
+      "camera_id": "test_IMG_2386",
+      "name": "test_IMG_2386.JPG",
+      "role": "test",
+      "bytes": 2324555,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "abb364d6a2152d6babcfaea8e5c2c83135a6d9d6ab6040cfb2ebe724f7de4138",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2387.JPG",
+      "camera_id": "test_IMG_2387",
+      "name": "test_IMG_2387.JPG",
+      "role": "test",
+      "bytes": 2249816,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7af15c08e3c2b6b3cac86b6fdc25e6f8064de905ab38571cdab10f2bfac229d1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2388.JPG",
+      "camera_id": "test_IMG_2388",
+      "name": "test_IMG_2388.JPG",
+      "role": "test",
+      "bytes": 2473984,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d6ff222521017033cd4fb195256cf327adf3daf5aed25a71bb7dd5139fb600bf",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2389.JPG",
+      "camera_id": "test_IMG_2389",
+      "name": "test_IMG_2389.JPG",
+      "role": "test",
+      "bytes": 2418946,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8df75c410e1972c7f55198c7ccd27edc944c269317c65e3b108160ef6d8f093d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2390.JPG",
+      "camera_id": "test_IMG_2390",
+      "name": "test_IMG_2390.JPG",
+      "role": "test",
+      "bytes": 2474391,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8f60c5ff610f29dc470c2333b97000846d5314cc5736308c11fc4ffb9709b5b1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_IMG_2391.JPG",
+      "camera_id": "test_IMG_2391",
+      "name": "test_IMG_2391.JPG",
+      "role": "test",
+      "bytes": 2522644,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ae8960a80bd770c59cc3c699a56e33619c3a28ef3b64d2db2f7713a924596b3c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/fruits/images/test_test_IMG_2365.JPG",
+      "camera_id": "test_test_IMG_2365",
+      "name": "test_test_IMG_2365.JPG",
+      "role": "test",
+      "bytes": 2258144,
+      "size": [
+        2939,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e9de5573df23605389e122fa8274fa5ddf8b33e6c19b7f8b996b9d8be41429a7",
+      "included": false
+    }
+  ],
+  "reference_camera": "test_IMG_2364",
+  "reference_training_use": "first object-free test view supplied as reference and excluded from evaluation",
+  "frozen_resolution": 2,
+  "camera_files": [
+    {
+      "path": "data/inpaint360/fruits/sparse/0/cameras.bin",
+      "bytes": 64,
+      "SHA256": "e056bb390e26523f642c138c3fbf76bb80bac430a5a56dbccd982429fb4b037d",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/fruits/sparse/0/images.bin",
+      "bytes": 23293760,
+      "SHA256": "76d57c287443e83a92edb387228e134e8686f261dba0009f3d311be490701a81",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/fruits/sparse/0/points3D.bin",
+      "bytes": 5693273,
+      "SHA256": "c560bbe5afe370fc6f01d45e38e283a52fb581faac2b9c029681783876da1745",
+      "exists_at_handoff": true
+    }
+  ],
+  "source_manifest_SHA256": "e89406bb55d7053dc48a62c9c7d4ced0f9719a045940f30f3eb1e4954f28058e",
+  "raw_archive_byte_identity_not_claimed": true,
+  "test_names_retained_exactly": true,
+  "historical_PP_teacher_cameras_may_not_be_independent_holdouts": true
+}

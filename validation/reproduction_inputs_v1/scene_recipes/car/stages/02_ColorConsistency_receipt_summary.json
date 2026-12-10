@@ -1,0 +1,27 @@
+{
+  "source_receipt_SHA256": "e3096ac0d1bb642bbef6a3536bf05582e6d4ab227c402b288f56324dc3612ba8",
+  "summary": {
+    "complete": true,
+    "scene": "car",
+    "training_updates": 1500,
+    "before_field_SHA256": {
+      "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+      "_features_dc": "8d85f1c68f5326b9ac66657958fb83dd6738dcb9ad0cf49f0d06529467ac7a98",
+      "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+      "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+      "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+      "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+      "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+    },
+    "after_field_SHA256": {
+      "_xyz": "93482d850e2de533935ac6491670f02425578ed2df472a90065b609875aac066",
+      "_features_dc": "50da5bd90b04ee9f57345b6d48cb6787bd6f4568e26c8f1560d05588cb314386",
+      "_features_rest": "342cc701f5536d6f011728019bcf00fb5bc601b0dd7631508311c640ae1fac85",
+      "_opacity": "1d8b43668d1db2caa36850c4fe9963e8a5b4440d64c412a6be2e91c5e97d49f3",
+      "_scaling": "dea0c0f209cabaa0e0d22b4de17d3a88200207f8fdb20d0c631645c8323a6ad1",
+      "_rotation": "e49bceffc156ee1517fbf6b2e210947020567e8d994b83b382718ab6ac2341a7",
+      "filter_3D": "ec32eb40c55c5b28d020d1ba2377afc1856b9c17fe89f4a89a54bc32f9bbf5bb"
+    }
+  },
+  "historical_not_reexecuted": true
+}

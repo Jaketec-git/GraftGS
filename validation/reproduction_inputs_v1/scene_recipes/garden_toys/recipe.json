@@ -1,0 +1,254 @@
+{
+  "dataset": "Inpaint360",
+  "scene": "garden_toys",
+  "version": "Corrected E1 + DGH500",
+  "current_state_fingerprint": "fc238d74e2152ed25b4c6514d92cb69a4f19bf73c9606b977a8ed177ee7dff19",
+  "reproduction_status": "terminal_reconstruction_chain_identified__raw_training_recipe_partial",
+  "raw_end_to_end_reproduced_by_this_package": false,
+  "existing_terminal_field_verification": "reused 2026-12-09 complete PLY receipts; not redecoded this handoff",
+  "base_model": {
+    "logical_path": "historical_runs/I360_E1_full_20261025_v1/scenes/garden_toys/scratch/inpaint360_garden_toys/A5P/garden_toys/point_cloud/iteration_3000/point_cloud.ply",
+    "registered_path_alias": "historical_runs/I360_E1_full_20261025_v1/scenes/garden_toys/scratch/inpaint360_garden_toys/A5P/garden_toys/point_cloud/iteration_3000/point_cloud.ply",
+    "bytes": 655468929,
+    "SHA256": "cc35239588452f766204f8cc1013aaea34e24b86d9af9f06b213467b163209db",
+    "status": "present",
+    "hash_verification": "historical_SHA_and_current_stat_only",
+    "packaged": false,
+    "download_url": null,
+    "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+  },
+  "operations": [
+    {
+      "operation": "DC_xor",
+      "dependency": {
+        "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/runs/garden_toys_train/DGH/color_delta.npz",
+        "registered_path_alias": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/runs/garden_toys_train/DGH/color_delta.npz",
+        "bytes": 163656,
+        "SHA256": "bda77e47a29add8b8cc67db46014c49cf7e114748b306a8877609ddfb0658c8b",
+        "status": "present",
+        "hash_verification": "rehashed_20261210",
+        "packaged": false,
+        "download_url": null,
+        "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+      }
+    }
+  ],
+  "ordered_stages": [
+    {
+      "stage": "historical_corrected_E1",
+      "parameter_updates": {
+        "initial_loss_evaluations": 30000,
+        "deletion_updates": 300,
+        "PointMAE_last_epoch": 50,
+        "projection_epochs": 201,
+        "E1_loss_evaluations": 3000
+      },
+      "seed": 0,
+      "command_closure": "partial",
+      "note": "Historical parent preparation and camera solution, not the new garden_toys raw calibration. Exact early-stage argv and a portable bundle of all intermediate input products are not assembled here.",
+      "protocol_original_SHA256": "37949211c283e480fe6e40bd540045d05caae9de139cb5316772bc4dd92a19a5",
+      "configuration": {
+        "at": "2026-10-25T19:43:43.413167+08:00",
+        "new_completion_scenes": [
+          "garden_toys",
+          "fruits"
+        ],
+        "reused_successful_scenes": [
+          "cube",
+          "bag",
+          "doppelherz",
+          "car",
+          "cone_red",
+          "cone_yellow",
+          "redbull",
+          "toys",
+          "truck"
+        ],
+        "formal_global_scenes": 11,
+        "formal_global_views": 414,
+        "new_frames": 52,
+        "reused_frames": 362,
+        "report_global_macro_and_view_weighted": true,
+        "native_and_PP_separate": true,
+        "budgets": {
+          "initial_iterations": 30000,
+          "deletion_iterations": 300,
+          "pointmae_epochs": 50,
+          "pointmae_inference_iterations": 200,
+          "FDL_epochs": 201,
+          "FDL_checkpoint_epoch": 200,
+          "compose_iterations": 3000,
+          "regularization_from_iter": 500
+        },
+        "seed": 0,
+        "resolution": 2,
+        "initial_models_and_E1_deletions_reused": true,
+        "scientific_source_same_as_S21": 155,
+        "test_GT_gate": "all new full native/PP and stage diagnostic outputs frozen before evaluation; test RGB placeholders in all training paths",
+        "mask_or_parameter_tuning_from_GT": false,
+        "comparison": "S21 native/PP and original A5PPP full-frame metrics; E1 only corrects garden/fruits inputs, not a new all11 Gaussian method",
+        "retain_all_models_logs_failures": true,
+        "no_automatic_cleanup": true,
+        "GPU2_mutex": "read-only descriptor on original S21 GPU2_exclusive.lock; never S15 lock",
+        "temp_directory": "historical_runs/I360_E1_full_20261025_v1/t"
+      },
+      "terminal_E1": {
+        "logical_path": "historical_runs/I360_E1_full_20261025_v1/scenes/garden_toys/scratch/inpaint360_garden_toys/A5P/garden_toys/point_cloud/iteration_3000/point_cloud.ply",
+        "registered_path_alias": "historical_runs/I360_E1_full_20261025_v1/scenes/garden_toys/scratch/inpaint360_garden_toys/A5P/garden_toys/point_cloud/iteration_3000/point_cloud.ply",
+        "bytes": 655468929,
+        "SHA256": "cc35239588452f766204f8cc1013aaea34e24b86d9af9f06b213467b163209db",
+        "status": "present",
+        "hash_verification": "historical_SHA_and_current_stat_only",
+        "packaged": false,
+        "download_url": null,
+        "hosting_note": "not included; obtain exact dependency from the release maintainer, or use the separately delivered complete After PLY"
+      }
+    },
+    {
+      "stage": "DGH",
+      "parameter_updates": 500,
+      "seed": 0,
+      "configuration_file": "stages/01_DGH.json",
+      "configuration_SHA256": "64fc420517cc2489796830f5b004507e0ee76a7c5f1d875889790d50c254ab80",
+      "registered_sources": {
+        "science_common.py": "27bba0f25285fa885c67f4461f988b393e02fea6d934da7bd08179f6dee7d6c4",
+        "sitecustomize.py": "33aa3cae5503ee96ad987535eb1ca1ec600178f178b55f945f3681a3a9aabd9c",
+        "graph_core.py": "8ed9c9c838763416aadbdfeb3725511ca0172570ba33f21d5724d6e0106de9d1",
+        "geometry_cameras.py": "a4cd7b02241d1ee34ba6932344416800dec95ffac1b24a30cb3760d32f454cb5",
+        "scene_worker.py": "f8ff447d714d550100d54968cfe569b6935ef97eb74ba2ee98e8cebb2f1eaf49",
+        "scene_guard.py": "da99ec97803dd8ba597dafe57c320521019a9ae816702bcb2ae65a2e29a88042",
+        "coordinator.py": "0f5daafcab765084e458cfaeb8b295f8ec419b543d94f13addb75f4c7d70351e",
+        "model_codec.py": "fceb247391016c57dea235a4b09cf182fd9ee419f0913d1df5b8319683366187",
+        "legacy_frequency.py": "3e931a46456a3d78468549e08aeb63a8e155df3cac8b729334544829656483e9",
+        "diagnostics_core.py": "eff297f1d9b75ef13a9c5c34e30052b2e8575105809c1b23f7d6908f1b6a08ae",
+        "coordinator_strict.py": "72efe3fc1ae3b0e0723fa39ea3e0448616af3cfb9a46f54433044082b397e909"
+      },
+      "available_source_files": [
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/coordinator.py",
+          "bytes": 4189,
+          "SHA256": "0f5daafcab765084e458cfaeb8b295f8ec419b543d94f13addb75f4c7d70351e"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/coordinator_strict.py",
+          "bytes": 4460,
+          "SHA256": "72efe3fc1ae3b0e0723fa39ea3e0448616af3cfb9a46f54433044082b397e909"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/diagnostics_core.py",
+          "bytes": 7219,
+          "SHA256": "eff297f1d9b75ef13a9c5c34e30052b2e8575105809c1b23f7d6908f1b6a08ae"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/geometry_cameras.py",
+          "bytes": 1414,
+          "SHA256": "a4cd7b02241d1ee34ba6932344416800dec95ffac1b24a30cb3760d32f454cb5"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/graph_core.py",
+          "bytes": 7856,
+          "SHA256": "8ed9c9c838763416aadbdfeb3725511ca0172570ba33f21d5724d6e0106de9d1"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/legacy_frequency.py",
+          "bytes": 2937,
+          "SHA256": "3e931a46456a3d78468549e08aeb63a8e155df3cac8b729334544829656483e9"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/model_codec.py",
+          "bytes": 4038,
+          "SHA256": "fceb247391016c57dea235a4b09cf182fd9ee419f0913d1df5b8319683366187"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/scene_guard.py",
+          "bytes": 5330,
+          "SHA256": "da99ec97803dd8ba597dafe57c320521019a9ae816702bcb2ae65a2e29a88042"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/scene_worker.py",
+          "bytes": 21964,
+          "SHA256": "f8ff447d714d550100d54968cfe569b6935ef97eb74ba2ee98e8cebb2f1eaf49"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/science_common.py",
+          "bytes": 3125,
+          "SHA256": "27bba0f25285fa885c67f4461f988b393e02fea6d934da7bd08179f6dee7d6c4"
+        },
+        {
+          "logical_path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/sitecustomize.py",
+          "bytes": 1073,
+          "SHA256": "33aa3cae5503ee96ad987535eb1ca1ec600178f178b55f945f3681a3a9aabd9c"
+        }
+      ],
+      "command_source": {
+        "source_SHA256": "da99ec97803dd8ba597dafe57c320521019a9ae816702bcb2ae65a2e29a88042",
+        "line": 38,
+        "text": "  log=(folder/'worker.log').open('xb');worker=subprocess.Popen([str(PY),str(ROOT/'scripts/scene_worker.py'),str(jobfile)],env=environment(job['scene'],gpu,cpu),stdout=log,stderr=subprocess.STDOUT,start_new_session=True)"
+      },
+      "historical_entrypoint": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/scripts/scene_worker.py",
+      "registered_job_arguments": [
+        {
+          "path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/specs/garden_toys_evaluate.json",
+          "original_SHA256": "22eb3da06edf5d68e4313ce4c83ebd8548b6be3d2329169b9318b1ad66000d3f",
+          "content": {
+            "id": "garden_toys_evaluate",
+            "scene": "garden_toys",
+            "kind": "evaluate",
+            "gpu": 2,
+            "cpu": 0
+          }
+        },
+        {
+          "path": "historical_runs/Inpaint360_SurfaceGraph_11scenes_20261101_v1/specs/garden_toys_train.json",
+          "original_SHA256": "77d68c7db721ec8e8c6a4345e41a4bd3ceb4e64c9d0b50f817148a7e0f213e38",
+          "content": {
+            "id": "garden_toys_train",
+            "scene": "garden_toys",
+            "kind": "train",
+            "gpu": 2,
+            "cpu": 0
+          }
+        }
+      ],
+      "command_closure": "historical_entry_and_job_spec_only; upstream preparation/derived inputs not a public standalone CLI",
+      "selection": "Only DGH arm retained; the historical worker also generated other controls. Do not rerun all arms to reproduce this snapshot.",
+      "existing_success_receipt_SHA256": "dee251f0d196d60468e3d0d47022cb6d976d967d740e21089c58f129da41ee89"
+    }
+  ],
+  "input_manifest": "../../dataset_manifests/garden_toys/inputs.json",
+  "train_list": "../../dataset_manifests/garden_toys/train.txt",
+  "test_list": "../../dataset_manifests/garden_toys/test.txt",
+  "reference": {
+    "camera_id": "test_IMG_2367",
+    "source": {
+      "path": "data/inpaint360/garden_toys/images/test_IMG_2367.JPG",
+      "bytes": 4625175,
+      "SHA256": "ffbd9343c2cf1d207c0733386749cfa482202ec304ec514ea246fe310c83e7de",
+      "exists_at_handoff": true
+    },
+    "role": "first object-free test view supplied as reference and excluded from evaluation",
+    "not_in_test_list": true
+  },
+  "historical_PP_teacher_fitting": false,
+  "new_output_image_PP": false,
+  "removed_is_direct_after_ancestor": true,
+  "lineage_note": "Nine historical Removed models match target/coordinates but are not direct ancestors of the current terminal; this is a display comparison, not a controlled common-start causal ablation.",
+  "known_artifacts": "All registered remnant structures, seams, blur and color differences are kept. No per-view model selection, deletion, retouching or exposure adjustment.",
+  "frozen_fields_SHA256": {
+    "_xyz": "d3327212415b1e20980c15ea6691c401452b671cd32f9ac128c6c445ce9e1b08",
+    "_features_dc": "e4ab6a766de12c08efb69814f83678fff68259d2b136a8b4d3431a762de1ff3e",
+    "_features_rest": "83310702f87e9fcd112405426cb70c3b49014fdbde01cead32eb054cfcdb5227",
+    "_opacity": "b9a681d15739f1f41f22eff2100461275b52ed49315a0d91c1c286c3cad0c061",
+    "_scaling": "331a843b85c5c6f2c1d63def838f173f7f3fb4135809ec10431bb9f09ddbf913",
+    "_rotation": "8b11df44babd4b39e0de15aa83e0fe0b718f73445eb804b3b2e75f59c4a8a801",
+    "filter_3D": "aa47a1915c4642857a872bef917158defeaae97d3a7a9bc1d295f5051b9886d9"
+  },
+  "gaps": [
+    "尚未将该历史场景的原始初始化、Point-MAE、投影、E1 和后续人工接续全部整理成一个可迁移原图命令链；不能声称已从原图统一复刻网页终态。",
+    "历史运行脚本/配置保留了固定工作目录及派发保护；本包给出源码 SHA、逻辑别名和历史入口，未迁移这些脚本，也未执行它们。",
+    "dependencies.json 中的旧模型、颜色增量、派生支持、图及阶段输入仅登记，没有随小包复制或新增公开下载 URL。完整 After PLY 已在前次三维素材中交付，可用于终态查看。",
+    "新 garden_toys_fresh 是独立原图验证，重新标定了相机；不是本网页 Corrected E1+DGH500 的逐位重建替代。"
+  ],
+  "missing_or_relocated_dependencies": [],
+  "not_a_single_uniform_training_branch": true
+}

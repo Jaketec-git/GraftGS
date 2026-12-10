@@ -1,0 +1,30 @@
+{
+  "seed": 0,
+  "updates_per_arm": 500,
+  "Adam": {
+    "lr": 0.0005,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-15,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null
+  },
+  "Y00": 0.28209479177387814,
+  "GPU_target_cache_bytes": 268435456,
+  "gradient_steps": [
+    50,
+    250,
+    500
+  ],
+  "training_schedule": "random.Random(0), original without-replacement camera stack, exclude frozen validation_names; reference camera remains legal training camera; same 500 list all five",
+  "detail_sigma_pixels": 2,
+  "detail_kernel": 13,
+  "D_r": "M_r intersect erode(V_r,6), NOT erode(M_r,6); outside-image invalid"
+}

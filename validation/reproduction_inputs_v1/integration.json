@@ -1,0 +1,97 @@
+{
+  "schema": "graftgs_public_input_integration_v1",
+  "date": "2026-12-10",
+  "incoming_manifest_SHA256": "bb61cafbbf5970100f8e8221051a565763077aede70e62782035ce7c4b30d75e",
+  "source_base_commit": "d84c5cdb0cf219882634aece7aadc69251cb7020",
+  "previous_public_source_commit": "5cd0e440f798c3261783f99b6455a20c77babb8a",
+  "executed_source_files_verified_unchanged": 851,
+  "original_files_retained_byte_identical": 254,
+  "adapted_instruction_files": [
+    {
+      "path": "manifest.json",
+      "original_SHA256": "bb61cafbbf5970100f8e8221051a565763077aede70e62782035ce7c4b30d75e",
+      "integrated_SHA256": null
+    },
+    {
+      "path": "README_交接说明.txt",
+      "original_SHA256": "9585554f6090551d445de4a0735cf7d14e670868d2aad9996fae15731311a575",
+      "integrated_SHA256": null
+    },
+    {
+      "path": "garden_toys_fresh/commands.txt",
+      "original_SHA256": "765f75735f713f8976c20118b1a2dbb68887416804e1bb7ae7253b8078581201",
+      "integrated_SHA256": "a5ffae4d839242d9306c6712f86a079b6761774f31239453e59dbd03a9c6221e"
+    },
+    {
+      "path": "public_inputs/NOTICE.txt",
+      "original_SHA256": "e8209ee0acc303cd05ec1542a4bef56031c5ef7085ed34a722460c2eca9e98a6",
+      "integrated_SHA256": "7a18d20b12beb15bae30fce35278800adaf9aae0b5aef3e307df5be69272baf0"
+    },
+    {
+      "path": "scene_recipes/bag/commands.txt",
+      "original_SHA256": "1253f17bf2cbc85aac3b719ed43cb03fd0f9747f3974e3fc9261ed2c4e61be6b",
+      "integrated_SHA256": "95dd6446178b837dc136624cc32bd9dffd972968682582f30d60a97f82d79906"
+    },
+    {
+      "path": "scene_recipes/car/commands.txt",
+      "original_SHA256": "ab1605ed55e80b7f02a60b7db8c3cd4c802ffbba834ee783e22e286af2efa1cf",
+      "integrated_SHA256": "f38f2c40b1e6865b3f932054ab538ccfd524f94c42244bcc62b5c8d26c3f8cb2"
+    },
+    {
+      "path": "scene_recipes/cone_red/commands.txt",
+      "original_SHA256": "641aebc9f0fb2b88835f2a0125f404c230cc8f8e48659143668561669d2b7968",
+      "integrated_SHA256": "69a6b33faa27e9c82172837719b4313e934d3abc463fa646b37bd8bffabb3788"
+    },
+    {
+      "path": "scene_recipes/cone_yellow/commands.txt",
+      "original_SHA256": "a72d6912f640cd2f893d4e5d21028aa1fb8881c34417d61ed3866ac1b0f971a9",
+      "integrated_SHA256": "7ae6dc1be294c873063237ecd3d5d83cc152a1a416325d1f1b1c034d0ae97984"
+    },
+    {
+      "path": "scene_recipes/cube/commands.txt",
+      "original_SHA256": "6660cd9e3bbd5640f6715366309709468581a96962ff1ffe28e7534a6a1587f7",
+      "integrated_SHA256": "5adbae792e50d75dfc736d4a67a2b8c21524622aebf29d6fb08eb5d640f829be"
+    },
+    {
+      "path": "scene_recipes/doppelherz/commands.txt",
+      "original_SHA256": "d2f478a62e0e02a02615d89e1e01cd38e189804d299ba0cb69c96f3d57527322",
+      "integrated_SHA256": "0493e4893d229857b3c85bd14574cf838e25bc3c8c2aa6c0e34198a4aba86e1a"
+    },
+    {
+      "path": "scene_recipes/fruits/commands.txt",
+      "original_SHA256": "aa2944a4e613baa766d0e710b7f356d974b95318469b40a85c86eaf96999ba42",
+      "integrated_SHA256": "cb5e9bfc35f641685b9b464e97b11c752027736168f6d82f7a8b5a6bcd6ba7f0"
+    },
+    {
+      "path": "scene_recipes/garden_toys/commands.txt",
+      "original_SHA256": "7b95729dfaa0bfa47fccfa909fe8382cf4d489e8289006ceed434d57a57a4f29",
+      "integrated_SHA256": "085ce558fc1236bc2cfcb2138d1002bc33a2e23d9317ddd2c912678624c01fbf"
+    },
+    {
+      "path": "scene_recipes/redbull/commands.txt",
+      "original_SHA256": "81c4d7ba6324b6cfbacd33521c89f4de47daf9967594a90aa553cee8f929cf43",
+      "integrated_SHA256": "4c7c40823d8efbd650f91c1dd3f86ee8081baefafc4972cd50df1119ac32be15"
+    },
+    {
+      "path": "scene_recipes/toys/commands.txt",
+      "original_SHA256": "4869b2bf4c6c4f9d93bdef6b3ac4ef30384bb58048da32f01c0200db830d3601",
+      "integrated_SHA256": "70cad65084cab7be2de79170b91ea447e237e26722c40b266810266cb284a354"
+    },
+    {
+      "path": "scene_recipes/truck/commands.txt",
+      "original_SHA256": "cc7f833fa7dd056be410d08dd2d333fb1a0a03b0c876296ef9a2c271177835fb",
+      "integrated_SHA256": "4daf74ee910ea3b027dd932bc0e4490b16a0db0d65965c6c51773bf50cf2e996"
+    }
+  ],
+  "original_manifest_retained_as": "handoff_manifest.json",
+  "masks_modified": false,
+  "scientific_records_modified": false,
+  "new_calibration": false,
+  "new_training": false,
+  "new_rendering": false,
+  "dataset_RGB_redownloaded": false,
+  "native_model_records_matched": 22,
+  "registered_training_RGB": 1088,
+  "registered_test_RGB": 414,
+  "registered_historical_camera_files": 33
+}

@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "at": "2026-12-03T10:05:46.765069+00:00",
+  "model_array_read_records": 701,
+  "historical_scene_model_reads": 0,
+  "inputs_and_generic_weight_SHA256_unchanged": true,
+  "independent_reconstruction_receipt_SHA256": "069548e59c8660f7a615c5f5ef20d2920da6d088cf445b443d262d2f9ed9b821",
+  "scope": "Successful fresh stages; Python audit hook plus resolved native open/openat traces. Generic pretrained weights are explicitly allowed.",
+  "original_complete_receipt_SHA256": "3be05e448930e13422632fad5f4d863899083aa6859cfcda2a821f138a1649d8",
+  "read_categories": {
+    "python_site_initialization": 15,
+    "new_run_generated": 684,
+    "declared_generic_pretraining": 2
+  },
+  "original_evidence_files": 33
+}

@@ -1,0 +1,24 @@
+{
+  "profile": "E1_DGH_Visual-v1",
+  "seed": 0,
+  "initial_loss_evaluations": 30000,
+  "deletion_mask_updates": 300,
+  "pointmae_last_epoch": 50,
+  "pointmae_inference_iterations": 200,
+  "refinement_epochs": 201,
+  "refinement_checkpoint_epoch": 200,
+  "E1_loss_evaluations": 3000,
+  "E1_Adam_updates": 2999,
+  "DGH_updates": 500,
+  "visual_arm_updates": 1000,
+  "visual_arms": [
+    "ColorFit",
+    "MaterialFit",
+    "SurfaceCapacity"
+  ],
+  "reference_generation": "external supplied image path",
+  "camera_calibration": "fresh COLMAP on declared rectified training inputs",
+  "historical_scene_terminal_as_input": false,
+  "test_RGB_training_input": false,
+  "note": "Fresh rerun of the E1+DGH branch and final visual arms. Historical S12/S13 and other per-scene adopted edits remain separately identified in the snapshot catalog."
+}

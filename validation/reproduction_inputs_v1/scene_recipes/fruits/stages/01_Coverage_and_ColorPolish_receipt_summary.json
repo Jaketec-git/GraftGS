@@ -1,0 +1,19 @@
+{
+  "source_receipt_SHA256": "61d711e330f4544f1c910976375505221f7756490104b416824766c03259b9f2",
+  "summary": {
+    "complete": true,
+    "updates": 500,
+    "seven_fields": {
+      "_xyz": "94deb39af80f801311a035cf97e3f52a3d25cc06643be177338a58df181ec85a",
+      "_features_dc": "a654c63718ceb0eb959705499aae68373f69cdf423c6ba3b1188ad90306287a6",
+      "_features_rest": "e2bdbf844adb303af9cb86a6f03f00340be40f6a4d89d3175369a1cefc7cb7cf",
+      "_opacity": "fcacccca06d6c9d7239b5550286699ca9519134d58b99757eca79f31b3c682b3",
+      "_scaling": "129483302b5fffa5e0c2c0cf3eadaaab81b77e39480eb0fe175efab87e559d48",
+      "_rotation": "06605e879a18d34e534ffb297023a9ae347a23837399474f5b0812bae257ba16",
+      "filter_3D": "fae5537cd5881e5c7ef0db89ab475349d7198d3b97fb0d6f689e5dd8c49a2330"
+    },
+    "independent_seven_fields_four_float_PNG_exact": true,
+    "all_original_fields_exact": true
+  },
+  "historical_not_reexecuted": true
+}

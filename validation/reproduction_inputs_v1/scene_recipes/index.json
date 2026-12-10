@@ -1,0 +1,138 @@
+{
+  "scenes": [
+    {
+      "scene": "cube",
+      "version": "PracticalSurface + 500",
+      "test_views": 53,
+      "current_core_assets": 3,
+      "core_assets_present": true,
+      "training_dependency_records": 170,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "bag",
+      "version": "S12 v4",
+      "test_views": 57,
+      "current_core_assets": 1,
+      "core_assets_present": true,
+      "training_dependency_records": 159,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "car",
+      "version": "S13 + ColorConsistency1500",
+      "test_views": 39,
+      "current_core_assets": 2,
+      "core_assets_present": true,
+      "training_dependency_records": 177,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "cone_red",
+      "version": "ConnectedSurface + 500",
+      "test_views": 34,
+      "current_core_assets": 3,
+      "core_assets_present": true,
+      "training_dependency_records": 153,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 1,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "cone_yellow",
+      "version": "ConnectedSurface + 500",
+      "test_views": 26,
+      "current_core_assets": 3,
+      "core_assets_present": true,
+      "training_dependency_records": 183,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 1,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "doppelherz",
+      "version": "PracticalSurface + 500",
+      "test_views": 23,
+      "current_core_assets": 3,
+      "core_assets_present": true,
+      "training_dependency_records": 149,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "fruits",
+      "version": "Coverage + ColorPolish500",
+      "test_views": 27,
+      "current_core_assets": 2,
+      "core_assets_present": true,
+      "training_dependency_records": 562,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "garden_toys",
+      "version": "Corrected E1 + DGH500",
+      "test_views": 25,
+      "current_core_assets": 2,
+      "core_assets_present": true,
+      "training_dependency_records": 1188,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": false
+    },
+    {
+      "scene": "redbull",
+      "version": "S13 + LocalColor1000",
+      "test_views": 82,
+      "current_core_assets": 2,
+      "core_assets_present": true,
+      "training_dependency_records": 175,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "toys",
+      "version": "S13 + LocalColor1000",
+      "test_views": 9,
+      "current_core_assets": 2,
+      "core_assets_present": true,
+      "training_dependency_records": 115,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    },
+    {
+      "scene": "truck",
+      "version": "S13",
+      "test_views": 39,
+      "current_core_assets": 1,
+      "core_assets_present": true,
+      "training_dependency_records": 138,
+      "unresolved_count": 0,
+      "relocated_by_SHA_count": 0,
+      "raw_command_closure": false,
+      "historical_PP_teacher": true
+    }
+  ],
+  "not_a_uniform_fresh_rerun": true,
+  "public_complete_models_not_retransferred": true
+}

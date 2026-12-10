@@ -1,0 +1,1853 @@
+{
+  "scene": "toys",
+  "dataset": "Inpaint360",
+  "RGB": [
+    {
+      "path": "data/inpaint360/toys/images/IMG_1399.JPG",
+      "camera_id": "IMG_1399",
+      "name": "IMG_1399.JPG",
+      "role": "training",
+      "bytes": 3384289,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "97d70b3f2ab02e8535e6b3621bfe8ce0aeccce959608aa647ae33f8548917c3b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1400.JPG",
+      "camera_id": "IMG_1400",
+      "name": "IMG_1400.JPG",
+      "role": "training",
+      "bytes": 3263076,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9d545541759e02ee59a8ac39b1f8ebdc2bec04d3c10ba061f0283e17d643beed",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1401.JPG",
+      "camera_id": "IMG_1401",
+      "name": "IMG_1401.JPG",
+      "role": "training",
+      "bytes": 3289449,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "851ce94c2e9313575edcc9a853b32de27b0ecdcba35dc88701c026da03e2497d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1402.JPG",
+      "camera_id": "IMG_1402",
+      "name": "IMG_1402.JPG",
+      "role": "training",
+      "bytes": 3190953,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ab4dc80053668b84aa5c9db83065e02cab71e5aeef8f5edc91d3e9d58498b9c6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1403.JPG",
+      "camera_id": "IMG_1403",
+      "name": "IMG_1403.JPG",
+      "role": "training",
+      "bytes": 3083499,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "89636e3798f83db6dcf4bec2c3cbcaae3b511a2eb724a6ea27361c1313339de5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1404.JPG",
+      "camera_id": "IMG_1404",
+      "name": "IMG_1404.JPG",
+      "role": "training",
+      "bytes": 3183899,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "39c688c06000ef9d70c3c943bf0a0ed215939896710e966b52f19ff97a38e1c7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1405.JPG",
+      "camera_id": "IMG_1405",
+      "name": "IMG_1405.JPG",
+      "role": "training",
+      "bytes": 3333056,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9f9a3e94bbf7ab95664393dd4546fa288fa92578f4e936b319221019a11de7aa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1406.JPG",
+      "camera_id": "IMG_1406",
+      "name": "IMG_1406.JPG",
+      "role": "training",
+      "bytes": 3393323,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "367fcf0a745b5fbff2612480e589ba83432e461ececefc10f833ded8ef75b769",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1407.JPG",
+      "camera_id": "IMG_1407",
+      "name": "IMG_1407.JPG",
+      "role": "training",
+      "bytes": 3425952,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "3bab19be3196c308b5a1a18e5d75c48d749f1c4eb7996930c48ef1e0fe64cd7b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1408.JPG",
+      "camera_id": "IMG_1408",
+      "name": "IMG_1408.JPG",
+      "role": "training",
+      "bytes": 3205743,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "e31c064d5b828d6449fd3decf831b27599f7be92dfd214a7d3cb3c3ee75fea38",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1409.JPG",
+      "camera_id": "IMG_1409",
+      "name": "IMG_1409.JPG",
+      "role": "training",
+      "bytes": 3328365,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "1351da5e3b15b2b6fa5863aa7ff3b6483275a511281b28e209a9a2d88739fad7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1410.JPG",
+      "camera_id": "IMG_1410",
+      "name": "IMG_1410.JPG",
+      "role": "training",
+      "bytes": 3380668,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d399a8f2b381a3a8362c4cbde71c8394d56f9630a00c6e96786b6f347bba84a6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1411.JPG",
+      "camera_id": "IMG_1411",
+      "name": "IMG_1411.JPG",
+      "role": "training",
+      "bytes": 3329897,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "1ee4a8661d1c9c5894f47bf9b19d2d560ca0c9f321e6dddcc7d5155f03377352",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1412.JPG",
+      "camera_id": "IMG_1412",
+      "name": "IMG_1412.JPG",
+      "role": "training",
+      "bytes": 3337737,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ad9b7d437e05b5d3f4ddba5a14b925af289c14d185e4b47a41297246769e2fb0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1413.JPG",
+      "camera_id": "IMG_1413",
+      "name": "IMG_1413.JPG",
+      "role": "training",
+      "bytes": 3481605,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "4145f77c8808541915debcfb12a406986f22679f3b54a3668df44b5dade2eb9f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1414.JPG",
+      "camera_id": "IMG_1414",
+      "name": "IMG_1414.JPG",
+      "role": "training",
+      "bytes": 3393881,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "271027d6731adb1a4d4281ab93c952e39ef132a94410cba26cffc7df4ef24208",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1415.JPG",
+      "camera_id": "IMG_1415",
+      "name": "IMG_1415.JPG",
+      "role": "training",
+      "bytes": 3299176,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "e6ebc3fc10ee443c3e0e8be60323c674fa342c695a34f8a471ad75179afa22a5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1416.JPG",
+      "camera_id": "IMG_1416",
+      "name": "IMG_1416.JPG",
+      "role": "training",
+      "bytes": 3393057,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "74097b05228ecb1bae8d4ad2a79937e48c9f6d8151ca23a339277d864630482f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1417.JPG",
+      "camera_id": "IMG_1417",
+      "name": "IMG_1417.JPG",
+      "role": "training",
+      "bytes": 3322788,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "eb9139e66630702d40c41b3571aa843362edbcd60b7bfc09bb3682ac24868179",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1418.JPG",
+      "camera_id": "IMG_1418",
+      "name": "IMG_1418.JPG",
+      "role": "training",
+      "bytes": 3470079,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "28572c231dab7518cf20101b1739ef3ab3a3edf2befca4401f25432425db6558",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1419.JPG",
+      "camera_id": "IMG_1419",
+      "name": "IMG_1419.JPG",
+      "role": "training",
+      "bytes": 3483881,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "94d843c2d3bc2860cfe555e6914cc53d9fbc51242ac50e355ec160326dc5d03b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1420.JPG",
+      "camera_id": "IMG_1420",
+      "name": "IMG_1420.JPG",
+      "role": "training",
+      "bytes": 3523424,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "a6ac56d8d62c2984ffb70a27a608a35d6ddb8e7d5f26078e4cf000a1a32e141f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1421.JPG",
+      "camera_id": "IMG_1421",
+      "name": "IMG_1421.JPG",
+      "role": "training",
+      "bytes": 3467789,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "8a252050975930caf02fb0db86b383bdc3b897d2975f1b5dd4b81f93eef96764",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1422.JPG",
+      "camera_id": "IMG_1422",
+      "name": "IMG_1422.JPG",
+      "role": "training",
+      "bytes": 3400292,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "226247f592c54caac1bca3d7a65ec761e8d13fe05a2c451553d10c24534eb2a4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1423.JPG",
+      "camera_id": "IMG_1423",
+      "name": "IMG_1423.JPG",
+      "role": "training",
+      "bytes": 3302027,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "b5a72b82cf02b5c63a8c92617a66dd82f197b092c19a8a3df53401088cde5137",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1424.JPG",
+      "camera_id": "IMG_1424",
+      "name": "IMG_1424.JPG",
+      "role": "training",
+      "bytes": 3394896,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "822109e1e4cd38e8b29a9090dad7b002ed261090ff2bd699e272966609addf8e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1425.JPG",
+      "camera_id": "IMG_1425",
+      "name": "IMG_1425.JPG",
+      "role": "training",
+      "bytes": 3378573,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9b7534ef90747c80256b411720ac139bbf0aff9a52a6eef7facf2cc4f301477b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1426.JPG",
+      "camera_id": "IMG_1426",
+      "name": "IMG_1426.JPG",
+      "role": "training",
+      "bytes": 3370333,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "092da4b0316ec36d113a3f625c2162c9524f537b1f8c3a121f4227c69cdea6f3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1427.JPG",
+      "camera_id": "IMG_1427",
+      "name": "IMG_1427.JPG",
+      "role": "training",
+      "bytes": 3246780,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d9320133dc18a5cc8a34ffc1c16a947e48d44a870b8ec9f4b0455df39b27b968",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1428.JPG",
+      "camera_id": "IMG_1428",
+      "name": "IMG_1428.JPG",
+      "role": "training",
+      "bytes": 3362980,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "61abbf6cd7b611da644772c0803ecc5e6b3825bf27a31a9c64c2222977ac9568",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1429.JPG",
+      "camera_id": "IMG_1429",
+      "name": "IMG_1429.JPG",
+      "role": "training",
+      "bytes": 3512004,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "65a84b9494d1e4c0dc0265df275396a355a1266e3784c44d5a16ed245be361dc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1430.JPG",
+      "camera_id": "IMG_1430",
+      "name": "IMG_1430.JPG",
+      "role": "training",
+      "bytes": 3508321,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "181d96b0cd4719b607496058bb4a5506fb58322835148cae754c73f3e0afb23d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1431.JPG",
+      "camera_id": "IMG_1431",
+      "name": "IMG_1431.JPG",
+      "role": "training",
+      "bytes": 3544270,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "6a888628357d4fefd1d312b246f8b498e8a060d74cea2514db8ed1ae78e42c59",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1432.JPG",
+      "camera_id": "IMG_1432",
+      "name": "IMG_1432.JPG",
+      "role": "training",
+      "bytes": 3427415,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "343b13ca1d194666d88df9956e61a6dd4def6dffc6ea377a62e88ad8c75248cc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1433.JPG",
+      "camera_id": "IMG_1433",
+      "name": "IMG_1433.JPG",
+      "role": "training",
+      "bytes": 3397089,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "e1248d7164896504c2fa5b34aa1021a371a9628b9dbcb720e1b646c99b9d731f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1434.JPG",
+      "camera_id": "IMG_1434",
+      "name": "IMG_1434.JPG",
+      "role": "training",
+      "bytes": 3436846,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "001f28e339b3dbc0f88311fa407735e62c0a638b8324f79696ae12bfac5bdce9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1435.JPG",
+      "camera_id": "IMG_1435",
+      "name": "IMG_1435.JPG",
+      "role": "training",
+      "bytes": 3369296,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c7d71874dfc9a7bb09ec3e5df1708228870f2d8a8c05e9c82d93578f5d011d52",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1436.JPG",
+      "camera_id": "IMG_1436",
+      "name": "IMG_1436.JPG",
+      "role": "training",
+      "bytes": 3437657,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "580e16c041c12c272e1b5090c87448afe4ac5002b7b47714f0693dfe3baa138a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1437.JPG",
+      "camera_id": "IMG_1437",
+      "name": "IMG_1437.JPG",
+      "role": "training",
+      "bytes": 3322283,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9535ca6d440f04fa4fcc0924866d7a7edc216b06a184d2183d61ff5e678ee1bc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1438.JPG",
+      "camera_id": "IMG_1438",
+      "name": "IMG_1438.JPG",
+      "role": "training",
+      "bytes": 3374530,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "12de0adad8872d2a921fb5b821e4fb7a52131f5c512523abdccdc1cbb3215293",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1439.JPG",
+      "camera_id": "IMG_1439",
+      "name": "IMG_1439.JPG",
+      "role": "training",
+      "bytes": 3363563,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "0dcd1d9bcff711f20c9fe25446d658e9e6670a3b5360b6f2405f5524114115db",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1440.JPG",
+      "camera_id": "IMG_1440",
+      "name": "IMG_1440.JPG",
+      "role": "training",
+      "bytes": 3355904,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c521cff787f3dc544945591f69ac75eb0aaf8da52c36735d16f84cb85618173b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1441.JPG",
+      "camera_id": "IMG_1441",
+      "name": "IMG_1441.JPG",
+      "role": "training",
+      "bytes": 3296204,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "43cf54ad6ca3923d4553181e9572fcc2a746f9734054ef7f7b30ab921c77cabc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1442.JPG",
+      "camera_id": "IMG_1442",
+      "name": "IMG_1442.JPG",
+      "role": "training",
+      "bytes": 3409056,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "92b7957e3410df754ba9f96f295a3c453d69d2d5a2250b1364fea4c045df6e61",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1443.JPG",
+      "camera_id": "IMG_1443",
+      "name": "IMG_1443.JPG",
+      "role": "training",
+      "bytes": 3425955,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "b841133cf695ec99984b39738db072b53dd13d06206e507f738750e8bca4cde7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1444.JPG",
+      "camera_id": "IMG_1444",
+      "name": "IMG_1444.JPG",
+      "role": "training",
+      "bytes": 3383501,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "741eb5397391666f356a8b9b59fdcaa6e59ebcb07087b1e2c69611961b3920b0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1445.JPG",
+      "camera_id": "IMG_1445",
+      "name": "IMG_1445.JPG",
+      "role": "training",
+      "bytes": 3153752,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "6b4733dec34f648b20578978e53b128c221f60b26d1dec31f2b0d2a2dbd17b00",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1446.JPG",
+      "camera_id": "IMG_1446",
+      "name": "IMG_1446.JPG",
+      "role": "training",
+      "bytes": 3323857,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d720754272e60d570f3f5daee09e09b62550d145f97ad3b4025bf976b17d7a14",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1447.JPG",
+      "camera_id": "IMG_1447",
+      "name": "IMG_1447.JPG",
+      "role": "training",
+      "bytes": 3286758,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "a68317e0af1afc0b07b29cdda49bb3eff30fa3e1ce44bbed74e536873ba05652",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1448.JPG",
+      "camera_id": "IMG_1448",
+      "name": "IMG_1448.JPG",
+      "role": "training",
+      "bytes": 3317796,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "723e141e50037a08f3a6d40a7e599c50b8cc81d7171bcf36b27e2d6e5a5b5dae",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1449.JPG",
+      "camera_id": "IMG_1449",
+      "name": "IMG_1449.JPG",
+      "role": "training",
+      "bytes": 3303493,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9c45ffbc1cd78965614e9ff280024bce96cb4548d916628594e7d3968d32abc6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1450.JPG",
+      "camera_id": "IMG_1450",
+      "name": "IMG_1450.JPG",
+      "role": "training",
+      "bytes": 3481158,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "fa8c367b7dd26f96e99a034efdad1e189870c69c172e8037f954311cfab67b65",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1451.JPG",
+      "camera_id": "IMG_1451",
+      "name": "IMG_1451.JPG",
+      "role": "training",
+      "bytes": 3495473,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "2cbaa6a975213a0afcbd07311a6a381feec0324d7440afbcb7ad2153515cab05",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1452.JPG",
+      "camera_id": "IMG_1452",
+      "name": "IMG_1452.JPG",
+      "role": "training",
+      "bytes": 3346183,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "1c8e6add670ae4f6a69f287eca5cad6ff29ff2b7688ec2edc6091442ff7da2c7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1453.JPG",
+      "camera_id": "IMG_1453",
+      "name": "IMG_1453.JPG",
+      "role": "training",
+      "bytes": 3381876,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ff4b986943679f8051ca3cf7e7c616c864984cb280de755284f08df4cfaeb639",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1454.JPG",
+      "camera_id": "IMG_1454",
+      "name": "IMG_1454.JPG",
+      "role": "training",
+      "bytes": 3259750,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9899db5847ff0bf223fa597fd0b590d73ff195dbe7dc620a3ec22e95341fac73",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1455.JPG",
+      "camera_id": "IMG_1455",
+      "name": "IMG_1455.JPG",
+      "role": "training",
+      "bytes": 3470188,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "031d04b6b4425ffa2d744bf2c389b13b0056d556eb211b5a821a8af2fec31a99",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1456.JPG",
+      "camera_id": "IMG_1456",
+      "name": "IMG_1456.JPG",
+      "role": "training",
+      "bytes": 3460799,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c4bf7dc64eed2df1dfe4597101c01463f7de73cebed13bb0552b50ce78053020",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1457.JPG",
+      "camera_id": "IMG_1457",
+      "name": "IMG_1457.JPG",
+      "role": "training",
+      "bytes": 3526535,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "5effdf038f4d45f36c64c6e0518c524515570e57d922130c6050eafbef51a694",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1458.JPG",
+      "camera_id": "IMG_1458",
+      "name": "IMG_1458.JPG",
+      "role": "training",
+      "bytes": 3489641,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "04e6e5ad17b43cb824d7ce2e25f5a1d6e0250b56769b03a399010d39f17edc80",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1459.JPG",
+      "camera_id": "IMG_1459",
+      "name": "IMG_1459.JPG",
+      "role": "training",
+      "bytes": 3447291,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "3b162026dfee12bb8c3e9f271a8da7d8d696cfd0e144f36dc4a198bf093f2fa7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1460.JPG",
+      "camera_id": "IMG_1460",
+      "name": "IMG_1460.JPG",
+      "role": "training",
+      "bytes": 3466680,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "157fdd01c0d699b4f330553ad521ef3ec2ec82b27fcd6ff5a49b51466bedb3ba",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1461.JPG",
+      "camera_id": "IMG_1461",
+      "name": "IMG_1461.JPG",
+      "role": "training",
+      "bytes": 3438307,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d3787ecf24175a4fb73469b0c6120992c9db0f5924d86dcafa1b2c2422ded847",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1462.JPG",
+      "camera_id": "IMG_1462",
+      "name": "IMG_1462.JPG",
+      "role": "training",
+      "bytes": 3429397,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c0301e73f3d368ba1cac999125c8ce16e3c515c551614b25ea562676423ba8a1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1463.JPG",
+      "camera_id": "IMG_1463",
+      "name": "IMG_1463.JPG",
+      "role": "training",
+      "bytes": 3429255,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "f13406873f3b50d9a971d0081c16be2661b9c3467893119f989b941df4245f2e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1464.JPG",
+      "camera_id": "IMG_1464",
+      "name": "IMG_1464.JPG",
+      "role": "training",
+      "bytes": 3453712,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "b85172ad3e0c5921d0667bd27d19642582031e3ca0f0222ae5dbc0f3ca10b73e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1465.JPG",
+      "camera_id": "IMG_1465",
+      "name": "IMG_1465.JPG",
+      "role": "training",
+      "bytes": 3362724,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ec4c52357b6c11fb7623f112963aaa48aca268689e57cb3c85de02edc58ce212",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1466.JPG",
+      "camera_id": "IMG_1466",
+      "name": "IMG_1466.JPG",
+      "role": "training",
+      "bytes": 3387809,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "58627c97bc3b0f537027ebf8604452fadc15dc0aa9c4d78dbee2950843b4c494",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1467.JPG",
+      "camera_id": "IMG_1467",
+      "name": "IMG_1467.JPG",
+      "role": "training",
+      "bytes": 3486543,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ba2d6ab9b47b8c446772914be1df4dbabf9ab21cab69619a30bc11d513e88757",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1468.JPG",
+      "camera_id": "IMG_1468",
+      "name": "IMG_1468.JPG",
+      "role": "training",
+      "bytes": 3422838,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d5b8d2c8adfdbe1a8c7c6c02125691c019f850e2967317a42d230a6e02e59937",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1469.JPG",
+      "camera_id": "IMG_1469",
+      "name": "IMG_1469.JPG",
+      "role": "training",
+      "bytes": 3223511,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "04af16deda64d03cfde629a6ba3bec084af80534af8c2286c69d77ee92a161c9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1470.JPG",
+      "camera_id": "IMG_1470",
+      "name": "IMG_1470.JPG",
+      "role": "training",
+      "bytes": 3282326,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "9360194033ad06cc6284d6477f55be10c297a909645b39cf02a3e5df568fb76c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1471.JPG",
+      "camera_id": "IMG_1471",
+      "name": "IMG_1471.JPG",
+      "role": "training",
+      "bytes": 3357048,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "57409d8b43e3cf92ea6b93c51a6861012ef228f45f15b6e47905c8a96439b8be",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1472.JPG",
+      "camera_id": "IMG_1472",
+      "name": "IMG_1472.JPG",
+      "role": "training",
+      "bytes": 3255517,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "de80a702bbe681b1ee2aa923b226ee5a58aedb039ff090fbdc2e59ddaa50d6d7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1473.JPG",
+      "camera_id": "IMG_1473",
+      "name": "IMG_1473.JPG",
+      "role": "training",
+      "bytes": 3415375,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c0b4ef692c49e04a6d31220de352ffd65be17c61dc55fba0a6497692c6291e5b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1474.JPG",
+      "camera_id": "IMG_1474",
+      "name": "IMG_1474.JPG",
+      "role": "training",
+      "bytes": 3470701,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "b45f2a1d650f9cb1777d448308081ead4dea9af04c278930654a7599b8418152",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1475.JPG",
+      "camera_id": "IMG_1475",
+      "name": "IMG_1475.JPG",
+      "role": "training",
+      "bytes": 3426516,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "6f066cc9f4170cbdfa18131ff0e1b0f80ce1bd758f4efa79d687829f16bd4ab3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1476.JPG",
+      "camera_id": "IMG_1476",
+      "name": "IMG_1476.JPG",
+      "role": "training",
+      "bytes": 3398561,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "3e72dea3df47eb2917a31f9ca1ca5da83d09185abe56100adbfea899c538f184",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1477.JPG",
+      "camera_id": "IMG_1477",
+      "name": "IMG_1477.JPG",
+      "role": "training",
+      "bytes": 3402545,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d0516fa0759f35c2413be1d43176cf28cdffea80a847dc29cd1edcb132980b4c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1478.JPG",
+      "camera_id": "IMG_1478",
+      "name": "IMG_1478.JPG",
+      "role": "training",
+      "bytes": 3297344,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ccd88569c4a2394c8d8a434c7d67e7e5488f29880bc7309855f7aa58ce8493ac",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1479.JPG",
+      "camera_id": "IMG_1479",
+      "name": "IMG_1479.JPG",
+      "role": "training",
+      "bytes": 3314335,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "b3ad91ced49fe92624ec59524fbc57098e776e9a2b4e6c8ee56df4770d25d4af",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1480.JPG",
+      "camera_id": "IMG_1480",
+      "name": "IMG_1480.JPG",
+      "role": "training",
+      "bytes": 3232120,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "82c6f27f399ad94c9a0802cb559880df5982ab6f216f985be8576cfdd8ec25ad",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1481.JPG",
+      "camera_id": "IMG_1481",
+      "name": "IMG_1481.JPG",
+      "role": "training",
+      "bytes": 3217226,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "7e52bfe9166eda50f3fe8c33f674aef1c71c91960c20e36fde374b194cb8096b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1482.JPG",
+      "camera_id": "IMG_1482",
+      "name": "IMG_1482.JPG",
+      "role": "training",
+      "bytes": 3145942,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "73a77bc3ef7cc2749a51370c183bb1b62326c424e02315f638d64dc084adffce",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1483.JPG",
+      "camera_id": "IMG_1483",
+      "name": "IMG_1483.JPG",
+      "role": "training",
+      "bytes": 3259287,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "6bdcf496dd99ae08660da8c61406b25a573aa92a92efe35e27a2c077fbfb1198",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1484.JPG",
+      "camera_id": "IMG_1484",
+      "name": "IMG_1484.JPG",
+      "role": "training",
+      "bytes": 3362215,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "fd687792ea47c8e3d88b0e722dbaf0d6f3f5d0d70c9ecd02fe01816f730cfe89",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1485.JPG",
+      "camera_id": "IMG_1485",
+      "name": "IMG_1485.JPG",
+      "role": "training",
+      "bytes": 3423451,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "2cffbaf51f43fed31a993d0403bb3d09e6a05340005c052e419134c4d4b25e3e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1486.JPG",
+      "camera_id": "IMG_1486",
+      "name": "IMG_1486.JPG",
+      "role": "training",
+      "bytes": 3483791,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "963212b7df6b2f257ddf1b911d1c3662d20c5b1d16ceb21a5470b331082b3980",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1487.JPG",
+      "camera_id": "IMG_1487",
+      "name": "IMG_1487.JPG",
+      "role": "training",
+      "bytes": 3480538,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c2353949f5f676c2419b77f0da709f5f185be92af412def047aa77b37bae3f89",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1488.JPG",
+      "camera_id": "IMG_1488",
+      "name": "IMG_1488.JPG",
+      "role": "training",
+      "bytes": 3423847,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "60c4a88caa5a7eafb03b286ac24d7f8a3e26a82e68c624f44defec80cce37f74",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1489.JPG",
+      "camera_id": "IMG_1489",
+      "name": "IMG_1489.JPG",
+      "role": "training",
+      "bytes": 3391238,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "cc2618cc53f1ce72e2d554a09a228c8ea284a0175561529a0a626065263cefc3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1490.JPG",
+      "camera_id": "IMG_1490",
+      "name": "IMG_1490.JPG",
+      "role": "training",
+      "bytes": 3193341,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "72a4f3597e50358f9a78ddb2c802643e46a555ab81e080599606d7ced921a1e2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1491.JPG",
+      "camera_id": "IMG_1491",
+      "name": "IMG_1491.JPG",
+      "role": "training",
+      "bytes": 3489485,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "8a8961692e5fdae04ba7beeaeef450c6271e78d5e0fcbf322caa0134786cf96f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1492.JPG",
+      "camera_id": "IMG_1492",
+      "name": "IMG_1492.JPG",
+      "role": "training",
+      "bytes": 3477016,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "df0587c9da99d34cf18dce134238f8076802ae214b697a4c2d78d06e8b8b5a60",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1493.JPG",
+      "camera_id": "IMG_1493",
+      "name": "IMG_1493.JPG",
+      "role": "training",
+      "bytes": 3362345,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "1587ccecf6b9f98a6e47b676d704cc966335f7d832204cd17e82fdca3054f938",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1494.JPG",
+      "camera_id": "IMG_1494",
+      "name": "IMG_1494.JPG",
+      "role": "training",
+      "bytes": 3440000,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "15c1d8c9f4417ec082406a416365f53b8f3899410613b62d41f236b4fecffc89",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1495.JPG",
+      "camera_id": "IMG_1495",
+      "name": "IMG_1495.JPG",
+      "role": "training",
+      "bytes": 3362807,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "093f70b5569132691e6d66756feb13466e85728cfad60007b3d62539292236bc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1496.JPG",
+      "camera_id": "IMG_1496",
+      "name": "IMG_1496.JPG",
+      "role": "training",
+      "bytes": 3352479,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "8a30281697be8a125f4bf3cd92bd7fe13b65fce56d1196000e961317d75c54e0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1497.JPG",
+      "camera_id": "IMG_1497",
+      "name": "IMG_1497.JPG",
+      "role": "training",
+      "bytes": 3203550,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "5898876dfc18ec57e8984f38014661a6881c22d46b5b4e7e7e115c46c0102d29",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1498.JPG",
+      "camera_id": "IMG_1498",
+      "name": "IMG_1498.JPG",
+      "role": "training",
+      "bytes": 3313081,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "913bbb4420fa20ab014ac688320c5ebfb26abc45bb6990a9357ea3f244841ae3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1499.JPG",
+      "camera_id": "IMG_1499",
+      "name": "IMG_1499.JPG",
+      "role": "training",
+      "bytes": 3307673,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "c55bb52730e0fc85c20f56e3ec584849f620a8b495387f4b2d480e639a76b20c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1500.JPG",
+      "camera_id": "IMG_1500",
+      "name": "IMG_1500.JPG",
+      "role": "training",
+      "bytes": 3251971,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "8a727f5b1a9fcf2d56606b268c61106b4a3e746577d56948bbd1a2921642074d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1501.JPG",
+      "camera_id": "IMG_1501",
+      "name": "IMG_1501.JPG",
+      "role": "training",
+      "bytes": 3645459,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ec82723876c3e5e85eaf68c42984f0058983951380580e702e4210386e5d8359",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1502.JPG",
+      "camera_id": "IMG_1502",
+      "name": "IMG_1502.JPG",
+      "role": "training",
+      "bytes": 3796919,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "d7a484208d5a0d29f60872aef50ec16595e4245f43414ad6bb2b2e6c193f15fb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1503.JPG",
+      "camera_id": "IMG_1503",
+      "name": "IMG_1503.JPG",
+      "role": "training",
+      "bytes": 3837395,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "2349456243386c6dbe3efc9edaf89f9ebf70be014b50bf8f1c97acd139e59e25",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1504.JPG",
+      "camera_id": "IMG_1504",
+      "name": "IMG_1504.JPG",
+      "role": "training",
+      "bytes": 3875778,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "cdd1a9e165d94773964523484ed6738a0fa1d630a5d842f0804d212a051303fe",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1505.JPG",
+      "camera_id": "IMG_1505",
+      "name": "IMG_1505.JPG",
+      "role": "training",
+      "bytes": 3721411,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "0babafbd532b3942a18ffb884802417b713dc1e2c9ca150e712c06dfd0cec469",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1506.JPG",
+      "camera_id": "IMG_1506",
+      "name": "IMG_1506.JPG",
+      "role": "training",
+      "bytes": 3589775,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "55757acb933ded69eb7d287e6a1a1a5af3cc309101b64f545143634b46887585",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1507.JPG",
+      "camera_id": "IMG_1507",
+      "name": "IMG_1507.JPG",
+      "role": "training",
+      "bytes": 3823055,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "f14a738ad5c09ea8b309592ff412c4f35201e0bc62eaf1e2fd65b93590ff654a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1508.JPG",
+      "camera_id": "IMG_1508",
+      "name": "IMG_1508.JPG",
+      "role": "training",
+      "bytes": 3797084,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "cf93adb4b41ee19d868712090615823494a92bf4dd75e2ae565dde6e78a6ea5c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1509.JPG",
+      "camera_id": "IMG_1509",
+      "name": "IMG_1509.JPG",
+      "role": "training",
+      "bytes": 3737586,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "ab2edb9540e6bea3b05cb861609457fd43f46badbfb4e8756dc4e51b1d2f16db",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1510.JPG",
+      "camera_id": "IMG_1510",
+      "name": "IMG_1510.JPG",
+      "role": "training",
+      "bytes": 3582003,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "a42a9960463e96de97e4a8be1e0b3c296e0094cad3ca639c17e463eb87b770bb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1511.JPG",
+      "camera_id": "IMG_1511",
+      "name": "IMG_1511.JPG",
+      "role": "training",
+      "bytes": 3695743,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "2b610a3936c8426d4855cb6d6eaee86ac81cf10802ce2d207eab5d8eb22b4c18",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1512.JPG",
+      "camera_id": "IMG_1512",
+      "name": "IMG_1512.JPG",
+      "role": "training",
+      "bytes": 3672098,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "affc76e9559b41e08d4f8fd670e8b08d4e9138dd8db4c6a6e5e8a927df032a88",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1513.JPG",
+      "camera_id": "IMG_1513",
+      "name": "IMG_1513.JPG",
+      "role": "training",
+      "bytes": 3751575,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "3114a8ddd646e994ce6d287775707ea6f9736bb7d1db72bd7d6fb2073af1400a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1514.JPG",
+      "camera_id": "IMG_1514",
+      "name": "IMG_1514.JPG",
+      "role": "training",
+      "bytes": 3790168,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "add94d67ce484b307c8b2e715a4663f4942876dcd3a8e56d59c17645af0c0130",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1515.JPG",
+      "camera_id": "IMG_1515",
+      "name": "IMG_1515.JPG",
+      "role": "training",
+      "bytes": 3626405,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "69204072ae8246542ce159958f9f6d6b5eaa8878d6e74e6286e4052e2ea24f5f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1516.JPG",
+      "camera_id": "IMG_1516",
+      "name": "IMG_1516.JPG",
+      "role": "training",
+      "bytes": 3565712,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "e928166e8edcbd5f58af507ce12bd44ebab4c78de2817ae723336afec91c84af",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1517.JPG",
+      "camera_id": "IMG_1517",
+      "name": "IMG_1517.JPG",
+      "role": "training",
+      "bytes": 3726278,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "b031703958060e13c13c0ed612194144bba1d9f83d77d413725a1a682d9abaed",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/IMG_1518.JPG",
+      "camera_id": "IMG_1518",
+      "name": "IMG_1518.JPG",
+      "role": "training",
+      "bytes": 3838502,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "4c4c540b721998351e6fd66f5101d3ab5b986cd312532e746dce52ca9b086288",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1554.JPG",
+      "camera_id": "test_IMG_1554",
+      "name": "test_IMG_1554.JPG",
+      "role": "training_reference",
+      "bytes": 3449886,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "a5c4ac9364b119f9d0801e51b04188bf2d3cb6bbeb1470f796b2744bed4b2341",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1555.JPG",
+      "camera_id": "test_IMG_1555",
+      "name": "test_IMG_1555.JPG",
+      "role": "test",
+      "bytes": 3817257,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "2b046a4005e6eef8be39c0e2b842627805aa06b5459519bb7c2d63a9da326589",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1556.JPG",
+      "camera_id": "test_IMG_1556",
+      "name": "test_IMG_1556.JPG",
+      "role": "test",
+      "bytes": 3767891,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "de2c3a1633429ca3b1755996d8e8f0d51c74007138a2a73294a30d5a38729574",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1557.JPG",
+      "camera_id": "test_IMG_1557",
+      "name": "test_IMG_1557.JPG",
+      "role": "test",
+      "bytes": 3651453,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "f9c78fb072080bcdac3cbc55e2fe76b28243b79fb0c6b7676421c5960129eec8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1558.JPG",
+      "camera_id": "test_IMG_1558",
+      "name": "test_IMG_1558.JPG",
+      "role": "test",
+      "bytes": 3791470,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "36d7442eb76a1d192b61b31ef4c384185cc0679aa1109f76848fcebc8b9f212a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1559.JPG",
+      "camera_id": "test_IMG_1559",
+      "name": "test_IMG_1559.JPG",
+      "role": "test",
+      "bytes": 3548299,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "e5bfab19566578612f76f907a809bd34b3a9fbd63248905f7a0fb94e64cc7f20",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1560.JPG",
+      "camera_id": "test_IMG_1560",
+      "name": "test_IMG_1560.JPG",
+      "role": "test",
+      "bytes": 3382934,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "de1018354eaa6a773f037a7dc78869b51bfc7277b24d7926b8e6fa9a307d8c75",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1561.JPG",
+      "camera_id": "test_IMG_1561",
+      "name": "test_IMG_1561.JPG",
+      "role": "test",
+      "bytes": 3465383,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "11126c84f1be512b8d75d0dc84680c0e86a3065bd1289509f365123492c3ad88",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1562.JPG",
+      "camera_id": "test_IMG_1562",
+      "name": "test_IMG_1562.JPG",
+      "role": "test",
+      "bytes": 3577261,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "96af246168c3bb30ec5e79d232916ea5b21c07ec30103a1e11d1d5f504db4d81",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/toys/images/test_IMG_1563.JPG",
+      "camera_id": "test_IMG_1563",
+      "name": "test_IMG_1563.JPG",
+      "role": "test",
+      "bytes": 3489153,
+      "size": [
+        2939,
+        1904
+      ],
+      "mode": "RGB",
+      "SHA256": "a771023451a618f27abcbd5969236933a38f92bcad606d86d8da53fe12b11a06",
+      "included": false
+    }
+  ],
+  "reference_camera": "test_IMG_1554",
+  "reference_training_use": "first object-free test view supplied as reference and excluded from evaluation",
+  "frozen_resolution": 2,
+  "camera_files": [
+    {
+      "path": "data/inpaint360/toys/sparse/0/cameras.bin",
+      "bytes": 64,
+      "SHA256": "c5f8e3e59fed70223a01b03a062d0197b1c1d4da327fbab725c721e3aa412332",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/toys/sparse/0/images.bin",
+      "bytes": 33280988,
+      "SHA256": "4f4510ab77b9fa5ae8cdebd2e82446572bcb1311ef91231706658e8a08589a4f",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/toys/sparse/0/points3D.bin",
+      "bytes": 15007037,
+      "SHA256": "02cf536f2d71f55fc610eaf935c6618e9853c7831e48d1c1b950b628bb77023c",
+      "exists_at_handoff": true
+    }
+  ],
+  "source_manifest_SHA256": "6f97c3d1e595494ff3fc678eaac1cc87cae0b0f60afc93fcc76bc1cb90621858",
+  "raw_archive_byte_identity_not_claimed": true,
+  "test_names_retained_exactly": true,
+  "historical_PP_teacher_cameras_may_not_be_independent_holdouts": true
+}

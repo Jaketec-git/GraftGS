@@ -1,0 +1,2609 @@
+{
+  "scene": "truck",
+  "dataset": "Inpaint360",
+  "RGB": [
+    {
+      "path": "data/inpaint360/truck/images/IMG_0831.JPG",
+      "camera_id": "IMG_0831",
+      "name": "IMG_0831.JPG",
+      "role": "training",
+      "bytes": 3080433,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f0e8550ba558db51505aca7b600185de1bb372a0fa64daeafe1efd345da6aa14",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0832.JPG",
+      "camera_id": "IMG_0832",
+      "name": "IMG_0832.JPG",
+      "role": "training",
+      "bytes": 2977466,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5a2c78cab48826eb60e1da48f0568573dab191e65d9b1a6074fd9c56bc2b2945",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0833.JPG",
+      "camera_id": "IMG_0833",
+      "name": "IMG_0833.JPG",
+      "role": "training",
+      "bytes": 3048081,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "969b2ccdfcb90f5d609ba74685a25fab23b9bc4eb280f11df2faa96410ca7aed",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0834.JPG",
+      "camera_id": "IMG_0834",
+      "name": "IMG_0834.JPG",
+      "role": "training",
+      "bytes": 2801236,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ecfc6d5fbc471ccd55decab2924c73e2f0a8e69f3c9c7d331edcb11f49159412",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0835.JPG",
+      "camera_id": "IMG_0835",
+      "name": "IMG_0835.JPG",
+      "role": "training",
+      "bytes": 2982623,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a30d23f1cae0b200ad3289de32c883a934b098e9fe6b1cc8433d1a9d0c36a040",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0836.JPG",
+      "camera_id": "IMG_0836",
+      "name": "IMG_0836.JPG",
+      "role": "training",
+      "bytes": 3077329,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "14cfd0fb228bb6e9a7e097d867224cf60163e136b8cd183618bbb70a4d60b3cc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0837.JPG",
+      "camera_id": "IMG_0837",
+      "name": "IMG_0837.JPG",
+      "role": "training",
+      "bytes": 3097961,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9b5406aa5ee90c27bb0cd1638af775fb3875e84207d4d5f6210f642b6531fbcd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0838.JPG",
+      "camera_id": "IMG_0838",
+      "name": "IMG_0838.JPG",
+      "role": "training",
+      "bytes": 3092312,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4f3f707ad43ae60aa1433e50a91966334dead79ffa5d081d458e37f2af1b3ee8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0839.JPG",
+      "camera_id": "IMG_0839",
+      "name": "IMG_0839.JPG",
+      "role": "training",
+      "bytes": 3239282,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "64c1d00ff88d3c64d12221c462ff88fd8388622e22511245759573397401c80b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0840.JPG",
+      "camera_id": "IMG_0840",
+      "name": "IMG_0840.JPG",
+      "role": "training",
+      "bytes": 3190702,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ad0224b65118d955ce278a63633be3eddabd441ad1a92cb81b450fc9fe09c948",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0841.JPG",
+      "camera_id": "IMG_0841",
+      "name": "IMG_0841.JPG",
+      "role": "training",
+      "bytes": 3243856,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "51653685349a74068ce803215a4220f13e32d45a28ffb71d4f64cc6cf467acc9",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0842.JPG",
+      "camera_id": "IMG_0842",
+      "name": "IMG_0842.JPG",
+      "role": "training",
+      "bytes": 3195782,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "bb53afc079e630fb4e77ece5fb46c0f6577510e3070a97dcd933f68e47863ead",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0843.JPG",
+      "camera_id": "IMG_0843",
+      "name": "IMG_0843.JPG",
+      "role": "training",
+      "bytes": 3187039,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "47c0a35e5316f474bec6b95d2438f3ccff5709309d44dc82194fb5f6d35e4663",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0844.JPG",
+      "camera_id": "IMG_0844",
+      "name": "IMG_0844.JPG",
+      "role": "training",
+      "bytes": 3216238,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e1c456608be470c5efcfbae385220d8719c15fb8eff4c31d7aa960b512195e30",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0845.JPG",
+      "camera_id": "IMG_0845",
+      "name": "IMG_0845.JPG",
+      "role": "training",
+      "bytes": 3159797,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9c44dad98b40fc1774d4cd4d91f3c18b6579fc1091f30f04e90023c5badf5852",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0846.JPG",
+      "camera_id": "IMG_0846",
+      "name": "IMG_0846.JPG",
+      "role": "training",
+      "bytes": 3147505,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4541e0e29a933d11f2f3efea33bdc07ae424651e8fd031b6ff11a52b3df93a61",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0847.JPG",
+      "camera_id": "IMG_0847",
+      "name": "IMG_0847.JPG",
+      "role": "training",
+      "bytes": 3142718,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "48154806bbb9bf7831eee3cdd6df5cad11c95ae6e6ab7356f46951f8a7f049e6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0848.JPG",
+      "camera_id": "IMG_0848",
+      "name": "IMG_0848.JPG",
+      "role": "training",
+      "bytes": 3203211,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d9e11597fc649778affa0d5dbc38473a05d854641e0abdbc3bf312bdd259d9fe",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0849.JPG",
+      "camera_id": "IMG_0849",
+      "name": "IMG_0849.JPG",
+      "role": "training",
+      "bytes": 3205773,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1c75bac2ea4821353f5767040c886ab974ac971a390c4d82922b5b6b8a226f32",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0850.JPG",
+      "camera_id": "IMG_0850",
+      "name": "IMG_0850.JPG",
+      "role": "training",
+      "bytes": 3199898,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "68e8e55b1d81725e6d37c60a34290cbf0ce95bebb1aee72ee7559484516f229d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0851.JPG",
+      "camera_id": "IMG_0851",
+      "name": "IMG_0851.JPG",
+      "role": "training",
+      "bytes": 3136250,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "dc310ee3c8f5e1164a4fe3fa145d535372628f0184635a12e608e3fc2bd8e0cd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0852.JPG",
+      "camera_id": "IMG_0852",
+      "name": "IMG_0852.JPG",
+      "role": "training",
+      "bytes": 3020256,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d7b20fb9c756a1a63d3d8733534ec4dc197f8607c43b3574b36ae5a4f411552d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0853.JPG",
+      "camera_id": "IMG_0853",
+      "name": "IMG_0853.JPG",
+      "role": "training",
+      "bytes": 3162281,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7c89b28aa5e1b3cdbba4f36e2ee5c5f02346bed1abc62e07e8734354f5eea91c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0854.JPG",
+      "camera_id": "IMG_0854",
+      "name": "IMG_0854.JPG",
+      "role": "training",
+      "bytes": 3167533,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "004cb73c8c0e9842ec738093c8caad384d562ac04f27ebc371278fe27e7cf493",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0855.JPG",
+      "camera_id": "IMG_0855",
+      "name": "IMG_0855.JPG",
+      "role": "training",
+      "bytes": 2969171,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a7cb9844d6b8e17ee28abcb8abb2e9bd6e5fa221b54f5e3ad8e82949eb787b36",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0856.JPG",
+      "camera_id": "IMG_0856",
+      "name": "IMG_0856.JPG",
+      "role": "training",
+      "bytes": 3152007,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "da22a37c08dc130d83af8df82d617fa61c13d1883fa9558ed53815cb1f8258ba",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0857.JPG",
+      "camera_id": "IMG_0857",
+      "name": "IMG_0857.JPG",
+      "role": "training",
+      "bytes": 3184922,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b5948d64c3ee0419fddc69aa7e5b53e896f9bbe0dd06ae44221b4f289b8919eb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0858.JPG",
+      "camera_id": "IMG_0858",
+      "name": "IMG_0858.JPG",
+      "role": "training",
+      "bytes": 3144123,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b1bef55ae2a140844f49657e351f8a9acd21321da3800d5db2295ea3a1874639",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0859.JPG",
+      "camera_id": "IMG_0859",
+      "name": "IMG_0859.JPG",
+      "role": "training",
+      "bytes": 3026906,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "39d3d6839faab4b7e51d77a888d03cb602fb517e939d4803ef516bff1c08022a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0860.JPG",
+      "camera_id": "IMG_0860",
+      "name": "IMG_0860.JPG",
+      "role": "training",
+      "bytes": 3148473,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9825562721f2edee0d4c142ee8fa69d14cdeaf509fb94bf80d989242376bd309",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0861.JPG",
+      "camera_id": "IMG_0861",
+      "name": "IMG_0861.JPG",
+      "role": "training",
+      "bytes": 3054468,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0111ae4eddb300c88d823072a55d298a62643dd07ab83e7dd5db3f1b18783d1a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0862.JPG",
+      "camera_id": "IMG_0862",
+      "name": "IMG_0862.JPG",
+      "role": "training",
+      "bytes": 3023537,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4ce67b24995ccaccdcb1b1d047be3aa23b2cb4dcdb6fc2b1f8aa7f24b39face2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0863.JPG",
+      "camera_id": "IMG_0863",
+      "name": "IMG_0863.JPG",
+      "role": "training",
+      "bytes": 3114453,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "eca65bdd93bc616f92fa95781d57120f3f2e947a7206e795560cd5eb8852ae88",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0864.JPG",
+      "camera_id": "IMG_0864",
+      "name": "IMG_0864.JPG",
+      "role": "training",
+      "bytes": 2776772,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "76041561a8727f7cb18058c065e64fff70145b13266f0f6049b356eb1905a30b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0865.JPG",
+      "camera_id": "IMG_0865",
+      "name": "IMG_0865.JPG",
+      "role": "training",
+      "bytes": 2959690,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5a2d380f533b7e0efec300e98248a7007fb0a1b40edc17f8d1d5e866dbaa782d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0866.JPG",
+      "camera_id": "IMG_0866",
+      "name": "IMG_0866.JPG",
+      "role": "training",
+      "bytes": 3101410,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7ee44aeb100094e2446f38ab00bf4c82fee14ac262c88874c01d35f2290fb078",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0867.JPG",
+      "camera_id": "IMG_0867",
+      "name": "IMG_0867.JPG",
+      "role": "training",
+      "bytes": 3060575,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "51aa378b1268d16ca16ac7ca84486b79fc27d478ecc0496d56d88956a2257ef0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0868.JPG",
+      "camera_id": "IMG_0868",
+      "name": "IMG_0868.JPG",
+      "role": "training",
+      "bytes": 2955104,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9c005ebc5ea61a50112f3815d5ace17f57c52d159da614c3beef47a26700b270",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0869.JPG",
+      "camera_id": "IMG_0869",
+      "name": "IMG_0869.JPG",
+      "role": "training",
+      "bytes": 3055219,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b52d5780a33909bce502cf79eca6012ee6c313dd37bd6d2957760adbe37418fd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0870.JPG",
+      "camera_id": "IMG_0870",
+      "name": "IMG_0870.JPG",
+      "role": "training",
+      "bytes": 2979780,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "edf591cb73e896a47d1249ecf9cdc5db8b52f341307cce3c30cd5bc4539f7774",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0871.JPG",
+      "camera_id": "IMG_0871",
+      "name": "IMG_0871.JPG",
+      "role": "training",
+      "bytes": 3052017,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "235844ec8f44b418dbda758de23813c3fb53735e41f5cfa712317b627933e768",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0872.JPG",
+      "camera_id": "IMG_0872",
+      "name": "IMG_0872.JPG",
+      "role": "training",
+      "bytes": 3055507,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "832974081ec032d374290e222841a703d937b15b5c677c186014c3aad68ac116",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0873.JPG",
+      "camera_id": "IMG_0873",
+      "name": "IMG_0873.JPG",
+      "role": "training",
+      "bytes": 2986205,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "df90e2e7bfc6c0d6cf569fb30cc53e10f4cd010814e1ac5412cf0b8d0e2d11ba",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0874.JPG",
+      "camera_id": "IMG_0874",
+      "name": "IMG_0874.JPG",
+      "role": "training",
+      "bytes": 2988932,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "60076ab6ad4d168792f3bd9509295ab5585b52606154eccb3c9f48cd31d61ec8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0875.JPG",
+      "camera_id": "IMG_0875",
+      "name": "IMG_0875.JPG",
+      "role": "training",
+      "bytes": 2818929,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "371eb1305a8a279ad2c820ac2868fdd902d0dfd25451e3f7151e43fb6ce90223",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0876.JPG",
+      "camera_id": "IMG_0876",
+      "name": "IMG_0876.JPG",
+      "role": "training",
+      "bytes": 2766793,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5d211ceaff0d6b9e98fc4f5608e2b095177c2c9c047bdab93c9cb72c2f42211f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0877.JPG",
+      "camera_id": "IMG_0877",
+      "name": "IMG_0877.JPG",
+      "role": "training",
+      "bytes": 2937837,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5243f650be2cd84886257f340bde80402e888f440e1a3f453661fb26c0e1fdde",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0878.JPG",
+      "camera_id": "IMG_0878",
+      "name": "IMG_0878.JPG",
+      "role": "training",
+      "bytes": 3037050,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fba2641f10c56df6dbf89aea2ba50c01423c24f97006018bde422c33239bef2e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0879.JPG",
+      "camera_id": "IMG_0879",
+      "name": "IMG_0879.JPG",
+      "role": "training",
+      "bytes": 3014807,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "382869db45bddb84bedc0287036a82a326172988b2534ef87a51179e1558914a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0880.JPG",
+      "camera_id": "IMG_0880",
+      "name": "IMG_0880.JPG",
+      "role": "training",
+      "bytes": 2967526,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "26b172a82e67f8af6ba8b30973d14da3f346ad368b20dd3b366aeb4198bf459d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0881.JPG",
+      "camera_id": "IMG_0881",
+      "name": "IMG_0881.JPG",
+      "role": "training",
+      "bytes": 3014991,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1280bd4c68a3dd85aeabee724c762b1d15fd3f12e11a874b5e32f72bb5332588",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0882.JPG",
+      "camera_id": "IMG_0882",
+      "name": "IMG_0882.JPG",
+      "role": "training",
+      "bytes": 2962588,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "308345429ded23e150cc294df4219225c9154a9a3ce06471f873d0fd8411e0e2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0883.JPG",
+      "camera_id": "IMG_0883",
+      "name": "IMG_0883.JPG",
+      "role": "training",
+      "bytes": 3128381,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cfb6f0251a74f0603298e0afef4054fee96cac7ea4eac3f33b160a0d2a98eef2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0884.JPG",
+      "camera_id": "IMG_0884",
+      "name": "IMG_0884.JPG",
+      "role": "training",
+      "bytes": 3033568,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "46701bfbc4c5ff3abb05440cb3adafcf9d267cb8152aeb530883c3d6fa8f7eaa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0885.JPG",
+      "camera_id": "IMG_0885",
+      "name": "IMG_0885.JPG",
+      "role": "training",
+      "bytes": 3184254,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "99d3ec6726358c99b18ae79c67542260f8fdfa7d4de1c5a0c03a03c68d77cb50",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0886.JPG",
+      "camera_id": "IMG_0886",
+      "name": "IMG_0886.JPG",
+      "role": "training",
+      "bytes": 3301267,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cd54db9b482ab1639794c1518683f91f678d81f293ea3a5387c0a13428d68d64",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0887.JPG",
+      "camera_id": "IMG_0887",
+      "name": "IMG_0887.JPG",
+      "role": "training",
+      "bytes": 3263377,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "6bf2bc30f95eaf57d521830aae29f130d22d324fe292abdd2215c60afc85fcf8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0888.JPG",
+      "camera_id": "IMG_0888",
+      "name": "IMG_0888.JPG",
+      "role": "training",
+      "bytes": 3248600,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5a242f4d733db91795f9b28664a536bf4a85438564533d701ccf530909cbe2f2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0889.JPG",
+      "camera_id": "IMG_0889",
+      "name": "IMG_0889.JPG",
+      "role": "training",
+      "bytes": 3190124,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a250238cf0e786359a5afa40393a33367b54b62730191e8ae96bc25d5a5936a7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0890.JPG",
+      "camera_id": "IMG_0890",
+      "name": "IMG_0890.JPG",
+      "role": "training",
+      "bytes": 3166531,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1ba857653f7009bf033ef0f01480bfae2947fd14ae843aece0894fe8b8d114a6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0891.JPG",
+      "camera_id": "IMG_0891",
+      "name": "IMG_0891.JPG",
+      "role": "training",
+      "bytes": 3261877,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cec89b87d588515fda4ca756bc2457490126c7a1c99c3d1fe23f2bea8b269df2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0892.JPG",
+      "camera_id": "IMG_0892",
+      "name": "IMG_0892.JPG",
+      "role": "training",
+      "bytes": 3253427,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "07d98788ac9dfd7c837cb63dd64f6e6f2f27bb1666e1fde993f6eb0a7b88bfa4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0893.JPG",
+      "camera_id": "IMG_0893",
+      "name": "IMG_0893.JPG",
+      "role": "training",
+      "bytes": 3182332,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8031df77f90a816298f24ea20a1772092c07422591980b678f77c68648ecd92d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0894.JPG",
+      "camera_id": "IMG_0894",
+      "name": "IMG_0894.JPG",
+      "role": "training",
+      "bytes": 3210133,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0547cea8d505b01a0b1258fac5c8496ebfd06e1f439b5655c7a38076c66f2a6c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0895.JPG",
+      "camera_id": "IMG_0895",
+      "name": "IMG_0895.JPG",
+      "role": "training",
+      "bytes": 3286473,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "21f83ec769baf3fe1251dc207fc50225596ee6c73587d54f9a8855f2c26284f6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0896.JPG",
+      "camera_id": "IMG_0896",
+      "name": "IMG_0896.JPG",
+      "role": "training",
+      "bytes": 3334466,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f641cb6d1d405379c75a93239f162880cb9fb8970855623274bf9ad831951bc1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0897.JPG",
+      "camera_id": "IMG_0897",
+      "name": "IMG_0897.JPG",
+      "role": "training",
+      "bytes": 3284177,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "394de6c8a6ef78954615ea5b57154147e45a5de9d89b371f368a06e4a11f95e7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0898.JPG",
+      "camera_id": "IMG_0898",
+      "name": "IMG_0898.JPG",
+      "role": "training",
+      "bytes": 3140962,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0304ca2666092e4fe9bd0b8302f3a02cbf295b7fe98946be247633349685bc1e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0899.JPG",
+      "camera_id": "IMG_0899",
+      "name": "IMG_0899.JPG",
+      "role": "training",
+      "bytes": 3256847,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "afafdb492000dd73c61c17b21c05599a0a32572d85495cc9fe6f934ae3811093",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0900.JPG",
+      "camera_id": "IMG_0900",
+      "name": "IMG_0900.JPG",
+      "role": "training",
+      "bytes": 3191928,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f159a62e428846561018bf0bc5ec2400b47735db6873a0074a1a3b2fed4a2129",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0901.JPG",
+      "camera_id": "IMG_0901",
+      "name": "IMG_0901.JPG",
+      "role": "training",
+      "bytes": 3023100,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0d5e9bde30713207a31a92c46a3ee5f43bf29b19075f24cbc688e54493f392a5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0902.JPG",
+      "camera_id": "IMG_0902",
+      "name": "IMG_0902.JPG",
+      "role": "training",
+      "bytes": 2915624,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "aaaa41cee1b614219fc0a1a5fc09d174d5e85247f37901c8d4dafc43c4a47f57",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0903.JPG",
+      "camera_id": "IMG_0903",
+      "name": "IMG_0903.JPG",
+      "role": "training",
+      "bytes": 3092375,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cc0736fa71bc19f12a4a2a1cdf9438b107702f0c86bc3579032d9885bf8c422d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0904.JPG",
+      "camera_id": "IMG_0904",
+      "name": "IMG_0904.JPG",
+      "role": "training",
+      "bytes": 3148660,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fe1ad720eaa0954ea2811c89a07880580a3678d2483f43267a6fb159185396c4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0905.JPG",
+      "camera_id": "IMG_0905",
+      "name": "IMG_0905.JPG",
+      "role": "training",
+      "bytes": 3029923,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "31ee542d6d0e601834feeadb91631850c711faac060d63b55361dd6aa603de47",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0906.JPG",
+      "camera_id": "IMG_0906",
+      "name": "IMG_0906.JPG",
+      "role": "training",
+      "bytes": 2888492,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ea25a8fde066a1c881482439527dd0dc4ea7e9660d6593b8d924da8be01e9854",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0907.JPG",
+      "camera_id": "IMG_0907",
+      "name": "IMG_0907.JPG",
+      "role": "training",
+      "bytes": 2963547,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "40dd7f6e65c13d51e03bc4375d506f096f05d0bc9bf1acd4aa9e9d18e71d2bfa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0908.JPG",
+      "camera_id": "IMG_0908",
+      "name": "IMG_0908.JPG",
+      "role": "training",
+      "bytes": 3006423,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8955e483a94087311ead776d0f91d6bce05136681f06e899d4100dbd08740201",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0909.JPG",
+      "camera_id": "IMG_0909",
+      "name": "IMG_0909.JPG",
+      "role": "training",
+      "bytes": 3036639,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ba8a9d286f6ccd515e53a1eb34ad03545c7d50c019d7bfe9b053667079dfb74c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0910.JPG",
+      "camera_id": "IMG_0910",
+      "name": "IMG_0910.JPG",
+      "role": "training",
+      "bytes": 2958084,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "308f4316acd269704b0ad16ce723dd4d347c2bf6fb90120593a833a8031277e2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0911.JPG",
+      "camera_id": "IMG_0911",
+      "name": "IMG_0911.JPG",
+      "role": "training",
+      "bytes": 3043198,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7f75cba234061bfdd10eedbc1d530f3e74bf7e1e256730cc336c16f0a229136f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0912.JPG",
+      "camera_id": "IMG_0912",
+      "name": "IMG_0912.JPG",
+      "role": "training",
+      "bytes": 3087956,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4ade08bf9858ecb597e297356bbeb7b63e2478177c45ca35f1a3501332099472",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0913.JPG",
+      "camera_id": "IMG_0913",
+      "name": "IMG_0913.JPG",
+      "role": "training",
+      "bytes": 3025564,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e037a46a27436f8e05d824e3b6933c9b08e005c5ea5b02efba63c89a67554403",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0914.JPG",
+      "camera_id": "IMG_0914",
+      "name": "IMG_0914.JPG",
+      "role": "training",
+      "bytes": 2984059,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d009592cc5c93140d0013bc5c6ab2b0545a583f5f380826b539ec3e733666f74",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0915.JPG",
+      "camera_id": "IMG_0915",
+      "name": "IMG_0915.JPG",
+      "role": "training",
+      "bytes": 3067647,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ffe10adf75147a494b3096cadd5d7725b60060910c5dab3b029bb57a4c99d398",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0916.JPG",
+      "camera_id": "IMG_0916",
+      "name": "IMG_0916.JPG",
+      "role": "training",
+      "bytes": 3108773,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5df05cb0956d60483dc8160ea450a59ebf28aa0ef16083a55a891fff7730e9c2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0917.JPG",
+      "camera_id": "IMG_0917",
+      "name": "IMG_0917.JPG",
+      "role": "training",
+      "bytes": 3053581,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0c7897456766bc188def5a1fc1bc656ad9956f49092c606ce03044eadd518c34",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0918.JPG",
+      "camera_id": "IMG_0918",
+      "name": "IMG_0918.JPG",
+      "role": "training",
+      "bytes": 3059237,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0d290047c28d3882a5bd999172037127ededb3a58cff97e709df0c3c18eb3c0a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0919.JPG",
+      "camera_id": "IMG_0919",
+      "name": "IMG_0919.JPG",
+      "role": "training",
+      "bytes": 3226883,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fe08808df3ca181827b7c4c7c513e094ac17d7bb34565b61c669c8c78470c71a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0920.JPG",
+      "camera_id": "IMG_0920",
+      "name": "IMG_0920.JPG",
+      "role": "training",
+      "bytes": 3174680,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "47c9c7a86750dcba0196e9a212ef1a9debf1e23022ed764df9cc8ba030b83f44",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0921.JPG",
+      "camera_id": "IMG_0921",
+      "name": "IMG_0921.JPG",
+      "role": "training",
+      "bytes": 3241209,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4f64f1754ef31d7e7c032a8caad0a94d07160ec7031719f5d3f94eb906810ee8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0922.JPG",
+      "camera_id": "IMG_0922",
+      "name": "IMG_0922.JPG",
+      "role": "training",
+      "bytes": 2965649,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e43caecbb531a383cf60d9d034fbaf34ad1ce1ed663f75b6b37ee5c762c866a8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0923.JPG",
+      "camera_id": "IMG_0923",
+      "name": "IMG_0923.JPG",
+      "role": "training",
+      "bytes": 3099583,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "759a46aab85ae4fefd2c11e7a9ab3bd8920c808818f3da7f09d9e3af31931381",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0924.JPG",
+      "camera_id": "IMG_0924",
+      "name": "IMG_0924.JPG",
+      "role": "training",
+      "bytes": 3145657,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "6d656b6cd89ce216919860cf83824c52f24d8f13c1f2cef7c86e1aa41207f108",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0925.JPG",
+      "camera_id": "IMG_0925",
+      "name": "IMG_0925.JPG",
+      "role": "training",
+      "bytes": 2947885,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "406fed284decb64264821088443171aa8061c72b496546772aec55c5b2c01d9f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0926.JPG",
+      "camera_id": "IMG_0926",
+      "name": "IMG_0926.JPG",
+      "role": "training",
+      "bytes": 3081897,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "731c2ab97ba85f91088f75c348ade2f30e1190ae4cf46004304fa55f456857d1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0927.JPG",
+      "camera_id": "IMG_0927",
+      "name": "IMG_0927.JPG",
+      "role": "training",
+      "bytes": 3124580,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "11c151a12d2fb2190106c3960249805f0cd28498ec594a994acf5777df2fc2d8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0928.JPG",
+      "camera_id": "IMG_0928",
+      "name": "IMG_0928.JPG",
+      "role": "training",
+      "bytes": 3144750,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b5196af10c11f470839f825dcb82eb239f820708f51ce5e648f111c2373c2614",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0929.JPG",
+      "camera_id": "IMG_0929",
+      "name": "IMG_0929.JPG",
+      "role": "training",
+      "bytes": 2921197,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "60e05050f79b6bdddd7f0ff2c13ba617e0517558e7143974e2539d6e87d1759a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0930.JPG",
+      "camera_id": "IMG_0930",
+      "name": "IMG_0930.JPG",
+      "role": "training",
+      "bytes": 3138880,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b4cd44d64cf5bfd3f69bfef52d73414138e77dcd820e7144b81673fb782f5d27",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0931.JPG",
+      "camera_id": "IMG_0931",
+      "name": "IMG_0931.JPG",
+      "role": "training",
+      "bytes": 2880214,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d19ebb39ab5d20026ece8ad1cc4ea020b76bac3171c700fe9243b87b3072ef94",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0932.JPG",
+      "camera_id": "IMG_0932",
+      "name": "IMG_0932.JPG",
+      "role": "training",
+      "bytes": 2821640,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "622580a7c3b6eae3114d0dae0f062bf33261ad9c26fc063d8ed83650ece5d9b0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0933.JPG",
+      "camera_id": "IMG_0933",
+      "name": "IMG_0933.JPG",
+      "role": "training",
+      "bytes": 2980294,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cb6f6609f47b8deb8a43f131427f0ec5e07dd51e8dec20a218023713cf29e4d4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0934.JPG",
+      "camera_id": "IMG_0934",
+      "name": "IMG_0934.JPG",
+      "role": "training",
+      "bytes": 3055293,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "3b7fe7839fb82a8d29e4c82fc09fdf94afeb57118c6033645762b955f55e5e67",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0935.JPG",
+      "camera_id": "IMG_0935",
+      "name": "IMG_0935.JPG",
+      "role": "training",
+      "bytes": 3022791,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "aac35a1bcca78b8381402c34b59c58052af210925f58746a8b2a820a5d0c58fa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0936.JPG",
+      "camera_id": "IMG_0936",
+      "name": "IMG_0936.JPG",
+      "role": "training",
+      "bytes": 2948478,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "99113d7e1d5260ceebdb03c8ddda8ebbc289d130c1cd47e5f4d7bfd1838990fd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0937.JPG",
+      "camera_id": "IMG_0937",
+      "name": "IMG_0937.JPG",
+      "role": "training",
+      "bytes": 2914980,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "523a264585fdceff999712240f6200d7ed9aacd0aa446338d06f95bcaad94cf0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0938.JPG",
+      "camera_id": "IMG_0938",
+      "name": "IMG_0938.JPG",
+      "role": "training",
+      "bytes": 3169489,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b7a56ad22f33a82db1ef809b9c2e682b7580d864f57e0b9908913811a9b735fa",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0939.JPG",
+      "camera_id": "IMG_0939",
+      "name": "IMG_0939.JPG",
+      "role": "training",
+      "bytes": 3233333,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c4997a0cfba18cbfbbb0f5d53a68c02a15208338cfd2af2af51d0fa1e3411ae1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0940.JPG",
+      "camera_id": "IMG_0940",
+      "name": "IMG_0940.JPG",
+      "role": "training",
+      "bytes": 3149752,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "07d51f88f8c4b1061e8d1c3382a7f21f6aa5c4eebe114a1646d164a1d67b9f21",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0941.JPG",
+      "camera_id": "IMG_0941",
+      "name": "IMG_0941.JPG",
+      "role": "training",
+      "bytes": 2975192,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e0c3fc3c61ab2193402e2c4e1ec6bb275944d3c271e5a548248000d955cbc990",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0942.JPG",
+      "camera_id": "IMG_0942",
+      "name": "IMG_0942.JPG",
+      "role": "training",
+      "bytes": 3359582,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "24997504e9f0cf7003bf5842f504d45742fe34d1f663d83949a234473c7b4b6c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0943.JPG",
+      "camera_id": "IMG_0943",
+      "name": "IMG_0943.JPG",
+      "role": "training",
+      "bytes": 3028295,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "555d1bcf310c6db88d1e71340d566ff2e1e93cf726ad58bfa080bbc7733b3b0f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0944.JPG",
+      "camera_id": "IMG_0944",
+      "name": "IMG_0944.JPG",
+      "role": "training",
+      "bytes": 3241598,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "aec52e370056bc27c83dce02f651d5ab459d4f47b014d449b3aed53ecfa8cc61",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0945.JPG",
+      "camera_id": "IMG_0945",
+      "name": "IMG_0945.JPG",
+      "role": "training",
+      "bytes": 3150832,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a4cebef5ab37f480347d6dc85751c0536e1e8b89a77af9f6de478e3a0b0f1b6d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0946.JPG",
+      "camera_id": "IMG_0946",
+      "name": "IMG_0946.JPG",
+      "role": "training",
+      "bytes": 2958225,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a4a1e14d5096f480db3153206418d2e4f07d182dcba11ff8d82add42e2f181b0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0947.JPG",
+      "camera_id": "IMG_0947",
+      "name": "IMG_0947.JPG",
+      "role": "training",
+      "bytes": 3362968,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e09ff7a81c532c597187afb54c769db7bd0a11aaa988672c5faf0cc1c2550b6f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0948.JPG",
+      "camera_id": "IMG_0948",
+      "name": "IMG_0948.JPG",
+      "role": "training",
+      "bytes": 2951803,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c09e736bd0a6cb5648fd821cb652f91044516e66ec66129cf1dfab9dfb0a9db5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0949.JPG",
+      "camera_id": "IMG_0949",
+      "name": "IMG_0949.JPG",
+      "role": "training",
+      "bytes": 2874651,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4d6678201067202e76159e5361dcc80443dd7677f030721b921256197b03873f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0950.JPG",
+      "camera_id": "IMG_0950",
+      "name": "IMG_0950.JPG",
+      "role": "training",
+      "bytes": 3017463,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0c3fd1c967bcc557a8dad14506218fffbbc169430a8d7288f226810b0cb413c8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0951.JPG",
+      "camera_id": "IMG_0951",
+      "name": "IMG_0951.JPG",
+      "role": "training",
+      "bytes": 2967249,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c30d381fa11183a578ef9ef8da0a5be0788daa00bdd99759933c41239d75fdf5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0952.JPG",
+      "camera_id": "IMG_0952",
+      "name": "IMG_0952.JPG",
+      "role": "training",
+      "bytes": 2978866,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "45f0a5be8456cdf573e41b4bc925fcc6397491176d2ede6f04075d3361a58c33",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0953.JPG",
+      "camera_id": "IMG_0953",
+      "name": "IMG_0953.JPG",
+      "role": "training",
+      "bytes": 3147047,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d554b79bcf51616e206b64c220c111541b557e8db5229c692faa2a016d8e11e1",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0954.JPG",
+      "camera_id": "IMG_0954",
+      "name": "IMG_0954.JPG",
+      "role": "training",
+      "bytes": 3324739,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4966db2d534bab54fdca0f4fc9805679cc9f7bdb7b5891281bfee7ab8abe80e8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0955.JPG",
+      "camera_id": "IMG_0955",
+      "name": "IMG_0955.JPG",
+      "role": "training",
+      "bytes": 2984907,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "761d3ecfe93c45c9266ff1fb6c3aa368c987d73e740f9d8ce26f92b811154e5a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0956.JPG",
+      "camera_id": "IMG_0956",
+      "name": "IMG_0956.JPG",
+      "role": "training",
+      "bytes": 3181526,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c4c08b6cfee170617ccced87d5c58da0f816e0dd96f7a57d757c581942276db6",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0957.JPG",
+      "camera_id": "IMG_0957",
+      "name": "IMG_0957.JPG",
+      "role": "training",
+      "bytes": 3048923,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a2bcb95fca3d2f30df4392c2a9b5e576a026d5d0a686d0f60bb26dde25f0e49c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0958.JPG",
+      "camera_id": "IMG_0958",
+      "name": "IMG_0958.JPG",
+      "role": "training",
+      "bytes": 3280091,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8d20379ed26c2db14068e3e80529817936fb4cc777337640623ed900a9bba022",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0959.JPG",
+      "camera_id": "IMG_0959",
+      "name": "IMG_0959.JPG",
+      "role": "training",
+      "bytes": 3413422,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "2333a0b7cc7025309577f7d1f47e7c6816e13eff7847cf37036b788ec9a5796f",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0960.JPG",
+      "camera_id": "IMG_0960",
+      "name": "IMG_0960.JPG",
+      "role": "training",
+      "bytes": 3195773,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9b34a2bfb2dc6f102c939d986a3698cf914bdff80df26b5a2581d7c6044b5fd7",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0961.JPG",
+      "camera_id": "IMG_0961",
+      "name": "IMG_0961.JPG",
+      "role": "training",
+      "bytes": 3012149,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "0f2964d1be6e908c8df2ac9ef504f1284f8e6bbeaaf566f493642fb3eb266075",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0962.JPG",
+      "camera_id": "IMG_0962",
+      "name": "IMG_0962.JPG",
+      "role": "training",
+      "bytes": 2992162,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "54270dd1a16143b0ff74029f17b5002a6bb172106234968969c6bc60730dd5cc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0963.JPG",
+      "camera_id": "IMG_0963",
+      "name": "IMG_0963.JPG",
+      "role": "training",
+      "bytes": 2895924,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "32e21f136ee2690acbed59c0537220d0e3c61256d61b9f0b77824562b73298e2",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0964.JPG",
+      "camera_id": "IMG_0964",
+      "name": "IMG_0964.JPG",
+      "role": "training",
+      "bytes": 3039411,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "ed4cffbb340fb5b5a6f880ed48d9d1b10bf73074e3ea6d68fc6611bf2a7174f0",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0965.JPG",
+      "camera_id": "IMG_0965",
+      "name": "IMG_0965.JPG",
+      "role": "training",
+      "bytes": 2909521,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a8177577d6ef38df49173532f653a874f0f07213c46e2e78e66618bdcae0df55",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0966.JPG",
+      "camera_id": "IMG_0966",
+      "name": "IMG_0966.JPG",
+      "role": "training",
+      "bytes": 3048901,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "98dcba558c03ec8de47ce620e78fc76167aa71c29a077a30f58d53d5f5a1aeb3",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0967.JPG",
+      "camera_id": "IMG_0967",
+      "name": "IMG_0967.JPG",
+      "role": "training",
+      "bytes": 3110573,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b4bbf3a50d9864601f440721984e07a74c63588a88c2d5bee10b62dad3d0f064",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0968.JPG",
+      "camera_id": "IMG_0968",
+      "name": "IMG_0968.JPG",
+      "role": "training",
+      "bytes": 3077956,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "cf3221eb3d92e711b849a5e9402fc6c58f19e7165ad122b15303eb4d5231fccb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0969.JPG",
+      "camera_id": "IMG_0969",
+      "name": "IMG_0969.JPG",
+      "role": "training",
+      "bytes": 3115551,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f279a40b25e4229f79b4ec8753d68775956d872ff9a04a6d207995e7b572bbb8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0970.JPG",
+      "camera_id": "IMG_0970",
+      "name": "IMG_0970.JPG",
+      "role": "training",
+      "bytes": 3105176,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8b87d1f54545e7fa009bc5488a56e11bc18e0bedd2771bd9051e2f64f70bf870",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0971.JPG",
+      "camera_id": "IMG_0971",
+      "name": "IMG_0971.JPG",
+      "role": "training",
+      "bytes": 2979719,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9e769c8c3f21e2dd3670d54cab1e43373972319b0159b569751dbb2fc83cd8dc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0972.JPG",
+      "camera_id": "IMG_0972",
+      "name": "IMG_0972.JPG",
+      "role": "training",
+      "bytes": 3021842,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8013277d6d32978300bd71ad9b1d9adc4cae587e7faac80c7a50869093126b0c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0973.JPG",
+      "camera_id": "IMG_0973",
+      "name": "IMG_0973.JPG",
+      "role": "training",
+      "bytes": 2939997,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "add142dcae31f38b831ccc29bcc31b470e561b51f49bedab85c3a69401a4057c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/IMG_0974.JPG",
+      "camera_id": "IMG_0974",
+      "name": "IMG_0974.JPG",
+      "role": "training",
+      "bytes": 2948888,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "aaac3268851703d361c978651cb7242a957bbe4d78c6c407e339b2f773c0a89e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0975.JPG",
+      "camera_id": "test_IMG_0975",
+      "name": "test_IMG_0975.JPG",
+      "role": "training_reference",
+      "bytes": 2874738,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fdc1ba8ad1209c21fc8b1576a15befdfbdbec57612d11a99450b01d37a10fa60",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0976.JPG",
+      "camera_id": "test_IMG_0976",
+      "name": "test_IMG_0976.JPG",
+      "role": "test",
+      "bytes": 2730977,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b2cdbdd9202b2a8dd3183ff5837e3e2f9c2828f6e1b1278f3e370a84b6a6089d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0977.JPG",
+      "camera_id": "test_IMG_0977",
+      "name": "test_IMG_0977.JPG",
+      "role": "test",
+      "bytes": 2641144,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9ed35b19f2252ed0b147eb33249bc3abcfb8b9e509514f9f38e30a1f1d55e897",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0978.JPG",
+      "camera_id": "test_IMG_0978",
+      "name": "test_IMG_0978.JPG",
+      "role": "test",
+      "bytes": 2786865,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "3b9df7239b28c1e14ffede0e5548dfc82173fe5a091fe6c57272ba444eeb596d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0979.JPG",
+      "camera_id": "test_IMG_0979",
+      "name": "test_IMG_0979.JPG",
+      "role": "test",
+      "bytes": 2709655,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9583c7fef9306fbcfe4800e3f7c6f1f95eb559e9a43ea41354bc87ce8f9984e4",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0980.JPG",
+      "camera_id": "test_IMG_0980",
+      "name": "test_IMG_0980.JPG",
+      "role": "test",
+      "bytes": 2713630,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "77a25625325faa2966c5a3ddc29280f772b260dc810c3c097a1d24443839f271",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0981.JPG",
+      "camera_id": "test_IMG_0981",
+      "name": "test_IMG_0981.JPG",
+      "role": "test",
+      "bytes": 2922590,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "8f712029e0c1a0c38112fda775528bea7515fc6e46d92e9492119362b9ef4dba",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0982.JPG",
+      "camera_id": "test_IMG_0982",
+      "name": "test_IMG_0982.JPG",
+      "role": "test",
+      "bytes": 2822168,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "42a71a9c706ae5c57bface1c9e17dff5d3f79658f45e7ec57c47b142f4b3502c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0983.JPG",
+      "camera_id": "test_IMG_0983",
+      "name": "test_IMG_0983.JPG",
+      "role": "test",
+      "bytes": 2872752,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "40daba316dcb88d5559d7173284f7339148872f707825b7b67e7b3421aff81fd",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0984.JPG",
+      "camera_id": "test_IMG_0984",
+      "name": "test_IMG_0984.JPG",
+      "role": "test",
+      "bytes": 3155243,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "1ca5796208d7fc7806c0c213e1e1b4be00efe2caa7376fc9524d776b5a1de9f5",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0985.JPG",
+      "camera_id": "test_IMG_0985",
+      "name": "test_IMG_0985.JPG",
+      "role": "test",
+      "bytes": 3079588,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "fdef156b62b5f51116245ec996dd5763c2b7398044c2609a148d4b9342160eed",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0986.JPG",
+      "camera_id": "test_IMG_0986",
+      "name": "test_IMG_0986.JPG",
+      "role": "test",
+      "bytes": 3095128,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "d8379316c4adfcf70e538c02a02ca5ebb1d6d3d79d02a574095ebd8e7ae60f6c",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0987.JPG",
+      "camera_id": "test_IMG_0987",
+      "name": "test_IMG_0987.JPG",
+      "role": "test",
+      "bytes": 3020568,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "93d89c522f5dc46c50a5451e6de6d17470c2e3174dda9d4110afea3d473f58dc",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0988.JPG",
+      "camera_id": "test_IMG_0988",
+      "name": "test_IMG_0988.JPG",
+      "role": "test",
+      "bytes": 3039609,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "46e10089e9c5731dbb8cecd8e59c539ddb781d9ff6ec1f856a5d15c17cc30e7a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0989.JPG",
+      "camera_id": "test_IMG_0989",
+      "name": "test_IMG_0989.JPG",
+      "role": "test",
+      "bytes": 2731282,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "89f0113f54bb0472555d0d32206983be5d05ae10800fcb165c3f5e36ee62045b",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0990.JPG",
+      "camera_id": "test_IMG_0990",
+      "name": "test_IMG_0990.JPG",
+      "role": "test",
+      "bytes": 2916155,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "815d627773090c346c1729916decee2ba595d8da906e9216e212dce4c7535976",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0991.JPG",
+      "camera_id": "test_IMG_0991",
+      "name": "test_IMG_0991.JPG",
+      "role": "test",
+      "bytes": 2928098,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "4a917669827337b48823f19e33719a7a2b71ab8f5ef2927a75c4037ff8f0ca32",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0992.JPG",
+      "camera_id": "test_IMG_0992",
+      "name": "test_IMG_0992.JPG",
+      "role": "test",
+      "bytes": 3011507,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "a542604b5a28d7d2e92280d272ef6518f480e5f88c6d155b980672d3730bfd54",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0993.JPG",
+      "camera_id": "test_IMG_0993",
+      "name": "test_IMG_0993.JPG",
+      "role": "test",
+      "bytes": 3161076,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "71331f1002c5eb3fdd895faad39d00c2a72aab70d4e608d11c90e7bea5d4ee22",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0994.JPG",
+      "camera_id": "test_IMG_0994",
+      "name": "test_IMG_0994.JPG",
+      "role": "test",
+      "bytes": 3073021,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b6e4abdf0d5a27002d5c9602b1901ad322390ecb9a8a42a2f336d6587ac3eb09",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0995.JPG",
+      "camera_id": "test_IMG_0995",
+      "name": "test_IMG_0995.JPG",
+      "role": "test",
+      "bytes": 3022796,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e4d57af99437507c89e3f2b470bf6a80cc9e90918cc477b2006d5a9a9f344e8a",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0996.JPG",
+      "camera_id": "test_IMG_0996",
+      "name": "test_IMG_0996.JPG",
+      "role": "test",
+      "bytes": 2823131,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "072a313f7809d6b88b4af9457cc2aab067bfcfb21b7c48f7c09222465d2e4597",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0997.JPG",
+      "camera_id": "test_IMG_0997",
+      "name": "test_IMG_0997.JPG",
+      "role": "test",
+      "bytes": 2885721,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e8eac4bdf4017a3419b943f6d8eff275a9c7f736a69ee13061b00c6d43c8bc18",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0998.JPG",
+      "camera_id": "test_IMG_0998",
+      "name": "test_IMG_0998.JPG",
+      "role": "test",
+      "bytes": 2698992,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "81566f14416ee0f8682e509b1578fb350c3d40a72c3f5fc13d4a36d57125fd91",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_0999.JPG",
+      "camera_id": "test_IMG_0999",
+      "name": "test_IMG_0999.JPG",
+      "role": "test",
+      "bytes": 2790052,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "215e25019bc17f00a8e453bf0dd9bd943ff49032dacf47ab7aa1bf79fe253f5d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1000.JPG",
+      "camera_id": "test_IMG_1000",
+      "name": "test_IMG_1000.JPG",
+      "role": "test",
+      "bytes": 3006283,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "b7729723558d246646e56829c298b7343d16f5e679198b72fefadd973225874d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1001.JPG",
+      "camera_id": "test_IMG_1001",
+      "name": "test_IMG_1001.JPG",
+      "role": "test",
+      "bytes": 2836891,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "101da08d3b037fee6ef9049f9d6348b8388899ad8adfb84834fd274bdebe9d51",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1002.JPG",
+      "camera_id": "test_IMG_1002",
+      "name": "test_IMG_1002.JPG",
+      "role": "test",
+      "bytes": 2599926,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "c57a5bffb1b43eb07d8378960375547b238153bf25ac2fbf4677f26cf16026e8",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1003.JPG",
+      "camera_id": "test_IMG_1003",
+      "name": "test_IMG_1003.JPG",
+      "role": "test",
+      "bytes": 2921047,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7f9eaca58ca37afd8641e851d8e9568f5154fd44aefc0162aa4ea572889a5bfb",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1004.JPG",
+      "camera_id": "test_IMG_1004",
+      "name": "test_IMG_1004.JPG",
+      "role": "test",
+      "bytes": 2916054,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f0d243176e5792d9797248e25bd6daecc72fbf95b737b876718d4903b38678ff",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1005.JPG",
+      "camera_id": "test_IMG_1005",
+      "name": "test_IMG_1005.JPG",
+      "role": "test",
+      "bytes": 2870662,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f4b7480eb6b8d2a45ca23e5d9a6257168d009f337da3b09a0ab178359d321906",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1006.JPG",
+      "camera_id": "test_IMG_1006",
+      "name": "test_IMG_1006.JPG",
+      "role": "test",
+      "bytes": 2813735,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "08ead2a3f2045b372d9739a6395c818e72c7683bc2c100791fa45f71f8585720",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1007.JPG",
+      "camera_id": "test_IMG_1007",
+      "name": "test_IMG_1007.JPG",
+      "role": "test",
+      "bytes": 2976037,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e87dd43cd4c70243dc906fd05693d990a5a48d522d9e788ca3d02554a3b6fe53",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1008.JPG",
+      "camera_id": "test_IMG_1008",
+      "name": "test_IMG_1008.JPG",
+      "role": "test",
+      "bytes": 3051218,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "76db9b4186ca00f1e45cc5c00abc2ebdbd6047c7e88e8f83b4ae3a868708d32d",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1009.JPG",
+      "camera_id": "test_IMG_1009",
+      "name": "test_IMG_1009.JPG",
+      "role": "test",
+      "bytes": 2937723,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "5f707e298d3ba9009959f16516395115080c44f0e0bd0a2c3f6f01790ae90e62",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1010.JPG",
+      "camera_id": "test_IMG_1010",
+      "name": "test_IMG_1010.JPG",
+      "role": "test",
+      "bytes": 2943387,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "9e04cb06ce3110a4f5643c74be2db1db5c651f8c64141e6a135c6879147110da",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1011.JPG",
+      "camera_id": "test_IMG_1011",
+      "name": "test_IMG_1011.JPG",
+      "role": "test",
+      "bytes": 3143132,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "7b36d1949af8841223f5dd0457af2aff71582e0aba5606cdcfa470d27d53f15e",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1012.JPG",
+      "camera_id": "test_IMG_1012",
+      "name": "test_IMG_1012.JPG",
+      "role": "test",
+      "bytes": 2869778,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e3becfe73f9a7f83df95df14fd8c0371c03a53c6f2671b22555838e610ca9d03",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1013.JPG",
+      "camera_id": "test_IMG_1013",
+      "name": "test_IMG_1013.JPG",
+      "role": "test",
+      "bytes": 2937108,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "e30833e1319b28847461cb27cbd63751fe0fc851f17a4ac8084dc92db89b7dfe",
+      "included": false
+    },
+    {
+      "path": "data/inpaint360/truck/images/test_IMG_1014.JPG",
+      "camera_id": "test_IMG_1014",
+      "name": "test_IMG_1014.JPG",
+      "role": "test",
+      "bytes": 3033011,
+      "size": [
+        2946,
+        1907
+      ],
+      "mode": "RGB",
+      "SHA256": "f00a3b80f8f192bc8dc22acf70a88e58499f299b680c71ebe55647b328b385f6",
+      "included": false
+    }
+  ],
+  "reference_camera": "test_IMG_0975",
+  "reference_training_use": "first object-free test view supplied as reference and excluded from evaluation",
+  "frozen_resolution": 2,
+  "camera_files": [
+    {
+      "path": "data/inpaint360/truck/sparse/0/cameras.bin",
+      "bytes": 64,
+      "SHA256": "7bf72edc7c9d4fa1374469a802d1096f1c9d71474f1d7fd97834faffdfeecbb3",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/truck/sparse/0/images.bin",
+      "bytes": 44686616,
+      "SHA256": "8d1e21df3b1d2e15b934c31c6a0844a5183ca126f65f4502f3ed26a76415efdc",
+      "exists_at_handoff": true
+    },
+    {
+      "path": "data/inpaint360/truck/sparse/0/points3D.bin",
+      "bytes": 12060917,
+      "SHA256": "41f33265ba993c7e5711820f3f9a3ca6b9e36e300f1131fdeb6e56c8c067d972",
+      "exists_at_handoff": true
+    }
+  ],
+  "source_manifest_SHA256": "b2b8be4cc2f6e6e0987f5157fdf877ca18fd80f932a134f1cd2bca020702acb6",
+  "raw_archive_byte_identity_not_claimed": true,
+  "test_names_retained_exactly": true,
+  "historical_PP_teacher_cameras_may_not_be_independent_holdouts": true
+}

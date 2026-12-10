@@ -1,0 +1,20 @@
+{
+  "source_receipt_SHA256": "9ef81567d9da18ab9e96218f1aafb634f6902a7271601d2cffbd566673baf79a",
+  "summary": {
+    "complete": true,
+    "scene": "cone_yellow",
+    "training_updates": 500,
+    "no_test_GT_RGB": true,
+    "no_image_PP": true,
+    "parent_field_SHA256": {
+      "_xyz": "eb93b405aac840701cac61c88f0a7ae35d1b9b16af7ea08fd16e94025ced7268",
+      "_features_dc": "9e877cb1a40da6eac8c152286b9c6639f01a77e416723bb016b9cf8670f03a9c",
+      "_features_rest": "179aa8dacc513027a85a6caebff1c69967fc2cd56d50bc78da085461d3b9d141",
+      "_opacity": "9167fdedacfd0e2d58bd8e2b26641448834a8b57a9fd3345cf28c34f65e9ab5f",
+      "_scaling": "54e72c546881d3c78939574f4c9fa8d5d83570a4657f1b34f1487229fcc9c906",
+      "_rotation": "831d6d1a50cca1d95f56690bf8d070342cf2b4f5f2f14d6c0271c928333718ee",
+      "filter_3D": "e3151ec2e11988158bad4a665ddfbe663321247ee6ecba0bd03de1a28182ead3"
+    }
+  },
+  "historical_not_reexecuted": true
+}

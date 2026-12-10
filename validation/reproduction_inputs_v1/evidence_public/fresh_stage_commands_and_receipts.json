@@ -1,0 +1,1635 @@
+{
+  "status": "historical_success_receipts_not_reexecuted",
+  "path_aliases_are_documentation_only": true,
+  "stages": [
+    {
+      "original_receipt_SHA256": "7a65acdcf99fe2e045aff749c3041c8ae585811337a2f2395548f2f618630316",
+      "complete": true,
+      "at": "2026-12-02T09:34:26.680782+00:00",
+      "inputs": [
+        {
+          "name": "IMG_2252.JPG",
+          "camera_id": "IMG_2252",
+          "image": "data/inpaint360/garden_toys/images/IMG_2252.JPG",
+          "image_SHA256": "4f582c235a81d410ec60fb268d51a085746fd18ae620826262198b149c3a979b",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2252.png",
+          "mask_SHA256": "ac8c89d5be73435b465ec7ad12e66d7d09257715a4906806b3125a41b3718ea5"
+        },
+        {
+          "name": "IMG_2253.JPG",
+          "camera_id": "IMG_2253",
+          "image": "data/inpaint360/garden_toys/images/IMG_2253.JPG",
+          "image_SHA256": "b5e429187ad439bba3fc85046cee1e526ba64af0fdae4a1bc4af005dbc0f4df2",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2253.png",
+          "mask_SHA256": "c4943b8ed5baab48b5a1459eff9d2d87d6e5576380da58963306f0a12f1e962c"
+        },
+        {
+          "name": "IMG_2254.JPG",
+          "camera_id": "IMG_2254",
+          "image": "data/inpaint360/garden_toys/images/IMG_2254.JPG",
+          "image_SHA256": "b6df6134c2d622a070de24f30ef5a04f89de5c4225535ddd0b2bf0ebe3be9912",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2254.png",
+          "mask_SHA256": "476a129ca12e3ceb9ea46cd20dbaffb1479f79fb5efbdeac1981025355db4261"
+        },
+        {
+          "name": "IMG_2255.JPG",
+          "camera_id": "IMG_2255",
+          "image": "data/inpaint360/garden_toys/images/IMG_2255.JPG",
+          "image_SHA256": "01d2c38ea4b8aecbd4fde84c2f11e67f8760a8d7cf26da25a476afccd9a9db53",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2255.png",
+          "mask_SHA256": "0cb842f05d29c5483b3c9f37a81aba2db92b6e3b1781efc7456d53d81a6f3ce0"
+        },
+        {
+          "name": "IMG_2256.JPG",
+          "camera_id": "IMG_2256",
+          "image": "data/inpaint360/garden_toys/images/IMG_2256.JPG",
+          "image_SHA256": "ceb48a0f1a380d40af7db5367eb4e2e4adf15cd7ad7e7de862bd26917d2812d0",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2256.png",
+          "mask_SHA256": "da261c1a6c4b78bc555b437f08dbc17438107fe4b4a01b98df5131e5ec5c9bb9"
+        },
+        {
+          "name": "IMG_2257.JPG",
+          "camera_id": "IMG_2257",
+          "image": "data/inpaint360/garden_toys/images/IMG_2257.JPG",
+          "image_SHA256": "b9694a675f478d53d08064f09d89922329b1d3551c5bc1410fc1727b9b048506",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2257.png",
+          "mask_SHA256": "bcaa6325d3c1b856818db65e5b920f53fe55df69d5e930e1ee4e785bd89acd4d"
+        },
+        {
+          "name": "IMG_2258.JPG",
+          "camera_id": "IMG_2258",
+          "image": "data/inpaint360/garden_toys/images/IMG_2258.JPG",
+          "image_SHA256": "217b628c49cd4926080612251a016bfce7f00cf9256a6e549c28830130ddc6e0",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2258.png",
+          "mask_SHA256": "4f9c464363886a165b6e2a7c4eefb468db4708c4b18b41468f708ea8dcd2646d"
+        },
+        {
+          "name": "IMG_2259.JPG",
+          "camera_id": "IMG_2259",
+          "image": "data/inpaint360/garden_toys/images/IMG_2259.JPG",
+          "image_SHA256": "4f1aa1718f7755efcccf724505797b0d9d7ac0d3f1ca1770dcf2942598c948dc",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2259.png",
+          "mask_SHA256": "c7e40cab8f946957a5c7ab8f009e9b4177d4e3bce58c8892145b241953337701"
+        },
+        {
+          "name": "IMG_2260.JPG",
+          "camera_id": "IMG_2260",
+          "image": "data/inpaint360/garden_toys/images/IMG_2260.JPG",
+          "image_SHA256": "bfd97449273bf97b849092b6a1c8f505ef20164185a7d70a59ace3edb640fb12",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2260.png",
+          "mask_SHA256": "1111b085e347d28461c0e75003ea2de9c58838453e42679a170ac1fec793fc70"
+        },
+        {
+          "name": "IMG_2261.JPG",
+          "camera_id": "IMG_2261",
+          "image": "data/inpaint360/garden_toys/images/IMG_2261.JPG",
+          "image_SHA256": "4d4a71efcb3e253b2a987446e6987a9aa266377d0e9919f0ee459bff5431cfb9",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2261.png",
+          "mask_SHA256": "4ca410483823bf680987d9afd7363124b4aae94563270ecf4b915184734c49b0"
+        },
+        {
+          "name": "IMG_2262.JPG",
+          "camera_id": "IMG_2262",
+          "image": "data/inpaint360/garden_toys/images/IMG_2262.JPG",
+          "image_SHA256": "9ca1b46811f0b679f9946cef8c0c7496970e59a9f1ff0ad868d799dbf04b5d91",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2262.png",
+          "mask_SHA256": "7670f8a1365dae9d1f23264d9507ddabdd9d735e9b1a2a8cf4fe5ca1f97d0ff0"
+        },
+        {
+          "name": "IMG_2263.JPG",
+          "camera_id": "IMG_2263",
+          "image": "data/inpaint360/garden_toys/images/IMG_2263.JPG",
+          "image_SHA256": "acae95a26e12422f00b07262d13d617bd2073c4b9caed971e8ab00a55530b19e",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2263.png",
+          "mask_SHA256": "f87a95e1e3c20fb1e7594a484f3f3b109c745d3160f59eaac3404c0140b64ce9"
+        },
+        {
+          "name": "IMG_2264.JPG",
+          "camera_id": "IMG_2264",
+          "image": "data/inpaint360/garden_toys/images/IMG_2264.JPG",
+          "image_SHA256": "5952b78062108fef7aaf7b898899dc05cf27492bba2c688f605c1e68d7cd38f7",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2264.png",
+          "mask_SHA256": "d768add93752b63ec8c2124a06a00ce7f76c293e10d267f266b128c1018b5c4d"
+        },
+        {
+          "name": "IMG_2265.JPG",
+          "camera_id": "IMG_2265",
+          "image": "data/inpaint360/garden_toys/images/IMG_2265.JPG",
+          "image_SHA256": "ee23e4f62e1c31c51c9a22226222bb22efedec88169c0e83291f613ff80584ec",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2265.png",
+          "mask_SHA256": "5e4e20e40ce57291eb61406e3ed339d9bb42c36c4970ce0983bb038b4a98ff3c"
+        },
+        {
+          "name": "IMG_2266.JPG",
+          "camera_id": "IMG_2266",
+          "image": "data/inpaint360/garden_toys/images/IMG_2266.JPG",
+          "image_SHA256": "19ca80a9b27546dd469dc9712f3d844703c983fe3200aa7df59dda09c89c4839",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2266.png",
+          "mask_SHA256": "f8a6b26972bb418e1985c8fd622ace4493c1a1be28684128aa3d23f61d1064b1"
+        },
+        {
+          "name": "IMG_2267.JPG",
+          "camera_id": "IMG_2267",
+          "image": "data/inpaint360/garden_toys/images/IMG_2267.JPG",
+          "image_SHA256": "7264c973cff06a9dc87c2449e25d1b9aba26fc50123e0c94811f1dc30d138353",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2267.png",
+          "mask_SHA256": "300943b8ed45b3ebc57fa463216d20b6ddd2650fea99c04ffa82a6a2f2a26dad"
+        },
+        {
+          "name": "IMG_2268.JPG",
+          "camera_id": "IMG_2268",
+          "image": "data/inpaint360/garden_toys/images/IMG_2268.JPG",
+          "image_SHA256": "3c38194f8e75b3a0a006dc44bfe475317c9044df833d9c71c3bf8016e2ffcea2",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2268.png",
+          "mask_SHA256": "f5699e5716e32029f1beb4dfeb75f6b3056e0f7c44266acda504818af26474a6"
+        },
+        {
+          "name": "IMG_2269.JPG",
+          "camera_id": "IMG_2269",
+          "image": "data/inpaint360/garden_toys/images/IMG_2269.JPG",
+          "image_SHA256": "7c7b346caf1b9c2863c66597c204a2ad85c59afeaddfef767dd23132f4233912",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2269.png",
+          "mask_SHA256": "4ca3af74eb62a4024a4d07857e7766af850ecc3a0b0eb842e27c961e554b813a"
+        },
+        {
+          "name": "IMG_2270.JPG",
+          "camera_id": "IMG_2270",
+          "image": "data/inpaint360/garden_toys/images/IMG_2270.JPG",
+          "image_SHA256": "b2f0999394769dfe7c3d1db8f86b1aabc485d12a1b838e635f04c2b3498aa230",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2270.png",
+          "mask_SHA256": "fad0298f892e02e1c3eac2681cad35bc4f08da0c072d1aa5eb525fbfedd9460b"
+        },
+        {
+          "name": "IMG_2271.JPG",
+          "camera_id": "IMG_2271",
+          "image": "data/inpaint360/garden_toys/images/IMG_2271.JPG",
+          "image_SHA256": "0b771beb17381cfdda1d2095fbecd496f79575ccc07dc3d5dee28024db187335",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2271.png",
+          "mask_SHA256": "1e0d412d5f6278f8e400684e2bb868477c821585d6f5bae3f30148d7efb17345"
+        },
+        {
+          "name": "IMG_2272.JPG",
+          "camera_id": "IMG_2272",
+          "image": "data/inpaint360/garden_toys/images/IMG_2272.JPG",
+          "image_SHA256": "7b9da8d770030f1c2255a07c1207d8cbbb13e2a5cedbbd159daf0c56d6d1dc47",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2272.png",
+          "mask_SHA256": "8b4ea73b62f96ec4ce8269d1a05486fa5f1ed3840b86dabc662156e9d3cd82ce"
+        },
+        {
+          "name": "IMG_2273.JPG",
+          "camera_id": "IMG_2273",
+          "image": "data/inpaint360/garden_toys/images/IMG_2273.JPG",
+          "image_SHA256": "5b639f6c9f33871acd5eb604f14a5e096a18494d53bada90d8440ba40cfadbc5",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2273.png",
+          "mask_SHA256": "3379b531385c0e21e6eb4f7dc5ef0cc9971d73d2ed979d3db217829bd6baaf7b"
+        },
+        {
+          "name": "IMG_2274.JPG",
+          "camera_id": "IMG_2274",
+          "image": "data/inpaint360/garden_toys/images/IMG_2274.JPG",
+          "image_SHA256": "fef58cc85f81f39ec3880ae2bf317dad82cc733a11c12863b9530218ff1100db",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2274.png",
+          "mask_SHA256": "45dd3d1a7dd11d69d37681b9b1283a7a7b0740e124577e9a2fc984831a78b3c9"
+        },
+        {
+          "name": "IMG_2275.JPG",
+          "camera_id": "IMG_2275",
+          "image": "data/inpaint360/garden_toys/images/IMG_2275.JPG",
+          "image_SHA256": "25b0a8bd526d496a1fcfcb48b0ca9445a45b8e0d7f2acaef45246939fccca883",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2275.png",
+          "mask_SHA256": "7177bfdc243189c1297fcd358ad61f671223f7881fad48e7c1b08a1271c63fd8"
+        },
+        {
+          "name": "IMG_2276.JPG",
+          "camera_id": "IMG_2276",
+          "image": "data/inpaint360/garden_toys/images/IMG_2276.JPG",
+          "image_SHA256": "3f989b7b9a69b03a2bf197467d3f3c3cf9040359108c8966b1215f21900b9e4c",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2276.png",
+          "mask_SHA256": "2193829f5a1db48b1e41da7519ad7104a12b2a966db528594d0f408476413267"
+        },
+        {
+          "name": "IMG_2277.JPG",
+          "camera_id": "IMG_2277",
+          "image": "data/inpaint360/garden_toys/images/IMG_2277.JPG",
+          "image_SHA256": "ef25311ea49e20099d34ddb2487be3c4fa72047a60b5a83f77ed7b5a8d9a59b5",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2277.png",
+          "mask_SHA256": "b0b7ab0101b6f6d51fff94047a96b07d40d3f219aec8972b2cc86a11071332ba"
+        },
+        {
+          "name": "IMG_2278.JPG",
+          "camera_id": "IMG_2278",
+          "image": "data/inpaint360/garden_toys/images/IMG_2278.JPG",
+          "image_SHA256": "45fbc6c33d9b5399753f04f97d500f96461711c492b5c21de4400884efc84d16",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2278.png",
+          "mask_SHA256": "fc119931b5e985da88e8bafdf9223e00baf798c07eb7ef84df9b551deb8f4970"
+        },
+        {
+          "name": "IMG_2279.JPG",
+          "camera_id": "IMG_2279",
+          "image": "data/inpaint360/garden_toys/images/IMG_2279.JPG",
+          "image_SHA256": "36d3728c3df7d96b648313457e122216d3e651da3e361b1a7a4e5ab4e0ba4122",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2279.png",
+          "mask_SHA256": "59d7892fd1d7fb500082187cb5f68cd376223683a4ec5451dc9cd61439a2f7b1"
+        },
+        {
+          "name": "IMG_2280.JPG",
+          "camera_id": "IMG_2280",
+          "image": "data/inpaint360/garden_toys/images/IMG_2280.JPG",
+          "image_SHA256": "5e9067278ad4437c6ff4e28ef9adee4a8e8b7c15d6a2f6a3bdd779b31816fddb",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2280.png",
+          "mask_SHA256": "0afc038cb166b00f136d1686a1680a0a742b15905686de482312d47cecadabe9"
+        },
+        {
+          "name": "IMG_2281.JPG",
+          "camera_id": "IMG_2281",
+          "image": "data/inpaint360/garden_toys/images/IMG_2281.JPG",
+          "image_SHA256": "ac80c197075d8a0a3ed0f8dec26c799ff178c3ad1e2f20724c5d802e8ea35a85",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2281.png",
+          "mask_SHA256": "1318df9024c47970ea9afce1f68a7a9989761be4875675494234d1f26d8026ae"
+        },
+        {
+          "name": "IMG_2282.JPG",
+          "camera_id": "IMG_2282",
+          "image": "data/inpaint360/garden_toys/images/IMG_2282.JPG",
+          "image_SHA256": "38e4773eaad8e9650bc05c0a12aa2b9720cd7c597bff91f062044207e0b949c0",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2282.png",
+          "mask_SHA256": "cfa0f7cc89f83ff34d54b709e8d0e51e4128245a4da93e4e97f101b1244dde53"
+        },
+        {
+          "name": "IMG_2283.JPG",
+          "camera_id": "IMG_2283",
+          "image": "data/inpaint360/garden_toys/images/IMG_2283.JPG",
+          "image_SHA256": "71717a27d2aa0fb63857b6836e7e491e1437abbce0cd87e5dacbb49a77ef71ac",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2283.png",
+          "mask_SHA256": "746137a1bfb3976f92664bf3b701f59631d838b63cbabe3fc28fe59c1674c842"
+        },
+        {
+          "name": "IMG_2284.JPG",
+          "camera_id": "IMG_2284",
+          "image": "data/inpaint360/garden_toys/images/IMG_2284.JPG",
+          "image_SHA256": "43ab2125f587771a50c34d9a4a6a0425c9ed664a19a8a898b636a407c4800739",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2284.png",
+          "mask_SHA256": "1a9cabb4b66d1342e1c1fe2bd4c93cfe26934470a97972674c7a97d76393e29d"
+        },
+        {
+          "name": "IMG_2285.JPG",
+          "camera_id": "IMG_2285",
+          "image": "data/inpaint360/garden_toys/images/IMG_2285.JPG",
+          "image_SHA256": "4e2c6f0948561b3284d1d0e37d79027110b0a35a99a6f3a65a44fe8302005c42",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2285.png",
+          "mask_SHA256": "cbf3948745d40a196eb33b74af1fa18ab0f83731b73a3612312fd1d7032aecee"
+        },
+        {
+          "name": "IMG_2286.JPG",
+          "camera_id": "IMG_2286",
+          "image": "data/inpaint360/garden_toys/images/IMG_2286.JPG",
+          "image_SHA256": "4d827e00bff3b43e445d404dbb6dbae0651748c0829d223db31c5bd5f31a6460",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2286.png",
+          "mask_SHA256": "70bdc0d6457485ff09b946dcd1dcc2b2f485b0c06452d621e2f4d3d779bcc870"
+        },
+        {
+          "name": "IMG_2287.JPG",
+          "camera_id": "IMG_2287",
+          "image": "data/inpaint360/garden_toys/images/IMG_2287.JPG",
+          "image_SHA256": "6df8b45e15d9796401b9c24f1b365bc2e3457d243b94927f9f26c649a828047b",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2287.png",
+          "mask_SHA256": "0567a7b7ffff9c7b9f26c0270edf134f605196721e4dc2d9f84612f92c0d5c56"
+        },
+        {
+          "name": "IMG_2288.JPG",
+          "camera_id": "IMG_2288",
+          "image": "data/inpaint360/garden_toys/images/IMG_2288.JPG",
+          "image_SHA256": "97ca4721d453b105a90257b01eac50e5eb9638905d472652ffdcfed855d76e31",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2288.png",
+          "mask_SHA256": "5ae86f69ac53593c426022a03697b99f628ad751d85ac477cb454eb839dbb4ab"
+        },
+        {
+          "name": "IMG_2289.JPG",
+          "camera_id": "IMG_2289",
+          "image": "data/inpaint360/garden_toys/images/IMG_2289.JPG",
+          "image_SHA256": "db9145536d92e68c87b8f849a6aa4702175add74a52498df8d5df6e4b6e609e6",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2289.png",
+          "mask_SHA256": "56440e849e1707f1ba91423f1820e7cc917077759039e0cd18dcc8da4f5afd30"
+        },
+        {
+          "name": "IMG_2290.JPG",
+          "camera_id": "IMG_2290",
+          "image": "data/inpaint360/garden_toys/images/IMG_2290.JPG",
+          "image_SHA256": "e432cba6852c68ad5c1c45aa5c97503508805bd97bef4930075ba87eba769aa1",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2290.png",
+          "mask_SHA256": "91c99649833fd284f47e0dfd93c4e05f5996eda64bb764b234367bba8b2be6f8"
+        },
+        {
+          "name": "IMG_2291.JPG",
+          "camera_id": "IMG_2291",
+          "image": "data/inpaint360/garden_toys/images/IMG_2291.JPG",
+          "image_SHA256": "53f860cec5a10aaa2bbf13ac2e46a03f43374fcf153ae10f079a37548849e463",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2291.png",
+          "mask_SHA256": "42d984a45cd25bc21be8c0b7c2447cc7f3f656c773212ef2dda0061ecd98e030"
+        },
+        {
+          "name": "IMG_2292.JPG",
+          "camera_id": "IMG_2292",
+          "image": "data/inpaint360/garden_toys/images/IMG_2292.JPG",
+          "image_SHA256": "c20e6601a39ed039bdebb4102f99e4e5f9238229ab275a5ae8b75d48de313717",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2292.png",
+          "mask_SHA256": "19aba514f6daca6c1fc600f560166920c65107dd01b0835911e5a54d928c6bb5"
+        },
+        {
+          "name": "IMG_2293.JPG",
+          "camera_id": "IMG_2293",
+          "image": "data/inpaint360/garden_toys/images/IMG_2293.JPG",
+          "image_SHA256": "4e28bdfc740e60e63d80ac44dacc48741524c8ec7d5c6deb803e7fb7ef0902ae",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2293.png",
+          "mask_SHA256": "0342ecab29b3938949cb82515583ef70743370c08ea08feebc3c2c022fdcd8ae"
+        },
+        {
+          "name": "IMG_2294.JPG",
+          "camera_id": "IMG_2294",
+          "image": "data/inpaint360/garden_toys/images/IMG_2294.JPG",
+          "image_SHA256": "60d4cb714473649f47ed90953727a268d99327e057d4b9bbc801f667dbf55a55",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2294.png",
+          "mask_SHA256": "673449cced392579034037da3f0a4cc889b2b00f153e207b2cc9d638641f7e72"
+        },
+        {
+          "name": "IMG_2295.JPG",
+          "camera_id": "IMG_2295",
+          "image": "data/inpaint360/garden_toys/images/IMG_2295.JPG",
+          "image_SHA256": "b50291fc8a0470f370dc8fa31578da040ce6670c4dafd6c7d52f03ecc550caa5",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2295.png",
+          "mask_SHA256": "32ce074d54a73cfc0c0c68e6cc18ffaa0406a7ad7e6305686d7612665dce6d1a"
+        },
+        {
+          "name": "IMG_2296.JPG",
+          "camera_id": "IMG_2296",
+          "image": "data/inpaint360/garden_toys/images/IMG_2296.JPG",
+          "image_SHA256": "40fa93108387f03e9068a28a16f55738ad8a387bfb0ecb2f8f474436dc4162ad",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2296.png",
+          "mask_SHA256": "01f1cbbb5bb678a143b1c278e50fe944657a2d731c2371709652e77ce6cd2a84"
+        },
+        {
+          "name": "IMG_2297.JPG",
+          "camera_id": "IMG_2297",
+          "image": "data/inpaint360/garden_toys/images/IMG_2297.JPG",
+          "image_SHA256": "a96f6b6513e3a138fc53efcb82ae81c64706c6386b6597aa030d202a3a5454b2",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2297.png",
+          "mask_SHA256": "d56a517f8ce240659d47107c0eb9e7ef97737a9fd0748905a6368f5828c6a2ed"
+        },
+        {
+          "name": "IMG_2298.JPG",
+          "camera_id": "IMG_2298",
+          "image": "data/inpaint360/garden_toys/images/IMG_2298.JPG",
+          "image_SHA256": "c2a3d6c19a3a4243f46f7ba656b0d6750c7884a88fea5fec29de2a99c40a1075",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2298.png",
+          "mask_SHA256": "074aa66411b30cb5e35d44233cabacb7524590517b27c6ac990fd642d0173df9"
+        },
+        {
+          "name": "IMG_2299.JPG",
+          "camera_id": "IMG_2299",
+          "image": "data/inpaint360/garden_toys/images/IMG_2299.JPG",
+          "image_SHA256": "566b509d6c603fb7895cbf905e509586071610a8029fdac253ab0962985bbb6d",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2299.png",
+          "mask_SHA256": "368b47d9a04f28065a0927fb79998dd6e4193fe8f2938dbe146e23707dad15cc"
+        },
+        {
+          "name": "IMG_2300.JPG",
+          "camera_id": "IMG_2300",
+          "image": "data/inpaint360/garden_toys/images/IMG_2300.JPG",
+          "image_SHA256": "f0bc8454cda5de7d356b5b5b10a5d1f160c0188f19fb7b78dd3fc5b2a4a13f39",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2300.png",
+          "mask_SHA256": "193efe3f171fee55dc581bdc1fd89bf06a5ae7a8cc95a8df4f3db264713fa136"
+        },
+        {
+          "name": "IMG_2301.JPG",
+          "camera_id": "IMG_2301",
+          "image": "data/inpaint360/garden_toys/images/IMG_2301.JPG",
+          "image_SHA256": "146b5a18f09a906a6c4387fb14cca26f553bf26227220ab86135515d1ac8ca72",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2301.png",
+          "mask_SHA256": "ee181df1278978e7ad025db2d2c29ec1a3212355ff2089f8a212da2a5561c2df"
+        },
+        {
+          "name": "IMG_2302.JPG",
+          "camera_id": "IMG_2302",
+          "image": "data/inpaint360/garden_toys/images/IMG_2302.JPG",
+          "image_SHA256": "a6ef1269ae3f2590c8a47592468da65004551927c4f6a7a63a28742f1ad24eff",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2302.png",
+          "mask_SHA256": "0f7df583792d5314f8b3fdc461c0106ec055c3647c22f12563e9bc9628ac4b31"
+        },
+        {
+          "name": "IMG_2303.JPG",
+          "camera_id": "IMG_2303",
+          "image": "data/inpaint360/garden_toys/images/IMG_2303.JPG",
+          "image_SHA256": "cd96a885db16233318c901292adc1a364910a31f4cd22c5689a8ddc63b3e35c9",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2303.png",
+          "mask_SHA256": "643488ed4e2226d9ec0d4e61064a6a0d1db506fc301e7cb70588e9741884e1e3"
+        },
+        {
+          "name": "IMG_2304.JPG",
+          "camera_id": "IMG_2304",
+          "image": "data/inpaint360/garden_toys/images/IMG_2304.JPG",
+          "image_SHA256": "e4af591273efca61a3740c5a46718cae3ed4f8c9e9fea928c7e5164504ffd7ef",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2304.png",
+          "mask_SHA256": "e8abcb515457a5068002731b7a86577fca0a45a3cdc72b741afa02ee46a90847"
+        },
+        {
+          "name": "IMG_2305.JPG",
+          "camera_id": "IMG_2305",
+          "image": "data/inpaint360/garden_toys/images/IMG_2305.JPG",
+          "image_SHA256": "b561a295a1bbdc076878c16f19215348b493ee56256fd7eb823acb13d45907db",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2305.png",
+          "mask_SHA256": "b41840d10fa1386a39bd8b0d2e434a9438f2ba0a0be62dbf040fae6156b0f521"
+        },
+        {
+          "name": "IMG_2306.JPG",
+          "camera_id": "IMG_2306",
+          "image": "data/inpaint360/garden_toys/images/IMG_2306.JPG",
+          "image_SHA256": "dfc5a2731a5dee35ddef3a85152fb30c9afd832254674914c63eae64ef3ccd12",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2306.png",
+          "mask_SHA256": "c6bcf040873764647deb976d318f899f51dff60189e3f636a26d355fb2f0444c"
+        },
+        {
+          "name": "IMG_2307.JPG",
+          "camera_id": "IMG_2307",
+          "image": "data/inpaint360/garden_toys/images/IMG_2307.JPG",
+          "image_SHA256": "a07c73d76ae5a5b0919f33ca00da0d15dd84a726c3f7a7983bf5612306815ba6",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2307.png",
+          "mask_SHA256": "71a7a0ceb9714337a70c4e3b77bc610d82c6c45d827c0c17ded1b4329872ba5a"
+        },
+        {
+          "name": "IMG_2308.JPG",
+          "camera_id": "IMG_2308",
+          "image": "data/inpaint360/garden_toys/images/IMG_2308.JPG",
+          "image_SHA256": "2dfa336d515c68074423cb04ffbddeb075797a4a0db1b74275afa3b9dee9b058",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2308.png",
+          "mask_SHA256": "0778afdf128aa129c150485211666ec14b33b000ae7ebf45f779d9b245c2c2c2"
+        },
+        {
+          "name": "IMG_2309.JPG",
+          "camera_id": "IMG_2309",
+          "image": "data/inpaint360/garden_toys/images/IMG_2309.JPG",
+          "image_SHA256": "0509e8f0227d14edfa1f11439edb5a7385f2306726544b8ae412b09a73062a22",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2309.png",
+          "mask_SHA256": "df3b42ac6ad3890d34c927bd92b93da49b34d8f777339df9600fdf29fda06545"
+        },
+        {
+          "name": "IMG_2310.JPG",
+          "camera_id": "IMG_2310",
+          "image": "data/inpaint360/garden_toys/images/IMG_2310.JPG",
+          "image_SHA256": "13e620ad398942253f88ef7eeca321d3fe4cb0c5dc5c3bd48dfb8128ac13cc44",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2310.png",
+          "mask_SHA256": "5209b826ba519aee75c4412efbb65268c621473f36e6ccdf304202b1bd1369a2"
+        },
+        {
+          "name": "IMG_2311.JPG",
+          "camera_id": "IMG_2311",
+          "image": "data/inpaint360/garden_toys/images/IMG_2311.JPG",
+          "image_SHA256": "ce615fab9df50411b7a1c5d5db2a18470c7beacd0f0fb67fb7d38183310e910d",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2311.png",
+          "mask_SHA256": "bec1b75f374220b8e4b4594a388043a7b59d2f80b3c01b925f51aad34ece016b"
+        },
+        {
+          "name": "IMG_2312.JPG",
+          "camera_id": "IMG_2312",
+          "image": "data/inpaint360/garden_toys/images/IMG_2312.JPG",
+          "image_SHA256": "3862c3a3633f70b467991946cc3b3a47f45141265903189ff5fb8f8e643cf8ea",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2312.png",
+          "mask_SHA256": "dc9a3a48aba11f9dddfd203e572e028e0eacdd79c2abad4a897b4f1daaf3f7ac"
+        },
+        {
+          "name": "IMG_2313.JPG",
+          "camera_id": "IMG_2313",
+          "image": "data/inpaint360/garden_toys/images/IMG_2313.JPG",
+          "image_SHA256": "058a601e1f781f585d84ef77468a8223578dac3753ea6310f7baf376cdb6540c",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2313.png",
+          "mask_SHA256": "eb2c89a6a01a775e0323a8d261cb7f16de4ec8716a113c3c8e4cbd421aa825d5"
+        },
+        {
+          "name": "IMG_2314.JPG",
+          "camera_id": "IMG_2314",
+          "image": "data/inpaint360/garden_toys/images/IMG_2314.JPG",
+          "image_SHA256": "853e0a730a378f5bca6a702de2b154ca3bbfb06517e9a8aa956b567ecb936802",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2314.png",
+          "mask_SHA256": "80921bea81ab09954f6b82ad833da64d5e87997d826be59322085127e7c82be2"
+        },
+        {
+          "name": "IMG_2315.JPG",
+          "camera_id": "IMG_2315",
+          "image": "data/inpaint360/garden_toys/images/IMG_2315.JPG",
+          "image_SHA256": "1a600f9c24ae6da8d5e306906998987eaf7e8267d2c7a3afff87dd8dfe814ae1",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2315.png",
+          "mask_SHA256": "417a535e4c2635e9eb171cceb8387ac25ea27fcf7d6213e7e007ab79fb62fcc9"
+        },
+        {
+          "name": "IMG_2316.JPG",
+          "camera_id": "IMG_2316",
+          "image": "data/inpaint360/garden_toys/images/IMG_2316.JPG",
+          "image_SHA256": "6ae28b586cb1bf75bed36d128274ca238ea5e8f7837e7dc650d11488e2d4c07c",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2316.png",
+          "mask_SHA256": "5629248fca440c50761b3df5f201e77bbe56c1e9f487242825addf0e2acd70de"
+        },
+        {
+          "name": "IMG_2317.JPG",
+          "camera_id": "IMG_2317",
+          "image": "data/inpaint360/garden_toys/images/IMG_2317.JPG",
+          "image_SHA256": "ca5cb23f5400e62745bbfe1786c249622136d58bcdbe2fe0d8065c15574cdd1b",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2317.png",
+          "mask_SHA256": "b8521acf118678311c52613d5be353998c1fbeac0aa80676842134115a72808d"
+        },
+        {
+          "name": "IMG_2318.JPG",
+          "camera_id": "IMG_2318",
+          "image": "data/inpaint360/garden_toys/images/IMG_2318.JPG",
+          "image_SHA256": "f28254a97ad83f1e9d399b8b3f12d8ca334120a23274aded98fe24c54093fa0a",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2318.png",
+          "mask_SHA256": "aced1937795a5d292fdafd0b64bdb643bd57d66bfe3da24f6d0c6d036172cb2e"
+        },
+        {
+          "name": "IMG_2319.JPG",
+          "camera_id": "IMG_2319",
+          "image": "data/inpaint360/garden_toys/images/IMG_2319.JPG",
+          "image_SHA256": "585021cf7255903b65d8787debea873851aa7377a7e9853197060f0c155fe4e4",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2319.png",
+          "mask_SHA256": "f8c32efd1cd49f1a993474a16fe0fa0005bd81e5cf17c6e0ab9c8a41f4e12e03"
+        },
+        {
+          "name": "IMG_2320.JPG",
+          "camera_id": "IMG_2320",
+          "image": "data/inpaint360/garden_toys/images/IMG_2320.JPG",
+          "image_SHA256": "770746355bd240530b6aefb27f7802b1e7a98fd95f9f1de7aa2f3a69e7c4b6ac",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2320.png",
+          "mask_SHA256": "c2d34373b2bac3614de7da5c522763783b208ec9bc0f98d88c1056a6cd741b05"
+        },
+        {
+          "name": "IMG_2321.JPG",
+          "camera_id": "IMG_2321",
+          "image": "data/inpaint360/garden_toys/images/IMG_2321.JPG",
+          "image_SHA256": "604439ac1f265a9b0f60c8232c4336f26207fdac7965f800e834e3d58d104292",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2321.png",
+          "mask_SHA256": "626e3fc08708ba2857a0f06d6103234d0830c52a4b4536a9324f241eff9d598a"
+        },
+        {
+          "name": "IMG_2322.JPG",
+          "camera_id": "IMG_2322",
+          "image": "data/inpaint360/garden_toys/images/IMG_2322.JPG",
+          "image_SHA256": "777c82c74a8b9a2bde2e191ee6f23ff26f1d4a6a92908fb4bfea273808e4d8e4",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2322.png",
+          "mask_SHA256": "09c78d1bf7bab8c07ba2c85973fed48b46f998122b17654ec863e52b7ddbd8d7"
+        },
+        {
+          "name": "IMG_2323.JPG",
+          "camera_id": "IMG_2323",
+          "image": "data/inpaint360/garden_toys/images/IMG_2323.JPG",
+          "image_SHA256": "319ec6cc0bacecd087caa974d8c41391404e428f5406a4f652c23087f3a2106f",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2323.png",
+          "mask_SHA256": "292c5a6d3109bc92a0fdbcd67d60e777729c7be8656cfd018b0f0d766f69e45b"
+        },
+        {
+          "name": "IMG_2324.JPG",
+          "camera_id": "IMG_2324",
+          "image": "data/inpaint360/garden_toys/images/IMG_2324.JPG",
+          "image_SHA256": "2038352bb4125a9a0e1686c195f7aeb21867e23ba96da921618ff2ff6a84da43",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2324.png",
+          "mask_SHA256": "d4b455d675c347eade5a9dafece23d3557a9455d5e122df47680a82f7845e0c2"
+        },
+        {
+          "name": "IMG_2325.JPG",
+          "camera_id": "IMG_2325",
+          "image": "data/inpaint360/garden_toys/images/IMG_2325.JPG",
+          "image_SHA256": "6ad6f2a16dce6a4177a2981b167a94d07a9edb3a59d7d3c06500fcb77a308a2f",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2325.png",
+          "mask_SHA256": "36bd492b66e908a12a88e6afd063de28ee251ceb1246a1b25abbf51347d77303"
+        },
+        {
+          "name": "IMG_2326.JPG",
+          "camera_id": "IMG_2326",
+          "image": "data/inpaint360/garden_toys/images/IMG_2326.JPG",
+          "image_SHA256": "9a1f4679795654ef8047cb8e991ef4e2e79df8d54fbf020c1769722e2f31ea33",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2326.png",
+          "mask_SHA256": "a569a4ac5a8a070e9a38a7a5f995f5139180996a1e2d0ce334cddcba82292100"
+        },
+        {
+          "name": "IMG_2327.JPG",
+          "camera_id": "IMG_2327",
+          "image": "data/inpaint360/garden_toys/images/IMG_2327.JPG",
+          "image_SHA256": "f29cdfcf29c6b6e3b7f70a8a4403c905d91dc9bca90334268d2cc7508d8d4aa6",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2327.png",
+          "mask_SHA256": "3c251b0e5b62eb1d2bfeea3256662b7fe6af7e831038bb768a839b09a13c2153"
+        },
+        {
+          "name": "IMG_2328.JPG",
+          "camera_id": "IMG_2328",
+          "image": "data/inpaint360/garden_toys/images/IMG_2328.JPG",
+          "image_SHA256": "fb8ab3d99d07d608892778eed476df2c29e8114c7ea6715b4d946887c441d9a1",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2328.png",
+          "mask_SHA256": "bb1c21055b615e83326bea384d8eda48fe0bf164f5bd5dcab7878c1e2b5ec63d"
+        },
+        {
+          "name": "IMG_2329.JPG",
+          "camera_id": "IMG_2329",
+          "image": "data/inpaint360/garden_toys/images/IMG_2329.JPG",
+          "image_SHA256": "288974e7e463b2258e368dc345c0d205f617cd1c17af629e59f5500a0e1ea7dc",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2329.png",
+          "mask_SHA256": "cc4d8115ba7c7e39f49c3a61ed92c5d7c06c53e5e8e5de77b7968b0455a70bef"
+        },
+        {
+          "name": "IMG_2330.JPG",
+          "camera_id": "IMG_2330",
+          "image": "data/inpaint360/garden_toys/images/IMG_2330.JPG",
+          "image_SHA256": "7b297a4ca5b0a0c5f7ed4350e6f1c07a868620d3b2fb8ef2e473e03615881e28",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2330.png",
+          "mask_SHA256": "e2c25a4a03e94821ab825ac37869cc17294ace345d9abf1fff50f1dfb621d92b"
+        },
+        {
+          "name": "IMG_2331.JPG",
+          "camera_id": "IMG_2331",
+          "image": "data/inpaint360/garden_toys/images/IMG_2331.JPG",
+          "image_SHA256": "94f4f1dc81b025d3a0187140dcff333eec04598766c1ef2bc166e400ff963947",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2331.png",
+          "mask_SHA256": "c7fbfcce5a4d4b5126a06c11717ff0a31b90fc02e8fd1b937107f7561d146701"
+        },
+        {
+          "name": "IMG_2332.JPG",
+          "camera_id": "IMG_2332",
+          "image": "data/inpaint360/garden_toys/images/IMG_2332.JPG",
+          "image_SHA256": "1765514a8e28f054cf1bbac17f797c3b7c7974f96649fec0c7fb04390e4f7c46",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2332.png",
+          "mask_SHA256": "d95fd0296b7e1ef82a62046768c7a85fb44e4c7acf06d8ff55c8f2f9b50405f2"
+        },
+        {
+          "name": "IMG_2333.JPG",
+          "camera_id": "IMG_2333",
+          "image": "data/inpaint360/garden_toys/images/IMG_2333.JPG",
+          "image_SHA256": "85f71c6fda81ae073fbf0986db1cff74ad6221e7f75d5fc27f8eca504965be22",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2333.png",
+          "mask_SHA256": "b4533e4a091f5d0fc7d0c343570968d68265cc53553776c3e4a1b24605251052"
+        },
+        {
+          "name": "IMG_2334.JPG",
+          "camera_id": "IMG_2334",
+          "image": "data/inpaint360/garden_toys/images/IMG_2334.JPG",
+          "image_SHA256": "85503f8cda2fa33a554bfdc2c47dc42b7a0045b04767c5d525211314dcbc01f7",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2334.png",
+          "mask_SHA256": "1e5da237038e054b3ec8f9dc6bbca228492821824ff0614033649e9e282e14da"
+        },
+        {
+          "name": "IMG_2335.JPG",
+          "camera_id": "IMG_2335",
+          "image": "data/inpaint360/garden_toys/images/IMG_2335.JPG",
+          "image_SHA256": "21480822cae6f1e833b2eadbb3d9899391bdd8d61f44d7cf51601d23ed2a1d92",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2335.png",
+          "mask_SHA256": "a082d919f4fd634bba9360da0b9a3348f6e03faa7d6827ba24818fdf22039fdd"
+        },
+        {
+          "name": "IMG_2336.JPG",
+          "camera_id": "IMG_2336",
+          "image": "data/inpaint360/garden_toys/images/IMG_2336.JPG",
+          "image_SHA256": "b708c080a816d9507a7ed92e506237d25f91107eed218b6ffc71ba79083e092a",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2336.png",
+          "mask_SHA256": "10bfc0ac2376f54bb10deb6d7dca9f41ad0a52674732116e8ad699daa243e75f"
+        },
+        {
+          "name": "IMG_2337.JPG",
+          "camera_id": "IMG_2337",
+          "image": "data/inpaint360/garden_toys/images/IMG_2337.JPG",
+          "image_SHA256": "93a84bbad4204d0ba1d77ef5c7944035a9390fff5a6dd1b3cdc680a6295773ea",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2337.png",
+          "mask_SHA256": "1591471258be2a2629f9c260220abbcae86fe46cc8f1e451648d3a8609e904a7"
+        },
+        {
+          "name": "IMG_2338.JPG",
+          "camera_id": "IMG_2338",
+          "image": "data/inpaint360/garden_toys/images/IMG_2338.JPG",
+          "image_SHA256": "6ba28472da17f09f96e0925d737a80722b88d13db3d123c956a4b1d2664dafe1",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2338.png",
+          "mask_SHA256": "d08a81cf5255d15feac4fb6fb2b8ee23ad3dc41b8b6236746a16808159b6ad72"
+        },
+        {
+          "name": "IMG_2339.JPG",
+          "camera_id": "IMG_2339",
+          "image": "data/inpaint360/garden_toys/images/IMG_2339.JPG",
+          "image_SHA256": "7f35f492dddc422b0b6e8a36f397583d943fb62d2489ef07abccb44dcbb2a8e9",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2339.png",
+          "mask_SHA256": "55f8b01072dcdc503b1bbb08df114916006b90bb6ff201e5c63527d6c8f7362a"
+        },
+        {
+          "name": "IMG_2340.JPG",
+          "camera_id": "IMG_2340",
+          "image": "data/inpaint360/garden_toys/images/IMG_2340.JPG",
+          "image_SHA256": "5c9f7d9895ff137777197fa6a345d8a4efa14100bbdd92ec92c75c4f68efc863",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2340.png",
+          "mask_SHA256": "df6f40356b77fd882daf0710f9025ef85e32a31668e614cf168adbfef938de13"
+        },
+        {
+          "name": "IMG_2341.JPG",
+          "camera_id": "IMG_2341",
+          "image": "data/inpaint360/garden_toys/images/IMG_2341.JPG",
+          "image_SHA256": "955b2e978cfeb06ab8863115b9268a6ca92bc5b61c4ffc9755b1c3ad75d49e6d",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2341.png",
+          "mask_SHA256": "1d6df1b84b34f7ef587fa3aa94c39087dce72a24047b9d383c315aabe20a868c"
+        },
+        {
+          "name": "IMG_2342.JPG",
+          "camera_id": "IMG_2342",
+          "image": "data/inpaint360/garden_toys/images/IMG_2342.JPG",
+          "image_SHA256": "de56740b2cdde812d359d46b9a7d1554e947f43d95dc31121574dcf7070b311e",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2342.png",
+          "mask_SHA256": "c55e8f22e17fb68c0f2e8f409f6454a4cf36c2f4e637894b87cb2e204a15a8e1"
+        },
+        {
+          "name": "IMG_2343.JPG",
+          "camera_id": "IMG_2343",
+          "image": "data/inpaint360/garden_toys/images/IMG_2343.JPG",
+          "image_SHA256": "aa6be35298e0cf01fd7f198f37eac462485be0247a070bf7a4c765f9ae330975",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2343.png",
+          "mask_SHA256": "d8c2b5cf31f64666efa13f3ccbd618ed02e55ac00d5babe7e8ab5b8745ccb099"
+        },
+        {
+          "name": "IMG_2344.JPG",
+          "camera_id": "IMG_2344",
+          "image": "data/inpaint360/garden_toys/images/IMG_2344.JPG",
+          "image_SHA256": "1cda82c2d7c577e6a465e157cb3f9121e20fca164a2f287395587c6f9557b55f",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2344.png",
+          "mask_SHA256": "b857c784ab951f636d799967401c9364915c6c0dfabebecbe7f36c00bdf31070"
+        },
+        {
+          "name": "IMG_2345.JPG",
+          "camera_id": "IMG_2345",
+          "image": "data/inpaint360/garden_toys/images/IMG_2345.JPG",
+          "image_SHA256": "072ca29fc13a9ff04e66da74073e8b3d34df9f24b4fe27e33a4885fe5f7a175f",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2345.png",
+          "mask_SHA256": "79374ab5eb7e02e68c8ef32dd9d4290eb78962fdfad09c53943f78e6c0cf8466"
+        },
+        {
+          "name": "IMG_2346.JPG",
+          "camera_id": "IMG_2346",
+          "image": "data/inpaint360/garden_toys/images/IMG_2346.JPG",
+          "image_SHA256": "eaea591fb304b704345bcf45677bfce814d3491335eb4415ce266849e6c9f10b",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2346.png",
+          "mask_SHA256": "74e68ce033e5ea46aa6ad13426f8514a922811ef6ebbfb57afcaa262627414b8"
+        },
+        {
+          "name": "IMG_2347.JPG",
+          "camera_id": "IMG_2347",
+          "image": "data/inpaint360/garden_toys/images/IMG_2347.JPG",
+          "image_SHA256": "475ce7fbcade83fd16ac3e2132cb762fb4c0660e2d24a0ae84ec7e2c39180a94",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2347.png",
+          "mask_SHA256": "8c7de6c87d81a74908dc359c9b184911ada6e92e9b3156824a2a68262455be89"
+        },
+        {
+          "name": "IMG_2348.JPG",
+          "camera_id": "IMG_2348",
+          "image": "data/inpaint360/garden_toys/images/IMG_2348.JPG",
+          "image_SHA256": "1a8f3b2317f6425c4ca37005867b8cee94aff2340015cd9fffb947af45766820",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2348.png",
+          "mask_SHA256": "7ff2a0c8a28816e06a3f398a57b7bedef33b54a6bed47821f304e0ee0f4d40cf"
+        },
+        {
+          "name": "IMG_2349.JPG",
+          "camera_id": "IMG_2349",
+          "image": "data/inpaint360/garden_toys/images/IMG_2349.JPG",
+          "image_SHA256": "55183d4027c31106e208be70df899969f412fe49072def0906fecddc59faee19",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2349.png",
+          "mask_SHA256": "4a6e4a25171550dba8b3cd277688d8364fca4e898580d10ae9e6923dc76b82e8"
+        },
+        {
+          "name": "IMG_2350.JPG",
+          "camera_id": "IMG_2350",
+          "image": "data/inpaint360/garden_toys/images/IMG_2350.JPG",
+          "image_SHA256": "2222164916a114175dfec418c03c028816c73b1a98dedc903404836d0233c8bf",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2350.png",
+          "mask_SHA256": "fe60d32b565f883785a42a333312897725b750c7046eb455b454d2e2ea9f3186"
+        },
+        {
+          "name": "IMG_2351.JPG",
+          "camera_id": "IMG_2351",
+          "image": "data/inpaint360/garden_toys/images/IMG_2351.JPG",
+          "image_SHA256": "427713f708780fb758d3dd4bcc2a8ffa50a12164235c9888ffe32eac77edcfa2",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2351.png",
+          "mask_SHA256": "7d48731e1eab3cdab399dceab899ec6a7c2feb982b32337156746ed800538f67"
+        },
+        {
+          "name": "IMG_2352.JPG",
+          "camera_id": "IMG_2352",
+          "image": "data/inpaint360/garden_toys/images/IMG_2352.JPG",
+          "image_SHA256": "5496855806d889285725311fcb6ed55c91d4af117db9b537fb6e2ca0c9a25bb6",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2352.png",
+          "mask_SHA256": "79bb37a23bf6e3d006d2792b84449197584276fe0b4b9c3419641486adf7ed5b"
+        },
+        {
+          "name": "IMG_2353.JPG",
+          "camera_id": "IMG_2353",
+          "image": "data/inpaint360/garden_toys/images/IMG_2353.JPG",
+          "image_SHA256": "f6caaf1a2d9f66cba5fb2dc2882365649eb4b861ed97a93dfe8ad58dd3e76334",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2353.png",
+          "mask_SHA256": "f91232eb305fcd01e4a5cf295755dd58e1c24aec8dcde1fd02ce4de6c9c6d58c"
+        },
+        {
+          "name": "IMG_2354.JPG",
+          "camera_id": "IMG_2354",
+          "image": "data/inpaint360/garden_toys/images/IMG_2354.JPG",
+          "image_SHA256": "ee48ed9b19a95df96d7881f5c05160ebea99babe7489de1aeb8a75df21e1f832",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2354.png",
+          "mask_SHA256": "bfc3593083d3deaec3e40335a3deab18c0737054d524faf64014389d6813728f"
+        },
+        {
+          "name": "IMG_2355.JPG",
+          "camera_id": "IMG_2355",
+          "image": "data/inpaint360/garden_toys/images/IMG_2355.JPG",
+          "image_SHA256": "dfce9b20f84989c98df00c035003ea2e7bc0babd2888a0b2b514d9c0219bd2c0",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2355.png",
+          "mask_SHA256": "3252fb260b528bb3805af1a883819e73b1de694d4693f4e58e40749201ae0856"
+        },
+        {
+          "name": "IMG_2356.JPG",
+          "camera_id": "IMG_2356",
+          "image": "data/inpaint360/garden_toys/images/IMG_2356.JPG",
+          "image_SHA256": "c8b4ffa905f5b25394e182e3e8ca0079a04eadcf806fef11c907cb7ea64ff8a1",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2356.png",
+          "mask_SHA256": "66f9f88e96dc43c21a0024569a96a7b3b187c7a1d6e43066087e36adfabdbd7b"
+        },
+        {
+          "name": "IMG_2357.JPG",
+          "camera_id": "IMG_2357",
+          "image": "data/inpaint360/garden_toys/images/IMG_2357.JPG",
+          "image_SHA256": "0349a51ec7e10dfca47988955fa7ab849b0a300b2eb390613495ebd26818592e",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2357.png",
+          "mask_SHA256": "572f26f8194fb2e94e134d1c9d101894a2001cfd5ad0c80db6edefd29a9753d5"
+        },
+        {
+          "name": "IMG_2358.JPG",
+          "camera_id": "IMG_2358",
+          "image": "data/inpaint360/garden_toys/images/IMG_2358.JPG",
+          "image_SHA256": "ad3cdcba628749c84dae3afeeb7a6cfb185a19d12acf4300276318320e464b0d",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2358.png",
+          "mask_SHA256": "d0c606d1ba86f3941eb3a0ffec0fe6913a9ed6194b4921807b73513e6e1db1ba"
+        },
+        {
+          "name": "IMG_2359.JPG",
+          "camera_id": "IMG_2359",
+          "image": "data/inpaint360/garden_toys/images/IMG_2359.JPG",
+          "image_SHA256": "a1595af5dd7a122def843df5a27a7726da4eba2a7d629dd58aa0f8e69628757c",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2359.png",
+          "mask_SHA256": "45f543c37c3b9b981464fb389a8387b89bd16c127081f80c430df10d23a9d483"
+        },
+        {
+          "name": "IMG_2360.JPG",
+          "camera_id": "IMG_2360",
+          "image": "data/inpaint360/garden_toys/images/IMG_2360.JPG",
+          "image_SHA256": "50d4fc405c4b67fd23c58ab3585e65740e79f8f8f23ccd7404533b4f26531bbc",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2360.png",
+          "mask_SHA256": "c3657fd949a86e1251681ee48c0608a6da2ca1b93df6e39c7e50c30df1536121"
+        },
+        {
+          "name": "IMG_2361.JPG",
+          "camera_id": "IMG_2361",
+          "image": "data/inpaint360/garden_toys/images/IMG_2361.JPG",
+          "image_SHA256": "a44d26d3cbd4400d7174918682982562644eac982922b0e118906a768bffb5b4",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2361.png",
+          "mask_SHA256": "e9a8982fca1e296b30320034e3c25dc34257f9b77d25fb57f8f9b69eb1b057e5"
+        },
+        {
+          "name": "IMG_2362.JPG",
+          "camera_id": "IMG_2362",
+          "image": "data/inpaint360/garden_toys/images/IMG_2362.JPG",
+          "image_SHA256": "dd14517065d307e27bf7ebe2cd26e7d75a5dd2526c6e8e95effaffbe4e52e606",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2362.png",
+          "mask_SHA256": "eb70bad3f52b86b4f8545782490be9105e3149df8da42aff1a1946b9d7c48e0f"
+        },
+        {
+          "name": "IMG_2363.JPG",
+          "camera_id": "IMG_2363",
+          "image": "data/inpaint360/garden_toys/images/IMG_2363.JPG",
+          "image_SHA256": "72bef0ab2777edaea142ea294e54cf0fda02642b3379e5077dba06ab7b6e7190",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2363.png",
+          "mask_SHA256": "90ece1de45841578d9f75b05035fe8404b88d49e0e4ea23fbfae71be793ee43d"
+        },
+        {
+          "name": "IMG_2364.JPG",
+          "camera_id": "IMG_2364",
+          "image": "data/inpaint360/garden_toys/images/IMG_2364.JPG",
+          "image_SHA256": "753eca0a5c0fcaa8fd637dd801dc854339963a0f585b27cbd0a2d91c8dd2f9c1",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2364.png",
+          "mask_SHA256": "843908d948b85d77e93f495b4512d3d08382b455c6ce01dda150b71fc810e5e2"
+        },
+        {
+          "name": "IMG_2365.JPG",
+          "camera_id": "IMG_2365",
+          "image": "data/inpaint360/garden_toys/images/IMG_2365.JPG",
+          "image_SHA256": "8349deb7c434ba52035090bdf2cc9f5c2b4cb5130a6a93fda614c5faf09ce0ad",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2365.png",
+          "mask_SHA256": "d244644b8c38b2b55e829cc07fa28096be1414d5f24af21711932f1481872c97"
+        },
+        {
+          "name": "IMG_2366.JPG",
+          "camera_id": "IMG_2366",
+          "image": "data/inpaint360/garden_toys/images/IMG_2366.JPG",
+          "image_SHA256": "0946a65e7ee3a75cb2852505de9dd9b58ab235ff585951b12a1e0a1212d0ebfc",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/IMG_2366.png",
+          "mask_SHA256": "df3b85b8fb526aee3234bf58272e8ef0a57f0073f5b22ee3d6e4265a95351648"
+        },
+        {
+          "name": "test_IMG_2367.JPG",
+          "camera_id": "test_IMG_2367",
+          "image": "data/inpaint360/garden_toys/images/test_IMG_2367.JPG",
+          "image_SHA256": "ffbd9343c2cf1d207c0733386749cfa482202ec304ec514ea246fe310c83e7de",
+          "mask": "historical_runs/Inpaint360_delete_E0E3_20261024_v1/scenes/garden_toys/data/mask/test_IMG_2367.png",
+          "mask_SHA256": "ba31fc138926baaadf3da14faf248c337a6674643032c4eedced15ccb0cf391f"
+        }
+      ],
+      "reference_SHA256": "ffbd9343c2cf1d207c0733386749cfa482202ec304ec514ea246fe310c83e7de",
+      "raw_image_count": 116,
+      "existing_scene_model_used": false
+    },
+    {
+      "original_receipt_SHA256": "07812eab900617c948290c1721f9aedcfa7f688aaee7013a5775bbbfe58752c2",
+      "complete": true,
+      "stage": "calibration",
+      "started_at": "2026-12-02T09:34:26.798824+00:00",
+      "ended_at": "2026-12-03T09:03:38.431224+00:00",
+      "wall_seconds": 84551.63216936588,
+      "commands": [
+        {
+          "argv": [
+            "colmap",
+            "feature_extractor",
+            "--database_path",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/calibration/database.db",
+            "--image_path",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/images",
+            "--ImageReader.camera_model",
+            "PINHOLE",
+            "--ImageReader.single_camera",
+            "1",
+            "--SiftExtraction.use_gpu",
+            "0",
+            "--SiftExtraction.num_threads",
+            "2",
+            "--SiftExtraction.max_image_size",
+            "1600",
+            "--SiftExtraction.max_num_features",
+            "8192"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+        },
+        {
+          "argv": [
+            "colmap",
+            "exhaustive_matcher",
+            "--database_path",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/calibration/database.db",
+            "--SiftMatching.use_gpu",
+            "0",
+            "--SiftMatching.num_threads",
+            "2"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+        },
+        {
+          "argv": [
+            "colmap",
+            "mapper",
+            "--database_path",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/calibration/database.db",
+            "--image_path",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/images",
+            "--output_path",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/calibration/models",
+            "--Mapper.num_threads",
+            "2",
+            "--Mapper.multiple_models",
+            "0",
+            "--Mapper.ba_global_max_num_iterations",
+            "50"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+        },
+        {
+          "argv": [
+            "historical_environment/env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/source_v1/GraftGS/tools/fresh_camera_check.py",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/sparse/0/cameras.bin": "57fad43d739f3c26a0a979fa3e5dfedf8e54aab3957d55cf055069155532fbc5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/sparse/0/images.bin": "dc74816d39fcf653e1da43e09320e7e74053622c11b4bae3e12057c91d1f087f",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/sparse/0/points3D.bin": "e3b286b2a793ec7671a94c17e39dc2c961f7ceffe9ccc5d9c158a1af7faf682a"
+      }
+    },
+    {
+      "original_receipt_SHA256": "895e25485c4de9f7f232aee0fcac69efe86990fdd8736719ebbd34084c3b640c",
+      "complete": true,
+      "stage": "initial",
+      "started_at": "2026-12-03T09:04:45.349937+00:00",
+      "ended_at": "2026-12-03T09:31:01.286662+00:00",
+      "wall_seconds": 1575.9365637348965,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/train.py",
+            "-s",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "-m",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--gt_idx",
+            "116",
+            "--train_gt",
+            "1",
+            "--resolution",
+            "2",
+            "--iterations",
+            "30000",
+            "--test_iterations",
+            "-1",
+            "--save_iterations",
+            "30000",
+            "--checkpoint_iterations",
+            "-1"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys/point_cloud/iteration_30000/point_cloud.ply": "57c44c4f126e6c416acb9c7b17863d1d8c7c1f5b10826aa3bb349b16fa251dff"
+      }
+    },
+    {
+      "original_receipt_SHA256": "00091f0e623c5230b2506be99c5beabdfa72769b3ba056b721e0c962b39f9a5a",
+      "complete": true,
+      "stage": "deletion",
+      "started_at": "2026-12-03T09:31:01.968092+00:00",
+      "ended_at": "2026-12-03T09:31:54.223147+00:00",
+      "wall_seconds": 52.25489587406628,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/train_decompose.py",
+            "-s",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "-m",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--train_gt",
+            "1",
+            "--gt_idx",
+            "116",
+            "--resolution",
+            "2",
+            "--load_iteration",
+            "30000",
+            "--iterations",
+            "301",
+            "--test_iterations",
+            "-1",
+            "--checkpoint_iterations",
+            "-1"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys/point_cloud/iteration_300/point_cloud.ply": "c35b0aeb31e986cb4a3c17c6e6f1c8b12efc24ec974cbc92c1a5d74ab2e73144",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys/center_coord.npy": "72a9ecdbc3352fce678ea46d788171292100f18ac02666cfa5a81994089df507",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys/obj_idx.npy": "22e1b25e8987aac6a0fba5ad5a23de4ddef02deab5779c89b3ef85456b166765"
+      }
+    },
+    {
+      "original_receipt_SHA256": "c8f8c6dbd0685821f2b013d91ad2ce6ef9fda1cec1bb039fe2e8d1592c1d1796",
+      "complete": true,
+      "stage": "deleted_depth",
+      "started_at": "2026-12-03T09:31:54.894573+00:00",
+      "ended_at": "2026-12-03T09:34:01.928630+00:00",
+      "wall_seconds": 127.0339147541672,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/render_depth.py",
+            "-s",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "-m",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--train_gt",
+            "1",
+            "--gt_idx",
+            "116",
+            "--resolution",
+            "2",
+            "--iteration",
+            "300",
+            "--skip_test"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys/train/ours_300/depth_npy/test_IMG_2367.npy": "864988243db7b803a7b33802bb820140f88a3206855680591b0e73a1694d96cc"
+      }
+    },
+    {
+      "original_receipt_SHA256": "cf999910187f5c5a85823707edc486e33290110b97a157f55c5f6d6ba58396ce",
+      "complete": true,
+      "stage": "depth_clouds",
+      "started_at": "2026-12-03T09:34:01.998058+00:00",
+      "ended_at": "2026-12-03T09:38:42.843581+00:00",
+      "wall_seconds": 280.84540526685305,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/make_ply_from_depth.py",
+            "-s",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "-m",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--train_gt",
+            "1",
+            "--gt_idx",
+            "116",
+            "--resolution",
+            "2",
+            "--ref_idx",
+            "115"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/ply_infer/test_IMG_2367_1.ply": "ac3820824b81114bf99804de6b540f8635b90d6d4159113fe4fa0e42060d49c4",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/ply_infer/test_IMG_2367_2.ply": "17c7119e982ac8b28af759c438d7862cf8a7fdc39c33a7aacc9d6dd9ba2c9b15",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/ply_infer/test_IMG_2367_3.ply": "d04aab7214c3b662a497a021de47e05500a4c0de879a86d02bacc6e48df99e0a",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/ply_infer/test_IMG_2367_4.ply": "68662ab1c6a8d2c2d543bddb3453a8e5ecf278950687822a4cdf7c8d1b7791d5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/ply_infer/test_IMG_2367_5.ply": "aa8bd677e0e6be1a3a9595d1c8b8df014ad4431f71a8d372bda4b01b39b53262",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/ply_mask_300/test_IMG_2367.ply": "ca571a0331b945f67592dd87b445e44f389f6b7740dec7906afe901f1d0d8890"
+      }
+    },
+    {
+      "original_receipt_SHA256": "70a67c87995f9222c2a63d02a9b6f969ccc2f10429cd67ff6344c7d3ca1e74d9",
+      "complete": true,
+      "stage": "pointmae_train",
+      "started_at": "2026-12-03T09:38:43.042550+00:00",
+      "ended_at": "2026-12-03T09:46:59.416500+00:00",
+      "wall_seconds": 496.3738196019549,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/Point-MAE/main.py",
+            "--config",
+            "cfgs/custom.yaml",
+            "--start_ckpts",
+            "pretrain.pth",
+            "--exp_name",
+            "fresh",
+            "--scene",
+            "garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--epoch",
+            "50",
+            "--num_workers",
+            "0",
+            "--seed",
+            "0"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/Point-MAE",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/Point-MAE/experiments/custom/cfgs/fresh/ckpt-epoch-050.pth": "89ef4efc00d068f0d511654d396cab7414dc730435ebda8a3e0d62f9346bad7f"
+      }
+    },
+    {
+      "original_receipt_SHA256": "fa589306b4b0aebb08ba97a4dcaa1b70199c4e513369914aba8ae04097f3b4e4",
+      "complete": true,
+      "stage": "pointmae_infer",
+      "started_at": "2026-12-03T09:46:59.808461+00:00",
+      "ended_at": "2026-12-03T09:47:13.045839+00:00",
+      "wall_seconds": 13.237235479056835,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/Point-MAE/main_vis.py",
+            "--config",
+            "cfgs/custom.yaml",
+            "--ckpts",
+            "experiments/custom/cfgs/fresh/ckpt-epoch-050.pth",
+            "--exp_name",
+            "fresh_inference",
+            "--scene",
+            "garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--mask_ratio",
+            "0.4",
+            "--infer",
+            "1",
+            "--vis",
+            "inference_results/garden_toys_finetune",
+            "--infer_iter",
+            "200",
+            "--ref_name",
+            "test_IMG_2367",
+            "--num_workers",
+            "0"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/Point-MAE",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/Point-MAE/inference_results/garden_toys_finetune/merge.ply": "4dfb5c3163eb64395b99377a652b4da71ca06ae7a7b5d9e82e7af9ede82b8f85"
+      }
+    },
+    {
+      "original_receipt_SHA256": "c99c553a8ff5f8565192c542030e7f95a15b8ed8e4f20619bc84d98a3793114f",
+      "complete": true,
+      "stage": "projection",
+      "started_at": "2026-12-03T09:47:13.171249+00:00",
+      "ended_at": "2026-12-03T09:54:36.215180+00:00",
+      "wall_seconds": 443.04381534596905,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/proj_transfer.py",
+            "-s",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "-m",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--dataset",
+            "graftgs_raw",
+            "--train_gt",
+            "1",
+            "--gt_idx",
+            "116",
+            "--resolution",
+            "2",
+            "--ref_idx",
+            "115",
+            "--threshold",
+            "0.5"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/completed_depth_test_IMG_2367.npy": "ba1a00e62e485f9e64557d9542849fe6acc7cf948cee99aade3197d6705e06fd"
+      }
+    },
+    {
+      "original_receipt_SHA256": "90a627923e0eb71d67af58cf2d24c6db48cb86487680a3f776cd1098ba769f35",
+      "complete": true,
+      "stage": "refinement_train",
+      "started_at": "2026-12-03T09:54:36.282228+00:00",
+      "ended_at": "2026-12-03T09:54:55.164382+00:00",
+      "wall_seconds": 18.882051231106743,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/train_refine.py",
+            "--source",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "--output",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--epoch",
+            "201"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/checkpoints/garden_toys/checkpoint_epoch_200.pth": "49cf3b1036b585e63291f7781cf4a4c57990aeec15c79645d572f359d9b2c989"
+      }
+    },
+    {
+      "original_receipt_SHA256": "eedfac1374e7debeace1f00740aff2391d4f168dfe375ec1b2b148f86aa077c5",
+      "complete": true,
+      "stage": "refinement_test",
+      "started_at": "2026-12-03T09:54:55.230452+00:00",
+      "ended_at": "2026-12-03T09:55:18.725719+00:00",
+      "wall_seconds": 23.49516172101721,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/test_refine.py",
+            "--source",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "--output",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/output/graftgs_raw/garden_toys",
+            "--epoch",
+            "200",
+            "--prepare_data",
+            "0"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2252.JPG": "5567b30790abeb9274bd44dd5f9b4b5f43b0d0f12f11074fe3314788748a7860",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2253.JPG": "b03e8fb0d6bca881adceddbbd7950dff8d882ad041b4ef4d75c67fb49af6ee79",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2254.JPG": "23a5d1a0fc8c1a07f9cbb63cd3e7d444a7bee8326fd7ac77c625085909427a58",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2255.JPG": "f0f01f96fdf1947045ddd16b8621695ec1ea004fe773f7ee97d52ad3e2264278",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2256.JPG": "c31c7d1d2965ccde610b36853484d5db4a0e19c62c39f3e4c6f9c80fab86f661",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2257.JPG": "0667ef853ff0d4560bc06ea57ae2f6cbc0ab318523d6b2492e187b4f4e6ce860",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2258.JPG": "cbf3f21f67f0c87e18ec1132497d4667a03af6f840062014cacc0346db892a70",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2259.JPG": "0d181842bd9ac20f427176969b746120084cc8aede9a059d8db10338f72f4ae5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2260.JPG": "4e1cf6f480fd713c91da2d70e1b49ffe5e9254ebdc6645e1b4f8cf7cd82b38fe",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2261.JPG": "f22836ff5f40ff0ee6fb692925fe533e4ce27b0114a875a3726d9550db7e5382",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2262.JPG": "8a8845c4e959da658ab8d6bdbed384368d5f8dde0b8a15941e785412ac08de30",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2263.JPG": "2dca007815b8fd2d6b1514020ab16b60b1dff7a05281e550478c308f10905002",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2264.JPG": "eca5f6d9a8ee7cff68bcf5edcb79de4c89e58c30bf118fd00a0415e0e1f2383c",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2265.JPG": "cb43a46444cbbfe11e7eda861b47f16809837b331cdd8304cf9ba919aedbbb24",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2266.JPG": "6c01945c9ba7b87e1eff7cc868edc4c77d2610326e13b9d1677f97abe76c99ea",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2267.JPG": "98e0e22d9e0fbf55b38cef7a1f00486d7343353eed654063a4b9429fa824eb1f",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2268.JPG": "395ca8ed4ba04e323e4da479ce8d96f876ac2102bfcaf397b3a6b10f4ce13bcc",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2269.JPG": "db3d42526fccdf4fd63918734391c17a2b607702edb3c654fa627695666bb3eb",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2270.JPG": "de38d5ab23fdf38a0c40746c247fe28f62a69ae0a2b705f877a03c55de42bc08",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2271.JPG": "fa80511c5ecaef6a05ca0d678baa468843bf705b771abe74d9b22372feed7715",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2272.JPG": "52fe86fdb345156117741e8bcfe572be78e7b54a8742f7492311b3617fc06ea6",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2273.JPG": "86f630eccb754a63489a67451ddb166e397e371618e2cfd3145f60fa75a518ae",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2274.JPG": "2107355420fb4bdcffd72458028f228d3dc31af3ad8a4ae1178137641c86d67f",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2275.JPG": "11f8a094e70a1291345065dba359f17388e2685ca7bde8e1a0681ed415987bf0",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2276.JPG": "fd6162363a00809c8b64a0266d7db93ce4422aa64bf0cb1616fe53bbf8612765",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2277.JPG": "f198a84a814fc9ae305fb48252c72e1f488dccea6f98727227e3461ecb0ddbf2",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2278.JPG": "629afc9ca754534ccc178da97d52929dac6d70a37f900d64230c349a84525610",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2279.JPG": "2f489261edfc970c1f30ac36f62ccd5a3fe55572db713ec47d9fc2cc577ff129",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2280.JPG": "c00c1e5f93b7785211226c59efbb96a26b441b54ae1b0eb241cd8913ce9a6b7c",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2281.JPG": "41322db3322768554f0ee5ad01f6855acba59d4ec5fb3978fa5fc37417779c47",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2282.JPG": "2516538d0902fc1251a37a1541df99b8e3540e0711b5fc2fe0ac007cb4d832cd",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2283.JPG": "ab85ecba771c4ef31775fdd762431d504276e4527d69d1e8e852d64cf23ad0de",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2284.JPG": "3e02afd2c434b417a16c68205e890d60fab27282b0db46d518cde58eb10b85e5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2285.JPG": "ccbe3679cc7245a87bc03d18b3b5af3983cfe1145698b0ed04a3f98021e6fa32",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2286.JPG": "698cc72ee51afb357f91aa1aee84908f497c5855c673a6f22a2dd296862295fc",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2287.JPG": "e0d296295e8dddb0f544505a7a79d17b09398575d8388651a13b017f7e017b12",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2288.JPG": "512b1e1037f5883bbef0570d8868f9c8fa900ff2271ee0d1674c77efd1bf0336",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2289.JPG": "ad09bb629294fd41c6e6fdb74e2d050c0b9d38d84a4e68e9f45f3c968e59873a",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2290.JPG": "8fa1c48a2874038a40e3df1bee9854f8fa70d003c39926079cd9cbe7969d5a76",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2291.JPG": "fa1011d75665dae0b8ed1f4b89209fbb73cdfda556e2d3cd782be9314be04646",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2292.JPG": "2235565f072bc97ee7eccb2cff88d30b7354c63e98822ab7a804e7434c6bb008",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2293.JPG": "abd689cc788f5633981de10f0596b9bb122a291e4dd85652fc652358b5d0f9ff",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2294.JPG": "ce2bdd1f8ccbe3902ad0f6849d58d9b41fa0ae02e1b7e0aab9e5a6ab8681ac55",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2295.JPG": "d75794ae5e209ab7a5066dd8729a5f946760e87bd6ac7f79b7859413b828f146",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2296.JPG": "1cf80b3206c1f55cf3f98e751d78912b8b969533a57e233b2d1378a6ecd989ba",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2297.JPG": "47967b93c097e388e544f8e76f36d322497cc0ca4d36c04c0b2b78afedd1d7b1",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2298.JPG": "c081f63a2c89fb17ee436698ce7efd017aa6c5117fee56d197687000d7c050da",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2299.JPG": "0ec9bf3c712934eab9dd53c0af8f351ff6651262eafc9d158e7f1a8a7fe8b6ba",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2300.JPG": "b0be1f1c63d8dba65f06d6224cf098117c67a02c3cc67387c417f6e058e12bce",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2301.JPG": "32e3f2246d5193b2f40642d416f8586a38f06c408296d767de766caeff6d0afd",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2302.JPG": "49c7733d0bb47cde9e6d36ed216ef7d48993d0042f272a20890371baecea4b82",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2303.JPG": "26c376d2b701d9d085bd5568f99017de3127adee71fa92e879368f4bca575ece",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2304.JPG": "52d7c1a3680947ec909290a10e2eaaa67d7a66c6198b28f415d349b4026a07ae",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2305.JPG": "178cf2c6bbf34638898a0e08431cc26c2e126a4f1ae7d5b39df4a8e5afd94ac9",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2306.JPG": "bccb52c6c787c34aaea3fb00e9d04b9cfaf42b2b751480d39e8369fbf4fb8922",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2307.JPG": "cf41eb13777f22755bedb471f80cebe385219defe5486a75b40ae0bfa15ccc56",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2308.JPG": "83fb55eb2c9150ad1614a1010b49191627f42a7b088bc6129b1e38d575698307",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2309.JPG": "878ea8788bfe8a1a9694a28d4021ff0a344acfdb70757126238f27c5b118b82d",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2310.JPG": "d1e4febd78f4b020e688392132e45870ad23bfa08814c4a50ad28bcc933f5e5c",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2311.JPG": "69680af8fcffe066e50dbcaa16f0a7b246e274cc49c1117bd10e3980a244ad3c",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2312.JPG": "85d87b94513c995861287ea314432f0877b9b5df3e5d5431a15506188105e2cd",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2313.JPG": "e0671bf9aa9074cbf90bf23e2a14b164e49378ac7c4735687e4494f1f5763641",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2314.JPG": "24935225b3fcaf404ed5c7572b7009355e6057fa1c6b514c27339b1159863675",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2315.JPG": "62f32e17ae3ff8df462ebf684f2330e9fabefd05975f47bbc93e59879273f69a",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2316.JPG": "a77368ab72716c3ba1fd6c335f73ab0fddd0c5ec1706056b7b219eac91a5874f",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2317.JPG": "5e1dd518c8a45d01f93da3a9a0b85d6201a9d168db8a7391dbaee184319f9bab",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2318.JPG": "bd37a7b062549c4120df91fbddfd3a36b7c54b9ee2564e77ccc7bdcaf1d47efb",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2319.JPG": "f18d37a8f6d5c9bd5d61a5c4e0cd510342ea542055af393b7f52f2a7a771ac50",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2320.JPG": "cc5cac7adca754a633d157a0e3bfef769a84b0a407b653a5671406451010cae8",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2321.JPG": "2e810dc304e130ac4fe39874656de847633785fe067c6782e409c72770415af4",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2322.JPG": "9fdfb8c8e89678f4ad8a90f3d2c0c6bcd84a51f5fc1fd618392ae1b91538ffee",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2323.JPG": "f5163bf6ecbb5b41ef1bda21bb85c3c93d1b4ea5a51c056a465257ccda662cc9",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2324.JPG": "99e43b40e07976402a40223d3f548470a42cf7913bb0c21c16eb3b4eb1bdc8be",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2325.JPG": "86a24ac7b75d92126b451132c471131a47a0ab1154a24cb9852f6d22b800b6bf",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2326.JPG": "014ff3d50b1658baed9eb55a7f91674b44baeff48b56c7ab3e7f1945d32146c5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2327.JPG": "f1d48c8007b879b21dbefee44db4db00a222d9f5fa1cf8a032392b571d42d440",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2328.JPG": "917865904c28e4ff11b0faaed7728eb0d95002a1a9aa1ba6a4511ed410892021",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2329.JPG": "37dfd2063a2fce01ff204f0603f4bcb48c57635ceeb9ee39c48f310cb38f3bcb",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2330.JPG": "d2931d719062e932b7d9698adfb9d17caf624044204a427ce1ea5b16fe89b6d5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2331.JPG": "0cc6833335c86c29a01b09e825b0bb4fe1134bf5d0964715f2c64b5b15a592b4",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2332.JPG": "9e5608d3224c8c29b63b4e5ea6ab911d46cd85558553a27db27a460ccc9d21df",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2333.JPG": "a4429988eb804c5045dc5daca530265e692c294c41b779f61e9e658313be2513",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2334.JPG": "0f5de56492e6610cbfe1b985343540ad2db8f8beca105fcb5ea1910071e5946b",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2335.JPG": "475e05e8e0802e9e0cdf0b591a9729feb7960fbed8fe27e45560c8531f8cb49f",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2336.JPG": "41cad21eb0744b8ad48b563c75d891a49a98c19d1a0628c8966e95c4fed4e244",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2337.JPG": "a9982328ab9595bd1faea190c50edb45c18cebb95432b42d4fe0aee4de741812",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2338.JPG": "778027745c6b93d2087738a16e6261a558a40208eb480f1afea1d74aff6a8d64",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2339.JPG": "df1831acd5407bc90647818544d922a3cbecaf6d70ce038e4ed3cc8732e5fc33",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2340.JPG": "44696de381558592b7dc2ff57c5b56ed3edc7b29a3f41bcd60489513b49755d5",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2341.JPG": "11a697992a6bc4b233ae357f5e9a805977d32e26f4204d95171d268930b108a9",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2342.JPG": "24eb13d18a44fcefbbc5882ce3e1ea97c21e5fadf5b530e6bae6266e72e080ea",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2343.JPG": "87fa472022f591620bd351d4ee2daf61c82e65c4669568336fa913258f582a11",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2344.JPG": "51c679ada54f9106f4e14c9a25f6089a0d7cc0a8727319ce2ebd58d9bffb7d84",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2345.JPG": "ddd15cce10043f7b3491d862b2758bdf5ed49f88e79bd5c402b914b0770a1ffb",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2346.JPG": "78c9719644aa928aef8d1b654f71688cc2522b032b32029f9cd7676b54fdc7f3",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2347.JPG": "8b4f13605d283e3d5f66390fead7f2d0cee9b9d7b561550d1b8bcad1854ae29d",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2348.JPG": "a761573f0bd416736928e2d7036dc33dc4d82a1eb9c92b475e4e93d7aab633e0",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2349.JPG": "a08c85cc456f24756c465775d26cb51b90a4646e2d4776882d31ce194d017a1d",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2350.JPG": "a6399cc6d96e8789815072b780c3bdba286efa4703bf4be293497c6dfbd16dcc",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2351.JPG": "bd1b5b08cd48113f9e0995303f3ca014b7a2edb7d8c619d25dd98a115a2074f9",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2352.JPG": "09af46fe9c7cbceb0a7c2efa15eac02e9038c1cc51367cc79badcc716423b8dc",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2353.JPG": "d51eb8101a41ae927c3d89d0d2062c43ae4601b6b39e276738e12b8343a2d67e",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2354.JPG": "d2ddc7d9c776d5d5951f56a70425921a6a3cef1c3759f3168e0ec79ccd926a7e",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2355.JPG": "faa476bcd6ec2ce27f64d584e9122d2912cb29a2be45ed177265919a1aa807c6",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2356.JPG": "b089e73b694dd9b66acbac7eb5113c4dfdd5e112b71fabf735d111a35179e801",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2357.JPG": "11ce2e43d4b1934adec5867a1166d731332b3b6e0e2b9663092145927fdeba87",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2358.JPG": "feab335d004de4c760bf2b649bc6007fd9eb3505b6212871b83b4efd9762fdcf",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2359.JPG": "0caaea2cf367663012040070a55a93b3cf7fac17e444e72ead6211dbfc1e7546",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2360.JPG": "ef78a6ed2988f7405750d2bb016e20a5e464e1006989b2c82f9bc7cf6311a9f0",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2361.JPG": "a890f18b6e732018323cb83eb47039242f401a22e91e4c3a88b3e0ee08d955be",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2362.JPG": "a87ec12494e1b373fd547dc7322eae4c46f5ef5f04c1a03dba9a3d3b21cb8158",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2363.JPG": "d00db8a67c6bd6e211fedfeafc2e5bd8772967a2cba08a890d653337ec663a75",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2364.JPG": "dd76a0dee20d2b437cc97f145df8bb91ba7aeecbbe0b41cf53977e196627b1bb",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2365.JPG": "0e5081124560391de03abaa5320ec96a9d6471954cadccc2231fa41937d0fea0",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/IMG_2366.JPG": "5a4c350df0d6b2b66358fdefcbadd43de7f99debb90beb2ad44d3314e99b8a63",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base/refine_model/output/garden_toys/test_IMG_2367.JPG": "ae2d6265b78724f3d9c81482944f2e339f3a1c2632d7783e8f24206c21d5f25d"
+      }
+    },
+    {
+      "original_receipt_SHA256": "dad6acab05c13766c08c8ea265beef4e031c0de6de319dd9b19c5e02483fe7d6",
+      "complete": true,
+      "stage": "supervision",
+      "started_at": "2026-12-03T09:55:18.822280+00:00",
+      "ended_at": "2026-12-03T09:56:34.354125+00:00",
+      "wall_seconds": 75.53173086489551,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/source_v9/GraftGS/tools/fresh_supervision.py",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": false
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/surface_projection.json": "2af749721a16bdc72d48eb4c99869253302950d10d2c8ce20194b9d624c2081d"
+      }
+    },
+    {
+      "original_receipt_SHA256": "cd2ebc324e720a7d89a8d3e8752eb2c843030610e049378078c6f08466ce8d40",
+      "complete": true,
+      "stage": "visibility",
+      "started_at": "2026-12-03T09:56:34.416439+00:00",
+      "ended_at": "2026-12-03T09:57:04.099082+00:00",
+      "wall_seconds": 29.682553155114874,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/source_v9/GraftGS/tools/fresh_visibility.py",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/visibility_complete.json": "383f6aad95fa6da7905fac87ffe9fcf38d8c52a53efa624d750c31248ddbff5d",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys/experiment_config.json": "acbaffcf7390012d9c70622c61d75349572e946e821083cda58ade9eba9ad7d1",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/cameras.json": "e30ec81cf8d841b0404cf2c13f14f6ba2f7f59d3847b78cc6fda8e2acf6a47d7"
+      }
+    },
+    {
+      "original_receipt_SHA256": "24d54dbe322c0dde904ca648b7b409f1f6ece91a015f10387402119826fb2b48",
+      "complete": true,
+      "stage": "e1",
+      "started_at": "2026-12-03T09:57:04.161313+00:00",
+      "ended_at": "2026-12-03T10:01:19.403319+00:00",
+      "wall_seconds": 255.24189827404916,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/e1/train_compose.py",
+            "-s",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/scratch/data/graftgs_raw/garden_toys",
+            "-m",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/e1",
+            "--dataset",
+            "graftgs_raw",
+            "--train_gt",
+            "1",
+            "--gt_idx",
+            "116",
+            "--ref_idx",
+            "115",
+            "--load_iteration",
+            "300",
+            "--iterations",
+            "3000",
+            "--images",
+            "refined_images",
+            "--resolution",
+            "2",
+            "--regularization_from_iter",
+            "500",
+            "--test_iterations",
+            "-1",
+            "--save_iterations",
+            "3000",
+            "--checkpoint_iterations",
+            "-1"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/e1",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/e1/point_cloud/iteration_3000/point_cloud.ply": "e648856f08444ce397c1335679af7f045bf96e2dcd001d9ef56cd585f8c16759",
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/e1/surface_groups_3000.pt": "31946a81195a662ba220249f6e471fb0550cec94b9f451c6828ef350fcf51163"
+      }
+    },
+    {
+      "original_receipt_SHA256": "20f925896e08a13749071add5bb9ed4137e2b705d5d46fc0f6da7045d1ac26fa",
+      "complete": true,
+      "stage": "dgh",
+      "started_at": "2026-12-03T10:01:20.191338+00:00",
+      "ended_at": "2026-12-03T10:02:39.870346+00:00",
+      "wall_seconds": 79.67887555900961,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/source_v9/GraftGS/tools/fresh_terminal.py",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys",
+            "dgh"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/dgh/complete.json": "13145ad43a37f728fa9928cf6d78383c9ff0d4698fc87b4275387dcb72dd5155"
+      }
+    },
+    {
+      "original_receipt_SHA256": "9c409c67f1f002a7687cb5505dd380ce8f9eb0127535109c10b27badb797e19e",
+      "complete": true,
+      "stage": "visual",
+      "started_at": "2026-12-03T10:02:39.932525+00:00",
+      "ended_at": "2026-12-03T10:05:10.599832+00:00",
+      "wall_seconds": 150.66722047096118,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/source_v9/GraftGS/tools/fresh_terminal.py",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys",
+            "visual"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/visual/complete.json": "3fffba2e0dc94c4a7fac60b4aadb53e2aeb24845fca6a25f7274b5edd942a091"
+      }
+    },
+    {
+      "original_receipt_SHA256": "9acf1f1790104df65e9d0805ac9fdabb0078fe4ab4dc272428425faf37a77d9b",
+      "complete": true,
+      "stage": "verify",
+      "started_at": "2026-12-03T10:05:10.661898+00:00",
+      "ended_at": "2026-12-03T10:05:42.083760+00:00",
+      "wall_seconds": 31.421764990780503,
+      "commands": [
+        {
+          "argv": [
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/fresh_env/bin/python",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/source_v9/GraftGS/tools/fresh_terminal.py",
+            "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys",
+            "verify"
+          ],
+          "cwd": "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/runtime/base",
+          "seeded": true
+        }
+      ],
+      "outputs_SHA256": {
+        "historical_runs/GraftGS_FromImagesMasks_20261202_v1/runs/garden_toys/verify/complete.json": "069548e59c8660f7a615c5f5ef20d2920da6d088cf445b443d262d2f9ed9b821"
+      }
+    }
+  ]
+}
