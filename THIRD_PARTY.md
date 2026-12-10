@@ -9,7 +9,7 @@ as MIT or Apache-2.0.
 | --- | --- | --- |
 | GPGS and retained adaptations | [GPGS](https://github.com/yongjoon99/GPGS), revision `c166832667d9478493b3021e6f0ef10a52036d28` | Original headers, component licenses and owner-confirmed authorization for retained additions |
 | Gaussian rasterizer / simple-knn | GPGS backend following [RaDe-GS](https://github.com/HKUST-SAIL/RaDe-GS) | `third_party/gaussian-splatting/LICENSE.md`, source-root notices; research/non-commercial |
-| Point-MAE | [Point-MAE](https://github.com/Pang-Yatian/Point-MAE) | `third_party/point-mae/LICENSE`, `vendor/gpgs_base/Point-MAE/LICENSE`; MIT |
+| Point-MAE | [Point-MAE](https://github.com/Pang-Yatian/Point-MAE) | `third_party/point-mae/LICENSE`, `vendor/scene_pipeline/Point-MAE/LICENSE`; MIT |
 | PointNet2 | [Pointnet2_PyTorch](https://github.com/erikwijmans/Pointnet2_PyTorch) | `vendor/pointnet2/UNLICENSE` |
 | KNN_CUDA 0.2 | Retained source wheel, SHA in `third_party/knn-cuda/ORIGIN.json` | Authorship in wheel; `third_party/knn-cuda/UPSTREAM_KERNEL_LICENSE.md` (CC BY-NC-SA 3.0 for original kernel), `NOTICE.md` |
 | FDL | [FDL](https://github.com/eezkni/FDL), revision `359568ac1fe6589793c65b075624b98e3a4f196e` | `third_party/fdl/NOTICE.md`, `LICENSE`; MIT declared by official metadata |
@@ -32,7 +32,25 @@ Point-MAE and VGG19 generic pretrained weights remain external and SHA-pinned in
 own terms. Original dataset images and supplied references are external; this
 repository grants no separate redistribution rights to those assets.
 
-Five unused upstream example/debug paths remain byte-pinned in
-`provenance/upstream_legacy_paths.json`; they are outside the fresh entrypoints.
-The source scan permits only those exact path exceptions and no credentials.
-`provenance/publication_audit.json` records file-origin comparisons and notices.
+## Scene pipeline and rendering components
+
+The general reconstruction/deletion/depth/projection pipeline is derived from **GPGS**, *Consistent 3D Object Removal via Geometry-Aware 3D Inpainting and Projected Image Refinement in 3D Gaussian Splatting*, by **Yongjoon Lee and Donghyeon Cho**. The retained revision is [`c166832667d9478493b3021e6f0ef10a52036d28`](https://github.com/yongjoon99/GPGS/tree/c166832667d9478493b3021e6f0ef10a52036d28).
+
+| General component | Bundled implementation |
+| --- | --- |
+| Initial Gaussian reconstruction and masked-object deletion | `vendor/scene_pipeline/train.py`, `train_decompose.py` |
+| Depth rendering and point-cloud construction | `vendor/scene_pipeline/render_depth.py`, `make_ply_from_depth.py` |
+| Point-MAE completion | `vendor/scene_pipeline/Point-MAE/` |
+| Projection and projected-image refinement | `vendor/scene_pipeline/proj_transfer.py`, `refine_model/` |
+| Native CUDA rendering | `vendor/rasterizer/` |
+| Original command examples | `third_party/scene_pipeline/examples/` |
+
+The original authorship and license headers remain with their files. The integrated code retains the adaptations used by the recorded GraftGS run; it is not presented as an unmodified upstream checkout or as entirely new project-owned code. The GraftGS-specific stage integration is under `vendor/e1_overlay` and `graftgs`. Current source names use `scene_pipeline` and `scene_manifest.json`.
+
+[`third_party/scene_pipeline/SOURCES.json`](third_party/scene_pipeline/SOURCES.json) links reviewed entrypoints to exact upstream Git blobs and records local file identities. The original upstream example scripts are retained as source references. The documented GraftGS reproduction binds inputs and runs stages through `python -m graftgs.fresh`, using the bundled implementations and local installer.
+
+`provenance/upstream_legacy_paths.json` pins unused original example/debug paths outside the fresh entrypoints. `provenance/fresh_vendor_sources.json` inventories the integrated source files. The native source checker verifies the bundled rasterizer directly:
+
+```bash
+python tools/verify_backend.py
+```

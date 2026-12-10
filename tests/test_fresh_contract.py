@@ -45,14 +45,14 @@ class FreshTests(unittest.TestCase):
     with self.assertRaises(RuntimeError):fresh.require_receipt(self.root,'x')
  def test_compiler_products_do_not_change_source_lock_but_runtime_edits_do(self):
     checkout=self.root/'checkout';run=self.root/'newrun'
-    for name in ['graftgs','tools','fresh_guard','configs','vendor/gpgs_base','vendor/e1_overlay']:
+    for name in ['graftgs','tools','fresh_guard','configs','vendor/scene_pipeline','vendor/e1_overlay']:
         (checkout/name).mkdir(parents=True,exist_ok=True)
-    source=checkout/'vendor/gpgs_base/stage.py';source.write_text('value=1\n')
+    source=checkout/'vendor/scene_pipeline/stage.py';source.write_text('value=1\n')
     for variant in ['base','e1']:
         p=run/'runtime'/variant;p.mkdir(parents=True);(p/'stage.py').write_bytes(source.read_bytes())
     with mock.patch.object(fresh,'REPO',checkout):
         fresh.science_lock(run)
-        b=checkout/'vendor/gpgs_base/build';b.mkdir();(b/'extension.so').write_bytes(b'compiled')
+        b=checkout/'vendor/scene_pipeline/build';b.mkdir();(b/'extension.so').write_bytes(b'compiled')
         fresh.science_lock(run)
         (run/'runtime/base/stage.py').write_text('value=2\n')
         with self.assertRaisesRegex(RuntimeError,'Isolated runtime source changed'):fresh.science_lock(run)

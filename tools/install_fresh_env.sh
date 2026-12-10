@@ -17,7 +17,7 @@ export TORCH_CUDA_ARCH_LIST="${TORCH_CUDA_ARCH_LIST:-8.9}"
 "$PY" -m pip install --index-url https://pypi.org/simple 'pip==25.3' 'setuptools==80.9.0' 'wheel==0.45.1'
 "$PY" -m pip install --index-url https://download.pytorch.org/whl/cu118 'torch==2.0.0+cu118' 'torchvision==0.15.1+cu118'
 "$PY" -m pip install --index-url https://pypi.org/simple -c requirements-fresh-lock.txt -r requirements-fresh.txt
-"$PY" -m pip install --no-build-isolation --no-deps ./vendor/rasterizer ./vendor/simple_knn ./vendor/pointnet2 ./vendor/gpgs_base/Point-MAE/extensions/chamfer_dist
+"$PY" -m pip install --no-build-isolation --no-deps ./vendor/rasterizer ./vendor/simple_knn ./vendor/pointnet2 ./vendor/scene_pipeline/Point-MAE/extensions/chamfer_dist
 KNN_CUDA_WHEEL="${KNN_CUDA_WHEEL:-$PWD/third_party/knn-cuda/KNN_CUDA-0.2-py3-none-any.whl}"
 if [[ -f "$KNN_CUDA_WHEEL" ]]; then
   "$PY" - "$KNN_CUDA_WHEEL" <<'PY'

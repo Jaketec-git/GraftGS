@@ -1,36 +1,31 @@
-# Historical model snapshot
+# Native Inpaint360 models
 
-This card covers the optional historical archive. The primary raw-input profile and its completed one-scene validation are documented in README.md and VALIDATION.md. The fresh route does not require these historical parents.
+The [native-model release](https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1) contains 11 completed scenes and their 11 Removed comparison states, with 99 inspection camera poses and 66 native reference PNGs. Each PLY is a self-contained FP32 Gaussian inference state with degree-3 spherical harmonics and the native `filter_3D` field. Compressed and native identities are recorded in `models/inpaint360_release.json`.
 
-**Identifier:** GraftGS-Visual-20261130-v4  
-**User accepted for open-source preparation:** 2026-12-01  
-**Status:** local draft; not publicly released.
+| Scene | Completed state | Gaussians |
+| --- | --- | ---: |
+| `cube` | PracticalSurface + 500 | 973,970 |
+| `bag` | S12 v4 | 1,637,664 |
+| `car` | S13 + ColorConsistency1500 | 3,580,999 |
+| `cone_red` | ConnectedSurface + 500 | 4,287,074 |
+| `cone_yellow` | ConnectedSurface + 500 | 2,706,541 |
+| `doppelherz` | PracticalSurface + 500 | 1,856,857 |
+| `fruits` | Coverage + ColorPolish500 | 993,310 |
+| `garden_toys` | Corrected E1 + DGH500 | 2,601,061 |
+| `redbull` | S13 + LocalColor1000 | 2,023,518 |
+| `toys` | S13 + LocalColor1000 | 1,345,731 |
+| `truck` | S13 | 1,180,790 |
 
-Inpaint360: bag, cube, doppelherz, garden_toys, car, cone_red, cone_yellow, fruits, redbull, toys, truck.  
-360-USID: carton, cone, cookie, newcone, plant, skateboard, sunflower.
+## Training and comparison provenance
 
-The parent is Ours-Visual-v1-20261130. Every new variant independently starts from the exact complete accumulated parent; no previous adopted geometry, opacity, color overlay or patch is discarded. The original parent remains available as `Current`.
+The completed gallery states have scene-specific accumulated parents and refinements. Historical teacher-image use and comparison lineage are retained in the per-scene metadata under `models/inpaint360_native`. Nine Removed states are not direct ancestors of their completed counterparts; these are paired display comparisons, not controlled common-start ablations. Teacher cameras are not independent evaluation holdouts.
 
-## Actual observations
+The raw-input `E1_DGH_Visual-v1` example estimates a new camera solution and trains all stages from the registered images, masks and reference. Its measured garden_toys run is documented in [VALIDATION.md](VALIDATION.md). A newly trained example and a historical gallery state can have different pixels and parent histories.
 
-Some bag and USID cone/cookie/newcone/skateboard views show clearer texture. Seams and patch outlines remain. Cube and truck candidates have more conspicuous boundaries in reviewed views. Car, garden_toys and both Inpaint360 cones retain structural fragments or stretching. Fruits and several other scenes show only small changes; sunflower changes little. Increasing Gaussian capacity or allowing material changes is not consistently superior to color-only fitting.
+## Use and interpretation
 
-The user is satisfied with the visual round as a whole. That acceptance does not establish a uniformly better benchmark result or select one of the three variants for every scene. All variants are recorded explicitly.
+Follow [NATIVE_MODELS.md](NATIVE_MODELS.md) to download and render the models. The native states retain the registered geometry, opacity, color and artifacts, including seams, blur and stretched fragments. Browser previews use a separate representation. Native reference PNGs are model renders, not GT photographs; benchmark evaluation follows [EVALUATION.md](EVALUATION.md).
 
-## Training and protection
+The advanced 18-scene/54-terminal snapshot interface uses an existing registered asset directory as described in [SNAPSHOT_REPRODUCTION.md](SNAPSHOT_REPRODUCTION.md). It is a separate catalog from this native-model download collection.
 
-Each new checkpoint has 1,000 updates, seed 0, using one legal reference and eight original training background views. Fixed source masks, selected identities and frozen-field checks are retained. No test GT RGB was read during this round, no new benchmark evaluation was run, and no new image PP was applied.
-
-The capacity arm added 745,964 points across 18 scenes (20–48,000 per scene). New centers lie on the current estimated source tangent planes within FP32 construction accuracy; this is not evidence that every original or new Gaussian lies on the true scene surface. Centers and rotations were fixed during optimization.
-
-Frozen nonselected Gaussian parameters do not imply identical background pixels: recorded maximum RGB component changes in checked original training background reached 0.333873; outside the dilated contribution region the maximum was 0.00120591.
-
-## Historical differences
-
-The parent collection includes S12/S13, corrected E1+DGH and later adopted per-scene repairs. Six USID parents include the hard-plane stage; sunflower retains a DGH-derived parent. Some parents were fitted to PP teachers. This collection must not be presented as identical end-to-end training for every scene or as a replacement for the formal paper baseline.
-
-## Verification limits
-
-All 54 compact terminals passed seven-field CPU and GPU checks and 162 exact native-render reload comparisons. All 18 three-view boards, four complete fruits views and eight overview boards were visually reviewed. Not every test view was manually reviewed. Historical native images available for 33 parent views matched decoded RGB; unavailable old PNGs were not claimed as verified.
-
-This package records the visuals and reproducible checkpoints, not an independently validated commercial product, a geometric ground-truth reconstruction, or a new benchmark claim.
+Source contributions, upstream components, datasets and weights retain their terms in [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).

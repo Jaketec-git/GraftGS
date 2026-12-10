@@ -1,19 +1,7 @@
-# Fresh garden_toys validation
+# Fresh garden_toys validation records
 
-`complete.json` records the passed raw-input run. `stages.json`, `inputs.json`,
-`calibration.json`, `audit_summary.json`, `model_reads.json`, `resources.json`
-and `curves.json` provide the measured execution and provenance. The independent
-reconstruction receipt is copied without changing its bytes. Private path prefixes
-are removed from derived public summaries; their original receipt hashes remain.
+`complete.json` records the completed raw-input run. `stages.json`, `inputs.json`, `calibration.json`, `audit_summary.json`, `model_reads.json`, `resources.json` and `curves.json` record measured execution and identities. `independent_reconstruction.json` retains the original independent reconstruction receipt. Derived public summaries retain the source receipt hashes.
 
-The 116 training names explicitly include the legal reference camera
-`test_IMG_2367`; other held-out test images are excluded. RGB, masks and reference
-pixels are external inputs, not redistributed here. `scene.template.json` preserves
-the executed camera list/profile and replaces only the input/weight paths with
-editable placeholders. The three inspection views were fixed before training:
-`IMG_2252`, `IMG_2309`, `IMG_2366`.
+The 116 training names include the legal training reference `test_IMG_2367`. The fixed scene template preserves the ordered list, profile and inspection cameras `IMG_2252`, `IMG_2309`, `IMG_2366`. The [input bundle](../reproduction_inputs_v1/README.md) contains the corrected masks and exact RGB/reference identities; [GARDEN_TOYS.md](../../GARDEN_TOYS.md) gives the run commands.
 
-`executed_source_lock.json` identifies 851 unchanged executed source/config files.
-`visual_review.json` records ten actually inspected native images and remaining
-artifacts. Completion of the execution path is not an image-quality guarantee.
-See ../../VALIDATION.md for timing, preserved preparation errors and GPU-backend scope.
+These records describe the completed execution. Source-layout changes and current distribution checks are distinguished in [VALIDATION.md](../../VALIDATION.md). `visual_review.json` records the inspected native images; completion and reload agreement do not establish artifact-free output.

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-10",
+  "previous_source_commit": "e9eed81203798555f9d8811b2f8a1623bfc37b34",
+  "historical_executed_source_files_compared": 851,
+  "byte_identical_files_after_relocation": 844,
+  "changed_files": [
+    {
+      "path": "graftgs/fresh.py",
+      "previous_SHA256": "09c3fb90120979da9e2b929c5cf444f95662a3700918a530569aef45780f3541",
+      "current_SHA256": "0da107e46af9d11f569377822328c9eedcb80ea6c9575fcf4a0a563f8c2d7475",
+      "change": "Executable AST unchanged after the declared runtime-path and metadata-filename normalization; comments are excluded from AST."
+    },
+    {
+      "path": "tools/fresh_supervision.py",
+      "previous_SHA256": "7899b28f5768e42ac4076f871397cac3622d859e939671c609ccae49f4160474",
+      "current_SHA256": "afda75a8038eab547ba35d5fda4fb2fb37e20949725859196fc23a3eec481c37",
+      "change": "Executable AST unchanged after the declared runtime-path and metadata-filename normalization; comments are excluded from AST."
+    },
+    {
+      "path": "tools/verify_backend.py",
+      "previous_SHA256": "2665882d75a43c1d2d46b906d36ce96b7e84ebf910f3bd82580f7b622d9287c8",
+      "current_SHA256": "c14838db33c253290144e244314f01088ecd8c2c559104a4279edc75555a4b1d",
+      "change": "Source-verification CLI now defaults to the bundled tree and also supports an upstream checkout; no training/rendering code."
+    },
+    {
+      "path": "tools/check_fresh_install.py",
+      "previous_SHA256": "b3a69b038e872b1aaf2d508e700d528d45352d1d3fa3bbd8fecc3ae8eebe8576",
+      "current_SHA256": "1fd995390ae67f397b072ad629655014f34562e7d5d11c3d5e1acbc254618ae4",
+      "change": "Executable AST unchanged after the declared runtime-path and metadata-filename normalization; comments are excluded from AST."
+    },
+    {
+      "path": "tools/install_fresh_env.sh",
+      "previous_SHA256": "3b25ceec46844ed0edd3db3caeb0c9e389d1eff66c3c74b3f42ba5a7715e30dc",
+      "current_SHA256": "2c7d55986dabd8de80f96a544ede3118d6927817a0c354bb15634c1e4bc30f2f",
+      "change": "Vendored installation path updated; package versions and installation steps retained."
+    },
+    {
+      "path": "vendor/scene_pipeline/Point-MAE/main_vis_debug.py",
+      "previous_SHA256": "d4c9457477b35e3400c6a5570db3dedab9cfb82de765705c17b264269d21cd38",
+      "current_SHA256": "ba875ffe2c481073cd9441f21f00b26414a5b1913505abca999e6edb79b2bb2d",
+      "change": "Executable AST unchanged after the declared runtime-path and metadata-filename normalization; comments are excluded from AST."
+    },
+    {
+      "path": "vendor/e1_overlay/train_compose.py",
+      "previous_SHA256": "819f883e4b9d3c707924d73a2192f40672cfbd936bead780b61c06089dd896a8",
+      "current_SHA256": "1e581c9354c58f44553c57bfaaf7ef0cbe01c6b98905416e6cf6af4acb6a8d55",
+      "change": "Executable AST unchanged after the declared runtime-path and metadata-filename normalization; comments are excluded from AST."
+    }
+  ],
+  "scientific_formulas_unchanged": true,
+  "new_GPU_training_or_rendering": false,
+  "scope": "Source-layout compatibility checks; prior GPU execution evidence remains historical and is not claimed as a new run."
+}

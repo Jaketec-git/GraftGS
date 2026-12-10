@@ -9,8 +9,16 @@ jobs:
         with:
           python-version: "3.9"
       - run: python -m pip install -r requirements-runtime.txt
+      - run: python -m pip install -c requirements-fresh-lock.txt opencv-python==4.11.0.86
       - run: python -m pip install torch==2.0.0+cpu torchvision==0.15.1+cpu --index-url https://download.pytorch.org/whl/cpu
       - run: python tools/check_release.py
+      - name: Verify bundled CUDA sources
+        run: python tools/verify_backend.py
+      - name: Check installation and reference shell scripts
+        run: |
+          bash -n tools/install_fresh_env.sh
+          bash -n tools/install_fresh_env_checked.sh
+          for script in third_party/scene_pipeline/examples/*.sh; do bash -n "$script"; done
       - name: Verify the 116 bundled reproduction masks
         run: python validation/reproduction_inputs_v1/tools/verify_inputs.py --masks-only
       - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_*.py'

@@ -1,0 +1,136 @@
+{
+  "upstream": "https://github.com/yongjoon99/GPGS",
+  "revision": "c166832667d9478493b3021e6f0ef10a52036d28",
+  "files": [
+    {
+      "upstream_path": "train.py",
+      "upstream_git_blob": "52086ad7d06c5b026c2348474562805551f66829",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/train.py",
+      "repository_path": "vendor/scene_pipeline/train.py",
+      "upstream_SHA256": "26fd60b2912b28bada58071718fd49ee3d323101177b4e563620ecec39ca41df",
+      "repository_SHA256": "1ffcbb6b482f539e0b0da960968e4885daaa67d25cd6d42e800d1758a1ca4422",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "train_decompose.py",
+      "upstream_git_blob": "0b261fa86c93bf9868b3eb0730759196d8866458",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/train_decompose.py",
+      "repository_path": "vendor/scene_pipeline/train_decompose.py",
+      "upstream_SHA256": "adfe9e869e32eb8597afab2ca693d5c3846825e14d61fe3e3df2e50e5891f31d",
+      "repository_SHA256": "2be19401bc2759196e7e4231e95eae8c3a28761674d3645a02755928ae61e7b5",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "render_depth.py",
+      "upstream_git_blob": "29eb86303c238820fc57e8d703c408f1045e572f",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/render_depth.py",
+      "repository_path": "vendor/scene_pipeline/render_depth.py",
+      "upstream_SHA256": "7e2dca168bbdd7aeaa35ecebf7d2da28bfa3113c6858564c1ba527dfd5a7e0d0",
+      "repository_SHA256": "7e2dca168bbdd7aeaa35ecebf7d2da28bfa3113c6858564c1ba527dfd5a7e0d0",
+      "byte_identical_to_upstream": true,
+      "adaptation_note": "Original upstream implementation"
+    },
+    {
+      "upstream_path": "make_ply_from_depth.py",
+      "upstream_git_blob": "920d41477efe2862c54382b93e801d387a019386",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/make_ply_from_depth.py",
+      "repository_path": "vendor/scene_pipeline/make_ply_from_depth.py",
+      "upstream_SHA256": "c0f374b7f2f4e62858dd584baebdc974d88018fad1832f700437264c13fda7d1",
+      "repository_SHA256": "9986eb71ff87b06486bc0ab19cc9ef909c24b2755bb362b02787e0cda9450c46",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "Point-MAE/main.py",
+      "upstream_git_blob": "4542e133d4636e29b1971f2eb2e424a45fe8bd7e",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/Point-MAE/main.py",
+      "repository_path": "vendor/scene_pipeline/Point-MAE/main.py",
+      "upstream_SHA256": "82762843739b0851587d9b5fb7fab5eaa60181f9db4465225049cd935b0400a6",
+      "repository_SHA256": "82762843739b0851587d9b5fb7fab5eaa60181f9db4465225049cd935b0400a6",
+      "byte_identical_to_upstream": true,
+      "adaptation_note": "Original upstream implementation"
+    },
+    {
+      "upstream_path": "Point-MAE/main_vis.py",
+      "upstream_git_blob": "4b58e6579656043c8690be42f6ed8e3e662b274f",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/Point-MAE/main_vis.py",
+      "repository_path": "vendor/scene_pipeline/Point-MAE/main_vis.py",
+      "upstream_SHA256": "ccc82a4cb28a84970c67221314e2f49c909ac375ba5a893f055e7824d7056fa3",
+      "repository_SHA256": "ccc82a4cb28a84970c67221314e2f49c909ac375ba5a893f055e7824d7056fa3",
+      "byte_identical_to_upstream": true,
+      "adaptation_note": "Original upstream implementation"
+    },
+    {
+      "upstream_path": "proj_transfer.py",
+      "upstream_git_blob": "6e073cbbe32f131bf51596646668e114e76cfa02",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/proj_transfer.py",
+      "repository_path": "vendor/scene_pipeline/proj_transfer.py",
+      "upstream_SHA256": "3e09702adb99ff3129746bc2120b3f0fb79461b99db174ac87cf14f2af93a117",
+      "repository_SHA256": "1f54fb04a3b52c6d741ed4a9a642cbc342eb183e5a27153961763d788f25eef4",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "refine_model/train_refine.py",
+      "upstream_git_blob": "c058e55c31ff37ddd0f9b91f896df9093c32e67a",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/refine_model/train_refine.py",
+      "repository_path": "vendor/scene_pipeline/refine_model/train_refine.py",
+      "upstream_SHA256": "520570956d92184516b5c3bd47899d583b4587c5dd43e46befde5adb087b61af",
+      "repository_SHA256": "5f4fa9d4e950af87a941fc86cee74a5a334cd3a5c3b6111eea57a3e419927a12",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "refine_model/test_refine.py",
+      "upstream_git_blob": "11b1b8fefc41145ba73ef00e5964a912eebc9c53",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/refine_model/test_refine.py",
+      "repository_path": "vendor/scene_pipeline/refine_model/test_refine.py",
+      "upstream_SHA256": "99bbdd2bbe02ded4ce75c35a47e475c69a2780ff580ea5bd7e85da4ef695f5a9",
+      "repository_SHA256": "21832596e53762f4c312946099cf13b57bda8a3a5174af6d509035e6771ecdbf",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "train_compose.py",
+      "upstream_git_blob": "b486caa6dcf66afb93eadd9e34e0aa92ab48b599",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/train_compose.py",
+      "repository_path": "vendor/scene_pipeline/train_compose.py",
+      "upstream_SHA256": "c75904a280d98d136dfeb9559e523a75cf0f4aa0369467b1b1b4e52cff08a0b2",
+      "repository_SHA256": "5f33305eb9785434103b67af631edd844c462216de13a636cf232049f9a59147",
+      "byte_identical_to_upstream": false,
+      "adaptation_note": "Retained validated integration; local adaptations are preserved rather than replaced with different training behavior."
+    },
+    {
+      "upstream_path": "scripts/train_and_decompose.sh",
+      "upstream_git_blob": "c255eb057234f6d913c1cf2001547c33d2da94f2",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/scripts/train_and_decompose.sh",
+      "repository_path": "third_party/scene_pipeline/examples/train_and_decompose.sh",
+      "upstream_SHA256": "07224bce53e5608b500fcd2873eb9a0b79e3c367582cfdeba384ccf34a27b83b",
+      "repository_SHA256": "07224bce53e5608b500fcd2873eb9a0b79e3c367582cfdeba384ccf34a27b83b",
+      "byte_identical_to_upstream": true,
+      "adaptation_note": "Original upstream implementation"
+    },
+    {
+      "upstream_path": "scripts/train_sample.sh",
+      "upstream_git_blob": "f60741a9323e758514494068dccc3200855f0ba6",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/scripts/train_sample.sh",
+      "repository_path": "third_party/scene_pipeline/examples/train_sample.sh",
+      "upstream_SHA256": "b48eca14ab7390ade327100736488c7d5e901d0785665cfb620b0972f18779ad",
+      "repository_SHA256": "b48eca14ab7390ade327100736488c7d5e901d0785665cfb620b0972f18779ad",
+      "byte_identical_to_upstream": true,
+      "adaptation_note": "Original upstream command reference"
+    },
+    {
+      "upstream_path": "scripts/project_and_refinement.sh",
+      "upstream_git_blob": "ce1697e0f4e221a0c84259cccdb6ffcfd67d5faf",
+      "source_URL": "https://github.com/yongjoon99/GPGS/blob/c166832667d9478493b3021e6f0ef10a52036d28/scripts/project_and_refinement.sh",
+      "repository_path": "third_party/scene_pipeline/examples/project_and_refinement.sh",
+      "upstream_SHA256": "858fd8d485f1fd9b90233b3a88d4b396e118fd9509dbadbd664b4f747d6811f1",
+      "repository_SHA256": "858fd8d485f1fd9b90233b3a88d4b396e118fd9509dbadbd664b4f747d6811f1",
+      "byte_identical_to_upstream": true,
+      "adaptation_note": "Original upstream command reference"
+    }
+  ]
+}

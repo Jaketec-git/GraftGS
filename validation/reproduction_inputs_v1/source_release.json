@@ -1,9 +1,0 @@
-{
-  "repository": "https://github.com/Jaketec-git/GraftGS",
-  "required_commit": "d84c5cdb0cf219882634aece7aadc69251cb7020",
-  "source_archive_SHA256": "b871dc981f5b92371a4b9acf4fc312b996e0cc94814bcdca6cbe7afd49e42445",
-  "source_archive_bytes": 1547915,
-  "published_download_asset_url": null,
-  "publication_status": "This handoff does not publish or verify GitHub uploads. The webpage maintainer must attach the already prepared source release.",
-  "scientific_source_lock": "evidence_public/fresh_garden_toys/executed_source_lock.json"
-}

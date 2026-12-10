@@ -847,8 +847,6 @@
     "vendor/rasterizer/third_party/glm/glm/simd/trigonometric.h": "d913a8e77523146df0afc5128079693a56b207647f2d8bcd7376721585e38eef",
     "vendor/rasterizer/third_party/glm/glm/simd/vector_relational.h": "c2487e32dcde079ccb5717776e5e0d4bfb056844ab89bfa49e3c031d09371c27"
   },
-  "source": "actual installed GPGS rasterizer source, retrieved native_sources bundle",
-  "initial_failure": "previous dependency fingerprint selected .h/.cu/.cpp but omitted .hpp/.inl",
-  "training_updates_before_fix": 0,
+  "source": "Verified retained rasterizer source; origin cited in THIRD_PARTY.md",
   "scientific_formulas_changed": false
 }

@@ -74,7 +74,7 @@ def prepare(job):
     if [w,h] != job['image_size']:raise ValueError('Completed depth grid differs from the frozen camera')
     mask = image(data/'reference/mask_dilate'/(job['reference_name']+'.png'),(w,h),True) > 0
     if not (np.isfinite(depth).all() and np.all(depth[mask] > 0)):raise ValueError('Invalid completed reference depth')
-    refpath = Path(read(data/'gpgs_manifest.json')['reference_path'])
+    refpath = Path(read(data/'scene_manifest.json')['reference_path'])
     legal = image(refpath,(w,h)).astype(np.float32)/255
     scale = 4
     d4 = cv2.resize(depth,(w*scale,h*scale),interpolation=cv2.INTER_LINEAR)

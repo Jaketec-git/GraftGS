@@ -23,6 +23,8 @@ colmap -h
 nvcc --version
 command -v strace
 
+python tools/verify_backend.py
+
 export CUDA_HOME=/usr/local/cuda-11.8
 export TORCH_CUDA_ARCH_LIST=8.9
 taskset -c 0,1 bash tools/install_fresh_env_checked.sh /path/to/python3.9 /path/to/new/graftgs-env
@@ -71,7 +73,7 @@ curl -L --fail https://download.pytorch.org/models/vgg19-dcbb9e9d.pth \
   -o /path/to/weights/vgg19-dcbb9e9d.pth
 ```
 
-`configs/fresh_dependencies.json` pins both SHA256 values; `prepare` checks them before accepting the run. Point-MAE is a generic pretrained point-cloud model, not a scene reconstruction. No historical GraftGS/GPGS terminal model is downloaded by this workflow.
+`configs/fresh_dependencies.json` pins both SHA256 values; `prepare` checks them before accepting the run. Point-MAE is a generic pretrained point-cloud model, not a scene reconstruction. This workflow starts from the supplied photographs and generic pretrained weights.
 
 ## 3. Register the scene
 
@@ -181,8 +183,8 @@ python tools/run_guarded.py --gpu 0 --log-dir /path/to/runs/continue_guard -- \
 
 A failed stage retains its incomplete directory. Do not delete markers or blindly retry it; inspect its log and use an explicitly documented repair or a new output. The completed `run` route is the measured validation path; individual stage commands have not been timed as a second full experiment.
 
-## Input availability
+## Example inputs and source components
 
-The [reproduction input bundle](validation/reproduction_inputs_v1/README.md) includes the exact 116 corrected garden_toys masks, ordered training list, RGB/reference checksums, fixed configuration, dependency lock and existing execution evidence. [GARDEN_TOYS.md](GARDEN_TOYS.md) provides the complete acquisition-to-run walkthrough. The original photographs and the exact reference `test_IMG_2367.JPG` come from the official dataset; the verifier checks their identities before training. This reference is explicitly registered as training data and excluded from the separate 25-image test list.
+The [reproduction input bundle](validation/reproduction_inputs_v1/README.md) includes the 116 corrected garden_toys masks, exact RGB/reference identities, fixed configuration and ordered image lists. [GARDEN_TOYS.md](GARDEN_TOYS.md) connects official data acquisition, verification, path configuration and execution. The clean reference `test_IMG_2367.JPG` is an explicitly registered training input, separate from the 25-image test list.
 
-The bundle also records 1,088 training/reference RGB identities and 414 registered test identities across all 11 scenes, plus their historical recipes. Historical intermediate models, teacher inputs, environments and most scene mask sets are not all distributed. See [DATA_PREPARATION.md](DATA_PREPARATION.md); these records do not establish all-scene raw-input reproduction.
+The general reconstruction/deletion/depth/projection components are bundled under `vendor/scene_pipeline`; the geometry-adaptation integration is under `vendor/e1_overlay`, and the native CUDA backend is under `vendor/rasterizer`. Their source revision, authorship and retained adaptations are recorded in [THIRD_PARTY.md](THIRD_PARTY.md). The installer builds these local sources. [VALIDATION.md](VALIDATION.md) distinguishes measured training results from source-layout and packaging checks.

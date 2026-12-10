@@ -171,7 +171,7 @@ def prepare(args):
     np.save(root / 'validity.npy', np.ones(target_size[::-1], dtype=bool))
     for variant in ['base', 'e1']:
         target = root / 'runtime' / variant
-        shutil.copytree(REPO / 'vendor' / 'gpgs_base', target)
+        shutil.copytree(REPO / 'vendor' / 'scene_pipeline', target)
         if variant == 'e1':
             shutil.copytree(REPO / 'vendor' / 'e1_overlay', target, dirs_exist_ok=True)
         link_new(root / 'scratch/data', target / 'data')
@@ -195,7 +195,7 @@ def prepare(args):
                 'budgets': read(REPO / 'configs/fresh_protocol.json'),
                 'source_SHA256': {str(p.relative_to(REPO)): sha(p) for p in (REPO / 'vendor').rglob('*') if p.is_file()}}
     write_new(root / 'run.json', manifest)
-    write_new(data / 'gpgs_manifest.json', {**manifest, 'ref_name': ref_id, 'reference_ready': True})
+    write_new(data / 'scene_manifest.json', {**manifest, 'ref_name': ref_id, 'reference_ready': True})
     write_new(root / 'receipts/prepare.json', {'complete': True, 'at': now(), 'inputs': input_records,
                'reference_SHA256': reference_hash, 'raw_image_count': len(names), 'existing_scene_model_used': False})
     print(json.dumps({'prepared': str(root), 'views': len(names), 'train_size': target_size,
@@ -250,7 +250,7 @@ def science_lock(root):
     path=root/'science_lock.json';current=science_files()
     # The stages execute the isolated runtime copies, not just this checkout.
     for variant in ['base','e1']:
-        expected={p.relative_to(REPO/'vendor/gpgs_base'):p for p in source_files(REPO/'vendor/gpgs_base')}
+        expected={p.relative_to(REPO/'vendor/scene_pipeline'):p for p in source_files(REPO/'vendor/scene_pipeline')}
         if variant=='e1':
             expected.update({p.relative_to(REPO/'vendor/e1_overlay'):p for p in source_files(REPO/'vendor/e1_overlay')})
         for relative,source in expected.items():

@@ -2,7 +2,7 @@
 
 This repository prepares **GraftGS-Visual-20261130-v4**: 18 scene-specific parents and 54 native terminal models, covering Inpaint360 (11 scenes) and 360-USID (7 scenes). The public runtime reconstructs the exact saved models, renders their frozen cameras, and runs the final 1,000-update refinement stage.
 
-**Release status:** the code has been tested against the experiment server. Model/input download links are not published yet. A plain clone currently contains code, configurations and checksums, not the external model assets. See [REPRODUCING.md](REPRODUCING.md) for the exact supported scope and remaining release requirements.
+This advanced interface operates on an existing registered snapshot asset directory. For the downloadable 11-scene native collection, use [NATIVE_MODELS.md](NATIVE_MODELS.md). For training from images, use [FRESH_REPRODUCTION.md](FRESH_REPRODUCTION.md).
 
 | Variant | Updates from the complete Current parent |
 | --- | --- |
@@ -17,19 +17,15 @@ This snapshot is **not the original E1 + DGH500 paper baseline**. Its historical
 
 ## Environment
 
-The tested GPU environment is Linux, Python 3.9.19, CUDA toolkit 11.8, PyTorch 2.0.0+cu118 and torchvision 0.15.1+cu118. The native rasterizer is the version bundled in GPGS commit `c166832667d9478493b3021e6f0ef10a52036d28`.
+The tested GPU environment is Linux, Python 3.9.19, CUDA toolkit 11.8, PyTorch 2.0.0+cu118 and torchvision 0.15.1+cu118. The source-pinned native rasterizer is included in `vendor/rasterizer`; its origin is cited in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Use an isolated environment. Do not replace an existing experiment environment:
 
 ```bash
 python -m pip install torch==2.0.0+cu118 torchvision==0.15.1+cu118 --index-url https://download.pytorch.org/whl/cu118
 python -m pip install -r requirements-runtime.txt
-git clone --filter=blob:none --no-checkout https://github.com/yongjoon99/GPGS.git vendor/GPGS
-git -C vendor/GPGS sparse-checkout init --cone
-git -C vendor/GPGS sparse-checkout set submodules/diff-gaussian-rasterization
-git -C vendor/GPGS checkout --detach c166832667d9478493b3021e6f0ef10a52036d28
-python tools/verify_backend.py vendor/GPGS
-CUDA_HOME=/usr/local/cuda-11.8 TORCH_CUDA_ARCH_LIST="8.9" MAX_JOBS=1 python -m pip install --no-build-isolation ./vendor/GPGS/submodules/diff-gaussian-rasterization
+python tools/verify_backend.py
+CUDA_HOME=/usr/local/cuda-11.8 TORCH_CUDA_ARCH_LIST="8.9" MAX_JOBS=1 python -m pip install --no-build-isolation ./vendor/rasterizer
 ```
 
 Run commands from the cloned checkout, or supply `--catalog-root /path/to/checkout`. A wheel contains Python code only; it does not bundle model/configuration assets. `TORCH_CUDA_ARCH_LIST=8.9` is the tested RTX 4090 target; use the compute capability of your allocated hardware for other GPUs.
@@ -92,4 +88,4 @@ Use the guard above for shared servers. See [EVALUATION.md](EVALUATION.md). Came
 - `reference_implementation/` and `graftgs_snapshot/`: untouched historical code for comparison; not imported by the runtime.
 - `provenance/`: model/source identities and validation evidence.
 
-See [AUDIT.md](AUDIT.md) for observed fixes, tests and limits. Neither dataset images nor large models are included in Git. Existing formal results and original experiments remain unchanged.
+See [VALIDATION.md](VALIDATION.md) for measured execution and checks. The model and input SHA256 identities determine the assets used by this interface.

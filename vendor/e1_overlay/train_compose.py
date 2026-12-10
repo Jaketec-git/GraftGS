@@ -142,7 +142,7 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoi
 
             ref_img = reference_cam.original_image
             if experiment.get('supervision_fix'):
-                manifest = __import__('json').loads((Path(dataset.source_path)/'gpgs_manifest.json').read_text())
+                manifest = __import__('json').loads((Path(dataset.source_path)/'scene_manifest.json').read_text())
                 assert ref_name == manifest['ref_name']
                 ref_file = next(p for p in (Path(dataset.source_path)/'reference').iterdir() if p.is_file() and p.stem==ref_name)
                 from PIL import Image

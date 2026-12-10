@@ -1,84 +1,32 @@
-# Measured validation — 2026-12-04
+# Validation
 
-The raw-input `E1_DGH_Visual-v1` route completed on Inpaint360 `garden_toys` on
-2026-12-03, and its outputs, inputs and source hashes were rechecked on 2026-12-04.
-The completed run uses **CPU COLMAP 3.6 calibration followed by GPU training**.
-All 851 scientific files from the executed source lock remain byte-identical in
-this package. The additional optional GPU calibration files did not participate
-in that scientific run.
+## Raw-input example
 
-## Execution evidence
+The `E1_DGH_Visual-v1` profile completed on Inpaint360 **garden_toys** on 2026-12-03, with outputs and identities rechecked on 2026-12-04. It used CPU COLMAP 3.6 calibration followed by GPU training.
 
-- 116 declared RGB/mask inputs; reference camera `test_IMG_2367`, supplied clean
-  reference path; all other held-out test RGB excluded.
-- Fresh calibration registered all 116 views and produced 89,442 sparse points.
-- Initial 30,000 loss evaluations / 29,999 updates; deletion 300 mask updates;
-  Point-MAE last epoch 50, maximum 200 inference rounds with the original early-exit
-  rule; projection refinement 201 epochs; E1 3,000 losses / 2,999 updates;
-  DGH500; ColorFit, MaterialFit and SurfaceCapacity each independently 1,000 updates.
-- Four terminal reconstructions passed seven-field identity checks. Twelve native
-  view checks matched both FP32 hashes and RGB8 pixels in an independent process.
-- 701 recorded model/array reads: 684 new-run-generated inputs, two declared generic
-  pretrained weights, and 15 Python `.pth` initialization files. Historical scene
-  terminal reads: **zero**.
-- Post-run checks reverified 143 stage-output files, 33 audit-evidence files and all
-  raw input/reference hashes. The 3,500 DGH/visual scalar rows are continuous and finite.
-- One fresh environment passed all entrypoint imports; a second empty environment
-  passed the final installer, `pip check` and isolated module-path checks. All
-  38 CPU tests passed in the isolated Linux environment. GitHub CI has not run yet.
+| Check | Recorded result |
+| --- | --- |
+| Declared training views | 116 RGB/mask pairs, including reference camera `test_IMG_2367` |
+| Fresh camera estimation | All 116 views registered; 89,442 sparse points |
+| Training chain | Initial reconstruction, deletion, depth completion, projection/refinement, E1, DGH500 and three independent visual arms |
+| Terminal reconstruction | Four terminals passed all seven FP32 field checks |
+| Native reload comparison | 12 view checks matched FP32 rendering and RGB8 pixels |
+| Historical scene-terminal reads | Zero in the raw-input run |
+| CPU calibration time | 84,551.63 s, approximately 23 h 29 min |
+| Guarded GPU pipeline and verification | 3,722.71 s, approximately 62 min, including temperature pauses |
 
-Evidence is in [validation/fresh_garden_toys](validation/fresh_garden_toys).
-`independent_reconstruction.json` is byte-identical to the original receipt;
-public input/model-read summaries remove private filesystem paths and retain
-original evidence SHA256 values. No historical scene model is embedded in this source package.
+The measured environment was Linux, Python 3.9, CUDA 11.8 and an RTX 4090 24 GB, using two CPU cores with one math thread and DataLoader workers 0. Detailed stage budgets and output locations are in [FRESH_REPRODUCTION.md](FRESH_REPRODUCTION.md).
 
-## Resource and time measurements
+Execution and independent reconstruction records are in [validation/fresh_garden_toys](validation/fresh_garden_toys). The 25 separately registered test views were not newly calibrated or evaluated by this training run. The reference's role is explicitly training data regardless of its filename prefix.
 
-CPU calibration: **84,551.63 s (23 h 29 min)**. Guarded post-calibration pipeline:
-**3,722.71 s (62 min)**, including initial reconstruction, all later stages,
-verification and audit. Timings of nested stages must not be added to the guard
-wall time. GPU6 was an RTX 4090 24 GB; CPU affinity was limited to cores 0 and 1,
-math threads 1 and DataLoader workers 0. Highest sampled temperature was 80 C;
-thermal pauses totaled 62.10 s. The largest recorded Torch allocation was about
-18.14 GiB (Point-MAE); reserved memory reached about 23.13 GiB in initial training.
-The 5 GiB disk floor and exclusive-device/current-boot-Xid checks remained enabled.
+## Source and distribution checks
 
-All completed scientific/verification processes exited. An earlier CPU-only
-waiting controller was intentionally retired before any scene training to correct
-the source-cache inventory; the active v2 controller completed normally. The
-later proposed CPU-to-GPU retirement was never executed: the CPU calibration
-finished naturally, so that approval request is obsolete.
+The current source layout places general scene components in `vendor/scene_pipeline`, uses `scene_manifest.json` for new run metadata and installs the bundled rasterizer directly. The source-layout update preserves training formulas and native model parameters; its source/AST comparisons are recorded in `provenance/layout_update.json`. Original upstream source identities and integrated adaptations are cited in [THIRD_PARTY.md](THIRD_PARTY.md).
 
-## Honest scope and visual findings
+Checks cover the pinned native source files, public file inventory/checksums, corrected masks, input/runtime contracts and CPU regression suite. The repository's [CPU invariants workflow](https://github.com/Jaketec-git/GraftGS/actions/workflows/tests.yml) runs these checks for published commits. These source-layout checks do not constitute a new GPU training or rendering run; the execution measurements above refer to the recorded validation.
 
-This validates one complete execution profile from raw inputs. It does not prove
-bit-identical retraining on another compiler/GPU, full-dataset reproduction, or
-pixel identity to heterogeneous historical S12/S13/adopted-repair snapshots.
-No benchmark metrics were computed and no checkpoint was selected by test scores.
+## Interpretation
 
-Ten actual native PNGs were inspected across the fixed three training views.
-The surrounding toys and scene are rendered, but the central shrub completion
-still has stretched green sheet-like patches, especially in `IMG_2309` and
-`IMG_2366`. DGH and the fixed visual arms do not eliminate those artifacts.
-Successful execution/reload is not a claim of artifact-free or historical-best quality.
+The complete measured example validates the raw-input execution path and terminal reload consistency. Seeds and pinned dependencies do not guarantee identical CUDA retraining across hardware or compilers. The downloadable gallery models have scene-specific historical parent stages and are identified separately in [MODEL_CARD.md](MODEL_CARD.md).
 
-The optional GPU matcher passed one-pair compatibility only; see
-[GPU_CALIBRATION.md](GPU_CALIBRATION.md). It is not silently substituted for the
-CPU calibration in this evidence.
-
-## Preserved preparation issues
-
-The initial install lacked GLM headers; the headers were restored from verified
-source. A later KNN download timed out; the identical pinned source wheel was
-reused. The first entrypoint preflight lacked the venv `bin` in PATH; the corrected
-preflight passed. The first GPU probe had an overly broad match-count assertion;
-a fresh second probe passed. These preparation failures produced no scene training
-updates. A Windows-only test invocation could not import Torch; the full suite
-passed in the supported Linux environment.
-
-Projection refinement emitted a NumPy divide warning in its retained `np.where`
-implementation. Subsequent outputs, finite training curves and terminal field/render
-checks passed; the warning is disclosed, not treated as a separate quality metric.
-
-Third-party distribution items in [THIRD_PARTY.md](THIRD_PARTY.md) remain distinct
-from technical validation. The package has not been pushed to GitHub.
+Native inspection renders may contain seams or stretched fragments, including the central shrub in garden_toys. Inspection/reload agreement is not a benchmark score. Evaluation uses the separate paired protocol in [EVALUATION.md](EVALUATION.md). The optional GPU calibration backend has one-pair compatibility evidence; the complete measured route used CPU calibration as documented in [GPU_CALIBRATION.md](GPU_CALIBRATION.md).

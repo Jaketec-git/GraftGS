@@ -26,7 +26,7 @@ python "$GRAFTGS_INPUTS/tools/verify_inputs.py" --masks-only
 
 Expected output includes `"complete": true`, `"masks_checked": 116`, and `"RGB_checked": 0`.
 
-Use the current `main` source checkout for this guide. The older native-model release tag predates these input additions; its model downloads remain valid. [The input bundle](validation/reproduction_inputs_v1/README.md) records compatibility with the verified 851-file scientific implementation.
+Use the current `main` source checkout for this guide. The bundled stages and native backend are installed from this repository; source attribution is in [THIRD_PARTY.md](THIRD_PARTY.md). [The input bundle](validation/reproduction_inputs_v1/README.md) provides the fixed masks and image identities.
 
 ## 2. Acquire and verify the original photographs
 
@@ -141,4 +141,4 @@ Check these files inside `$GRAFTGS_RUN_ROOT/garden_toys`:
 
 Preserve the run's E1 model and metadata with its compact terminals; the compact files are not self-contained PLYs. See [output layout and resume instructions](FRESH_REPRODUCTION.md#5-inspect-outputs-and-provenance) if a run is interrupted. Inspect failures before attempting a documented continuation; successful-stage identities must not be silently replaced.
 
-Existing public evidence lives in [validation/reproduction_inputs_v1/evidence_public](validation/reproduction_inputs_v1/evidence_public). Fixed inspection renders are not a benchmark evaluation, and visible seams or stretched fragments may remain. This release performs no new training or evaluation and does not claim all 11 historical gallery models have been retrained from raw images.
+Measured execution and independent reconstruction evidence are described in [VALIDATION.md](VALIDATION.md) and [validation/fresh_garden_toys](validation/fresh_garden_toys). Inspection renders check reconstruction consistency; benchmark evaluation uses the separate protocol in [EVALUATION.md](EVALUATION.md).

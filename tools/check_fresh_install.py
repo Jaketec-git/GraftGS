@@ -5,7 +5,7 @@ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Pa
 p.add_argument('--gpu-imports',action='store_true',help='Also check Point-MAE, whose KNN extension requires CUDA at import; run under run_guarded.py')
 p.add_argument('--reuse-checks',type=Path,help='Reuse successful unchanged entrypoint checks from a failed preflight; original logs are retained')
 a=p.parse_args();out=a.output.resolve();out.mkdir(parents=True,exist_ok=False)
-repo=Path(__file__).resolve().parents[1];base=repo/'vendor/gpgs_base';env=os.environ.copy()
+repo=Path(__file__).resolve().parents[1];base=repo/'vendor/scene_pipeline';env=os.environ.copy()
 env.update(PYTHONNOUSERSITE='1',PYTHONDONTWRITEBYTECODE='1',
            OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',MAX_JOBS='1',
            TORCH_CUDA_ARCH_LIST=env.get('TORCH_CUDA_ARCH_LIST','8.9'),

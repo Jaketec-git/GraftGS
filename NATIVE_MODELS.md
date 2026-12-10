@@ -112,7 +112,7 @@ python tools/run_guarded.py --gpu 0 --log-dir outputs/cube_removed_guard -- \
 
 These scene-specific historical versions reproduce the released state by loading the PLY. They are not all terminals of the same fresh training recipe. Nine Removed models are not direct ancestors of the corresponding completed models; fruits and garden_toys retain their separately recorded relationships. Historical S12/S13 teacher fitting and visible seams, residual fragments and stretched structures remain disclosed in the per-scene metadata. This gallery is not a controlled same-parent causal comparison or a new benchmark table.
 
-For training from raw inputs, follow [FRESH_REPRODUCTION.md](FRESH_REPRODUCTION.md). That separate `E1_DGH_Visual-v1` pipeline has one completed end-to-end garden_toys validation. The exact input bundle and per-scene historical recipes required to retrain all eleven displayed versions are not included in this release. No all-scene retraining equivalence is claimed.
+For training from raw inputs, follow [FRESH_REPRODUCTION.md](FRESH_REPRODUCTION.md) or the fixed [garden_toys walkthrough](GARDEN_TOYS.md). The measured raw-input profile is `E1_DGH_Visual-v1`; the gallery PLYs preserve their scene-specific saved states. [MODEL_CARD.md](MODEL_CARD.md) identifies those states and [VALIDATION.md](VALIDATION.md) records the measured training example.
 
 The optional 18-scene/54-terminal `GraftGS-Visual-20261130-v4` catalog described in [SNAPSHOT_REPRODUCTION.md](SNAPSHOT_REPRODUCTION.md) is a different collection. Its external dependency archive is not supplied by these 22 PLYs.
 

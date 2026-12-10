@@ -1,23 +1,23 @@
 {
   "scope": "Byte-pinned upstream examples, not project deployment paths or credentials. No credential exemptions.",
   "files": {
-    "vendor/gpgs_base/arguments/__init__.py": {
+    "vendor/scene_pipeline/arguments/__init__.py": {
       "SHA256": "659c615f055d044210e17becae7a851709e01f91c7b1a880c6edb770dd94c28a",
       "reason": "Unused upstream get_combined_args_debug helper; fresh stages use explicit CLI/config paths."
     },
-    "vendor/gpgs_base/decompose_ply.py": {
+    "vendor/scene_pipeline/decompose_ply.py": {
       "SHA256": "d24c02b5d8fe4ed14f33986a0e4759734c05a061bd2b112a1c35a0fdb6bd3370",
       "reason": "Commented-out upstream example path; not an executed input."
     },
-    "vendor/gpgs_base/Point-MAE/utils/parser_debug.py": {
+    "vendor/scene_pipeline/Point-MAE/utils/parser_debug.py": {
       "SHA256": "5d549487aa270734e61072195dd91bd2a8cc5d239c6ffef61cc68a971b0dd8e4",
       "reason": "Unused upstream debug parser, outside the registered fresh entrypoints."
     },
-    "vendor/gpgs_base/Point-MAE/main_vis_debug.py": {
-      "SHA256": "d4c9457477b35e3400c6a5570db3dedab9cfb82de765705c17b264269d21cd38",
+    "vendor/scene_pipeline/Point-MAE/main_vis_debug.py": {
+      "SHA256": "ba875ffe2c481073cd9441f21f00b26414a5b1913505abca999e6edb79b2bb2d",
       "reason": "Unused upstream debug entrypoint and commented examples."
     },
-    "vendor/gpgs_base/Point-MAE/txt2ply.py": {
+    "vendor/scene_pipeline/Point-MAE/txt2ply.py": {
       "SHA256": "3dce55a52ee2b9e5d0f64e83ea11b2a3fc30d27fea89984a769e9c4609cb09b0",
       "reason": "Unused upstream standalone text conversion example, outside the fresh workflow."
     }

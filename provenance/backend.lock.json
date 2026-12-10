@@ -1,5 +1,5 @@
 {
-  "upstream": "https://github.com/yongjoon99/GPGS",
+  "upstream": "THIRD_PARTY.md#scene-pipeline-and-rendering-components",
   "revision": "c166832667d9478493b3021e6f0ef10a52036d28",
   "subdirectory": "submodules/diff-gaussian-rasterization",
   "actual_build_source_files": {
