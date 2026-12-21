@@ -291,8 +291,8 @@
     for (const id of ['removed', 'graftgs']) $(`cube-${id}-poster`).hidden = false;
     $('cube-loading').hidden = false; $('cube-load-progress').hidden = true;
     $('cube-start').hidden = false; $('cube-retry').hidden = true; $('cube-cancel').hidden = true;
-    $('cube-size-note').hidden = false; $('cube-load-text').textContent = 'Two linked 3D scenes · drag, zoom and explore';
-    $('cube-state').textContent = 'Ready to explore';
+    $('cube-size-note').hidden = false; $('cube-load-text').textContent = '';
+    $('cube-state').textContent = 'Ready';
   }
   function selectInteractiveScene(scene) {
     const resume = cubeLoading || cubeViewer?.ready;
@@ -300,7 +300,7 @@
     $('cube-scene').value = scene.id;
     $('cube-scene-name').textContent = scene.label;
     $('three-frame').style.setProperty('--scene-aspect', scene.nativeWidth / scene.nativeHeight);
-    $('cube-size-note').textContent = `About ${Math.ceil(scene.bytes / 1000000)} MB · loads only this scene. Desktop recommended for 3D.`;
+    $('cube-size-note').textContent = `${Math.ceil(scene.bytes / 1000000)} MB`;
     $('cube-model-details').href = scene.manifest;
     $('cube-lineage').textContent = `After: ${scene.version}. ` + (scene.directAncestor
       ? 'Removed is a direct upstream deletion model for this scene. '
@@ -319,7 +319,7 @@
     clearSpare();
     $('cube-loading').hidden = false; $('cube-start').hidden = true; $('cube-retry').hidden = true;
     $('cube-cancel').hidden = false; $('cube-load-progress').hidden = false; $('cube-load-progress').value = 0;
-    $('cube-size-note').hidden = true; $('cube-load-text').textContent = 'Loading the before and after models…';
+    $('cube-size-note').hidden = true; $('cube-load-text').textContent = 'Loading models…';
     $('cube-state').textContent = 'Preparing 3D…';
     for (const id of ['removed', 'graftgs']) $(`cube-${id}-poster`).hidden = false;
     try {
@@ -341,7 +341,7 @@
         },
         onPose({preset}) {
           if (epoch !== cubeEpoch) return;
-          if (!cubeLoading) $('cube-state').textContent = preset < 0 ? 'Free view · cameras linked' : 'Initial view · cameras linked';
+          if (!cubeLoading) $('cube-state').textContent = preset < 0 ? 'Free view' : 'Initial view';
         },
         onReady() {
           if (epoch !== cubeEpoch) return;
