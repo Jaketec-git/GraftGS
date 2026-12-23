@@ -1,5 +1,26 @@
 (() => {
   'use strict';
+  const entry = document.getElementById('bibtex-entry');
+  const copy = document.getElementById('copy-bibtex');
+  if (entry && copy) {
+    const label = copy.querySelector('span');
+    let resetTimer;
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      clearTimeout(resetTimer);
+      try {
+        await navigator.clipboard.writeText(entry.textContent);
+        label.textContent = 'Copied';
+      } catch {
+        // Leave the citation selected for manual copying if clipboard access is blocked.
+        const selection = window.getSelection();
+        selection.selectAllChildren(entry);
+        label.textContent = 'Selected';
+      }
+      resetTimer = setTimeout(() => { label.textContent = 'Copy'; }, 2200);
+    });
+  }
+
   const dialog = document.getElementById('figure-dialog');
   const image = document.getElementById('figure-enlarged');
   const title = document.getElementById('figure-dialog-title');

@@ -18,6 +18,14 @@ main{width:min(1200px,calc(100% - 64px));padding:0;margin:auto}.paper-hero{paddi
 #cube-load-text:empty{display:none}
 .cube-loading:has(#cube-load-text:empty){width:max-content;max-width:90%;padding:8px 14px 8px 8px;gap:12px}
 .cube-loading:has(#cube-load-text:empty) small{width:auto;font-variant-numeric:tabular-nums}
+.bibtex-section{max-width:1056px;margin:auto}
+.bibtex-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.bibtex-header h2{margin:0;font-size:clamp(26px,3vw,32px);font-weight:570;letter-spacing:-.8px}
+#copy-bibtex:not([hidden]){display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:100px;min-height:40px;padding:8px 16px;border:0;border-radius:999px;background:#363636;color:#fff;font-size:15px}
+#copy-bibtex:hover{background:#202020}
+#copy-bibtex svg{width:17px;height:17px}
+.bibtex-section pre{margin:0;padding:clamp(16px,2.4vw,26px);border:1px solid var(--line);border-radius:12px;background:#f5f8fa;white-space:pre-wrap;overflow-wrap:anywhere}
+.bibtex-section code{font:clamp(13px,1.25vw,15px)/1.65 ui-monospace,Consolas,"Liberation Mono",monospace;color:var(--ink)}
 .site-footer{max-width:1200px;margin:60px auto 0;padding:30px 0 36px;border-top:1px solid var(--line);display:flex;align-items:center;flex-wrap:wrap;gap:24px}
 .site-footer .wordmark{font-size:22px}
 .site-footer nav{display:flex;align-items:center;gap:18px;color:var(--ink);font-size:14px}

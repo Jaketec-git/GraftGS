@@ -14,9 +14,9 @@
   <link rel="canonical" href="https://jaketec-git.github.io/GraftGS/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/style.css?v=20261209-project1">
-  <link rel="stylesheet" href="./assets/project.css?v=paper-links-2">
+  <link rel="stylesheet" href="./assets/project.css?v=bibtex-1">
   <script src="./assets/app.js?v=paper-links-2" defer></script>
-  <script src="./assets/project.js?v=20261209-project1" defer></script>
+  <script src="./assets/project.js?v=bibtex-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#overview">Skip to content</a>
@@ -212,6 +212,26 @@
       </a><figcaption>Top: remove Shape Inheritance, surface constraints, or selective updates. Bottom: compare the model before color refinement, photometric supervision (D), absolute-color graph coupling (DGH-Abs), and the full objective (DGH). All panels use the same scene and test view.</figcaption>
     </figure>
       <details class="analysis-details"><summary>Analysis and limitations</summary><div><p><strong>Geometry:</strong> removing any of the three geometric components lowers both reported PSNR and LPIPS performance on both datasets after the same color-refinement stage.</p><p><strong>Appearance:</strong> photometric supervision guides absolute color, graph coupling shares corrections, and reference-detail supervision preserves local edges. The full combination has the strongest reported results in the color ablation.</p><p><strong>Current limitation:</strong> shadows cast by the removed object can remain outside the edited region. Joint shadow editing is left for future work.</p></div></details>
+    </section>
+    <section id="bibtex" class="research-section bibtex-section" aria-labelledby="bibtex-title">
+      <div class="bibtex-header">
+        <h2 id="bibtex-title">BibTeX</h2>
+        <button id="copy-bibtex" type="button" aria-label="Copy BibTeX" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>
+          <span aria-live="polite">Copy</span>
+        </button>
+      </div>
+      <pre><code id="bibtex-entry">@misc{yang2026graftgsgraftinggaussiansshape,
+  title = {{GraftGS}: Grafting Gaussians by Shape Inheritance and Color Harmonization
+    for {3D} Scene Inpainting},
+  author = {Ming Yang and Yaoxing Wang and Shuohui Shi and Jiaxu Tian and
+    Chaowei Wang and Jingjun Sun and Shan Gao},
+  year = {2026},
+  eprint = {2612.30480},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.30480}
+}</code></pre>
     </section>
     <noscript><p class="no-script">Video, 3D, and benchmark tabs require JavaScript.</p></noscript>
   </main>
