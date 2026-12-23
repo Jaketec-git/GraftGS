@@ -6,7 +6,7 @@
 
 ¹ Northwestern Polytechnical University · ² Chang’an University
 
-[Project page](https://jaketec-git.github.io/GraftGS/) · [Models](https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1) · [Training guide](FRESH_REPRODUCTION.md) · [garden_toys example](GARDEN_TOYS.md)
+[arXiv:2612.30480](https://arxiv.org/abs/2612.30480) · [Project page](https://jaketec-git.github.io/GraftGS/) · [Models](https://github.com/Jaketec-git/GraftGS/releases/tag/inpaint360-native-v1) · [Training guide](FRESH_REPRODUCTION.md) · [garden_toys example](GARDEN_TOYS.md)
 
 ![GraftGS pipeline](https://jaketec-git.github.io/GraftGS/assets/paper/pipeline-1100.webp)
 
